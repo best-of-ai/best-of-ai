@@ -346,6 +346,7 @@ Visit **[bestofai.io](https://bestofai.io)** for the full interactive directory 
 - **[n8n](https://n8n.io)** — [review](https://bestofai.io/tools/n8n/) — Open-source workflow automation with AI nodes ![Freemium](https://img.shields.io/badge/-Freemium-d29922?style=flat-square)
 - **[Activepieces](https://activepieces.com)** — [review](https://bestofai.io/tools/activepieces/) — Open-source Zapier alternative for automation ![Freemium](https://img.shields.io/badge/-Freemium-d29922?style=flat-square)
 - *[View all 7 Automation tools on bestofai.io →](https://bestofai.io/categories/automation/)*
+- **[OLEG x402 Audit Tools](https://x402.fored.id/)** — Remote x402 v2.18 Base USDC MCP server (`https://x402.fored.id/mcp`) with 89 machine-paid APIs and 173 automated security, DevSecOps, Web3, and OpenAPI audit tools (zero API keys).
 
 ---
 
