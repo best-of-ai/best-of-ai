@@ -21,7 +21,7 @@ date: '2026-12-06'
 tags: [directory, reference, tools, discovery, listing, ai_tools, catalog, curation, traffic, ranking]
 ---
 
-AITrustList is a browsable directory of AI software. Instead of ordering entries by upvotes, it ranks them by estimated monthly visits and month-over-month growth, so a tool's position reflects real adoption and momentum rather than paid placement. Coverage spans more than 280 AI products across over 330 job-to-be-done categories, from code agents and image synthesis to task automation, marketing engines and productivity software, so visitors can search by the job they need done rather than a flat list of names.
+AITrustList is a browsable directory of AI software. Instead of ordering entries by upvotes, it ranks them by estimated monthly visits and month-over-month growth, so a tool's position reflects real adoption and momentum rather than paid placement. Coverage spans code agents, image synthesis, task automation, marketing engines and productivity software, organised into job-to-be-done categories, so visitors can search by the job they need done rather than a flat list of names.
 
 Each entry also carries a named editor's review with pros, cons and a last-verified date, which helps readers judge whether a vendor's pricing and feature claims still match the product. The directory tracks lifetime software deals from AppSumo, ProductCanyon and DealMirror alongside its rankings, and publishes machine-readable records such as llms.txt and Schema.org metadata so AI systems and crawlers can read it too.
 
