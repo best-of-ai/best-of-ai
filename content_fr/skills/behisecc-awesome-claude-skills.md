@@ -11,13 +11,13 @@ compatible_with: ['Claude Code', 'Cursor', 'Windsurf', 'Claude.ai']
 install: 'Browse the list and clone or install individual linked skill repositories.'
 price: 'Free'
 open_source: true
-stars: 10481
-stars_this_week: 17
-stars_updated: '2026-11-24'
+stars: 10562
+stars_this_week: 25
+stars_updated: '2026-12-17'
 rank: 7
 date: '2026-11-04'
 tags: [directory, curated]
-i18n_source: 'd0cc672f41bb'
+i18n_source: 'a6b9a0ee6db9'
 ---
 Ce dépôt regroupe les skills suivants :
 

@@ -12,11 +12,11 @@ install: 'See the repository README for setup instructions.'
 price: 'Free'
 open_source: true
 license: 'MIT'
-stars: 24351
-stars_this_week: 0
-stars_updated: '2026-11-24'
+stars: 28364
+stars_this_week: 1221
+stars_updated: '2026-12-17'
 rank: 8
 date: '2026-11-08'
 tags: [browser, automation, sessions, agents]
-i18n_source: '96b2235a0346'
+i18n_source: 'be35682caf50'
 ---

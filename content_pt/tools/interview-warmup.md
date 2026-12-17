@@ -14,9 +14,10 @@ rank: 5
 alternatives:
   - final-round-ai
   - teal
+  - oraton
 date: '2026-11-08'
 tags: [career, hr, recruitment, jobs, employment, job_search, resume, interview, hiring, free_tier]
-i18n_source: 'd9a07ae519a0'
+i18n_source: 'fcb38e564328'
 ---
 
 Interview Warmup é uma ferramenta de prática do Grow with Google. Você escolhe um tipo de função, e a ferramenta faz perguntas de entrevista comuns entre empregadores. Você responde falando ou digitando, e a ferramenta transcreve respostas faladas para que possa reler o que disse.

@@ -12,9 +12,9 @@ install: 'See the repository README for setup instructions.'
 price: 'Free'
 open_source: true
 license: 'MIT'
-stars: 32844
-stars_this_week: 101
-stars_updated: '2026-11-24'
+stars: 34665
+stars_this_week: 554
+stars_updated: '2026-12-17'
 rank: 8
 date: '2026-11-08'
 tags: [slides, presentations, html, powerpoint]

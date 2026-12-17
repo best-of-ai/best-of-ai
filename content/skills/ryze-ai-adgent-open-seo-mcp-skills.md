@@ -12,9 +12,9 @@ install: 'Run claude mcp add ryze --transport http https://connector.get-ryze.ai
 price: 'Free'
 open_source: true
 license: 'MIT'
-stars: 10658
-stars_this_week: 0
-stars_updated: '2026-11-24'
+stars: 12415
+stars_this_week: 535
+stars_updated: '2026-12-17'
 rank: 7
 date: '2026-11-08'
 tags: [seo, geo, mcp, analytics]

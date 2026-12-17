@@ -12,10 +12,10 @@ install: 'Clone the repo and copy .claude/skills into your project''s skills fol
 price: 'Free'
 open_source: true
 license: 'MIT'
-stars: 4826
-stars_this_week: 0
-stars_updated: '2026-11-24'
-rank: 5
+stars: 8393
+stars_this_week: 1086
+stars_updated: '2026-12-17'
+rank: 6
 date: '2026-11-08'
 tags: [blender, 3d, mcp, gamedev]
 ---

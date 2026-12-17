@@ -16,9 +16,10 @@ alternatives:
   - highspot
   - showpad
   - jiminny
+  - oraton
 date: '2025-06-15'
 tags: [sales, business, crm, revenue, conversion, pipeline, prospecting, closing, forecasting, collaboration]
-i18n_source: '7656433bd4ae'
+i18n_source: 'fab25ff14737'
 ---
 
 Quantified AI aide les commerciaux à s'entraîner avant de parler à de vrais clients. Un commercial entre dans une conversation simulée avec un acheteur IA qui répond en temps réel, soulève des objections et change de direction, et le système note la performance sur des points comme la découverte, la gestion de la résistance et le message.

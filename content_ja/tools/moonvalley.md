@@ -18,9 +18,10 @@ alternatives:
   - pika-video
   - sora
   - veo-3
+  - magi2-ai
 date: '2026-06-15'
 tags: [video_generation, creative, text_to_video, animation, production, ai_video, generative, short_form, clips, mobile_app, image_based, fast]
-i18n_source: 'cf73cb7ed828'
+i18n_source: '7cf74d2bab5d'
 ---
 
 Moonvalleyは、クリエイティブの専門職向けに動画生成を開発しています。Mareyモデルはライセンス済みで権利処理された映像で学習しており、著作権を気にするスタジオにとって安心な選択肢だと同社は位置づけています。ユーザーはクリップを生成し、カメラの動き、モーション、スタイルを操作できます。

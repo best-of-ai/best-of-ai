@@ -12,9 +12,9 @@ install: 'In Claude Code run claude plugin install unslop --marketplace heydamir
 price: 'Free'
 open_source: true
 license: 'CC-BY-4.0'
-stars: 21174
-stars_this_week: 1304
-stars_updated: '2026-11-24'
+stars: 31179
+stars_this_week: 3045
+stars_updated: '2026-12-17'
 rank: 8
 date: '2026-11-24'
 tags: [ui, design, frontend, redesign]

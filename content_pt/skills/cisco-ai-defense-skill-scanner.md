@@ -19,14 +19,14 @@ compatible_with:
 install: See the repository README for setup instructions.
 price: Free
 open_source: true
-stars: 2767
-stars_this_week: 0
-stars_updated: '2026-11-24'
+stars: 2854
+stars_this_week: 26
+stars_updated: '2026-12-17'
 rank: 5
 date: '2026-11-08'
 tags:
 - security
 - scanner
 - cisco
-i18n_source: '8bc38342e98c'
+i18n_source: '8e5fcbb1dad0'
 ---

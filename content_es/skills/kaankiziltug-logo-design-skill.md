@@ -12,11 +12,11 @@ install: 'In Claude Code use the plugin marketplace route (recommended), or inst
 price: 'Free'
 open_source: true
 license: 'MIT'
-stars: 7628
-stars_this_week: 0
-stars_updated: '2026-11-24'
+stars: 9521
+stars_this_week: 576
+stars_updated: '2026-12-17'
 rank: 6
 date: '2026-11-08'
 tags: [logo, branding, svg, design]
-i18n_source: '440ca3799376'
+i18n_source: '8ce8b6d0d983'
 ---

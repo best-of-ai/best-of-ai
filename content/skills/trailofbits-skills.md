@@ -12,9 +12,9 @@ install: 'Add via the Claude Code marketplace with /plugin marketplace add trail
 price: 'Free'
 open_source: true
 license: 'CC-BY-SA-4.0'
-stars: 8392
-stars_this_week: 50
-stars_updated: '2026-11-24'
+stars: 9001
+stars_this_week: 185
+stars_updated: '2026-12-17'
 rank: 6
 date: '2026-11-04'
 tags: [security, code-review, audit]

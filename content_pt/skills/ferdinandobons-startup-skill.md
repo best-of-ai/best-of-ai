@@ -18,9 +18,9 @@ install: Run claude plugin marketplace add ferdinandobons/startup-skill, or uplo
 price: Free
 open_source: true
 license: MIT
-stars: 1317
-stars_this_week: 0
-stars_updated: '2026-11-24'
+stars: 1366
+stars_this_week: 15
+stars_updated: '2026-12-17'
 rank: 4
 date: '2026-11-08'
 tags:
@@ -28,5 +28,5 @@ tags:
 - competitive-intelligence
 - market-research
 - pricing
-i18n_source: '2e9535e25346'
+i18n_source: 'c47d6f730b55'
 ---

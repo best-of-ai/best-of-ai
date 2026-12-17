@@ -12,9 +12,9 @@ install: 'Browse skills through the officialskills.sh companion site, which link
 price: 'Free'
 open_source: true
 license: 'MIT'
-stars: 37509
-stars_this_week: 90
-stars_updated: '2026-11-24'
+stars: 38178
+stars_this_week: 204
+stars_updated: '2026-12-17'
 rank: 8
 date: '2026-11-04'
 tags: [directory, development, curated]

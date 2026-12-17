@@ -12,13 +12,13 @@ install: 'Install with npx skills@latest add mattpocock/skills for most agents, 
 price: 'Free'
 open_source: true
 license: 'MIT'
-stars: 331970
-stars_this_week: 2144
-stars_updated: '2026-11-24'
+stars: 350523
+stars_this_week: 5647
+stars_updated: '2026-12-17'
 rank: 10
 date: '2026-11-04'
 tags: [development, engineering, planning]
-i18n_source: 'e99887450bca'
+i18n_source: '8fcaa279b541'
 ---
 Este repositório reúne as seguintes skills:
 

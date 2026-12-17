@@ -12,11 +12,11 @@ install: 'Clone the repo you want into ~/.claude/skills/, for example git clone 
 price: 'Free'
 open_source: true
 license: 'MIT'
-stars: 2342
-stars_this_week: 0
-stars_updated: '2026-11-24'
+stars: 2448
+stars_this_week: 32
+stars_updated: '2026-12-17'
 rank: 5
 date: '2026-11-08'
 tags: [catalog, directory, chinese, skills-json]
-i18n_source: 'ee98a86abed6'
+i18n_source: 'f589f8075a48'
 ---

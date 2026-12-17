@@ -19,6 +19,7 @@ alternatives:
 - hailuo-ai
 - runway-gen3
 - sora
+- magi2-ai
 date: '2026-06-15'
 tags:
 - video_generation
@@ -33,7 +34,7 @@ tags:
 - open_source
 - collaboration
 - model_based
-i18n_source: '0ff88d9a91fd'
+i18n_source: '1522bb29c878'
 ---
 
 Genmo arbeitet an Videogenerierung mit offenem Ansatz. Mochi 1 wurde mit offenen Gewichten veröffentlicht, sodass Forschende und Entwickler:innen das Modell untersuchen, auf eigener Hardware ausführen und anpassen können. Bei der Veröffentlichung fiel es unter den offenen Modellen durch natürliche Bewegungen und gute Prompt-Befolgung auf.

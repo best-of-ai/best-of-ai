@@ -12,11 +12,11 @@ install: 'For Codex run codex plugin marketplace add latent-spaces/brag and code
 price: 'Free'
 open_source: true
 license: 'MIT'
-stars: 22442
-stars_this_week: 0
-stars_updated: '2026-11-24'
+stars: 24398
+stars_this_week: 595
+stars_updated: '2026-12-17'
 rank: 8
 date: '2026-11-08'
 tags: [video, launch, hyperframes, marketing]
-i18n_source: '266b52e13c70'
+i18n_source: '5289acf3d26d'
 ---

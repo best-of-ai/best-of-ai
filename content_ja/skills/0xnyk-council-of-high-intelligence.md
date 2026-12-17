@@ -12,12 +12,12 @@ install: 'In Claude Code run /plugin marketplace add 0xNyk/council-of-high-intel
 price: 'Free'
 open_source: true
 license: 'MIT'
-stars: 4880
-stars_this_week: 0
-stars_updated: '2026-11-24'
-rank: 5
+stars: 5048
+stars_this_week: 51
+stars_updated: '2026-12-17'
+rank: 6
 date: '2026-11-08'
 tags: [decision-making, deliberation, debate]
-i18n_source: 'b766ea35b01b'
+i18n_source: '77f5d41b076c'
 ---
 

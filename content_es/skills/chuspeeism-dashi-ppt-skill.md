@@ -12,11 +12,11 @@ install: 'Run npx dashi-ppt-skill@latest. Needs Node.js 20+; exporting PPTX or P
 price: 'Free'
 open_source: true
 license: 'AGPL-3.0'
-stars: 11093
-stars_this_week: 0
-stars_updated: '2026-11-24'
+stars: 11907
+stars_this_week: 248
+stars_updated: '2026-12-17'
 rank: 7
 date: '2026-11-08'
 tags: [presentations, pptx, html, themes]
-i18n_source: '3c1a6229f4fb'
+i18n_source: '977a20b612d5'
 ---

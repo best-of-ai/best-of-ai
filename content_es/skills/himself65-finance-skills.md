@@ -12,11 +12,11 @@ install: 'For Codex run codex plugin marketplace add himself65/finance-skills, t
 price: 'Free'
 open_source: true
 license: 'MIT'
-stars: 3595
-stars_this_week: 0
-stars_updated: '2026-11-24'
+stars: 3692
+stars_this_week: 30
+stars_updated: '2026-12-17'
 rank: 5
 date: '2026-11-08'
 tags: [finance, trading, analysis]
-i18n_source: 'c4c57b475ee6'
+i18n_source: 'c615ae530c52'
 ---

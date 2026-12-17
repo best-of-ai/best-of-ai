@@ -12,11 +12,11 @@ install: 'Nothing to install. Browse the list and copy the skills you want.'
 price: 'Free'
 open_source: true
 license: 'MIT'
-stars: 6430
-stars_this_week: 0
-stars_updated: '2026-11-24'
+stars: 6511
+stars_this_week: 25
+stars_updated: '2026-12-17'
 rank: 6
 date: '2026-11-08'
 tags: [awesome-list, tutorials, directory]
-i18n_source: '8e2250a765e0'
+i18n_source: '7ba70f9fec8a'
 ---

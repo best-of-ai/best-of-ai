@@ -12,9 +12,9 @@ install: 'See the repository README for setup instructions.'
 price: 'Free'
 open_source: true
 license: 'MIT'
-stars: 3951
-stars_this_week: 0
-stars_updated: '2026-11-24'
+stars: 3966
+stars_this_week: 5
+stars_updated: '2026-12-17'
 rank: 5
 date: '2026-11-08'
 tags: [context, hooks, handoffs, subagents]

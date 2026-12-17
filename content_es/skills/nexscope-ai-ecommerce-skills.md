@@ -12,11 +12,11 @@ install: 'Run npx skills add nexscope-ai/eCommerce-Skills -g, or add one with --
 price: 'Free'
 open_source: true
 license: 'MIT'
-stars: 1519
-stars_this_week: 0
-stars_updated: '2026-11-24'
+stars: 1725
+stars_this_week: 63
+stars_updated: '2026-12-17'
 rank: 4
 date: '2026-11-08'
 tags: [ecommerce, amazon, shopify, analytics]
-i18n_source: '93ba8b76c45b'
+i18n_source: '885b78b8a7e9'
 ---

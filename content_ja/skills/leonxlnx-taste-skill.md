@@ -12,13 +12,13 @@ install: 'Install with npx skills add https://github.com/Leonxlnx/taste-skill, o
 price: 'Free'
 open_source: true
 license: 'MIT'
-stars: 120993
-stars_this_week: 1210
-stars_updated: '2026-11-24'
+stars: 130264
+stars_this_week: 2822
+stars_updated: '2026-12-17'
 rank: 10
 date: '2026-11-04'
 tags: [design, frontend, ui]
-i18n_source: 'ccb2bac9c4a7'
+i18n_source: 'fe842867671b'
 ---
 このリポジトリには次のスキルが含まれます。
 

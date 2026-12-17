@@ -14,7 +14,7 @@ open_source: true
 license: 'MIT'
 stars: 534
 stars_this_week: 0
-stars_updated: '2026-11-24'
+stars_updated: '2026-12-17'
 rank: 4
 date: '2026-11-08'
 tags: [terraform, iac, security, devops]

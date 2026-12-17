@@ -11,11 +11,11 @@ compatible_with: ['Claude Code']
 install: 'See the repository README for setup instructions.'
 price: 'Free'
 open_source: true
-stars: 2486
-stars_this_week: 0
-stars_updated: '2026-11-24'
+stars: 2542
+stars_this_week: 17
+stars_updated: '2026-12-17'
 rank: 5
 date: '2026-11-08'
 tags: [terraform, opentofu, devops, iac]
-i18n_source: '837e1ca28a7c'
+i18n_source: '75d77c310290'
 ---

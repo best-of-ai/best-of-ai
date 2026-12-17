@@ -12,12 +12,12 @@ install: 'See the repository README for setup instructions.'
 price: 'Free'
 open_source: true
 license: 'MIT'
-stars: 5907
-stars_this_week: 0
-stars_updated: '2026-11-24'
+stars: 6027
+stars_this_week: 37
+stars_updated: '2026-12-17'
 rank: 6
 date: '2026-11-08'
 tags: [recording, automation, copilot, microsoft]
-i18n_source: '35585426e57a'
+i18n_source: '452759effbc7'
 ---
 

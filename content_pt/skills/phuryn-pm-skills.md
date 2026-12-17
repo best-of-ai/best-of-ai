@@ -21,15 +21,15 @@ install: In Claude Code, run claude plugin marketplace add phuryn/pm-skills, the
 price: Free
 open_source: true
 license: MIT
-stars: 28283
-stars_this_week: 77
-stars_updated: '2026-11-24'
+stars: 28816
+stars_this_week: 162
+stars_updated: '2026-12-17'
 rank: 8
 date: '2026-11-04'
 tags:
 - product-management
 - business
-i18n_source: 'f1e542a33db3'
+i18n_source: '9263d9b88b66'
 ---
 Este repositório reúne as seguintes skills:
 

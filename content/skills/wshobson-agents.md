@@ -12,9 +12,9 @@ install: 'Add the repository as a plugin marketplace, then install the plugins y
 price: 'Free'
 open_source: true
 license: 'MIT'
-stars: 42862
-stars_this_week: 91
-stars_updated: '2026-11-24'
+stars: 43876
+stars_this_week: 309
+stars_updated: '2026-12-17'
 rank: 8
 date: '2026-11-04'
 tags: [agents, plugins, marketplace, development]

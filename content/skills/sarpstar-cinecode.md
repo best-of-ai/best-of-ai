@@ -12,9 +12,9 @@ install: 'See the repository README for setup instructions.'
 price: 'Free'
 open_source: true
 license: 'MIT'
-stars: 2935
-stars_this_week: 94
-stars_updated: '2026-11-24'
+stars: 3512
+stars_this_week: 176
+stars_updated: '2026-12-17'
 rank: 5
 date: '2026-11-24'
 tags: [video, film, headless-chrome, storytelling]

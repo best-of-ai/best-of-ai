@@ -20,6 +20,7 @@ alternatives:
   - figma-make
   - floot
   - fabricate-ai
+  - pwr
 date: '2025-01-01'
 tags: [code_generation, developer_tools, productivity, coding, programming, autocomplete, debugging, refactoring, ide, fast]
 ---

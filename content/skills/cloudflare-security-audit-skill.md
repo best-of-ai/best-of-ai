@@ -12,9 +12,9 @@ install: 'See the repository README for setup instructions.'
 price: 'Free'
 open_source: true
 license: 'MIT'
-stars: 77810
-stars_this_week: 1043
-stars_updated: '2026-11-24'
+stars: 88491
+stars_this_week: 3251
+stars_updated: '2026-12-17'
 rank: 9
 date: '2026-11-24'
 tags: [security, audit, vulnerabilities, code-review]

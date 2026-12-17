@@ -12,11 +12,11 @@ install: 'See the repository README for setup instructions.'
 price: 'Free'
 open_source: true
 license: 'MIT'
-stars: 7597
-stars_this_week: 0
-stars_updated: '2026-11-24'
+stars: 8847
+stars_this_week: 380
+stars_updated: '2026-12-17'
 rank: 6
 date: '2026-11-08'
 tags: [animation, art, motion, chinese]
-i18n_source: 'becb35fdaebf'
+i18n_source: 'e06b222a6be4'
 ---

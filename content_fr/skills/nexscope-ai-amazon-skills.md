@@ -12,11 +12,11 @@ install: 'Run npx skills add nexscope-ai/Amazon-Skills -g, or one skill such as 
 price: 'Free'
 open_source: true
 license: 'MIT'
-stars: 897
-stars_this_week: 0
-stars_updated: '2026-11-24'
+stars: 966
+stars_this_week: 21
+stars_updated: '2026-12-17'
 rank: 4
 date: '2026-11-08'
 tags: [amazon, ecommerce, seller-tools, seo]
-i18n_source: '9f8fd8a064aa'
+i18n_source: '8cb8120d308e'
 ---

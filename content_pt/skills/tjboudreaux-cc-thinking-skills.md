@@ -19,9 +19,9 @@ install: See the repository README for setup instructions.
 price: Free
 open_source: true
 license: MIT
-stars: 1766
-stars_this_week: 0
-stars_updated: '2026-11-24'
+stars: 1821
+stars_this_week: 17
+stars_updated: '2026-12-17'
 rank: 4
 date: '2026-11-08'
 tags:
@@ -29,5 +29,5 @@ tags:
 - mental-models
 - reasoning
 - evals
-i18n_source: '3c9f0d9a92bf'
+i18n_source: '79e7eec38cf2'
 ---

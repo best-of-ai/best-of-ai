@@ -22,6 +22,7 @@ alternatives:
 - veo-3
 - hailuo-ai
 - pixverse
+- seedance-io
 date: '2025-09-21'
 tags:
 - video
@@ -36,7 +37,7 @@ tags:
 - image_based
 - model_based
 - fast
-i18n_source: 5acbab9dd8b5
+i18n_source: '30442f873c85'
 ---
 
 Pika se popularizou por tornar a geração de vídeos com IA divertida e acessível a pessoas sem experiência em edição. Você digita um prompt ou envia uma imagem e recebe um clipe curto em instantes. Seus efeitos característicos transformam objetos de maneiras lúdicas, como derreter, espremer, inflar ou virar um bolo, e se espalharam rapidamente pelas redes sociais. A interface simples e adequada a dispositivos móveis agradou a criadores de vídeos para TikTok e Instagram.

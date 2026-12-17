@@ -20,6 +20,7 @@ alternatives:
   - gptengineer
   - cursor-composer
   - figma-make
+  - pwr
 date: '2025-01-01'
 tags: [code_generation, developer_tools, productivity, coding, programming, autocomplete, debugging, refactoring, ide, collaboration]
 ---

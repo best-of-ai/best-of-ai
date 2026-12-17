@@ -12,11 +12,11 @@ install: 'See the repository README for setup instructions.'
 price: 'Free'
 open_source: true
 license: 'MIT'
-stars: 3808
-stars_this_week: 0
-stars_updated: '2026-11-24'
+stars: 4018
+stars_this_week: 64
+stars_updated: '2026-12-17'
 rank: 5
 date: '2026-11-08'
 tags: [obsidian, wiki, memory, knowledge-base]
-i18n_source: '11df8ea81a62'
+i18n_source: '1cd214411e6b'
 ---

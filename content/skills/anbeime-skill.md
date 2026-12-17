@@ -11,10 +11,10 @@ compatible_with: ['Claude Code', 'Codex']
 install: 'See the repository README for setup instructions.'
 price: 'Free'
 open_source: true
-stars: 9863
-stars_this_week: 0
-stars_updated: '2026-11-24'
-rank: 6
+stars: 10523
+stars_this_week: 201
+stars_updated: '2026-12-17'
+rank: 7
 date: '2026-11-08'
 tags: [catalog, skills-store, directory, chinese]
 ---

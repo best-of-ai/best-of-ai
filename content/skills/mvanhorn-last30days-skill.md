@@ -12,9 +12,9 @@ install: 'In Claude Code, run /plugin marketplace add mvanhorn/last30days-skill;
 price: 'Free'
 open_source: true
 license: 'MIT'
-stars: 73951
-stars_this_week: 1770
-stars_updated: '2026-11-24'
+stars: 85306
+stars_this_week: 3456
+stars_updated: '2026-12-17'
 rank: 9
 date: '2026-11-04'
 tags: [research, trend-analysis]

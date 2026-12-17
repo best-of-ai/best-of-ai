@@ -20,9 +20,11 @@ alternatives:
   - veo-3
   - wan-video
   - gemini-omni
+  - seedance-io
+  - magi2-ai
 date: '2025-06-15'
 tags: [video_generation, creative, text_to_video, animation, production, ai_video, generative, short_form, clips, image_based]
-i18n_source: '351ac5cac9a6'
+i18n_source: '76d2dab9324b'
 ---
 
 Vidu transforme des prompts en courtes vidéos. Un utilisateur écrit une description ou fournit des images de référence, et la plateforme génère un clip. Les fonctions incluent le reference-to-video, qui garde un personnage ou un objet cohérent d'un plan à l'autre, et des modèles d'effets populaires dans le contenu social.

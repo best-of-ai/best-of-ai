@@ -12,13 +12,13 @@ install: 'Install from your agent''s skill marketplace by searching for anysearc
 price: 'Free'
 open_source: true
 license: 'Apache-2.0'
-stars: 6926
-stars_this_week: 0
-stars_updated: '2026-11-24'
+stars: 6965
+stars_this_week: 12
+stars_updated: '2026-12-17'
 rank: 6
 date: '2026-11-08'
 tags: [search, web-search, research, api]
-i18n_source: 'ee8cea4e34fa'
+i18n_source: '02c659d0094a'
 ---
 Dieses Repository bündelt folgende Skills:
 

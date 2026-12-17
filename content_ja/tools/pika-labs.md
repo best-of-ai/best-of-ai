@@ -19,9 +19,10 @@ alternatives:
   - veo-3
   - hailuo-ai
   - pixverse
+  - seedance-io
 date: '2025-09-21'
 tags: [video, creative, media, content, production, recording, streaming, publishing, video_creation, image_based, model_based, fast]
-i18n_source: '5acbab9dd8b5'
+i18n_source: '30442f873c85'
 ---
 
 Pikaが人気になったのは、編集経験のない人にもAI動画を楽しく簡単にしたからです。プロンプトを入力するか画像をアップロードすると、数秒で短いクリップが生成されます。代表的な機能は、物を遊び心のある形で変えるエフェクトで、溶ける、つぶれる、膨らむ、ケーキに変わるなどがあり、SNSで一気に広まりました。インターフェースはシンプルでモバイルにも向いており、TikTokやInstagram向けのクリップを作るクリエイターに合っていました。

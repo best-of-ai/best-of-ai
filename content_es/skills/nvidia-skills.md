@@ -12,13 +12,13 @@ install: 'Run npx skills add nvidia/skills with optional flags for specific skil
 price: 'Free'
 open_source: true
 license: 'Apache-2.0 (code); CC-BY-4.0 (documentation)'
-stars: 4134
-stars_this_week: 27
-stars_updated: '2026-11-24'
+stars: 4483
+stars_this_week: 106
+stars_updated: '2026-12-17'
 rank: 5
 date: '2026-11-04'
 tags: [nvidia, robotics, cuda]
-i18n_source: '1c5d8a20af0e'
+i18n_source: 'e5cae5f01b8e'
 ---
 Este repositorio agrupa los siguientes skills:
 

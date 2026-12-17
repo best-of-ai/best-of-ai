@@ -14,9 +14,10 @@ rank: 5
 alternatives:
   - yoodli
   - quantified-ai
+  - oraton
 date: '2026-11-05'
 tags: [career, hr, recruitment, jobs, employment, job_search, resume, interview, hiring]
-i18n_source: 'ca00f38e825e'
+i18n_source: '68606a4282b9'
 ---
 
 Poised ayuda a mejorar la comunicación en reuniones en línea. Durante una llamada, la app funciona de forma privada en el dispositivo, analiza cómo hablas y muestra sugerencias en tiempo real, como hablar más despacio o usar menos muletillas. Después, ofrece un resumen y muestra la evolución a lo largo del tiempo.

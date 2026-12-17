@@ -21,6 +21,7 @@ alternatives:
 - sora
 - veo-3
 - youart
+- fetra-ai
 date: '2026-06-15'
 tags:
 - video_generation
@@ -32,7 +33,7 @@ tags:
 - generative
 - short_form
 - clips
-i18n_source: 'b13a79dcc0c0'
+i18n_source: 'b7f42574c148'
 ---
 
 Higgsfield legt den Schwerpunkt auf Regie. Neben der Szenenbeschreibung wählen Nutzer:innen Kamerabewegungen wie Fahrt, Umkreisung oder schnellen Zoom und Voreinstellungen für Look und Bewegung. Die Plattform kombiniert eigene und externe Modelle und bietet Werkzeuge, um Figuren über mehrere Einstellungen hinweg konsistent zu halten.

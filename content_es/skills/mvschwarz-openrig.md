@@ -12,11 +12,11 @@ install: 'See the repository README for setup instructions.'
 price: 'Free'
 open_source: true
 license: 'Apache-2.0'
-stars: 8964
-stars_this_week: 0
-stars_updated: '2026-11-24'
+stars: 9110
+stars_this_week: 44
+stars_updated: '2026-12-17'
 rank: 6
 date: '2026-11-08'
 tags: [multi-agent, orchestration, teams, harness]
-i18n_source: '7422b0d43a44'
+i18n_source: 'b92fdd881914'
 ---

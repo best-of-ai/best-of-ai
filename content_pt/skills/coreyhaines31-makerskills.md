@@ -20,14 +20,14 @@ install: Clone the repo and symlink it into ~/.claude/plugins/makerskills. See I
 price: Free
 open_source: true
 license: MIT
-stars: 949
-stars_this_week: 0
-stars_updated: '2026-11-24'
+stars: 991
+stars_this_week: 13
+stars_updated: '2026-12-17'
 rank: 4
 date: '2026-11-08'
 tags:
 - personal-productivity
 - research
 - decisions
-i18n_source: 'a1b41620d3a6'
+i18n_source: '2b7262db4377'
 ---

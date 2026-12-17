@@ -12,9 +12,9 @@ install: 'Run npm install --global llm-wiki-compiler.'
 price: 'Free'
 open_source: true
 license: 'MIT'
-stars: 2276
-stars_this_week: 0
-stars_updated: '2026-11-24'
+stars: 2332
+stars_this_week: 17
+stars_updated: '2026-12-17'
 rank: 5
 date: '2026-11-08'
 tags: [wiki, knowledge, context-engineering, cli]

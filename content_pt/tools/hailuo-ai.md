@@ -23,6 +23,9 @@ alternatives:
 - wan-video
 - pixverse
 - gemini-omni
+- fetra-ai
+- seedance-io
+- magi2-ai
 date: '2025-01-01'
 tags:
 - video_generation
@@ -36,7 +39,7 @@ tags:
 - clips
 - image_based
 - model_based
-i18n_source: 'b45f4a844fa6'
+i18n_source: 'd531b2148d12'
 ---
 
 O Hailuo AI é a versão para consumidores dos modelos de vídeo da MiniMax, uma empresa chinesa de IA. Você digita um prompt ou envia uma imagem, e a ferramenta gera um clipe curto com movimentos que muitos usuários consideram naturais, incluindo movimentos complexos como dança, esportes e movimentos de câmera. O serviço conquistou criadores pela qualidade dos resultados de imagem para vídeo e por seguir prompts detalhados.

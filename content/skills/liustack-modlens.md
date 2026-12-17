@@ -12,9 +12,9 @@ install: 'Run npx -y skills add liustack/modlens --skill modlens --global.'
 price: 'Free'
 open_source: true
 license: 'MIT'
-stars: 5074
-stars_this_week: 0
-stars_updated: '2026-11-24'
+stars: 5192
+stars_this_week: 36
+stars_updated: '2026-12-17'
 rank: 6
 date: '2026-11-08'
 tags: [vision, ocr, images, deepseek]

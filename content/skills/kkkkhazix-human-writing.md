@@ -12,10 +12,10 @@ install: 'Ask your agent to install https://github.com/KKKKhazix/human-writing.'
 price: 'Free'
 open_source: true
 license: 'MIT'
-stars: 4728
-stars_this_week: 0
-stars_updated: '2026-11-24'
-rank: 5
+stars: 5013
+stars_this_week: 87
+stars_updated: '2026-12-17'
+rank: 6
 date: '2026-11-08'
 tags: [writing, chinese, humanizer, editing]
 ---

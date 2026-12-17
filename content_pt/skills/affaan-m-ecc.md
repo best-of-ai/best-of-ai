@@ -20,9 +20,9 @@ install: See the repository README for the installer and plugin instructions.
 price: Free
 open_source: true
 license: MIT
-stars: 310008
-stars_this_week: 1584
-stars_updated: '2026-11-24'
+stars: 324225
+stars_this_week: 4327
+stars_updated: '2026-12-17'
 rank: 10
 date: '2026-11-04'
 tags:
@@ -30,5 +30,5 @@ tags:
 - memory
 - security
 - development
-i18n_source: '6d8fdfd647f6'
+i18n_source: '8f9d5ab598b0'
 ---

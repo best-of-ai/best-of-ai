@@ -12,13 +12,13 @@ install: 'Run npx ui-skills start to browse, or npx ui-skills get baseline-ui to
 price: 'Free'
 open_source: true
 license: 'MIT'
-stars: 11375
-stars_this_week: 0
-stars_updated: '2026-11-24'
+stars: 12376
+stars_this_week: 305
+stars_updated: '2026-12-17'
 rank: 7
 date: '2026-11-08'
 tags: [ui, design-engineering, accessibility, frontend]
-i18n_source: '18d283f488b8'
+i18n_source: 'a3d797c91d82'
 ---
 Este repositório reúne as seguintes skills:
 

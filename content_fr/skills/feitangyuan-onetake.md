@@ -11,11 +11,11 @@ compatible_with: ['Claude Code']
 install: 'See the repository README for setup instructions.'
 price: 'Free'
 open_source: true
-stars: 4453
-stars_this_week: 0
-stars_updated: '2026-11-24'
-rank: 5
+stars: 5237
+stars_this_week: 239
+stars_updated: '2026-12-17'
+rank: 6
 date: '2026-11-08'
 tags: [video, motion, launch, demo]
-i18n_source: '25a112a81983'
+i18n_source: '3735110b83d2'
 ---

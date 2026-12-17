@@ -12,10 +12,10 @@ install: 'See the repository README for setup instructions.'
 price: 'Free'
 open_source: true
 license: 'MIT'
-stars: 9110
-stars_this_week: 1537
-stars_updated: '2026-11-24'
-rank: 6
+stars: 17228
+stars_this_week: 2471
+stars_updated: '2026-12-17'
+rank: 7
 date: '2026-11-24'
 tags: [rust, migration, rewrite, testing]
 ---

@@ -12,9 +12,9 @@ install: 'Run npx @agent-native/skills@latest add to pick from the recommended s
 price: 'Free'
 open_source: true
 license: 'MIT'
-stars: 4685
-stars_this_week: 0
-stars_updated: '2026-11-24'
+stars: 4712
+stars_this_week: 8
+stars_updated: '2026-12-17'
 rank: 5
 date: '2026-11-08'
 tags: [workflow, pull-requests, orchestration, code-review]

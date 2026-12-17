@@ -12,9 +12,9 @@ install: 'See the repository README for setup instructions.'
 price: 'Free'
 open_source: true
 license: 'MIT'
-stars: 2467
-stars_this_week: 685
-stars_updated: '2026-11-24'
+stars: 3412
+stars_this_week: 288
+stars_updated: '2026-12-17'
 rank: 5
 date: '2026-11-24'
 tags: [llm, inference, performance, local-llm]

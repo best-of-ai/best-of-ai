@@ -14,9 +14,10 @@ rank: 5
 alternatives:
   - poised
   - quantified-ai
+  - oraton
 date: '2026-10-03'
 tags: [career, hr, recruitment, jobs, employment, job_search, resume, interview, hiring, collaboration]
-i18n_source: '7391ad8787c7'
+i18n_source: '5d14d240b1fe'
 ---
 
 Yoodliは、AIスピーチコーチです。ユーザーが自分を録画するか、AIのロールプレイ相手と練習すると、ツールが言い淀み、話す速さ、間、言葉選びといった話し方を分析し、提案と時間の経過による推移を載せたレポートを出します。

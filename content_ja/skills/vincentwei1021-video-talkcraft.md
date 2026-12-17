@@ -11,11 +11,11 @@ compatible_with: ['Claude Code', 'Codex']
 install: 'Run npx skills add Vincentwei1021/video-talkcraft.'
 price: 'Free'
 open_source: true
-stars: 2520
-stars_this_week: 0
-stars_updated: '2026-11-24'
+stars: 2873
+stars_this_week: 107
+stars_updated: '2026-12-17'
 rank: 5
 date: '2026-11-08'
 tags: [video, remotion, voiceover, explainer]
-i18n_source: '38fbeb158d77'
+i18n_source: '60dec0aadad7'
 ---

@@ -12,11 +12,11 @@ install: 'Clone the repo and copy the skills you want into ~/.claude/skills/.'
 price: 'Free'
 open_source: true
 license: 'MIT'
-stars: 2222
-stars_this_week: 0
-stars_updated: '2026-11-24'
+stars: 2272
+stars_this_week: 15
+stars_updated: '2026-12-17'
 rank: 5
 date: '2026-11-08'
 tags: [catalog, collection, directory, multi-agent]
-i18n_source: '160107fc51ff'
+i18n_source: '941394e03175'
 ---

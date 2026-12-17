@@ -22,15 +22,15 @@ install: Run the install.sh script from the README. It adds one marked line to y
 price: Free
 open_source: true
 license: MIT
-stars: 9540
-stars_this_week: 0
-stars_updated: '2026-11-24'
-rank: 6
+stars: 10026
+stars_this_week: 148
+stars_updated: '2026-12-17'
+rank: 7
 date: '2026-11-08'
 tags:
 - configuration
 - memory
 - mcp
 - personas
-i18n_source: '5ec5143ef9af'
+i18n_source: 'ec1bb9f98690'
 ---

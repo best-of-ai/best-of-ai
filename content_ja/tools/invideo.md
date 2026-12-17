@@ -21,9 +21,10 @@ alternatives:
   - fliki-ai
   - clipchamp
   - wave-video
+  - fetra-ai
 date: '2025-09-21'
 tags: [video_editing, creative, video, production, media, cutting, transitions, effects, export, collaboration, templates, voice_enabled]
-i18n_source: 'bc03c3d9c310'
+i18n_source: '447a9203fc10'
 ---
 
 InVideoは、動画をたくさん急いで必要とする制作者とマーケター向けです。InVideo AIでは、商品の説明、顔出しなしのYouTube動画、SNS広告など、欲しい動画を言葉で指定すると、台本を書き、ストック映像を選び、ナレーションと音楽を足して組み立てます。そのあと、場面、調子、長さを変える指示を平易な言葉で出せるので、編集のスキルがない人でも直しが速いです。

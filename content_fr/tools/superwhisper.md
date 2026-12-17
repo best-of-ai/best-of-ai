@@ -16,9 +16,10 @@ alternatives:
   - echowrite
   - voicetype-ai
   - whisper
+  - styletyper
 date: '2026-11-05'
 tags: [audio, creative, sound, music, recording, audio_editing, sound_design, mixing, production, customizable, voice_enabled, model_based]
-i18n_source: '7b54019d675b'
+i18n_source: '7e0d53d0014c'
 ---
 
 Superwhisper est un outil de dictée. Tu appuies sur un raccourci, tu parles, et le texte apparaît là où est le curseur, dans un e-mail, un document ou un éditeur de code. Comme il peut faire tourner des modèles de reconnaissance vocale sur ta machine, rien n'a à partir dans le cloud, ce qui compte pour la vie privée et fonctionne sans connexion.

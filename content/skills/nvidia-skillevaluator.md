@@ -12,10 +12,10 @@ install: 'Install the CLI with pip install skillevaluator, or with uv tool insta
 price: 'Free'
 open_source: true
 license: 'Apache-2.0'
-stars: 4483
-stars_this_week: 140
-stars_updated: '2026-11-24'
-rank: 5
+stars: 5036
+stars_this_week: 168
+stars_updated: '2026-12-17'
+rank: 6
 date: '2026-11-24'
 tags: [evaluation, quality, ci, nvidia]
 ---

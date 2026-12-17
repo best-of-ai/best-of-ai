@@ -20,9 +20,10 @@ alternatives:
   - figma-make
   - floot
   - fabricate-ai
+  - pwr
 date: '2025-01-01'
 tags: [code_generation, developer_tools, productivity, coding, programming, autocomplete, debugging, refactoring, ide, fast]
-i18n_source: '1a09ab4ca92c'
+i18n_source: 'd91c2892c70a'
 ---
 
 Lovableは、作りたいアプリを言葉で説明すると、実際に動くものができあがるツールです。タスク管理、予約ツール、顧客ポータルなど、欲しいものを入力すると、React製のフロントエンドを生成し、ページやコンポーネントを組んでライブプレビューを表示します。その後もチャットを続けて、レイアウトの変更、機能の追加、不具合の修正ができます。開発チームなしでプロトタイプを作りたい創業者、デザイナー、プロダクトマネージャーによく使われています。

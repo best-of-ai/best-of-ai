@@ -12,12 +12,12 @@ install: 'In Claude Code run /plugin marketplace add AgriciDaniel/claude-blog an
 price: 'Free'
 open_source: true
 license: 'MIT'
-stars: 2850
-stars_this_week: 0
-stars_updated: '2026-11-24'
+stars: 3141
+stars_this_week: 89
+stars_updated: '2026-12-17'
 rank: 5
 date: '2026-11-08'
 tags: [blogging, seo, content, writing]
-i18n_source: 'd7bfec379a68'
+i18n_source: '38601af3b374'
 ---
 

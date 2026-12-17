@@ -12,9 +12,9 @@ install: 'Run npx skills add Forward-Future/loopy --skill loopy -g, with optiona
 price: 'Free'
 open_source: true
 license: 'MIT'
-stars: 3255
-stars_this_week: 0
-stars_updated: '2026-11-24'
+stars: 3293
+stars_this_week: 12
+stars_updated: '2026-12-17'
 rank: 5
 date: '2026-11-08'
 tags: [loops, workflows, automation]

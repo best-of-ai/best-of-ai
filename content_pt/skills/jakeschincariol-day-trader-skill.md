@@ -12,11 +12,11 @@ install: 'Run /plugin marketplace add Jakeschincariol/day-trader-skill, then /pl
 price: 'Free'
 open_source: true
 license: 'MIT'
-stars: 9431
-stars_this_week: 0
-stars_updated: '2026-11-24'
-rank: 6
+stars: 12376
+stars_this_week: 896
+stars_updated: '2026-12-17'
+rank: 7
 date: '2026-11-08'
 tags: [trading, backtesting, stocks, charts]
-i18n_source: 'db150b4cc7e1'
+i18n_source: 'ec487b87bea2'
 ---

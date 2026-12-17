@@ -23,9 +23,9 @@ install: Run npx cc-sdd@latest in your project. Flags such as --codex-skills, --
 price: Free
 open_source: true
 license: MIT
-stars: 3777
-stars_this_week: 0
-stars_updated: '2026-11-24'
+stars: 3811
+stars_this_week: 10
+stars_updated: '2026-12-17'
 rank: 5
 date: '2026-11-08'
 tags:
@@ -33,5 +33,5 @@ tags:
 - sdd
 - planning
 - harness
-i18n_source: '2408506a1044'
+i18n_source: '3e9caa790276'
 ---

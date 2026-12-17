@@ -12,10 +12,10 @@ install: 'Run npm i -g @el4cteo/fast-anything, or cargo install fast-anything. P
 price: 'Free'
 open_source: true
 license: 'MIT'
-stars: 3518
-stars_this_week: 3154
-stars_updated: '2026-11-24'
-rank: 5
+stars: 7707
+stars_this_week: 1275
+stars_updated: '2026-12-17'
+rank: 6
 date: '2026-11-24'
 tags: [rust, performance, profiling, optimization]
 ---

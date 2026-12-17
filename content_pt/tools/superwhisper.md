@@ -16,9 +16,10 @@ alternatives:
   - echowrite
   - voicetype-ai
   - whisper
+  - styletyper
 date: '2026-11-05'
 tags: [audio, creative, sound, music, recording, audio_editing, sound_design, mixing, production, customizable, voice_enabled, model_based]
-i18n_source: '7b54019d675b'
+i18n_source: '7e0d53d0014c'
 ---
 
 Superwhisper é uma ferramenta de ditado. Você pressiona um atalho, fala e o texto aparece onde o cursor estiver, em um e-mail, documento ou editor de código. Como pode executar modelos de reconhecimento de fala na sua própria máquina, nada precisa ser enviado à nuvem; isso é importante para a privacidade e permite usar o app sem conexão com a internet.

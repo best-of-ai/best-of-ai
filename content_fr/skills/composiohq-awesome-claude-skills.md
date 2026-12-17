@@ -12,13 +12,13 @@ install: 'For Claude Code, create ~/.config/claude-code/skills/ and copy a skill
 price: 'Free'
 open_source: true
 license: 'Apache-2.0'
-stars: 80230
-stars_this_week: 220
-stars_updated: '2026-11-24'
+stars: 81800
+stars_this_week: 478
+stars_updated: '2026-12-17'
 rank: 9
 date: '2026-11-04'
 tags: [directory, development, curated]
-i18n_source: '4d6a78c87ffe'
+i18n_source: '0967a3be80a5'
 ---
 Ce dépôt regroupe les skills suivants :
 

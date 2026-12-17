@@ -12,12 +12,12 @@ install: 'See the repository README for setup instructions.'
 price: 'Free'
 open_source: true
 license: 'MIT'
-stars: 3948
-stars_this_week: 0
-stars_updated: '2026-11-24'
+stars: 4106
+stars_this_week: 48
+stars_updated: '2026-12-17'
 rank: 5
 date: '2026-11-08'
 tags: [writing, humanizer, fiction, editing]
-i18n_source: '2098786742bf'
+i18n_source: '4ff762e7940f'
 ---
 

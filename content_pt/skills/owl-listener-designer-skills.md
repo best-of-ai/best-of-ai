@@ -12,13 +12,13 @@ install: 'See the repository README for setup instructions.'
 price: 'Free'
 open_source: true
 license: 'MIT'
-stars: 3488
-stars_this_week: 0
-stars_updated: '2026-11-24'
+stars: 3735
+stars_this_week: 75
+stars_updated: '2026-12-17'
 rank: 5
 date: '2026-11-08'
 tags: [design, ux, product-design, process]
-i18n_source: '0d638d1054a6'
+i18n_source: '83b1e2e60021'
 ---
 Este repositório reúne as seguintes skills:
 

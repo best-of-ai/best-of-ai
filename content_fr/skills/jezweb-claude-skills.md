@@ -12,11 +12,11 @@ install: 'See the repository README for setup instructions.'
 price: 'Free'
 open_source: true
 license: 'MIT'
-stars: 1128
-stars_this_week: 0
-stars_updated: '2026-11-24'
+stars: 1152
+stars_this_week: 7
+stars_updated: '2026-12-17'
 rank: 4
 date: '2026-11-08'
 tags: [cloudflare, react, tailwind, fullstack]
-i18n_source: '870deed24c7c'
+i18n_source: 'daf44535929c'
 ---

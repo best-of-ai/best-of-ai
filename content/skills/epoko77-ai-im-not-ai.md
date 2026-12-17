@@ -12,9 +12,9 @@ install: 'Run /plugin marketplace add epoko77-ai/im-not-ai, then /plugin install
 price: 'Free'
 open_source: true
 license: 'MIT'
-stars: 6758
-stars_this_week: 0
-stars_updated: '2026-11-24'
+stars: 7110
+stars_this_week: 107
+stars_updated: '2026-12-17'
 rank: 6
 date: '2026-11-08'
 tags: [humanizer, korean, rewriting, ai-detection]

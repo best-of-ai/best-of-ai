@@ -12,9 +12,9 @@ install: 'See the repository README for setup instructions.'
 price: 'Free'
 open_source: true
 license: 'Apache-2.0'
-stars: 22575
-stars_this_week: 0
-stars_updated: '2026-11-24'
+stars: 27467
+stars_this_week: 1489
+stars_updated: '2026-12-17'
 rank: 8
 date: '2026-11-08'
 tags: [design, review, plugin, google]

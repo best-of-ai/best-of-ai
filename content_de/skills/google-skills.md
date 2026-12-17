@@ -12,13 +12,13 @@ install: 'Run npx skills add google/skills and choose the skills, agents and ins
 price: 'Free'
 open_source: true
 license: 'Apache-2.0'
-stars: 24608
-stars_this_week: 83
-stars_updated: '2026-11-24'
+stars: 26203
+stars_this_week: 485
+stars_updated: '2026-12-17'
 rank: 8
 date: '2026-11-08'
 tags: [google, google-cloud, ads, official, sdk]
-i18n_source: 'faf4da53b784'
+i18n_source: 'b9300c737465'
 ---
 Dieses Repository bündelt folgende Skills:
 

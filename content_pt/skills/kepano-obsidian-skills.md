@@ -12,13 +12,13 @@ install: 'Install via the skills marketplace, the npx skills command, or by manu
 price: 'Free'
 open_source: true
 license: 'MIT'
-stars: 53615
-stars_this_week: 221
-stars_updated: '2026-11-24'
+stars: 59141
+stars_this_week: 1682
+stars_updated: '2026-12-17'
 rank: 9
 date: '2026-11-04'
 tags: [obsidian, notes, productivity]
-i18n_source: 'e4ad4d335846'
+i18n_source: '35cab3698b79'
 ---
 Este repositório reúne as seguintes skills:
 

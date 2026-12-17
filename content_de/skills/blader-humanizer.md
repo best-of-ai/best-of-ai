@@ -12,11 +12,11 @@ install: 'Install with npx skills add blader/humanizer --global, or via /plugin 
 price: 'Free'
 open_source: true
 license: 'MIT'
-stars: 73044
-stars_this_week: 988
-stars_updated: '2026-11-24'
+stars: 81759
+stars_this_week: 2652
+stars_updated: '2026-12-17'
 rank: 9
 date: '2026-11-04'
 tags: [writing, editing]
-i18n_source: 'c3e004034922'
+i18n_source: '1723bb5c4dcb'
 ---

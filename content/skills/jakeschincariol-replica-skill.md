@@ -12,9 +12,9 @@ install: 'Run /plugin marketplace add Jakeschincariol/replica-skill, then /plugi
 price: 'Free'
 open_source: true
 license: 'MIT'
-stars: 10518
-stars_this_week: 0
-stars_updated: '2026-11-24'
+stars: 12479
+stars_this_week: 597
+stars_updated: '2026-12-17'
 rank: 7
 date: '2026-11-08'
 tags: [app-clone, reverse-engineering, testing, rebuild]

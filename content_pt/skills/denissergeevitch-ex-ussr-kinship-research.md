@@ -16,9 +16,9 @@ install: Run npx skills add https://github.com/DenisSergeevitch/ex-ussr-kinship-
 price: Free
 open_source: true
 license: MIT
-stars: 2758
-stars_this_week: 0
-stars_updated: '2026-11-24'
+stars: 3107
+stars_this_week: 106
+stars_updated: '2026-12-17'
 rank: 5
 date: '2026-11-08'
 tags:
@@ -26,5 +26,5 @@ tags:
 - archives
 - research
 - history
-i18n_source: '314f978e9e9c'
+i18n_source: 'd5a12081b292'
 ---

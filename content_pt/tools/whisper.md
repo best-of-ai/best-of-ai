@@ -18,9 +18,10 @@ alternatives:
   - speechmatics
   - gladia
   - azure-ai-speech
+  - styletyper
 date: '2026-07-17'
 tags: [transcription, speech_to_text, audio, text, conversion, captions, subtitles, accuracy, real_time, open_source, free_tier, voice_enabled]
-i18n_source: 'bb082e1aec7b'
+i18n_source: '6f4709022e23'
 ---
 
 O Whisper é um modelo de conversão de fala em texto treinado com uma coleção muito grande e variada de áudio multilíngue. Esse treinamento o tornou excepcionalmente robusto: ele lida com sotaques, ruído de fundo e vocabulário técnico melhor do que muitos sistemas anteriores, e funciona em dezenas de idiomas. Também identifica automaticamente o idioma falado, adiciona pontuação e pode traduzir para texto em inglês falas em outros idiomas.

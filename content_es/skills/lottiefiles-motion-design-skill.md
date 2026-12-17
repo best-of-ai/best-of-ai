@@ -12,11 +12,11 @@ install: 'Run npx skills add LottieFiles/motion-design-skill.'
 price: 'Free'
 open_source: true
 license: 'MIT'
-stars: 3644
-stars_this_week: 0
-stars_updated: '2026-11-24'
+stars: 4667
+stars_this_week: 311
+stars_updated: '2026-12-17'
 rank: 5
 date: '2026-11-08'
 tags: [motion, animation, lottie, ui]
-i18n_source: '933b1ead0092'
+i18n_source: 'db574c5dc1c4'
 ---

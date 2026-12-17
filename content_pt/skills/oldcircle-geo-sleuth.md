@@ -12,12 +12,12 @@ install: 'Run npx skills add Oldcircle/geo-sleuth.'
 price: 'Free'
 open_source: true
 license: 'MIT'
-stars: 7497
-stars_this_week: 0
-stars_updated: '2026-11-24'
+stars: 8697
+stars_this_week: 365
+stars_updated: '2026-12-17'
 rank: 6
 date: '2026-11-08'
 tags: [geolocation, osint, images, openstreetmap]
-i18n_source: '158ab2da58dc'
+i18n_source: '7c4d42ecbf83'
 ---
 

@@ -16,6 +16,7 @@ alternatives:
   - echowrite
   - voicetype-ai
   - whisper
+  - styletyper
 date: '2026-11-05'
 tags: [audio, creative, sound, music, recording, audio_editing, sound_design, mixing, production, customizable, voice_enabled, model_based]
 ---

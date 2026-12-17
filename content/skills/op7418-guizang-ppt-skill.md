@@ -12,9 +12,9 @@ install: 'Run npx skills add https://github.com/op7418/guizang-ppt-skill --skill
 price: 'Free'
 open_source: true
 license: 'AGPL-3.0'
-stars: 30363
-stars_this_week: 127
-stars_updated: '2026-11-24'
+stars: 31437
+stars_this_week: 327
+stars_updated: '2026-12-17'
 rank: 8
 date: '2026-11-08'
 tags: [slides, presentations, html, design]

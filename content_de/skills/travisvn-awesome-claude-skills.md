@@ -11,13 +11,13 @@ compatible_with: ['Claude.ai', 'Claude Code', 'Claude API', 'Claude Desktop']
 install: 'Browse the linked list and enable or install individual skills via Claude.ai, Claude Code''s /plugin command, or the Claude API.'
 price: 'Free'
 open_source: true
-stars: 15926
-stars_this_week: 29
-stars_updated: '2026-11-24'
+stars: 16126
+stars_this_week: 61
+stars_updated: '2026-12-17'
 rank: 7
 date: '2026-11-04'
 tags: [directory, curated]
-i18n_source: '27cc0a6be089'
+i18n_source: '1aa5f5199b7d'
 ---
 Dieses Repository bündelt folgende Skills:
 

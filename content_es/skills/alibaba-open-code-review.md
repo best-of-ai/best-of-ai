@@ -12,11 +12,11 @@ install: 'Install the CLI with npm install -g @alibaba-group/open-code-review, t
 price: 'Free'
 open_source: true
 license: 'Apache-2.0'
-stars: 55982
-stars_this_week: 814
-stars_updated: '2026-11-24'
+stars: 59574
+stars_this_week: 1093
+stars_updated: '2026-12-17'
 rank: 9
 date: '2026-11-08'
 tags: [code-review, security, llm, ruleset]
-i18n_source: '74b13543ce13'
+i18n_source: 'b1688cfbab4a'
 ---

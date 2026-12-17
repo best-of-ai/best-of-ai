@@ -24,6 +24,7 @@ alternatives:
 - windsurf
 - claude-code
 - codeium
+- pwr
 date: '2025-09-21'
 tags:
 - developer_tools
@@ -38,7 +39,7 @@ tags:
 - collaboration
 - cloud_based
 - fast
-i18n_source: a9a78c4f154c
+i18n_source: 'ef521fc19168'
 ---
 
 Replit começou como editor de código e ambiente de execução on-line compatível com dezenas de linguagens, sem instalação. Abra uma aba do navegador, inicie um projeto e o código é executado imediatamente nos servidores da Replit. Isso tornou a plataforma popular em escolas, cursos intensivos de programação e entre iniciantes; a edição simultânea permite que várias pessoas trabalhem juntas no mesmo projeto. Os projetos são hospedados, então compartilhar ou implantar um aplicativo exige apenas um clique.

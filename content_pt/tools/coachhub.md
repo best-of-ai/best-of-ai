@@ -18,6 +18,7 @@ alternatives:
 - lyra-health
 - spring-health
 - headspace
+- oraton
 date: '2026-11-05'
 tags:
 - ai_powered
@@ -28,7 +29,7 @@ tags:
 - solution
 - saas
 - online
-i18n_source: '42d9f3f9a4c0'
+i18n_source: '4b7cce0132d0'
 ---
 
 O CoachHub é uma plataforma de coaching digital vendida a empregadores. Funcionários são conectados a coaches certificados para sessões individuais sobre temas como liderança, comunicação e crescimento na carreira. As sessões acontecem por vídeo, e a empresa oferece coaches em muitos países e idiomas.

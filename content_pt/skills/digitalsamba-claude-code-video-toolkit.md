@@ -18,9 +18,9 @@ install: Clone the repo, run uv sync, open Claude Code in the folder, and run /s
 price: Free
 open_source: true
 license: MIT
-stars: 2746
-stars_this_week: 0
-stars_updated: '2026-11-24'
+stars: 3054
+stars_this_week: 94
+stars_updated: '2026-12-17'
 rank: 5
 date: '2026-11-08'
 tags:
@@ -28,5 +28,5 @@ tags:
 - voiceover
 - music
 - remotion
-i18n_source: 'f98685fcec9c'
+i18n_source: '9953ae3b5479'
 ---

@@ -18,9 +18,9 @@ install: Run npx skills add Agents365-ai/video-podcast-maker/skills/video-podcas
 price: Free
 open_source: true
 license: MIT
-stars: 1731
-stars_this_week: 0
-stars_updated: '2026-11-24'
+stars: 1753
+stars_this_week: 7
+stars_updated: '2026-12-17'
 rank: 4
 date: '2026-11-08'
 tags:
@@ -28,5 +28,5 @@ tags:
 - podcast
 - tts
 - remotion
-i18n_source: '475179fe7c42'
+i18n_source: '707d68aa4f37'
 ---

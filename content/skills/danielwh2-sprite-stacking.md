@@ -12,10 +12,10 @@ install: 'Run npx skills add danielwh2/sprite-stacking. Needs Node 22.20 or late
 price: 'Free'
 open_source: true
 license: 'MIT'
-stars: 752
-stars_this_week: 352
-stars_updated: '2026-11-24'
-rank: 4
+stars: 2593
+stars_this_week: 560
+stars_updated: '2026-12-17'
+rank: 5
 date: '2026-11-24'
 tags: [pixel-art, sprites, gamedev, voxel]
 ---

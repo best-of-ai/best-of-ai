@@ -12,11 +12,11 @@ install: 'See the repository README for setup instructions.'
 price: 'Free'
 open_source: true
 license: 'MIT'
-stars: 9004
-stars_this_week: 0
-stars_updated: '2026-11-24'
-rank: 6
+stars: 13133
+stars_this_week: 1257
+stars_updated: '2026-12-17'
+rank: 7
 date: '2026-11-08'
 tags: [pixel-art, canvas, animation, gamedev]
-i18n_source: 'a74d16fd86cd'
+i18n_source: '9d0217e6b110'
 ---

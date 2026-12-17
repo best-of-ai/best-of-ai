@@ -18,6 +18,7 @@ alternatives:
 - mosmos
 - mumble-ai
 - whisper
+- styletyper
 date: '2025-01-01'
 tags:
 - productivity
@@ -31,7 +32,7 @@ tags:
 - collaboration
 - voice_enabled
 - fast
-i18n_source: '3d38709a4b9d'
+i18n_source: 'eb5e40213f18'
 ---
 
 Wispr Flow wandelt Sprache in ausgefeilte Texte um. Du drückst eine Taste und sprichst; der bereinigte Text erscheint an der Cursorposition. KI entfernt Füllwörter, korrigiert abgebrochene Sätze, setzt Satzzeichen und passt den Ton an die App an.

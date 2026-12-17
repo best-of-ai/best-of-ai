@@ -17,9 +17,10 @@ alternatives:
   - v0
   - bubble
   - floot
+  - pwr
 date: '2025-01-01'
 tags: [no_code, app_builder, developer_tools, app_development, lowcode, rapid_prototyping, mobile_apps, web_apps, deployment, collaboration, customizable]
-i18n_source: 'b54c8cb1baf2'
+i18n_source: '260f8a109577'
 ---
 
 Base44 permet de décrire une app dans un chat et d'obtenir une version qui fonctionne. La plateforme génère l'interface, le modèle de données, la logique et l'authentification, l'héberge, et laisse continuer à l'affiner en demandant des changements. Comme le backend est inclus, inutile de brancher des services séparés.

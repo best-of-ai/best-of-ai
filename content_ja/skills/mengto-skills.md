@@ -12,13 +12,13 @@ install: 'Reference the relevant skill from CLAUDE.md, or copy it into a Claude 
 price: 'Free'
 open_source: true
 license: 'MIT'
-stars: 8215
-stars_this_week: 217
-stars_updated: '2026-11-24'
-rank: 6
+stars: 10777
+stars_this_week: 780
+stars_updated: '2026-12-17'
+rank: 7
 date: '2026-11-04'
 tags: [design, games, web]
-i18n_source: 'dd0443ea9096'
+i18n_source: '45e65a8a7594'
 ---
 このリポジトリには次のスキルが含まれます。
 

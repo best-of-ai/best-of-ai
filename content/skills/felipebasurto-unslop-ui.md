@@ -12,9 +12,9 @@ install: 'Paste the repository link to your agent with the file you want cleaned
 price: 'Free'
 open_source: true
 license: 'MIT'
-stars: 824
-stars_this_week: 126
-stars_updated: '2026-11-24'
+stars: 1228
+stars_this_week: 123
+stars_updated: '2026-12-17'
 rank: 4
 date: '2026-11-24'
 tags: [ui, copywriting, design, dashboards]

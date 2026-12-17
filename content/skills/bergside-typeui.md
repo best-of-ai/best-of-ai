@@ -11,9 +11,9 @@ compatible_with: ['Claude Code', 'Codex']
 install: 'See the repository README for setup instructions.'
 price: 'Free'
 open_source: true
-stars: 2274
-stars_this_week: 0
-stars_updated: '2026-11-24'
+stars: 2321
+stars_this_week: 14
+stars_updated: '2026-12-17'
 rank: 5
 date: '2026-11-08'
 tags: [ui, design-system, cli, frontend]

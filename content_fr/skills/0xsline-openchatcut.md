@@ -12,11 +12,11 @@ install: 'See the repository README for setup instructions.'
 price: 'Free'
 open_source: true
 license: 'AGPL-3.0'
-stars: 3305
-stars_this_week: 0
-stars_updated: '2026-11-24'
+stars: 3659
+stars_this_week: 108
+stars_updated: '2026-12-17'
 rank: 5
 date: '2026-11-08'
 tags: [video-editing, remotion, mcp, timeline]
-i18n_source: '37c8d12788f0'
+i18n_source: '2fe727581089'
 ---

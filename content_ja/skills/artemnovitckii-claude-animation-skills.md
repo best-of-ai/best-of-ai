@@ -11,13 +11,13 @@ compatible_with: ['Claude Code']
 install: 'Run git clone https://github.com/artemnovitckii/claude-animation-skills.git ~/claude-animation-skills, or add the plugin marketplace artemnovitckii/claude-animation-skills.'
 price: 'Free'
 open_source: true
-stars: 1192
-stars_this_week: 132
-stars_updated: '2026-11-24'
-rank: 4
+stars: 3066
+stars_this_week: 570
+stars_updated: '2026-12-17'
+rank: 5
 date: '2026-11-24'
 tags: [animation, reels, three-js, video]
-i18n_source: '060bb6b5c767'
+i18n_source: '0c74c2d541cf'
 ---
 このリポジトリには11個のスキルが入っています。主なものは次のとおりです。
 

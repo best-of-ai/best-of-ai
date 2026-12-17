@@ -15,6 +15,7 @@ rank: 5
 alternatives:
 - poised
 - quantified-ai
+- oraton
 date: '2026-10-03'
 tags:
 - career
@@ -27,7 +28,7 @@ tags:
 - interview
 - hiring
 - collaboration
-i18n_source: '7391ad8787c7'
+i18n_source: '5d14d240b1fe'
 ---
 
 Yoodli ist ein KI-Sprechcoach. Du zeichnest dich auf oder übst mit einem KI-Rollenspielpartner. Das Tool analysiert Füllwörter, Sprechtempo, Pausen und Wortwahl und erstellt Berichte mit Vorschlägen und zeitlichen Trends.

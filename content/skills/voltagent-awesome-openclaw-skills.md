@@ -12,9 +12,9 @@ install: 'Browse the README or the companion clawskills.sh site and install skil
 price: 'Free'
 open_source: true
 license: 'MIT'
-stars: 53970
-stars_this_week: 61
-stars_updated: '2026-11-24'
+stars: 54298
+stars_this_week: 100
+stars_updated: '2026-12-17'
 rank: 9
 date: '2026-11-04'
 tags: [awesome-list, directory, openclaw, automation]

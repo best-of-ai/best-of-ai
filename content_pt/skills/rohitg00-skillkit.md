@@ -19,9 +19,9 @@ install: Run npx skillkit init, then skillkit recommend and skillkit add anthrop
 price: Free
 open_source: true
 license: Apache-2.0
-stars: 1589
-stars_this_week: 0
-stars_updated: '2026-11-24'
+stars: 1599
+stars_this_week: 3
+stars_updated: '2026-12-17'
 rank: 4
 date: '2026-11-08'
 tags:
@@ -29,5 +29,5 @@ tags:
 - package-manager
 - portable
 - cross-agent
-i18n_source: 'b0e13b2cda4f'
+i18n_source: '9dc23420541f'
 ---

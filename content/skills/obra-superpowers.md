@@ -12,9 +12,9 @@ install: 'Install through the Claude Code plugin marketplace with /plugin instal
 price: 'Free'
 open_source: true
 license: 'MIT'
-stars: 325714
-stars_this_week: 2172
-stars_updated: '2026-11-24'
+stars: 339586
+stars_this_week: 4222
+stars_updated: '2026-12-17'
 rank: 10
 date: '2026-11-04'
 tags: [superpowers, development, tdd, debugging]

@@ -12,11 +12,11 @@ install: 'Run npx skills add NiazMorshed2007/reanimate -g.'
 price: 'Free'
 open_source: true
 license: 'MIT'
-stars: 2459
-stars_this_week: 349
-stars_updated: '2026-11-24'
+stars: 4035
+stars_this_week: 480
+stars_updated: '2026-12-17'
 rank: 5
 date: '2026-11-24'
 tags: [animation, motion, frontend, lottie]
-i18n_source: '90f246a86138'
+i18n_source: '376390e0c4d8'
 ---

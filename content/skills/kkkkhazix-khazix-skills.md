@@ -12,9 +12,9 @@ install: 'Install a skill directly from its GitHub folder URL, or download the S
 price: 'Free'
 open_source: true
 license: 'MIT'
-stars: 22515
-stars_this_week: 69
-stars_updated: '2026-11-24'
+stars: 24088
+stars_this_week: 479
+stars_updated: '2026-12-17'
 rank: 8
 date: '2026-11-04'
 tags: [personal, productivity]

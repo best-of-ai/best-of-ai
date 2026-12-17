@@ -21,9 +21,9 @@ install: Install with the skills CLI through npx, or add the Claude Code plugin 
 price: Free
 open_source: true
 license: MIT
-stars: 15742
-stars_this_week: 0
-stars_updated: '2026-11-24'
+stars: 16878
+stars_this_week: 346
+stars_updated: '2026-12-17'
 rank: 7
 date: '2026-11-08'
 tags:
@@ -31,7 +31,7 @@ tags:
 - video
 - frontend
 - image-generation
-i18n_source: '4ef968658209'
+i18n_source: 'ff460e3770ea'
 ---
 Este repositório reúne as seguintes skills:
 

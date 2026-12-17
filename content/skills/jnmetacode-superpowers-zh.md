@@ -12,9 +12,9 @@ install: 'See the repository README for setup instructions.'
 price: 'Free'
 open_source: true
 license: 'MIT'
-stars: 8590
-stars_this_week: 0
-stars_updated: '2026-11-24'
+stars: 8737
+stars_this_week: 45
+stars_updated: '2026-12-17'
 rank: 6
 date: '2026-11-08'
 tags: [superpowers, chinese, tdd, workflows]

@@ -12,12 +12,12 @@ install: 'Download from the official download page.'
 price: 'Free'
 open_source: true
 license: 'MIT'
-stars: 1887
-stars_this_week: 0
-stars_updated: '2026-11-24'
+stars: 1932
+stars_this_week: 14
+stars_updated: '2026-12-17'
 rank: 4
 date: '2026-11-08'
 tags: [manager, sync, desktop, skills]
-i18n_source: 'd08ed0a8d339'
+i18n_source: '930bb415434d'
 ---
 

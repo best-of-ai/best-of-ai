@@ -18,6 +18,7 @@ alternatives:
 - v0
 - bubble
 - floot
+- pwr
 date: '2025-01-01'
 tags:
 - no_code
@@ -31,7 +32,7 @@ tags:
 - deployment
 - collaboration
 - customizable
-i18n_source: 'b54c8cb1baf2'
+i18n_source: '260f8a109577'
 ---
 
 Bei Base44 beschreibst du eine App im Chat und erhältst eine funktionierende Version. Die Plattform generiert Oberfläche, Datenmodell, Logik und Anmeldung, hostet die App und lässt dich Änderungen im Gespräch anfordern. Da das Backend enthalten ist, musst du keine separaten Dienste verbinden.

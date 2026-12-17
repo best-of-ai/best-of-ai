@@ -12,11 +12,11 @@ install: 'Clone the repo and run python3 scripts/install_skill.py deck-studio.'
 price: 'Free'
 open_source: true
 license: 'MIT'
-stars: 742
-stars_this_week: 0
-stars_updated: '2026-11-24'
+stars: 745
+stars_this_week: 1
+stars_updated: '2026-12-17'
 rank: 4
 date: '2026-11-08'
 tags: [research, product, decks, audits]
-i18n_source: '05b3a7832473'
+i18n_source: '5684b93186f3'
 ---

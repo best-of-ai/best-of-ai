@@ -12,11 +12,11 @@ install: 'Run npx skills add heygen-com/hyperframes.'
 price: 'Free'
 open_source: true
 license: 'Apache-2.0'
-stars: 89383
-stars_this_week: 1467
-stars_updated: '2026-11-24'
-rank: 9
+stars: 109491
+stars_this_week: 6120
+stars_updated: '2026-12-17'
+rank: 10
 date: '2026-11-24'
 tags: [video, html, remotion-alternative, animation]
-i18n_source: 'a3453df3b5b3'
+i18n_source: '7ce9e5b2df75'
 ---

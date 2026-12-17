@@ -12,13 +12,13 @@ install: 'Run npx skills@latest add expo/skills --skill ''*'' from the project r
 price: 'Free'
 open_source: true
 license: 'MIT'
-stars: 4228
-stars_this_week: 23
-stars_updated: '2026-11-24'
+stars: 4416
+stars_this_week: 57
+stars_updated: '2026-12-17'
 rank: 5
 date: '2026-11-04'
 tags: [expo, react-native, mobile]
-i18n_source: 'bf109110d5dd'
+i18n_source: '22503f638bc5'
 ---
 Dieses Repository bündelt folgende Skills:
 

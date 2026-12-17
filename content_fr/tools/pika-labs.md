@@ -19,9 +19,10 @@ alternatives:
   - veo-3
   - hailuo-ai
   - pixverse
+  - seedance-io
 date: '2025-09-21'
 tags: [video, creative, media, content, production, recording, streaming, publishing, video_creation, image_based, model_based, fast]
-i18n_source: '5acbab9dd8b5'
+i18n_source: '30442f873c85'
 ---
 
 Pika s'est fait connaître en rendant la vidéo par IA amusante et simple pour les gens sans expérience de montage. Tu écris un prompt ou tu importes une image, et il génère un court clip en quelques instants. Ses fonctions signature sont des effets qui transforment les objets de façon ludique, comme fondre, écraser, gonfler ou changer quelque chose en gâteau, et ils se sont vite répandus sur les réseaux sociaux. L'interface est simple et adaptée au mobile, ce qui convenait aux créateurs de clips pour TikTok et Instagram.

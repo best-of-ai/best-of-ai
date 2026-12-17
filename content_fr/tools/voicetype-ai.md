@@ -16,9 +16,10 @@ alternatives:
   - echowrite
   - mosmos
   - whisper
+  - styletyper
 date: '2025-01-01'
 tags: [transcription, speech_to_text, audio, text, conversion, captions, subtitles, accuracy, real_time, voice_enabled, training, fast]
-i18n_source: '3c83c96ae64a'
+i18n_source: 'd07211311d4f'
 ---
 
 Voicetype AI permet de parler au lieu de taper. Un utilisateur maintient un raccourci, parle, et le texte apparaît dans l'app active, avec la ponctuation et la mise en forme gérées automatiquement. Ça marche dans l'e-mail, les documents, le chat et les éditeurs de code.

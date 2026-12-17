@@ -12,9 +12,9 @@ install: 'Copy SKILL.md into your agent''s skills directory as ub-mode/SKILL.md.
 price: 'Free'
 open_source: true
 license: 'MIT'
-stars: 8567
-stars_this_week: 262
-stars_updated: '2026-11-24'
+stars: 9559
+stars_this_week: 302
+stars_updated: '2026-12-17'
 rank: 6
 date: '2026-11-24'
 tags: [clean-code, tdd, quality, engineering]

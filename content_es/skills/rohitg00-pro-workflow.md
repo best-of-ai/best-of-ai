@@ -11,11 +11,11 @@ compatible_with: ['Claude Code']
 install: 'See the repository README for setup instructions.'
 price: 'Free'
 open_source: true
-stars: 2970
-stars_this_week: 0
-stars_updated: '2026-11-24'
+stars: 2994
+stars_this_week: 7
+stars_updated: '2026-12-17'
 rank: 5
 date: '2026-11-08'
 tags: [memory, worktrees, agent-teams, workflow]
-i18n_source: '10e6c07744d6'
+i18n_source: 'e9101d5feeab'
 ---

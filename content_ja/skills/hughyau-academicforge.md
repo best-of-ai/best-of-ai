@@ -12,13 +12,13 @@ install: 'See the repository README for setup instructions.'
 price: 'Free'
 open_source: true
 license: 'MIT'
-stars: 2669
-stars_this_week: 0
-stars_updated: '2026-11-24'
+stars: 2698
+stars_this_week: 9
+stars_updated: '2026-12-17'
 rank: 5
 date: '2026-11-08'
 tags: [academic, research, bioinformatics, science]
-i18n_source: 'f9b0fd0a5c04'
+i18n_source: 'afd784e138f6'
 ---
 このリポジトリには次のスキルが含まれます。
 

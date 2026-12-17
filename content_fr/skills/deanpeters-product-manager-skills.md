@@ -12,13 +12,13 @@ install: 'Download themed packs from GitHub Releases and upload individual skill
 price: 'Free'
 open_source: true
 license: 'CC-BY-NC-SA-4.0'
-stars: 8151
-stars_this_week: 35
-stars_updated: '2026-11-24'
+stars: 8407
+stars_this_week: 78
+stars_updated: '2026-12-17'
 rank: 6
 date: '2026-11-04'
 tags: [product-management, business]
-i18n_source: '4ea100724e92'
+i18n_source: '6e47dff76224'
 ---
 Ce dépôt regroupe les skills suivants :
 

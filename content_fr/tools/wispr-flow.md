@@ -17,9 +17,10 @@ alternatives:
   - mosmos
   - mumble-ai
   - whisper
+  - styletyper
 date: '2025-01-01'
 tags: [productivity, ai_assistant, efficiency, workflow, organization, tasks, focus, time_management, collaboration, voice_enabled, fast]
-i18n_source: '3d38709a4b9d'
+i18n_source: 'eb5e40213f18'
 ---
 
 Wispr Flow transforme la parole en texte soigné. On appuie sur une touche, on parle, et le texte nettoyé apparaît là où se trouve le curseur. L'IA retire les mots de remplissage, corrige les faux départs, gère la ponctuation et ajuste le ton à l'app, pour que messages et documents se lisent comme s'ils avaient été tapés.

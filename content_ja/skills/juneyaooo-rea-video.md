@@ -12,12 +12,12 @@ install: 'Ask your agent to install https://github.com/JuneYaooo/rea-video, or c
 price: 'Free'
 open_source: true
 license: 'Apache-2.0'
-stars: 12948
-stars_this_week: 0
-stars_updated: '2026-11-24'
+stars: 19800
+stars_this_week: 2085
+stars_updated: '2026-12-17'
 rank: 7
 date: '2026-11-08'
 tags: [video, reverse-engineering, ffmpeg, analysis]
-i18n_source: '86d295cfa605'
+i18n_source: 'b21aa9e3e1da'
 ---
 

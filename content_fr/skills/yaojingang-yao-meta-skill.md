@@ -12,11 +12,11 @@ install: 'Run npx -y skills add yaojingang/yao-meta-skill -a codex -g -y, or use
 price: 'Free'
 open_source: true
 license: 'MIT'
-stars: 2742
+stars: 2739
 stars_this_week: 0
-stars_updated: '2026-11-24'
+stars_updated: '2026-12-17'
 rank: 5
 date: '2026-11-08'
 tags: [meta-skill, evaluation, governance]
-i18n_source: 'bbfc6a059565'
+i18n_source: 'e067b47e14da'
 ---

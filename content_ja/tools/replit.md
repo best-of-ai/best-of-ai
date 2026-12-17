@@ -21,9 +21,10 @@ alternatives:
   - windsurf
   - claude-code
   - codeium
+  - pwr
 date: '2025-09-21'
 tags: [developer_tools, code_generation, infrastructure, deployment, development, devops, ci_cd, cloud, api, collaboration, cloud_based, fast]
-i18n_source: 'a9a78c4f154c'
+i18n_source: 'ef521fc19168'
 ---
 
 Replitは、インストール不要で数十の言語に対応するオンラインのコードエディタと実行環境として始まりました。ブラウザのタブを開いてプロジェクトを始めると、コードはすぐにReplitのサーバー上で動きます。そのため、学校、プログラミングブートキャンプ、初心者に人気が広がり、マルチプレイヤー編集で、複数人が同じプロジェクトで同時に作業できます。プロジェクトはホストされるので、アプリの共有やデプロイはワンクリックです。

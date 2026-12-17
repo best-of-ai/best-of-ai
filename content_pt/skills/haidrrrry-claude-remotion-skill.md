@@ -17,14 +17,14 @@ install: Clone the repo and copy remotion-motion-graphics into ~/.claude/skills/
 price: Free
 open_source: true
 license: MIT
-stars: 1304
-stars_this_week: 0
-stars_updated: '2026-11-24'
+stars: 1869
+stars_this_week: 172
+stars_updated: '2026-12-17'
 rank: 4
 date: '2026-11-08'
 tags:
 - remotion
 - video
 - motion-graphics
-i18n_source: '9b9f6ed67a38'
+i18n_source: '5d2a2974575a'
 ---

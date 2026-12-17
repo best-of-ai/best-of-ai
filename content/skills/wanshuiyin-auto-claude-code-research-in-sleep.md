@@ -12,10 +12,10 @@ install: 'For Claude Code, copy the skills/ folder into ~/.claude/skills/; for C
 price: 'Free'
 open_source: true
 license: 'MIT'
-stars: 19761
-stars_this_week: 202
-stars_updated: '2026-11-24'
-rank: 7
+stars: 21004
+stars_this_week: 378
+stars_updated: '2026-12-17'
+rank: 8
 date: '2026-11-04'
 tags: [research, machine-learning]
 ---

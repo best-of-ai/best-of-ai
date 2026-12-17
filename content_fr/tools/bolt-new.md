@@ -20,9 +20,10 @@ alternatives:
   - gptengineer
   - cursor-composer
   - figma-make
+  - pwr
 date: '2025-01-01'
 tags: [code_generation, developer_tools, productivity, coding, programming, autocomplete, debugging, refactoring, ide, collaboration]
-i18n_source: '9cd223fb5ec3'
+i18n_source: '8e0a34c625f9'
 ---
 
 Bolt.new transforme une conversation en application qui fonctionne. On tape ce qu'on veut, comme un site de réservation, un dashboard ou un petit prototype SaaS, et Bolt écrit le code, installe les dépendances et fait tourner le résultat dans un aperçu en direct dans le navigateur. On peut continuer à demander des changements, et il modifie le projet au fur et à mesure. Il est construit sur l'environnement de développement dans le navigateur de StackBlitz, donc rien n'a besoin d'être installé sur l'ordinateur.

@@ -12,13 +12,13 @@ install: 'Install with npx skills add addyosmani/agent-skills, or via the Claude
 price: 'Free'
 open_source: true
 license: 'MIT'
-stars: 120145
-stars_this_week: 536
-stars_updated: '2026-11-24'
+stars: 125444
+stars_this_week: 1613
+stars_updated: '2026-12-17'
 rank: 10
 date: '2026-11-04'
 tags: [development, engineering, lifecycle]
-i18n_source: '32b329e9bccf'
+i18n_source: 'f129ab1e240d'
 ---
 このリポジトリには、次のスキルが含まれています。
 

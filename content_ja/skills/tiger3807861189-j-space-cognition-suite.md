@@ -12,12 +12,12 @@ install: 'Install the skill, then run its scripts/verify_suite.py to check it.'
 price: 'Free'
 open_source: true
 license: 'Apache-2.0'
-stars: 2953
-stars_this_week: 0
-stars_updated: '2026-11-24'
+stars: 2971
+stars_this_week: 5
+stars_updated: '2026-12-17'
 rank: 5
 date: '2026-11-08'
 tags: [reasoning, verification, long-horizon, agents]
-i18n_source: 'e5b22090ec52'
+i18n_source: 'f3165889440a'
 ---
 

@@ -12,11 +12,11 @@ install: 'Run npx skills add Vincentwei1021/video-shotcraft.'
 price: 'Free'
 open_source: true
 license: 'Apache-2.0'
-stars: 22412
-stars_this_week: 422
-stars_updated: '2026-11-24'
+stars: 27646
+stars_this_week: 1593
+stars_updated: '2026-12-17'
 rank: 8
 date: '2026-11-08'
 tags: [video, remotion, promo, motion]
-i18n_source: '4efac190c9f7'
+i18n_source: 'd8153cb1d541'
 ---

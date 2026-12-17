@@ -12,9 +12,9 @@ install: 'Run pnpm i -D skills-npm @antfu/skills, then pnpx skills-npm setup. To
 price: 'Free'
 open_source: true
 license: 'MIT'
-stars: 6098
-stars_this_week: 0
-stars_updated: '2026-11-24'
+stars: 6154
+stars_this_week: 17
+stars_updated: '2026-12-17'
 rank: 6
 date: '2026-11-08'
 tags: [frontend, typescript, vite, curated]
