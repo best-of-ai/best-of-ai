@@ -24,6 +24,6 @@ tags: [video_editing, creative, video, production, media, cutting, export, capti
 
 Marly Studio helps creators repurpose long streams. A streamer pastes a Twitch, Kick, or TikTok link, or uploads an MP4, MKV, or MOV file, and the tool picks moments that stand out, explains each pick in plain language, then renders captioned 9:16 clips at up to 60fps.
 
-Creators review the suggested clips, adjust them, and download MP4s. The free plan covers 4 hours of source media per week with a watermark and does not require a signup. Paid plans raise the weekly hours and remove the watermark.
+Creators review the suggested clips, adjust them, and download MP4s. Free usage includes 1h/week for guests or 3h/week free with Google sign-in. Free exports have a watermark. Paid plans raise the weekly hours and remove the watermark.
 
 Alternatives include OpusClip, Vizard, Klap, Munch, and Submagic. Marly Studio suits streamers who want to turn full VODs into Shorts without an editor.
