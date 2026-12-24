@@ -2,7 +2,7 @@
 title: 'Firecrawl'
 name: 'Firecrawl'
 slug: 'firecrawl'
-description: 'Firecrawl is a web scraping API that crawls entire websites and converts the content to clean Markdown or structured data for use in AI applications. Developers use it to feed web content into retrieval pipelines and agents.'
+description: 'Firecrawl provides web Search, Scrape, Parse, Crawl, Map, Interact, Agent, and Monitor returning clean Markdown or structured data for AI applications, plus data providers via Firecrawl Alexandria (https://alexandria.firecrawl.dev/categories/developer) and hosted Keyless MCP (https://mcp.firecrawl.dev/v2/mcp).'
 website: 'https://firecrawl.dev'
 logo_url: ''
 category: 'devtools'
