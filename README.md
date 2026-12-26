@@ -7,7 +7,7 @@
 > Handpicked AI tools — no fluff, no mediocre apps. Every tool carefully selected for quality, innovation, and real-world impact.
 
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
-[![Tools](https://img.shields.io/badge/tools-2220-f97316?style=flat-square)](https://github.com/best-of-ai/best-of-ai)
+[![Tools](https://img.shields.io/badge/tools-2221-f97316?style=flat-square)](https://github.com/best-of-ai/best-of-ai)
 [![Categories](https://img.shields.io/badge/categories-143-f97316?style=flat-square)](https://github.com/best-of-ai/best-of-ai)
 [![License](https://img.shields.io/badge/license-MIT-green?style=flat-square)](LICENSE)
 
@@ -19,7 +19,7 @@
 
 ## What is this?
 
-**Best of AI** is a curated, community-driven directory of the best AI tools across 143 categories. We track 2220+ tools and hand-pick the ones worth your time — filtering out the noise so you can find tools that actually deliver.
+**Best of AI** is a curated, community-driven directory of the best AI tools across 143 categories. We track 2221+ tools and hand-pick the ones worth your time — filtering out the noise so you can find tools that actually deliver.
 
 What makes this list different:
 
@@ -97,7 +97,7 @@ Visit **[bestofai.io](https://bestofai.io)** for the full interactive directory 
   - [Database Tools](#database-tools) (4)
   - [Dating](#dating) (5)
   - [Debugging](#debugging) (3)
-  - [DevTools](#devtools) (142)
+  - [DevTools](#devtools) (143)
   - [Diagramming](#diagramming) (4)
   - [Document AI](#document-ai) (19)
   - [Documentation](#documentation) (5)
@@ -1023,7 +1023,7 @@ Visit **[bestofai.io](https://bestofai.io)** for the full interactive directory 
 - **[Visual Studio Code](https://code.visualstudio.com)** — [review](https://bestofai.io/tools/visual-studio-code/) — Microsoft's free code editor with built-in AI chat and agents ![Free](https://img.shields.io/badge/-Free-3fb950?style=flat-square)
 - **[Amazon Bedrock](https://aws.amazon.com/bedrock)** — [review](https://bestofai.io/tools/amazon-bedrock/) — Amazon Bedrock is AWS's managed service for building generative AI applications. It gives access to foundation models... ![Freemium](https://img.shields.io/badge/-Freemium-d29922?style=flat-square)
 - **[Azure OpenAI Service](https://azure.microsoft.com/products/ai-services/openai-service)** — [review](https://bestofai.io/tools/azure-openai/) — Azure OpenAI Service provides OpenAI's models, including GPT, image, and speech models, through Microsoft Azure. It a... ![Freemium](https://img.shields.io/badge/-Freemium-d29922?style=flat-square)
-- *[View all 142 DevTools tools on bestofai.io →](https://bestofai.io/categories/devtools/)*
+- *[View all 143 DevTools tools on bestofai.io →](https://bestofai.io/categories/devtools/)*
 
 ---
 
