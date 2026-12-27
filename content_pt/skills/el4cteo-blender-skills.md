@@ -21,9 +21,9 @@ install: Run /plugin marketplace add EL4CTEO/blender-skills and /plugin install 
 price: Free
 open_source: true
 license: MIT
-stars: 6622
-stars_this_week: 1150
-stars_updated: '2026-12-17'
+stars: 7725
+stars_this_week: 863
+stars_updated: '2026-12-26'
 rank: 6
 date: '2026-11-08'
 tags:
@@ -31,5 +31,5 @@ tags:
 - 3d
 - bpy
 - animation
-i18n_source: '845be435f7a0'
+i18n_source: '9d1f58265821'
 ---

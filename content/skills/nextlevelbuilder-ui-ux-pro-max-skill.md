@@ -12,9 +12,9 @@ install: 'Install globally with npm install -g ui-ux-pro-max-cli then run uipro 
 price: 'Free'
 open_source: true
 license: 'MIT'
-stars: 164872
-stars_this_week: 3411
-stars_updated: '2026-12-17'
+stars: 173231
+stars_this_week: 7599
+stars_updated: '2026-12-26'
 rank: 10
 date: '2026-11-04'
 tags: [design, ui-ux]

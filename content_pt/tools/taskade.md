@@ -21,6 +21,7 @@ alternatives:
 - asana-pm
 - monday
 - trello
+- layerpx
 date: '2025-09-21'
 tags:
 - project_management
@@ -32,7 +33,7 @@ tags:
 - milestones
 - tracking
 - agile
-i18n_source: 474f42431e98
+i18n_source: 'e59eb72e3fb4'
 ---
 
 Taskade combina gestão de projetos e IA. Um projeto pode ser visualizado como lista, quadro, calendário, tabela ou mapa mental, e tudo pode ser editado em colaboração e tempo real. Chat e chamadas de vídeo estão integrados ao espaço, permitindo que a equipe discuta e acompanhe tarefas no mesmo lugar. A ferramenta é flexível o suficiente para listas pessoais, projetos de equipe, wikis e atas de reunião.

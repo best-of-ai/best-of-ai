@@ -18,9 +18,10 @@ alternatives:
   - miro-ai
   - eraser-io
   - lucidchart-ai
+  - openpencil
 date: '2026-11-05'
 tags: [collaboration, free_tier, ai_powered, intelligent, platform, tool, service, solution]
-i18n_source: '3194d5381577'
+i18n_source: '665006697fad'
 ---
 
 Excalidrawには独特の見た目があります。線や図形が手で描いたように見えるので、図を完璧にしなければという圧力が下がり、素早いスケッチがしやすくなります。アカウントなしでブラウザ上で動きます。箱、矢印、テキストを描き、ライブラリから図形を置き、リンクを共有すれば、ほかの人がリアルタイムで一緒に編集できます。アーキテクチャのスケッチでは開発者に、ブレインストーミングでは教師やデザイナーによく使われています。

@@ -12,11 +12,11 @@ install: 'Clone the repo into ~/.claude/skills/mono-color.'
 price: 'Free'
 open_source: true
 license: 'MIT'
-stars: 3873
-stars_this_week: 45
-stars_updated: '2026-12-17'
+stars: 3913
+stars_this_week: 31
+stars_updated: '2026-12-26'
 rank: 5
 date: '2026-11-08'
 tags: [images, editorial, halftone, design]
-i18n_source: 'c1ea5cc4453d'
+i18n_source: '42c1318a2c2f'
 ---

@@ -11,11 +11,11 @@ compatible_with: ['Claude Code']
 install: 'Run npx skills add https://github.com/apify/agent-skills --skill apify-ultimate-scraper.'
 price: 'Free'
 open_source: true
-stars: 2545
-stars_this_week: 8
-stars_updated: '2026-12-17'
+stars: 2556
+stars_this_week: 9
+stars_updated: '2026-12-26'
 rank: 5
 date: '2026-11-08'
 tags: [apify, scraping, automation, mcp]
-i18n_source: '14fa0dae25b5'
+i18n_source: 'f39ef1cca04b'
 ---

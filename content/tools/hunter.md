@@ -19,6 +19,7 @@ alternatives:
   - kaspr
   - seamless-ai
   - cognism
+  - hicreator
 date: '2025-09-21'
 tags: [sales, marketing, business, leads, prospecting, outreach, pipeline, b2b, conversion, collaboration, powerful]
 ---

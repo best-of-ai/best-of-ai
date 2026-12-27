@@ -12,9 +12,9 @@ install: 'See the repository README for setup instructions.'
 price: 'Free'
 open_source: true
 license: 'MIT'
-stars: 11037
-stars_this_week: 851
-stars_updated: '2026-12-17'
+stars: 11298
+stars_this_week: 203
+stars_updated: '2026-12-26'
 rank: 7
 date: '2026-11-24'
 tags: [trading, investing, markets, finance]

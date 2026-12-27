@@ -19,14 +19,14 @@ install: In Claude Code run /plugin marketplace add superdesigndev/superdesign-s
 price: Free
 open_source: true
 license: MIT
-stars: 1166
-stars_this_week: 31
-stars_updated: '2026-12-17'
+stars: 1207
+stars_this_week: 32
+stars_updated: '2026-12-26'
 rank: 4
 date: '2026-11-08'
 tags:
 - ui-design
 - frontend
 - design
-i18n_source: 'e85b8cde5506'
+i18n_source: '8768f809c78a'
 ---

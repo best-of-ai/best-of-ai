@@ -23,6 +23,7 @@ alternatives:
 - braintrust
 - cloudflare-ai-gateway
 - arize
+- otari
 date: '2025-06-15'
 tags:
 - developer_tools
@@ -37,7 +38,7 @@ tags:
 - open_source
 - api_available
 - collaboration
-i18n_source: '2804879177af'
+i18n_source: '1b48c3f36366'
 ---
 
 O Helicone dá às equipes visibilidade sobre o uso de modelos de linguagem. Um desenvolvedor altera o endereço base das chamadas de API para encaminhá-las pelo Helicone, que registra cada solicitação com prompt, resposta, latência, custo e usuário. Painéis mostram gastos por modelo, usuário ou recurso e sinalizam erros.

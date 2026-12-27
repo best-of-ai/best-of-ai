@@ -35,7 +35,7 @@ tags:
 - image_based
 - training
 - powerful
-i18n_source: 85284b582601
+i18n_source: '85284b582601'
 ---
 
 Piktochart atende pessoas que precisam apresentar informações visualmente, mas não são designers. Você escolhe um modelo de infográfico, relatório, apresentação ou cartaz, edita texto e imagens e adiciona gráficos e mapas vinculados a dados. Blocos visuais, ícones, ilustrações e uma biblioteca de elementos gráficos ajudam a criar rapidamente resultados bem organizados. A ferramenta exporta para formatos de imagem e PDF ou permite compartilhar on-line.

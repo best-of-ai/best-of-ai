@@ -12,11 +12,11 @@ install: 'In Claude Code run /plugin marketplace add czlonkowski/n8n-skills, the
 price: 'Free'
 open_source: true
 license: 'MIT'
-stars: 6809
-stars_this_week: 0
-stars_updated: '2026-12-17'
+stars: 6854
+stars_this_week: 35
+stars_updated: '2026-12-26'
 rank: 6
 date: '2025-10-20'
 tags: [n8n, automation, workflows]
-i18n_source: 'a5aeee762761'
+i18n_source: 'e3bbf99d2187'
 ---

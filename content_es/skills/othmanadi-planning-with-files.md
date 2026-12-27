@@ -12,11 +12,11 @@ install: 'In Claude Code, run /plugin marketplace add OthmanAdi/planning-with-fi
 price: 'Free'
 open_source: true
 license: 'MIT'
-stars: 28640
-stars_this_week: 128
-stars_updated: '2026-12-17'
+stars: 28818
+stars_this_week: 138
+stars_updated: '2026-12-26'
 rank: 8
 date: '2026-11-04'
 tags: [productivity, planning, memory]
-i18n_source: '9817cccf76a9'
+i18n_source: 'b9d194326fa4'
 ---

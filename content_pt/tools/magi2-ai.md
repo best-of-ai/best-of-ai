@@ -20,6 +20,9 @@ alternatives:
 - vidu
 - moonvalley
 - genmo
+- kling-45
+- wandvideo
+- seedance-film
 date: '2026-12-17'
 tags:
 - video_generation
@@ -32,7 +35,7 @@ tags:
 - short_form
 - clips
 - model_based
-i18n_source: '9ac929c84b97'
+i18n_source: '901536e625eb'
 ---
 
 Uma única solicitação pode combinar até 10 imagens, 5 clipes de vídeo e 5 clipes de áudio como referências. Você pode escrever cortes de plano em marcas de tempo no prompt, editar um clipe existente com palavras simples trocando ou mudando o estilo de um elemento, ou dar uma lista curta de momentos e deixar o modelo planejar enquadramentos e ângulos. Nada é emendado depois, então rostos, luz e cenário permanecem consistentes durante todo o clipe.

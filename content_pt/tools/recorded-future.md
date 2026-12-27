@@ -27,7 +27,7 @@ tags:
 - intelligent
 - platform
 - tool
-i18n_source: 133ec40ceeb2
+i18n_source: '133ec40ceeb2'
 ---
 
 Analistas pesquisam indicadores como domínios e hashes, consultam pontuações de risco e identificam campanhas relacionadas. Alertas sinalizam credenciais vazadas e uso indevido de marcas. Um assistente de IA responde a perguntas sobre relatórios e ameaças.

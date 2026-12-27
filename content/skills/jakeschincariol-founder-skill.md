@@ -12,9 +12,9 @@ install: 'Run /plugin marketplace add Jakeschincariol/founder-skill, then /plugi
 price: 'Free'
 open_source: true
 license: 'MIT'
-stars: 6750
-stars_this_week: 583
-stars_updated: '2026-12-17'
+stars: 7190
+stars_this_week: 342
+stars_updated: '2026-12-26'
 rank: 6
 date: '2026-11-08'
 tags: [startup, business-plan, unit-economics, validation]

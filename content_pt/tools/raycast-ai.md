@@ -20,6 +20,8 @@ alternatives:
 - slashspace
 - warp
 - wispr-flow
+- inflow-ai
+- nico-ai
 date: '2025-09-21'
 tags:
 - productivity
@@ -34,7 +36,7 @@ tags:
 - customizable
 - model_based
 - extensible
-i18n_source: 13352abf00f1
+i18n_source: 'fd532230c5b7'
 ---
 
 Raycast coloca uma barra de comandos no teclado. Pressione um atalho, digite algumas letras e você pode abrir aplicativos, pesquisar arquivos, fazer cálculos, organizar janelas, colar trechos, controlar música e usar centenas de extensões conectadas a ferramentas como GitHub, Linear, Notion e Slack. Usuários avançados valorizam a redução do uso do mouse e da alternância entre aplicativos.

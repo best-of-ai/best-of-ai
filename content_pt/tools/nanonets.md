@@ -35,7 +35,7 @@ tags:
 - customizable
 - machine_learning
 - voice_enabled
-i18n_source: 548c01a96138
+i18n_source: '548c01a96138'
 ---
 
 Nanonets transforma documentos em dados. Uma empresa envia faturas, pedidos de compra, recibos ou formulários por e-mail ou upload, e a plataforma os lê, extrai campos e itens e os valida conforme regras definidas. Os dados aprovados seguem para sistemas contábeis ou ERP.

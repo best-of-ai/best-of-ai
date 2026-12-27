@@ -37,7 +37,7 @@ tags:
 - integrations
 - image_based
 - easy_to_use
-i18n_source: f9bd9a922018
+i18n_source: 'f9bd9a922018'
 ---
 
 Make, anteriormente chamado Integromat, permite automatizar tarefas entre aplicativos por meio de diagramas. Você coloca módulos de cada aplicativo, como Gmail, Google Sheets, Slack ou um CRM, em uma tela e os conecta com linhas que mostram o fluxo dos dados. É possível adicionar roteadores que dividem o fluxo em ramificações, filtros que decidem quais itens prosseguem, iteradores que processam listas e funções que transformam dados durante o percurso. Essa disposição visual facilita acompanhar lógicas complexas em comparação com uma longa sequência linear de etapas.

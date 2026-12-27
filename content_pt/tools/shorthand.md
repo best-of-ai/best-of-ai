@@ -29,7 +29,7 @@ tags:
 - tool
 - service
 - solution
-i18n_source: 1210f97d02ab
+i18n_source: '1210f97d02ab'
 ---
 
 Shorthand permite criar histórias imersivas para a web, que antes exigiriam uma equipe de design e desenvolvimento. Você monta uma narrativa com seções de imagens em largura total, fundos em vídeo, efeitos parallax e texto; a plataforma cuida do layout responsivo e da animação. O resultado é publicado como uma página que rola como uma matéria de revista e funciona em celulares e computadores.

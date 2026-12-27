@@ -12,11 +12,11 @@ install: 'In Copilot Chat type /plugins to browse the marketplace. Add the whole
 price: 'Free'
 open_source: true
 license: 'MIT'
-stars: 6576
-stars_this_week: 69
-stars_updated: '2026-12-17'
+stars: 6642
+stars_this_week: 51
+stars_updated: '2026-12-26'
 rank: 6
 date: '2026-11-08'
 tags: [dotnet, csharp, microsoft]
-i18n_source: 'e294377a8dc7'
+i18n_source: '8f7d1dc849dc'
 ---

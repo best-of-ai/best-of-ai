@@ -12,12 +12,12 @@ install: 'Use the CLI: clawhub login, clawhub search, and clawhub install <skill
 price: 'Free'
 open_source: true
 license: 'MIT'
-stars: 9597
-stars_this_week: 11
-stars_updated: '2026-12-17'
+stars: 9605
+stars_this_week: 6
+stars_updated: '2026-12-26'
 rank: 6
 date: '2026-11-04'
 tags: [registry, openclaw]
-i18n_source: 'ccb0b717e552'
+i18n_source: '6d956dd112a5'
 ---
 

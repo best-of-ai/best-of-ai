@@ -29,7 +29,7 @@ tags:
 - solution
 - saas
 - online
-i18n_source: 44c140d3e175
+i18n_source: '44c140d3e175'
 ---
 
 SnapGene oferece a biólogos moleculares uma maneira visual e confiável de planejar experimentos com DNA. Pesquisadores abrem ou criam sequências de plasmídeos e DNA, veem elementos como genes e promotores anotados automaticamente e simulam etapas de clonagem, como digestões de restrição, ligações, montagem Gibson e clonagem Gateway, antes de ir à bancada. A ferramenta mostra os mapas e sequências resultantes, ajudando a evitar erros dispendiosos.

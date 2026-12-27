@@ -12,12 +12,12 @@ install: 'See the repository README for setup instructions.'
 price: 'Free'
 open_source: true
 license: 'MIT'
-stars: 8579
-stars_this_week: 129
-stars_updated: '2026-12-17'
+stars: 8697
+stars_this_week: 92
+stars_updated: '2026-12-26'
 rank: 6
 date: '2026-11-08'
 tags: [powerpoint, slides, gpt-image, presentations]
-i18n_source: '3e3e5337ba3b'
+i18n_source: 'a9b4fe58ac3e'
 ---
 

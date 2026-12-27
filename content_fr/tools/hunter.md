@@ -19,9 +19,10 @@ alternatives:
   - kaspr
   - seamless-ai
   - cognism
+  - hicreator
 date: '2025-09-21'
 tags: [sales, marketing, business, leads, prospecting, outreach, pipeline, b2b, conversion, collaboration, powerful]
-i18n_source: '9bc035df0875'
+i18n_source: '127c239d62c1'
 ---
 Hunter sert à trouver des coordonnées pour la prospection. Une Domain Search montre les adresses e-mail associées à une entreprise, avec les sources où elles ont été trouvées, et le schéma d'e-mail que l'entreprise utilise. Un Email Finder prend le nom d'une personne et son entreprise, et renvoie l'adresse la plus probable avec un score de confiance. Email Verifier vérifie si une adresse est valide et a des chances d'aboutir, ce qui réduit les rebonds.
 

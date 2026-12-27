@@ -20,6 +20,9 @@ alternatives:
 - pika-labs
 - vidu
 - pixverse
+- kling-45
+- wandvideo
+- seedance-film
 date: '2026-12-17'
 tags:
 - video_generation
@@ -33,7 +36,7 @@ tags:
 - clips
 - image_based
 - model_based
-i18n_source: '73a7bf6d3609'
+i18n_source: '0ca77e0b7a23'
 ---
 
 Tu écris un prompt ou tu ajoutes du matériel de référence et tu obtiens des clips allant jusqu'à 30 secondes, avec son généré et dialogues synchronisés sur les lèvres. Le site annonce jusqu'à 30 images, 10 vidéos et 10 fichiers audio en référence, un palier plus rapide en 720p qui consomme moins de crédits, et l'édition d'images avec sortie PNG transparente. Des crédits gratuits permettent d'essayer sans se connecter, et les résultats sortent sans filigrane.

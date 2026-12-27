@@ -30,7 +30,7 @@ tags:
 - reporting
 - collaboration
 - model_based
-i18n_source: 9ba179e4847b
+i18n_source: '9ba179e4847b'
 ---
 
 Pigment oferece uma abordagem moderna ao software de planejamento. Equipes financeiras criam modelos da empresa, incluindo número de funcionários, receita e despesas, em um ambiente familiar para quem usa planilhas, mas capaz de lidar com grandes volumes de dados e várias dimensões. Os planos se conectam entre departamentos, de modo que um plano de contratação atualiza o orçamento automaticamente.

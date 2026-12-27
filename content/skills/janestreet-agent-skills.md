@@ -12,9 +12,9 @@ install: 'Copy the skill directory into your agent''s skills folder, or paste th
 price: 'Free'
 open_source: true
 license: 'MIT'
-stars: 20130
-stars_this_week: 2613
-stars_updated: '2026-12-17'
+stars: 21764
+stars_this_week: 1087
+stars_updated: '2026-12-26'
 rank: 8
 date: '2026-11-24'
 tags: [education, tutoring, socratic, learning]

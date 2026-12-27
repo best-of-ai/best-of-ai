@@ -31,7 +31,7 @@ tags:
 - model_based
 - fast
 - powerful
-i18n_source: 4aeb5de87936
+i18n_source: '4aeb5de87936'
 ---
 
 TheLibrarian.io leva um assistente ao WhatsApp. Usuários enviam mensagens para consultar e-mails, agendar eventos, criar tarefas e receber lembretes, em linguagem natural ou por mensagens de voz. O serviço se conecta a ferramentas como Gmail e Google Calendar.

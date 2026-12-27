@@ -12,9 +12,9 @@ install: 'Run npx skills@latest add appllama/appllama-skills.'
 price: 'Free'
 open_source: true
 license: 'MIT'
-stars: 6224
-stars_this_week: 172
-stars_updated: '2026-12-17'
+stars: 6474
+stars_this_week: 194
+stars_updated: '2026-12-26'
 rank: 6
 date: '2026-11-08'
 tags: [mobile, ui, app-design, patterns]

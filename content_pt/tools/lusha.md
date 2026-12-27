@@ -33,7 +33,7 @@ tags:
 - api_available
 - browser_extension
 - extensible
-i18n_source: 363b9c9a46ee
+i18n_source: '363b9c9a46ee'
 ---
 
 A Lusha ajuda equipes de vendas e recrutamento a entrar em contato com potenciais clientes. Ao visualizar um perfil no LinkedIn ou um site empresarial, a pessoa clica na extensão da Lusha para revelar informações de contato e depois as salva em um CRM. A busca no banco de dados encontra contatos por cargo, porte da empresa e setor.

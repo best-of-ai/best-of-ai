@@ -23,6 +23,7 @@ alternatives:
 - invideo
 - wondershare-filmora-ai
 - shot-video
+- clueso
 date: '2025-09-21'
 tags:
 - video_editing
@@ -36,7 +37,7 @@ tags:
 - export
 - collaboration
 - powerful
-i18n_source: '77bd5f7fb56a'
+i18n_source: '6c861a3e8f03'
 ---
 
 VEED ist ein Online-Videoeditor, der gängige Bearbeitungen einfach macht. Du lädst Clips hoch, schneidest und ordnest sie auf einer Zeitleiste an, ergänzt Text, Musik und Effekte und exportierst das Video für verschiedene Plattformen. Bildschirm- und Webcam-Aufnahmen für Tutorials und Nachrichten, Vorlagen für Social Videos und Stockmedien sind ebenfalls enthalten. Da alles im Browser läuft, können Teams zusammenarbeiten, ohne Software zu installieren.

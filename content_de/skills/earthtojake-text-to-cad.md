@@ -12,13 +12,13 @@ install: 'Install via the Skills CLI (npx skills add earthtojake/text-to-cad) or
 price: 'Free'
 open_source: true
 license: 'MIT'
-stars: 28957
-stars_this_week: 495
-stars_updated: '2026-12-17'
+stars: 29408
+stars_this_week: 351
+stars_updated: '2026-12-26'
 rank: 8
 date: '2026-11-04'
 tags: [cad, robotics, engineering]
-i18n_source: '2534ab640cc6'
+i18n_source: 'aa6570179b84'
 ---
 Dieses Repository bündelt folgende Skills:
 

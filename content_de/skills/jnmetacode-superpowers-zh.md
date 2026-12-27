@@ -12,11 +12,11 @@ install: 'See the repository README for setup instructions.'
 price: 'Free'
 open_source: true
 license: 'MIT'
-stars: 8737
-stars_this_week: 45
-stars_updated: '2026-12-17'
+stars: 8774
+stars_this_week: 29
+stars_updated: '2026-12-26'
 rank: 6
 date: '2026-11-08'
 tags: [superpowers, chinese, tdd, workflows]
-i18n_source: 'fa7e073ad272'
+i18n_source: 'd328c8976e2d'
 ---

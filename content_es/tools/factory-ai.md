@@ -19,9 +19,11 @@ alternatives:
   - cosine
   - github-agent-hq
   - google-jules
+  - revolte
+  - obvious
 date: '2025-06-15'
 tags: [code_generation, developer_tools, productivity, coding, programming, autocomplete, debugging, refactoring, ide, collaboration, integrations, autonomous]
-i18n_source: 'c3c0821de819'
+i18n_source: '86345d956a14'
 ---
 
 Factory vende agentes de IA para equipos de ingeniería. Los Droids reciben tareas desde tickets o chat, exploran un código base, hacen cambios, ejecutan pruebas y abren pull requests para su revisión. Hay Droids especializados en trabajos distintos, como la revisión de código, la respuesta a incidentes o las migraciones.

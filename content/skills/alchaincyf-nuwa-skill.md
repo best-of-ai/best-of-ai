@@ -12,9 +12,9 @@ install: 'Open your agent and ask it to install the repository, then name the pe
 price: 'Free'
 open_source: true
 license: 'MIT'
-stars: 40654
-stars_this_week: 520
-stars_updated: '2026-12-17'
+stars: 41316
+stars_this_week: 515
+stars_updated: '2026-12-26'
 rank: 8
 date: '2026-11-08'
 tags: [persona, mental-models, distillation, chinese]

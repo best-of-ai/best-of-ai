@@ -12,11 +12,11 @@ install: 'Run npx skills add ljagiello/ctf-skills.'
 price: 'Free'
 open_source: true
 license: 'MIT'
-stars: 3897
-stars_this_week: 35
-stars_updated: '2026-12-17'
+stars: 3940
+stars_this_week: 33
+stars_updated: '2026-12-26'
 rank: 5
 date: '2026-11-08'
 tags: [ctf, security, reverse-engineering, forensics]
-i18n_source: 'fa51e89b6db3'
+i18n_source: 'ef8ee04a87fd'
 ---

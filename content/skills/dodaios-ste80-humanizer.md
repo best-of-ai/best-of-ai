@@ -12,9 +12,9 @@ install: 'See the repository README for setup instructions.'
 price: 'Free'
 open_source: true
 license: 'MIT'
-stars: 1420
-stars_this_week: 92
-stars_updated: '2026-12-17'
+stars: 1460
+stars_this_week: 31
+stars_updated: '2026-12-26'
 rank: 4
 date: '2026-11-24'
 tags: [writing, humanizer, editing, ste]

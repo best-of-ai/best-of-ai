@@ -31,7 +31,7 @@ tags:
 - solution
 - saas
 - online
-i18n_source: ef5ed072ab31
+i18n_source: 'ef5ed072ab31'
 ---
 Zebra Medical Vision desenvolveu IA para analisar exames médicos e sinalizar achados. Seus algoritmos examinavam radiografias de tórax, tomografias e mamografias em busca de condições como nódulos pulmonares, perda de densidade óssea, fígado gorduroso, calcificação coronariana e sinais de fraturas; muitas vezes identificavam achados incidentais que um radiologista concentrado em outra questão poderia não relatar. A empresa obteve autorizações regulatórias para vários algoritmos nos Estados Unidos e na Europa.
 

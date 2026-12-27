@@ -33,7 +33,7 @@ tags:
 - serp
 - free_tier
 - easy_to_use
-i18n_source: 4d45c426216c
+i18n_source: '4d45c426216c'
 ---
 
 Mangools reúne tarefas básicas de SEO em ferramentas fáceis de usar. KWFinder encontra palavras-chave e mostra volume e dificuldade de busca; SERPChecker analisa as páginas que aparecem para um termo; SERPWatcher acompanha posições ao longo do tempo; LinkMiner mostra backlinks; e SiteProfiler oferece uma visão geral de um domínio. Todas são simples de usar sem conhecimento avançado de SEO.

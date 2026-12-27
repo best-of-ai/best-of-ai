@@ -13,8 +13,8 @@ price: 'Free'
 open_source: true
 license: 'MIT'
 stars: 745
-stars_this_week: 1
-stars_updated: '2026-12-17'
+stars_this_week: 0
+stars_updated: '2026-12-26'
 rank: 4
 date: '2026-11-08'
 tags: [research, product, decks, audits]

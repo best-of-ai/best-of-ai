@@ -20,9 +20,9 @@ install: Run the quick-install script from the README, restart Claude Code, then
 price: Free
 open_source: true
 license: MIT
-stars: 5717
-stars_this_week: 81
-stars_updated: '2026-12-17'
+stars: 5801
+stars_this_week: 65
+stars_updated: '2026-12-26'
 rank: 6
 date: '2026-11-08'
 tags:
@@ -30,5 +30,5 @@ tags:
 - memory
 - second-brain
 - markdown
-i18n_source: 'e8e0dae4926e'
+i18n_source: '10c9666ece1b'
 ---

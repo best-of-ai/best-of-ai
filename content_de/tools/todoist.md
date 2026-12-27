@@ -22,6 +22,7 @@ alternatives:
 - notion
 - trello
 - reclaim-ai
+- bond-ai
 date: '2025-09-21'
 tags:
 - productivity
@@ -35,7 +36,7 @@ tags:
 - collaboration
 - integrations
 - powerful
-i18n_source: '42ce4b330839'
+i18n_source: '091758441f34'
 ---
 
 Todoist ist eine übersichtliche und schnelle Aufgabenverwaltung. Du fügst Aufgaben in natürlicher Sprache hinzu, zum Beispiel „Bericht jeden Freitag um 15 Uhr senden“, und Todoist macht daraus einen wiederkehrenden Termin. Aufgaben lassen sich in Projekte und Abschnitte ordnen, mit Prioritäten und Etiketten versehen und als Liste, Board oder Kalender anzeigen. Mit Filtern kannst du Ansichten erstellen, etwa alle heute fälligen Aufgaben aus sämtlichen Projekten. Die Daten werden zwischen Smartphones, Computern, Browsern und E-Mail-Programmen synchronisiert.

@@ -19,9 +19,10 @@ alternatives:
   - visme-ai
   - adobe-firefly
   - picsart-ai
+  - playyy
 date: '2025-09-21'
 tags: [design, image_editing, creative, visual, branding, typography, layouts, ui_design, illustration, collaboration, free_tier, customizable]
-i18n_source: 'b56e4033eea6'
+i18n_source: '7c9154f5a8d7'
 ---
 
 Microsoft Designer ajuda pessoas a criar elementos gráficos rapidamente. Você descreve o que quer, como um convite de aniversário ou uma faixa promocional, e o Designer produz várias opções de layout com texto, imagens e estilo, que podem ser editadas. Oferece modelos para formatos comuns, remoção de fundo e ferramentas para redimensionar designs para diferentes plataformas.

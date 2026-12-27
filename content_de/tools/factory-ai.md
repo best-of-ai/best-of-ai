@@ -19,9 +19,11 @@ alternatives:
   - cosine
   - github-agent-hq
   - google-jules
+  - revolte
+  - obvious
 date: '2025-06-15'
 tags: [code_generation, developer_tools, productivity, coding, programming, autocomplete, debugging, refactoring, ide, collaboration, integrations, autonomous]
-i18n_source: 'c3c0821de819'
+i18n_source: '86345d956a14'
 ---
 
 Factory bietet KI-Agenten für Entwicklungsteams. Droids übernehmen Aufgaben aus Tickets oder Chats, untersuchen eine Codebasis, nehmen Änderungen vor, führen Tests aus und eröffnen Pull Requests zur Prüfung. Spezialisierte Agenten bearbeiten Codeprüfungen, Vorfälle oder Migrationen.

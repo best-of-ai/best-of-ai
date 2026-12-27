@@ -24,6 +24,9 @@ alternatives:
 - google-jules
 - openhandss
 - replit-agent-4
+- revolte
+- obvious
+- paradev
 date: '2025-01-01'
 tags:
 - code_generation
@@ -37,7 +40,7 @@ tags:
 - ide
 - collaboration
 - autonomous
-i18n_source: '98a65981c7e3'
+i18n_source: '06dc99777e5c'
 ---
 
 Devin soll wie ein Junior-Entwickler arbeiten, der ein Ticket übernimmt und selbstständig bearbeitet. Er hat eine eigene Cloud-Umgebung mit Terminal, Code-Editor und Browser. Dort kann er ein Repository klonen, Abhängigkeiten installieren, Code schreiben, Tests ausführen, Dokumentation suchen und es bei Fehlern erneut versuchen. Nach Abschluss öffnet Devin einen Pull Request mit den Änderungen und einer Zusammenfassung. Während der Arbeit kannst du dich mit ihm austauschen und mehrere Devin-Sitzungen parallel an getrennten Aufgaben ausführen lassen.

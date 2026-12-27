@@ -14,9 +14,10 @@ alternatives:
   - snowflake
   - bigquery
   - databricks
+  - altertable
 date: '2026-06-15'
 tags: [data_analysis, analytics, business, insights, visualization, data_science, reporting, dashboards, sql, collaboration, cloud_based, nlp]
-i18n_source: '5cedc1878f0b'
+i18n_source: 'c6dc10f9aafa'
 ---
 
 MotherDuck prend la base analytique DuckDB, qui tourne sur un portable, et y ajoute un service cloud. Un utilisateur se connecte depuis son DuckDB local, interroge des données dans le cloud et les combine avec des fichiers locaux, dans ce que l'entreprise appelle une exécution hybride, en utilisant chaque machine pour ce qu'elle fait le mieux.

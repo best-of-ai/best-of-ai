@@ -31,7 +31,7 @@ tags:
 - study
 - assessment
 - e_learning
-i18n_source: 5b1a70d842b8
+i18n_source: '5b1a70d842b8'
 ---
 
 MagicSchool foi criada para educadores. Os professores escolhem uma ferramenta, como gerador de planos de aula, criador de rubricas e questionários, assistente para planos educacionais individualizados (IEP) ou redator de e-mails, preenchem um formulário curto e recebem um rascunho que podem editar. Mais de oitenta ferramentas abrangem planejamento, avaliação, comunicação e apoio a alunos com necessidades diferentes, economizando tempo em tarefas administrativas rotineiras.

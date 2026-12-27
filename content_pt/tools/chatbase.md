@@ -20,9 +20,10 @@ alternatives:
   - kommunicate
   - landbot
   - fastbots-ai
+  - gleap
 date: '2025-09-21'
 tags: [customer_support, chatbot, business, help_desk, support, ticketing, live_chat, service, resolution, api_available, customizable, cloud_based]
-i18n_source: 'cc85c9c596a4'
+i18n_source: 'da62ba90c41c'
 ---
 
 Chatbase começou como uma forma simples de criar um chatbot a partir dos seus próprios dados. Você envia arquivos, indica um site ou conecta fontes como Notion, e a plataforma cria um agente que responde a perguntas usando essas informações. Basta incorporar o widget de chat no site com um trecho de código para oferecer suporte o tempo todo. Essa simplicidade tornou o produto popular entre pequenas empresas e startups que queriam um bot de suporte sem trabalho de engenharia.

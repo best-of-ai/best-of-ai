@@ -12,12 +12,12 @@ install: 'Run npx skills add microsoft/skills.'
 price: 'Free'
 open_source: true
 license: 'MIT'
-stars: 3353
-stars_this_week: 33
-stars_updated: '2026-12-17'
+stars: 3383
+stars_this_week: 23
+stars_updated: '2026-12-26'
 rank: 5
 date: '2026-11-08'
 tags: [microsoft, azure, sdk, mcp]
-i18n_source: '43feab54b8d4'
+i18n_source: '88098877652c'
 ---
 

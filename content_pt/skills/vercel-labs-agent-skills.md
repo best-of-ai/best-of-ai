@@ -16,9 +16,9 @@ compatible_with:
 install: Install with npx skills add vercel-labs/agent-skills.
 price: Free
 open_source: true
-stars: 36038
-stars_this_week: 361
-stars_updated: '2026-12-17'
+stars: 36402
+stars_this_week: 283
+stars_updated: '2026-12-26'
 rank: 8
 date: '2026-11-04'
 tags:
@@ -26,5 +26,5 @@ tags:
 - nextjs
 - react
 - web
-i18n_source: 'ef605e0a9eeb'
+i18n_source: '041f24adc528'
 ---

@@ -12,9 +12,9 @@ install: 'Run npx skills add virgiliojr94/book-to-skill, or clone the repo manua
 price: 'Free'
 open_source: true
 license: 'MIT'
-stars: 40508
-stars_this_week: 478
-stars_updated: '2026-12-17'
+stars: 41023
+stars_this_week: 401
+stars_updated: '2026-12-26'
 rank: 8
 date: '2026-11-04'
 tags: [meta, documentation]

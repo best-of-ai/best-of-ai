@@ -12,11 +12,11 @@ install: 'Run /plugin marketplace add feiskyer/claude-code-settings, or npx -y s
 price: 'Free'
 open_source: true
 license: 'MIT'
-stars: 1699
-stars_this_week: 4
-stars_updated: '2026-12-17'
+stars: 1705
+stars_this_week: 5
+stars_updated: '2026-12-26'
 rank: 4
 date: '2026-11-08'
 tags: [config, subagents, github, templates]
-i18n_source: '1b033b9b6559'
+i18n_source: '742df0cf4dc2'
 ---

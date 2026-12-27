@@ -12,11 +12,11 @@ install: 'Run npx skills add DenisSergeevitch/agents-best-practices -g.'
 price: 'Free'
 open_source: true
 license: 'MIT'
-stars: 2466
-stars_this_week: 6
-stars_updated: '2026-12-17'
+stars: 2482
+stars_this_week: 12
+stars_updated: '2026-12-26'
 rank: 5
 date: '2026-11-08'
 tags: [agent-design, harness, best-practices]
-i18n_source: '64ba77d5cc70'
+i18n_source: '3c3ce00d88c5'
 ---

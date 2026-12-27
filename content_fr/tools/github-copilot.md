@@ -22,9 +22,11 @@ alternatives:
   - tabnine
   - jetbrains-ai
   - gitlab-duo
+  - revolte
+  - obvious
 date: '2025-09-21'
 tags: [developer_tools, code_generation, infrastructure, deployment, development, devops, ci_cd, cloud, api, community_driven]
-i18n_source: 'c82d72d7c1a0'
+i18n_source: '4a2d33b6ec00'
 ---
 GitHub Copilot est l'outil de code par IA avec la plus grande base d'utilisateurs, et il est intégré à l'endroit où la plupart du code vit déjà. Il a commencé comme autocomplétion en ligne, qui termine des lignes et des fonctions d'après le fichier ouvert, et il le fait toujours dans VS Code, Visual Studio, les IDE JetBrains, Neovim et Xcode. Un panneau de chat explique le code, écrit des tests, corrige des erreurs et répond aux questions sur le projet sans quitter l'éditeur.
 

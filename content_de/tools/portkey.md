@@ -20,6 +20,7 @@ alternatives:
 - helicone
 - eden-ai
 - vercel-ai-platform
+- otari
 date: '2025-06-15'
 tags:
 - developer_tools
@@ -33,7 +34,7 @@ tags:
 - api
 - api_available
 - model_based
-i18n_source: '31484e4b4c7c'
+i18n_source: '5391ad3daa85'
 ---
 
 Portkey sitzt zwischen Anwendungen und Modellanbietern. Entwickler:innen senden Anfragen an Portkey, das sie an den ausgewählten Anbieter weiterleitet und Wiederholungen, Ausweichmodelle, Caching und Lastverteilung übernimmt. Das erhöht die Zuverlässigkeit und erleichtert Modellwechsel.

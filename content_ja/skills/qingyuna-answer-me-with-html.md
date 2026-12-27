@@ -12,12 +12,12 @@ install: 'See the repository README for setup instructions.'
 price: 'Free'
 open_source: true
 license: 'MIT'
-stars: 7008
-stars_this_week: 111
-stars_updated: '2026-12-17'
+stars: 7129
+stars_this_week: 94
+stars_updated: '2026-12-26'
 rank: 6
 date: '2026-11-08'
 tags: [html, explanations, reports, answers]
-i18n_source: 'a8234b717161'
+i18n_source: 'dbd6dfbea9ea'
 ---
 

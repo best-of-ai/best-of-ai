@@ -21,9 +21,10 @@ alternatives:
   - koala-ai
   - quillbot
   - grammarly
+  - dfirst
 date: '2025-09-21'
 tags: [writing, text_generation, productivity, content, editing, grammar, paraphrasing, ai_writing, drafting, real_time, collaboration, templates]
-i18n_source: 'c473b3aad733'
+i18n_source: 'f9690a035f39'
 ---
 
 Writesonic a commencé comme un rédacteur d'IA piloté par des modèles, pour les textes marketing. On choisit un type de contenu, comme un article de blog, une annonce, une description de produit ou une légende sociale, on remplit quelques détails, et on obtient un brouillon. Un rédacteur d'articles plus longs construit des posts complets avec un plan, des titres et une guidance SEO optionnelle, et un assistant de chat répond aux questions et peut chercher sur le web. Une extension de navigateur et des intégrations avec WordPress et d'autres outils aident à publier le contenu.

@@ -12,13 +12,13 @@ install: 'Run npx @agent-native/skills@latest add to pick from the recommended s
 price: 'Free'
 open_source: true
 license: 'MIT'
-stars: 4712
+stars: 4722
 stars_this_week: 8
-stars_updated: '2026-12-17'
+stars_updated: '2026-12-26'
 rank: 5
 date: '2026-11-08'
 tags: [workflow, pull-requests, orchestration, code-review]
-i18n_source: '2a1d3b3cfc22'
+i18n_source: '0b4ed1874521'
 ---
 Ce dépôt regroupe les skills suivants :
 

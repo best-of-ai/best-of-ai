@@ -34,7 +34,7 @@ tags:
 - clips
 - collaboration
 - image_based
-i18n_source: a4d6c43ce254
+i18n_source: 'a4d6c43ce254'
 ---
 
 Magic Hour reúne várias ferramentas de vídeo com IA. É possível animar uma imagem estática, gerar um clipe a partir de um prompt, converter um vídeo para estilo anime ou pintura, sincronizar os lábios de um personagem com o áudio ou trocar rostos. As ferramentas funcionam no navegador e exportam vídeos curtos para redes sociais.

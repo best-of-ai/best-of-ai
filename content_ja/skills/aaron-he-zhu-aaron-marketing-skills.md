@@ -12,12 +12,12 @@ install: 'See the repository README for setup instructions.'
 price: 'Free'
 open_source: true
 license: 'Apache-2.0'
-stars: 3281
-stars_this_week: 26
-stars_updated: '2026-12-17'
+stars: 3317
+stars_this_week: 28
+stars_updated: '2026-12-26'
 rank: 5
 date: '2026-11-08'
 tags: [marketing, seo, email, launch]
-i18n_source: 'ea63f1cca838'
+i18n_source: '769470739e79'
 ---
 

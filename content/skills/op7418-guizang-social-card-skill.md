@@ -12,9 +12,9 @@ install: 'Run npx skills add https://github.com/op7418/guizang-social-card-skill
 price: 'Free'
 open_source: true
 license: 'AGPL-3.0'
-stars: 8549
-stars_this_week: 92
-stars_updated: '2026-12-17'
+stars: 8678
+stars_this_week: 100
+stars_updated: '2026-12-26'
 rank: 6
 date: '2026-11-08'
 tags: [social-cards, xiaohongshu, wechat, html]

@@ -12,11 +12,11 @@ install: 'See the repository README for setup instructions.'
 price: 'Free'
 open_source: true
 license: 'MIT'
-stars: 1246
-stars_this_week: 21
-stars_updated: '2026-12-17'
+stars: 1266
+stars_this_week: 16
+stars_updated: '2026-12-26'
 rank: 4
 date: '2026-11-08'
 tags: [power-platform, power-apps, microsoft, plugins]
-i18n_source: 'f277aa2ce160'
+i18n_source: '5a2567b2de1f'
 ---

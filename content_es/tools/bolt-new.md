@@ -21,9 +21,10 @@ alternatives:
   - cursor-composer
   - figma-make
   - pwr
+  - 21st
 date: '2025-01-01'
 tags: [code_generation, developer_tools, productivity, coding, programming, autocomplete, debugging, refactoring, ide, collaboration]
-i18n_source: '8e0a34c625f9'
+i18n_source: '42676b084ad1'
 ---
 
 Bolt.new convierte una conversación en una aplicación que funciona. Escribes lo que quieres, por ejemplo un sitio de reservas, un dashboard o un prototipo pequeño de SaaS, y Bolt escribe el código, instala las dependencias y ejecuta el resultado en una vista previa en vivo dentro del navegador. Puedes seguir pidiendo cambios y él edita el proyecto sobre la marcha. Está construido sobre el entorno de desarrollo en el navegador de StackBlitz, así que no hay que instalar nada en el ordenador.

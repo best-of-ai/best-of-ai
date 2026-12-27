@@ -17,9 +17,10 @@ alternatives:
   - heap
   - hotjar-ai
   - glassbox
+  - altertable
 date: '2026-11-05'
 tags: [data_analysis, analytics, business, insights, visualization, data_science, reporting, dashboards, sql]
-i18n_source: '2fdbd7404612'
+i18n_source: '743797f7df49'
 ---
 
 Mixpanel ajuda equipes de produto a entender o comportamento dos usuários. Você envia eventos do produto, como cadastros, pesquisas e compras, junto a propriedades dos usuários, e Mixpanel os transforma em relatórios. Funis mostram onde as pessoas abandonam o processo, gráficos de retenção mostram quem retorna, fluxos mapeiam os caminhos percorridos e grupos reúnem usuários por comportamento. Relatórios de autoatendimento permitem que gerentes de produto e profissionais de marketing respondam a perguntas sem escrever SQL.

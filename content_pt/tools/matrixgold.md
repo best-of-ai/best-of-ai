@@ -27,7 +27,7 @@ tags:
 - 3d_art
 - digital_art
 - sculpting
-i18n_source: 0b0668a36159
+i18n_source: '0b0668a36159'
 ---
 
 A ferramenta inclui recursos para cravar pedras, criar garras e ajustar o tamanho de anéis. Os projetos podem ser exportados para impressoras 3D e fluxos de fundição. Um módulo de renderização gera imagens dos produtos.

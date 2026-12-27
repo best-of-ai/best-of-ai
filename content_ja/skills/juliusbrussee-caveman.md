@@ -12,12 +12,12 @@ install: 'Install the skill alone with npx skills add JuliusBrussee/caveman, or 
 price: 'Free'
 open_source: true
 license: 'MIT (skill); BSL-1.1 (proxy)'
-stars: 127228
-stars_this_week: 1410
-stars_updated: '2026-12-17'
+stars: 128926
+stars_this_week: 1336
+stars_updated: '2026-12-26'
 rank: 10
 date: '2026-11-04'
 tags: [productivity, token-optimization]
-i18n_source: 'ae098677d7dc'
+i18n_source: '48133c13e990'
 ---
 

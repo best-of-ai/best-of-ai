@@ -32,7 +32,7 @@ tags:
 - roi
 - integrations
 - powerful
-i18n_source: 6aa6633485bf
+i18n_source: '6aa6633485bf'
 ---
 Unbounce ajuda profissionais de marketing a criar landing pages que convertem. Um editor de arrastar e soltar e os modelos permitem publicar páginas sem desenvolvedores, com pop-ups e barras fixas para captar leads nos sites. Profissionais conectam as páginas a campanhas de anúncios e testam variantes para descobrir quais têm melhor desempenho.
 

@@ -35,7 +35,7 @@ tags:
 - open_source
 - multimodal
 - image_based
-i18n_source: 40978d6d5b5e
+i18n_source: '40978d6d5b5e'
 ---
 
 Marqo gerencia a busca vetorial de ponta a ponta. O desenvolvedor envia documentos ou imagens para a plataforma, que gera embeddings com o modelo escolhido, armazena-os e atende consultas por similaridade, sem exigir um pipeline separado para gerar embeddings e indexar. As consultas podem combinar texto e imagens, o que é útil para busca de produtos.

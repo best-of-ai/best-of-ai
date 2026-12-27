@@ -11,12 +11,12 @@ compatible_with: ['Claude Code']
 install: 'Run curl -fsSL https://qualitylayer.dev/install.sh | bash on macOS, Linux or WSL, or irm https://qualitylayer.dev/install.ps1 | iex on Windows.'
 price: 'Free'
 open_source: true
-stars: 2184
-stars_this_week: 6
-stars_updated: '2026-12-17'
+stars: 2193
+stars_this_week: 7
+stars_updated: '2026-12-26'
 rank: 5
 date: '2026-11-08'
 tags: [code-quality, planning, review, agents]
-i18n_source: 'd0aac959384d'
+i18n_source: '47a285c99917'
 ---
 

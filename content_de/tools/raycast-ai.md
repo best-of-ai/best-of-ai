@@ -19,6 +19,8 @@ alternatives:
 - slashspace
 - warp
 - wispr-flow
+- inflow-ai
+- nico-ai
 date: '2025-09-21'
 tags:
 - productivity
@@ -33,7 +35,7 @@ tags:
 - customizable
 - model_based
 - extensible
-i18n_source: '13352abf00f1'
+i18n_source: 'fd532230c5b7'
 ---
 
 Raycast bringt eine Befehlsleiste auf die Tastatur. Drücke eine Tastenkombination, gib einige Buchstaben ein und starte Apps, suche Dateien, führe Berechnungen aus, verwalte Fenster, füge Textbausteine ein, steuere Musik und nutze Hunderte Erweiterungen für Tools wie GitHub, Linear, Notion und Slack. Power-User:innen schätzen, wie viele Mausaktionen und Kontextwechsel sich vermeiden lassen.

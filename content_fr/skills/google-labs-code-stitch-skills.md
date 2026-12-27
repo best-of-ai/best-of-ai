@@ -12,13 +12,13 @@ install: 'Install via CLI commands for Codex, Claude Code, or Cursor; requires t
 price: 'Free'
 open_source: true
 license: 'Apache-2.0'
-stars: 18326
-stars_this_week: 1757
-stars_updated: '2026-12-17'
+stars: 19054
+stars_this_week: 566
+stars_updated: '2026-12-26'
 rank: 7
 date: '2026-11-04'
 tags: [design, google, code-generation]
-i18n_source: '465f59924eba'
+i18n_source: '5f2e23528d98'
 ---
 Ce dépôt regroupe les skills suivants :
 

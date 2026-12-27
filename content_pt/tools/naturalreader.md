@@ -32,7 +32,7 @@ tags:
 - ai_powered
 - intelligent
 - platform
-i18n_source: d3545f2101e3
+i18n_source: 'd3545f2101e3'
 ---
 
 NaturalReader transforma leitura em escuta. Você cola um texto, envia um documento ou PDF ou usa a extensão do Chrome para ouvir uma página da web; é possível escolher a voz e ajustar a velocidade. O destaque de cada palavra durante a leitura ajuda estudantes a acompanhar, e a ferramenta oferece suporte a vários idiomas e sotaques. Recursos de OCR leem texto em imagens e páginas digitalizadas.

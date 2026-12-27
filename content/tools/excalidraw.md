@@ -18,6 +18,7 @@ alternatives:
   - miro-ai
   - eraser-io
   - lucidchart-ai
+  - openpencil
 date: '2026-11-05'
 tags: [collaboration, free_tier, ai_powered, intelligent, platform, tool, service, solution]
 ---

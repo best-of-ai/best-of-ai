@@ -12,11 +12,11 @@ install: 'Run npx skills@latest add https://github.com/avdlee/swiftui-agent-skil
 price: 'Free'
 open_source: true
 license: 'MIT'
-stars: 3983
-stars_this_week: 0
-stars_updated: '2026-12-17'
+stars: 3997
+stars_this_week: 11
+stars_updated: '2026-12-26'
 rank: 5
 date: '2026-01-21'
 tags: [swiftui, ios, swift]
-i18n_source: '256fa1a3359f'
+i18n_source: 'f0740bafa855'
 ---

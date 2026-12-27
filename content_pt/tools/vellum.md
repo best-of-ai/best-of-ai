@@ -35,7 +35,7 @@ tags:
 - templates
 - image_based
 - model_based
-i18n_source: 3de423537797
+i18n_source: '3de423537797'
 ---
 Vellum dá suporte a equipes que criam recursos de IA para produção. Desenvolvedores e gerentes de produto escrevem e comparam prompts em diferentes modelos, criam fluxos que encadeiam etapas e executam avaliações em conjuntos de teste antes de publicar alterações.
 

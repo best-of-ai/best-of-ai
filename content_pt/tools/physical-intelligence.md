@@ -28,7 +28,7 @@ tags:
 - tool
 - service
 - solution
-i18n_source: 5cb70d9ee8c8
+i18n_source: '5cb70d9ee8c8'
 ---
 
 Physical Intelligence trabalha em modelos fundamentais para robôs. A maioria dos robôs é programada para uma tarefa, mas a empresa busca treinar um modelo geral capaz de controlar vários tipos de robô em tarefas diversas, como dobrar roupas, limpar mesas e embalar itens, aprendendo com grandes volumes de dados robóticos.

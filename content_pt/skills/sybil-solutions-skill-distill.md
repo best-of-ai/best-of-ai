@@ -12,11 +12,11 @@ install: 'Run git clone https://github.com/sybil-solutions/skill-distill and add
 price: 'Free'
 open_source: true
 license: 'MIT'
-stars: 1524
-stars_this_week: 410
-stars_updated: '2026-12-17'
+stars: 1673
+stars_this_week: 116
+stars_updated: '2026-12-26'
 rank: 4
 date: '2026-11-21'
 tags: [skill-authoring, distillation, open-weight-models]
-i18n_source: 'f1aedca5cfd7'
+i18n_source: '4d50912d7803'
 ---

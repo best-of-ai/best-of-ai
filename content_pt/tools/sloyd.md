@@ -34,7 +34,7 @@ tags:
 - sculpting
 - customizable
 - model_based
-i18n_source: 3999d643c7be
+i18n_source: '3999d643c7be'
 ---
 
 Sloyd adota uma abordagem diferente dos geradores de malhas. Seus modelos são paramétricos, então a pessoa pode gerar uma cadeira ou espada e ajustar controles de tamanho, forma e estilo, obtendo geometria limpa e pronta para jogos, com topologia adequada. A geração em tempo real se encaixa nos fluxos de trabalho e mecanismos de jogos.

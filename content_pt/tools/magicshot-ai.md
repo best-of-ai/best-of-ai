@@ -35,7 +35,7 @@ tags:
 - image_based
 - voice_enabled
 - model_based
-i18n_source: b174067afb6d
+i18n_source: 'b174067afb6d'
 ---
 
 MagicShot adota uma abordagem completa para mídia generativa. Em vez de pagar por um serviço diferente para cada tarefa, as pessoas têm um único espaço de trabalho para gerar imagens, criar vídeos, montar avatares, produzir fotos de produtos e criar narrações, usando o mesmo conjunto de créditos.

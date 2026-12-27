@@ -35,7 +35,7 @@ tags:
 - generative_ai
 - visual
 - customizable
-i18n_source: 1fe81be0be36
+i18n_source: '1fe81be0be36'
 ---
 
 TattooJinn direciona a geração de imagens para arte de tatuagem. A pessoa digita uma ideia e escolhe um estilo, como tradicional, traço fino ou blackwork; a ferramenta cria conceitos de design. Variações ajudam a experimentar posicionamento e aparência antes de decidir.

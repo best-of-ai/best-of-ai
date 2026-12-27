@@ -33,7 +33,7 @@ tags:
 - templates
 - image_based
 - fast
-i18n_source: a9eb7529dd1a
+i18n_source: 'a9eb7529dd1a'
 ---
 
 ThumbnailCreator atende a uma tarefa específica. O criador descreve a miniatura desejada ou envia um quadro do vídeo, e a ferramenta produz várias opções com texto, fundos e elementos visuais organizados para chamar atenção.

@@ -29,7 +29,7 @@ tags:
 - platform
 - tool
 - service
-i18n_source: 1cf373ea7c49
+i18n_source: '1cf373ea7c49'
 ---
 
 Repustate se concentra em compreender opiniões em vários idiomas. Sua API lê textos, como publicações, avaliações, notícias ou respostas a pesquisas, e retorna sentimento, temas e entidades mencionadas e tópicos recorrentes. Também considera o contexto para separar opiniões sobre diferentes aspectos de um produto. O suporte a idiomas é um diferencial, incluindo árabe, chinês e outros idiomas menos atendidos por alguns concorrentes.

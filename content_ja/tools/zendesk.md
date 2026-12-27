@@ -20,9 +20,10 @@ alternatives:
   - gorgias
   - kustomer-ai
   - gladly-ai
+  - gleap
 date: '2025-09-21'
 tags: [customer_support, chatbot, business, help_desk, support, ticketing, live_chat, service, resolution, collaboration, customizable, voice_enabled]
-i18n_source: 'b9051d636b82'
+i18n_source: '5b81bc484740'
 ---
 
 Zendeskは、最も広く使われているヘルプデスクシステムの1つです。メール、ウェブチャット、電話、WhatsApp、SNSからの顧客メッセージは、共有のワークスペースでチケットになり、振り分け、優先順位づけ、サービス目標に対する追跡ができます。ヘルプセンターとコミュニティフォーラムで顧客が自分で答えを見つけられ、レポートで応答時間と満足度が分かります。小さなサポートチームから大規模なコンタクトセンターまで対応します。

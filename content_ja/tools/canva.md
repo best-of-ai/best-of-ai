@@ -21,9 +21,11 @@ alternatives:
   - pixlr
   - fotor
   - adobe-firefly
+  - dfirst
+  - playyy
 date: '2025-09-21'
 tags: [design, image_editing, creative, visual, branding, typography, layouts, ui_design, illustration, image_based, powerful]
-i18n_source: '091926221d02'
+i18n_source: '565dbecd0411'
 ---
 
 Canvaは、デザイナーではない人向けのデザインツールです。テンプレートから始め、自分の文字と写真を差し替えて書き出すので、デザインソフトを難しくしているレイアウトの判断の多くを省けます。SNS投稿、プレゼン、チラシ、履歴書、ポスター、短い動画、ホワイトボード、簡単なウェブサイトを、ひとつのエディタで扱います。写真、グラフィック、フォント、音楽のライブラリが組み込まれているので、ほとんどの制作はアプリを離れずに終えられます。

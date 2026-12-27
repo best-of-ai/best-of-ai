@@ -37,7 +37,7 @@ tags:
 - short_form
 - clips
 - model_based
-i18n_source: 63d70c78f256
+i18n_source: '63d70c78f256'
 ---
 
 Sora foi a tentativa da OpenAI de criar um modelo de vídeo de uso geral. Você descrevia uma cena em texto ou fornecia uma imagem ou clipe, e o modelo produzia um vídeo curto com personagens consistentes, física plausível e movimentos de câmera controlados. Quando surgiu, estava muito à frente de muitos geradores de vídeo concorrentes; depois, chegou como aplicativo social independente em que as pessoas podiam gerar, remixar e compartilhar clipes.

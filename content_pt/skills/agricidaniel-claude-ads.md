@@ -18,9 +18,9 @@ install: In Claude Code run /plugin marketplace add agricidaniel/claude-ads, the
 price: Free
 open_source: true
 license: MIT
-stars: 11856
-stars_this_week: 171
-stars_updated: '2026-12-17'
+stars: 12090
+stars_this_week: 182
+stars_updated: '2026-12-26'
 rank: 7
 date: '2026-11-08'
 tags:
@@ -28,5 +28,5 @@ tags:
 - ppc
 - marketing
 - audits
-i18n_source: '985a5b506653'
+i18n_source: 'c472ae1e831b'
 ---

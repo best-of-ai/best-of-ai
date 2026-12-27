@@ -22,9 +22,11 @@ alternatives:
   - clipchamp
   - wave-video
   - fetra-ai
+  - wandeo
+  - lumier
 date: '2025-09-21'
 tags: [video_editing, creative, video, production, media, cutting, transitions, effects, export, collaboration, templates, voice_enabled]
-i18n_source: '447a9203fc10'
+i18n_source: 'fea9e98f2bee'
 ---
 
 InVideo atende a criadores e profissionais de marketing que precisam produzir muitos vídeos rapidamente. No InVideo AI, você descreve o vídeo que deseja, como uma apresentação explicativa de produto, um vídeo sem apresentador para o YouTube ou um anúncio para redes sociais; a ferramenta escreve um roteiro, seleciona clipes de banco de imagens, adiciona narração e música e monta o vídeo. Depois, você pode dar instruções em linguagem simples para alterar cenas, tom ou duração, o que agiliza as revisões para quem não tem experiência em edição.

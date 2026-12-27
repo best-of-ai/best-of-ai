@@ -36,7 +36,7 @@ tags:
 - enterprise
 - customizable
 - cloud_based
-i18n_source: c0c86ff21c63
+i18n_source: 'c0c86ff21c63'
 ---
 
 Tencent Cloud ADP oferece às empresas ferramentas para criar agentes. Usuários conectam bases de conhecimento para recuperação de informações, desenham fluxos em um editor visual e combinam agentes que trabalham em conjunto. Entre os modelos estão a família Hunyuan da Tencent e outros.

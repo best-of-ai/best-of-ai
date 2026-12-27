@@ -17,9 +17,10 @@ alternatives:
   - heap
   - hotjar-ai
   - glassbox
+  - altertable
 date: '2026-11-05'
 tags: [data_analysis, analytics, business, insights, visualization, data_science, reporting, dashboards, sql]
-i18n_source: '2fdbd7404612'
+i18n_source: '743797f7df49'
 ---
 
 Mixpanel ayuda a los equipos de producto a entender el comportamiento de los usuarios. Envías eventos desde tu producto, como registros, búsquedas y compras, junto con propiedades de los usuarios, y Mixpanel los convierte en informes. Los embudos muestran dónde abandona la gente, los gráficos de retención indican quién vuelve, los flujos trazan los caminos que siguen y las cohortes agrupan a los usuarios por comportamiento. Los informes de autoservicio permiten a responsables de producto y de marketing resolver dudas sin escribir SQL.

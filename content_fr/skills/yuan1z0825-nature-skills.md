@@ -12,13 +12,13 @@ install: 'Install all skills with npx skills add Yuan1z0825/nature-skills --glob
 price: 'Free'
 open_source: true
 license: 'Apache-2.0'
-stars: 57479
-stars_this_week: 789
-stars_updated: '2026-12-17'
+stars: 58353
+stars_this_week: 680
+stars_updated: '2026-12-26'
 rank: 9
 date: '2026-11-04'
 tags: [academic, writing, research]
-i18n_source: '7731c61034b0'
+i18n_source: '09ef401030d9'
 ---
 Ce dépôt regroupe les skills suivants :
 

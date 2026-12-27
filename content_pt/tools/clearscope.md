@@ -22,6 +22,7 @@ alternatives:
 - semrush
 - scalenut
 - neural-text
+- wellows
 date: '2025-01-01'
 tags:
 - seo
@@ -36,7 +37,7 @@ tags:
 - real_time
 - collaboration
 - enterprise
-i18n_source: '101f33a1b927'
+i18n_source: 'abf72904cfee'
 ---
 
 O Clearscope ajuda redatores a produzir conteúdo suficientemente completo para conquistar boas posições nos resultados de busca. Você insere uma palavra-chave, e a ferramenta analisa os principais resultados para mostrar termos, tópicos e perguntas que páginas bem posicionadas costumam incluir. Enquanto você escreve no editor, uma avaliação é atualizada para indicar se a página cobre o que as pessoas esperam encontrar. Plugins para Google Docs, Word e WordPress permitem trabalhar em ferramentas conhecidas, sem precisar mudar para outro aplicativo.

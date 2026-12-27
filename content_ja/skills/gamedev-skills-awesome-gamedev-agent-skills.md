@@ -12,11 +12,11 @@ install: 'Run npx skills add gamedev-skills/awesome-gamedev-agent-skills. Add --
 price: 'Free'
 open_source: true
 license: 'Apache-2.0'
-stars: 16080
-stars_this_week: 1636
-stars_updated: '2026-12-17'
+stars: 18428
+stars_this_week: 1783
+stars_updated: '2026-12-26'
 rank: 7
 date: '2026-11-08'
 tags: [gamedev, godot, unity, unreal]
-i18n_source: 'b6c247945fc5'
+i18n_source: 'ca17c0173aa5'
 ---

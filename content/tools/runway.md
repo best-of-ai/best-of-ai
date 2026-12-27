@@ -25,6 +25,7 @@ alternatives:
   - fetra-ai
   - seedance-io
   - magi2-ai
+  - lumier
 date: '2025-09-21'
 tags: [video, creative, media, content, production, recording, streaming, publishing, video_creation, image_based, model_based, powerful]
 ---

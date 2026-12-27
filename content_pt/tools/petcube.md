@@ -26,7 +26,7 @@ tags:
 - tool
 - service
 - solution
-i18n_source: 000abf79135e
+i18n_source: '000abf79135e'
 ---
 
 Petcube vende câmeras conectadas para quem quer acompanhar animais de estimação quando está fora de casa. Uma câmera com visão grande-angular transmite vídeo para um aplicativo de celular, e o áudio bidirecional permite que os donos falem com o animal. Os modelos variam: alguns incluem um brinquedo a laser integrado, outros lançam petiscos sob comando, e há opções para ambientes internos ou externos. A configuração é feita por Wi-Fi e smartphone.

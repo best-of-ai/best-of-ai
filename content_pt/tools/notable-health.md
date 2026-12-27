@@ -30,7 +30,7 @@ tags:
 - patient
 - ehr
 - telemedicine
-i18n_source: ec9a6c11f467
+i18n_source: 'ec9a6c11f467'
 ---
 
 Notable automatiza tarefas administrativas na área da saúde. Seus agentes entram em contato com pacientes por mensagem, telefone ou aplicativo para agendar consultas, coletar formulários, confirmar seguros e gerenciar encaminhamentos; depois registram os resultados no prontuário. O objetivo é liberar a equipe de tarefas repetitivas e facilitar o acesso dos pacientes.

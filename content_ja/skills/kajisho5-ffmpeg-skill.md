@@ -12,12 +12,12 @@ install: 'See the repository README for setup instructions.'
 price: 'Free'
 open_source: true
 license: 'MIT'
-stars: 17409
-stars_this_week: 2088
-stars_updated: '2026-12-17'
+stars: 18860
+stars_this_week: 919
+stars_updated: '2026-12-26'
 rank: 7
 date: '2026-11-08'
 tags: [ffmpeg, video, mcp, captions]
-i18n_source: '2c06575ae1db'
+i18n_source: 'e390b7067640'
 ---
 

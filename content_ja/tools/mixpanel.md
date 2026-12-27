@@ -17,9 +17,10 @@ alternatives:
   - heap
   - hotjar-ai
   - glassbox
+  - altertable
 date: '2026-11-05'
 tags: [data_analysis, analytics, business, insights, visualization, data_science, reporting, dashboards, sql]
-i18n_source: '2fdbd7404612'
+i18n_source: '743797f7df49'
 ---
 
 Mixpanelは、プロダクトチームがユーザーの行動を理解するのを助けます。サインアップ、検索、購入などのイベントを、ユーザーに関する属性とともにプロダクトから送ると、Mixpanelがレポートにします。ファネルはどこで離脱するかを示し、リテンションのグラフは誰が戻ってくるかを示し、フローは人がたどる経路を描き、コホートは行動でユーザーをまとめます。セルフサービスのレポートなので、プロダクトマネージャーやマーケターがSQLを書かずに疑問に答えられます。

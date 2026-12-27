@@ -23,6 +23,7 @@ alternatives:
 - instantly
 - 11x-ai
 - alsona
+- hicreator
 date: '2025-01-01'
 tags:
 - sales
@@ -36,7 +37,7 @@ tags:
 - forecasting
 - collaboration
 - customizable
-i18n_source: '9c691f39bfa8'
+i18n_source: '95bf256d529f'
 ---
 
 Clay funktioniert wie eine Tabelle für Vertriebs- und Marketingdaten. Du startest mit einer Liste von Unternehmen oder Personen. Clay ergänzt Spalten mit Informationen wie E-Mail-Adressen, Berufsbezeichnungen, Finanzierungen, verwendeten Technologien und aktuellen Nachrichten. Die Daten stammen von vielen Anbietern. Bei der gestaffelten Anreicherung versucht das Tool Quelle um Quelle, bis es ein Ergebnis findet. Das erhöht die Abdeckung gegenüber der Nutzung eines einzigen Anbieters.

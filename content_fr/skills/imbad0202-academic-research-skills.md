@@ -12,13 +12,13 @@ install: 'Install as a plugin with /plugin marketplace add Imbad0202/academic-re
 price: 'Free'
 open_source: true
 license: 'CC-BY-NC-4.0'
-stars: 61029
-stars_this_week: 801
-stars_updated: '2026-12-17'
+stars: 61913
+stars_this_week: 688
+stars_updated: '2026-12-26'
 rank: 9
 date: '2026-11-04'
 tags: [academic, research, writing]
-i18n_source: '511a13abb97e'
+i18n_source: '8d325fe1dfee'
 ---
 Ce dépôt regroupe les skills suivants :
 

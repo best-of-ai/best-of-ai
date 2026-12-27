@@ -19,9 +19,10 @@ alternatives:
   - exa-ai
   - andi-search
   - devv-ai
+  - ateve
 date: '2025-09-21'
 tags: [search, ai_assistant, discovery, information, query, web_search, answers, knowledge, retrieval, free_tier, secure]
-i18n_source: 'd97bc791c8a4'
+i18n_source: 'c0cd21370991'
 ---
 
 You.comは、ウェブの検索結果とAIが生成した回答を組み合わせた検索エンジンです。質問すると、出典へのリンク付きの会話形式の回答が返り、従来の検索結果と、プログラミングや画像作成といった作業のためのアプリも並びます。プライバシー重視を打ち出しており、プライベートモードと、個人データを売らないという約束があります。

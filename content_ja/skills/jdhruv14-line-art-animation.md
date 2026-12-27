@@ -12,11 +12,11 @@ install: 'Run git clone https://github.com/JDhruv14/line-art-animation ~/.claude
 price: 'Free'
 open_source: true
 license: 'MIT'
-stars: 1699
-stars_this_week: 145
-stars_updated: '2026-12-17'
+stars: 1777
+stars_this_week: 61
+stars_updated: '2026-12-26'
 rank: 4
 date: '2026-11-24'
 tags: [svg, animation, typescript, illustration]
-i18n_source: 'c2a71fda23cf'
+i18n_source: '835c9a5822ed'
 ---

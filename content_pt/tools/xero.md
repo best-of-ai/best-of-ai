@@ -30,7 +30,7 @@ tags:
 - tool
 - service
 - solution
-i18n_source: 0ed64a30cb7b
+i18n_source: '0ed64a30cb7b'
 ---
 Xero é uma plataforma de contabilidade online bastante usada no Reino Unido, na Austrália, na Nova Zelândia e cada vez mais em outros lugares. Empresários e contadores conectam suas contas bancárias para importar transações automaticamente e conciliá-las com faturas e contas; as sugestões da Xero tornam esse processo rápido. A plataforma gera faturas, acompanha despesas e fluxo de caixa e produz relatórios, como demonstrativos de resultados e balanços patrimoniais.
 

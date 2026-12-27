@@ -12,9 +12,9 @@ install: 'Install with npx skills add coreyhaines31/marketingskills, through the
 price: 'Free'
 open_source: true
 license: 'MIT'
-stars: 66863
-stars_this_week: 1363
-stars_updated: '2026-12-17'
+stars: 68694
+stars_this_week: 1419
+stars_updated: '2026-12-26'
 rank: 9
 date: '2026-11-04'
 tags: [marketing, growth, seo]

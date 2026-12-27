@@ -29,7 +29,7 @@ tags:
 - yield
 - irrigation
 - image_based
-i18n_source: 956a1af76e29
+i18n_source: '956a1af76e29'
 ---
 
 Imagens de aviões ou drones são analisadas para identificar problemas nas folhas. Relatórios orientam agrônomos até as áreas afetadas. Os insights se integram a ferramentas de gestão agrícola.

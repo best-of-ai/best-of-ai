@@ -28,7 +28,7 @@ tags:
 - service
 - solution
 - saas
-i18n_source: e8bc838372e3
+i18n_source: 'e8bc838372e3'
 ---
 
 Drones Skydio voam de forma autônoma e segura. Câmeras e processamento a bordo permitem que o aparelho compreenda o ambiente e evite obstáculos em tempo real, mesmo em locais complexos como sob pontes ou ao redor de estruturas, reduzindo colisões e exigências de habilidade do operador.

@@ -12,12 +12,12 @@ install: 'See the repository README for setup instructions.'
 price: 'Free'
 open_source: true
 license: 'MIT'
-stars: 5146
-stars_this_week: 345
-stars_updated: '2026-12-17'
+stars: 6125
+stars_this_week: 761
+stars_updated: '2026-12-26'
 rank: 6
 date: '2026-11-08'
 tags: [generative-media, 3d, mcp, video]
-i18n_source: '1f4d936dc164'
+i18n_source: '476901161b55'
 ---
 

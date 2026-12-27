@@ -15,9 +15,11 @@ alternatives:
   - navattic
   - arcade-software
   - loom
+  - wandeo
+  - clueso
 date: '2026-06-15'
 tags: [marketing, business, campaigns, growth, promotion, demand_generation, brand, digital_marketing, roi, collaboration, voice_enabled]
-i18n_source: '33f123c4f38c'
+i18n_source: '0b0d38e6d531'
 ---
 
 Supademo erstellt schnell Produktdemos. Nutzer zeichnen mit einer Browsererweiterung Klicks in einer App auf; Supademo macht daraus eine interaktive Schritt-für-Schritt-Demo mit Hinweisen. Sie lässt sich bearbeiten, mit einer Marke versehen, in Websites einbetten oder per E-Mail teilen.

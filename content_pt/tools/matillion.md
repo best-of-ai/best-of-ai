@@ -31,7 +31,7 @@ tags:
 - dashboards
 - sql
 - cloud_based
-i18n_source: 6cb230ae53c7
+i18n_source: '6cb230ae53c7'
 ---
 
 Matillion é uma plataforma de integração de dados. Equipes de dados usam um editor visual para extrair informações de fontes, carregá-las em um data warehouse na nuvem e transformá-las ali, usando a capacidade de processamento do próprio warehouse. Essa abordagem ELT acompanha a escala do warehouse e mantém os dados no ambiente da empresa.

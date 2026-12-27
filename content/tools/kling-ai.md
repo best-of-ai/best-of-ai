@@ -25,6 +25,10 @@ alternatives:
   - fetra-ai
   - seedance-io
   - magi2-ai
+  - lumier
+  - kling-45
+  - wandvideo
+  - seedance-film
 date: '2025-01-01'
 tags: [video_generation, creative, text_to_video, animation, production, ai_video, generative, short_form, clips, image_based]
 ---

@@ -15,9 +15,10 @@ alternatives:
   - predis-ai
   - pencil
   - adcreative-ai
+  - hicreator
 date: '2025-01-01'
 tags: [marketing, business, campaigns, growth, promotion, demand_generation, brand, digital_marketing, roi, collaboration, image_based, model_based]
-i18n_source: 'ede7263e4f2f'
+i18n_source: '75f72206cdbe'
 ---
 
 The Influencer AI gera uma pessoa virtual que pode aparecer em anúncios, demonstrações de produtos e publicações sociais. Uma marca cria ou escolhe um personagem, e a ferramenta produz imagens e vídeos dessa pessoa segurando produtos, falando para a câmera ou aparecendo em cenas, mantendo uma aparência consistente em todo o conteúdo.

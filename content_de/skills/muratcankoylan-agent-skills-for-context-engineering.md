@@ -12,11 +12,11 @@ install: 'In Claude Code run /plugin marketplace add muratcankoylan/Agent-Skills
 price: 'Free'
 open_source: true
 license: 'MIT'
-stars: 18536
-stars_this_week: 0
-stars_updated: '2026-12-17'
+stars: 18584
+stars_this_week: 37
+stars_updated: '2026-12-26'
 rank: 7
 date: '2025-12-21'
 tags: [context-engineering, agent-design, evaluation]
-i18n_source: 'e370f70a4627'
+i18n_source: 'b1fcb66c1f1a'
 ---

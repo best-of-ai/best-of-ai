@@ -37,7 +37,7 @@ tags:
 - open_source
 - collaboration
 - integrations
-i18n_source: 1b32babe1b12
+i18n_source: '1b32babe1b12'
 ---
 
 n8n permite criar automações conectando nós em uma tela, de forma semelhante ao Zapier ou Make, mas com mais espaço para código. Cada nó representa uma etapa: um gatilho, como webhook ou agendamento; uma ação em um aplicativo; ou um bloco que transforma dados com JavaScript ou Python. Centenas de integrações estão incluídas, e um nó HTTP genérico cobre os demais casos. Os fluxos podem ter ramificações, loops e chamadas a outros fluxos, atendendo desde notificações simples até pipelines de dados elaborados.

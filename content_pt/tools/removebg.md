@@ -35,7 +35,7 @@ tags:
 - api_available
 - image_based
 - fast
-i18n_source: f8f29c2ac2af
+i18n_source: 'f8f29c2ac2af'
 ---
 
 Remove.bg tornou a remoção de fundos rápida e simples. Você envia uma foto ou a arrasta para a página, e um modelo de IA identifica o primeiro plano e retorna a imagem com fundo transparente em poucos segundos. A ferramenta lida com pessoas, produtos, animais e carros e se sai razoavelmente bem em bordas difíceis, como cabelo e pelos. É usada em fotos de produtos para comércio eletrônico, retratos, fotos de identidade e protótipos de design.

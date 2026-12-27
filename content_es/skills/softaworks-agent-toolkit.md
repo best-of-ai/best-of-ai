@@ -12,11 +12,11 @@ install: 'See the repository README for setup instructions.'
 price: 'Free'
 open_source: true
 license: 'MIT'
-stars: 2785
-stars_this_week: 21
-stars_updated: '2026-12-17'
+stars: 2813
+stars_this_week: 22
+stars_updated: '2026-12-26'
 rank: 5
 date: '2026-11-08'
 tags: [curated, documentation, planning, toolkit]
-i18n_source: '7c91e943f56e'
+i18n_source: '52bca72bd7d0'
 ---

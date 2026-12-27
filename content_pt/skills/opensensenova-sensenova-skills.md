@@ -12,12 +12,12 @@ install: 'See the repository README for setup instructions.'
 price: 'Free'
 open_source: true
 license: 'MIT'
-stars: 6097
-stars_this_week: 0
-stars_updated: '2026-12-17'
+stars: 6159
+stars_this_week: 48
+stars_updated: '2026-12-26'
 rank: 6
 date: '2026-11-08'
 tags: [office, data-analysis, documents, sensenova]
-i18n_source: '0a0eeb820805'
+i18n_source: '6c5733261895'
 ---
 

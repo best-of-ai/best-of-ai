@@ -29,7 +29,7 @@ tags:
 - service
 - solution
 - saas
-i18n_source: 7d0a96bf481f
+i18n_source: '7d0a96bf481f'
 ---
 
 TaxJar lida com a complexidade dos impostos sobre vendas nos Estados Unidos para negócios on-line. As regras variam por estado, condado e cidade, e um vendedor pode dever impostos em muitas localidades ao ultrapassar certos limites. TaxJar se conecta a canais de venda como Shopify, Amazon, WooCommerce e BigCommerce, importa dados de vendas, calcula o imposto devido e mostra onde a empresa tem obrigações. Relatórios resumem os valores devidos em cada jurisdição.

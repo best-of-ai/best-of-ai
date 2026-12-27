@@ -12,11 +12,11 @@ install: 'Run npm install -g agent-desktop, then agent-desktop permissions --gui
 price: 'Free'
 open_source: true
 license: 'Apache-2.0'
-stars: 29198
-stars_this_week: 829
-stars_updated: '2026-12-17'
+stars: 29625
+stars_this_week: 332
+stars_updated: '2026-12-26'
 rank: 8
 date: '2026-11-24'
 tags: [computer-use, desktop, accessibility, cli]
-i18n_source: '22db725813ce'
+i18n_source: '0a3caf649860'
 ---

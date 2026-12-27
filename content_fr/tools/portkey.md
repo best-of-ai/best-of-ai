@@ -19,9 +19,10 @@ alternatives:
   - helicone
   - eden-ai
   - vercel-ai-platform
+  - otari
 date: '2025-06-15'
 tags: [developer_tools, code_generation, infrastructure, deployment, development, devops, ci_cd, cloud, api, api_available, model_based]
-i18n_source: '31484e4b4c7c'
+i18n_source: '5391ad3daa85'
 ---
 
 Portkey se place entre les applications et les fournisseurs de modèles. Les développeurs envoient des requêtes à Portkey, qui les transmet au fournisseur choisi et gère les nouvelles tentatives, les replis vers d'autres modèles, le cache et la répartition de charge. Cela augmente la fiabilité et facilite le changement de modèle.

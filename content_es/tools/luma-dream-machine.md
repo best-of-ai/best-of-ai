@@ -21,9 +21,10 @@ alternatives:
   - hailuo-ai
   - vidu
   - wan-video
+  - lumier
 date: '2025-01-01'
 tags: [video_generation, creative, text_to_video, animation, production, ai_video, generative, short_form, clips, image_based, model_based, easy_to_use]
-i18n_source: '64088b66ee8e'
+i18n_source: 'fa910c20de6e'
 ---
 
 Dream Machine es la forma en que la mayoría de la gente probó por primera vez los modelos de vídeo de Luma AI. Describes una escena o subes una imagen fija, y genera un clip corto con movimiento, iluminación y movimientos de cámara que suelen tener aspecto cinematográfico. Luma empezó como una empresa de captura 3D, y eso se nota en lo bien que sus modelos de vídeo manejan la profundidad y los movimientos de cámara. Se usa para vídeos conceptuales, storyboards, contenido para redes, fotos de producto y material de apoyo (b-roll) cuando un rodaje no es práctico.

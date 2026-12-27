@@ -31,7 +31,7 @@ tags:
 - reporting
 - model_based
 - fast
-i18n_source: 85c66e8b76e7
+i18n_source: '85c66e8b76e7'
 ---
 
 nCino é um software bancário na nuvem. Um banco o usa para gerenciar todo o processo de empréstimo, da solicitação aos documentos, análise, aprovação e fechamento, substituindo trocas de e-mails e papelada. A plataforma abrange crédito comercial, ao consumidor e imobiliário, além da abertura de contas.

@@ -20,9 +20,10 @@ alternatives:
   - narrato
   - peppertype-ai
   - ai-writer
+  - dfirst
 date: '2025-09-21'
 tags: [writing, text_generation, productivity, content, editing, grammar, paraphrasing, ai_writing, drafting, collaboration, templates, fast]
-i18n_source: '862a303095fc'
+i18n_source: '53e8a48e00dc'
 ---
 
 Copy.aiは、AI執筆ツールの最初の波で始まりました。商品説明、メール、SNSのキャプションなどのテンプレートを選び、いくつかのプロンプトに答えると、編集用の下書きが複数出ます。コピーをたくさん、急いで必要とするマーケターと中小企業に人気でした。時とともに、単発の文章生成から、営業とマーケティングのプロセスの自動化へ移りました。

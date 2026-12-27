@@ -19,9 +19,10 @@ alternatives:
   - github-copilot
   - bito-ai
   - codiga
+  - openqodex
 date: '2025-09-21'
 tags: [code_generation, developer_tools, productivity, coding, programming, autocomplete, debugging, refactoring, ide, collaboration, integrations, secure]
-i18n_source: '9600597ac0f1'
+i18n_source: '4b5cd1981276'
 ---
 
 CodeRabbitは最初のレビュアーとして働きます。開発者がpull requestを開くと、差分と周辺のコードを読み、変更の要約を書き、潜在的なバグ、足りないテスト、セキュリティ上の懸念、スタイルにコメントを残します。開発者はそのコメントに返信し、説明や修正を頼めるので、レビューは会話になります。

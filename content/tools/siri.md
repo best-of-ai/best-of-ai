@@ -19,6 +19,7 @@ alternatives:
   - chatgpt
   - gemini
   - microsoft-copilot
+  - nico-ai
 date: '2025-09-21'
 tags: [ai_assistant, productivity, chatbot, support, helpful, personal, tasks, reminders, smart, mobile_app, integrations, secure]
 ---

@@ -12,12 +12,12 @@ install: 'See the repository README for setup instructions.'
 price: 'Free'
 open_source: true
 license: 'MIT'
-stars: 3503
-stars_this_week: 55
-stars_updated: '2026-12-17'
+stars: 3532
+stars_this_week: 23
+stars_updated: '2026-12-26'
 rank: 5
 date: '2026-11-08'
 tags: [video, narration, cli, chinese]
-i18n_source: 'cb7ef7fa30ce'
+i18n_source: '8b76da02b543'
 ---
 

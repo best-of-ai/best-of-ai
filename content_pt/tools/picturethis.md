@@ -25,7 +25,7 @@ tags:
 - solution
 - saas
 - online
-i18n_source: 99c5c74f6fac
+i18n_source: '99c5c74f6fac'
 ---
 
 Usuários tiram uma foto, e o aplicativo identifica a planta e oferece informações sobre rega, luz e pragas. Um recurso de diagnóstico detecta doenças. Assinaturas liberam uso ilimitado.

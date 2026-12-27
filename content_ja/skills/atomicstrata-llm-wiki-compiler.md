@@ -12,11 +12,11 @@ install: 'Run npm install --global llm-wiki-compiler.'
 price: 'Free'
 open_source: true
 license: 'MIT'
-stars: 2332
-stars_this_week: 17
-stars_updated: '2026-12-17'
+stars: 2353
+stars_this_week: 16
+stars_updated: '2026-12-26'
 rank: 5
 date: '2026-11-08'
 tags: [wiki, knowledge, context-engineering, cli]
-i18n_source: '514c1890fe26'
+i18n_source: 'eb08dca77dc2'
 ---

@@ -19,6 +19,9 @@ alternatives:
 - kling-ai
 - hailuo-ai
 - runway
+- kling-45
+- wandvideo
+- seedance-film
 date: '2026-12-17'
 tags:
 - video_generation
@@ -33,7 +36,7 @@ tags:
 - image_based
 - voice_enabled
 - model_based
-i18n_source: 'b24152700b15'
+i18n_source: 'b2330f8bf013'
 ---
 
 動画ジェネレーターは、プロンプトまたは参照画像から最長30秒、最大4Kのクリップを作ります。画像や動画をアップロードして、プロンプトで参照できます。AI Directorはチャットでアイデアからストーリーボード、完成動画まで進め、Viral Remixは既存のクリップを参照に新しいバージョンを作ります。

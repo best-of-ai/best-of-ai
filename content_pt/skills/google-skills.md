@@ -20,9 +20,9 @@ install: Run npx skills add google/skills and choose the skills, agents and inst
 price: Free
 open_source: true
 license: Apache-2.0
-stars: 26203
-stars_this_week: 485
-stars_updated: '2026-12-17'
+stars: 27745
+stars_this_week: 1458
+stars_updated: '2026-12-26'
 rank: 8
 date: '2026-11-08'
 tags:
@@ -31,7 +31,7 @@ tags:
 - ads
 - official
 - sdk
-i18n_source: 'b9300c737465'
+i18n_source: '8d4d6f29b574'
 ---
 Este repositório reúne as seguintes skills:
 

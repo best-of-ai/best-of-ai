@@ -12,11 +12,11 @@ install: 'See the repository README for setup instructions.'
 price: 'Free'
 open_source: true
 license: 'MIT'
-stars: 927
-stars_this_week: 4
-stars_updated: '2026-12-17'
+stars: 931
+stars_this_week: 3
+stars_updated: '2026-12-26'
 rank: 4
 date: '2026-11-08'
 tags: [skill-creation, templates, slash-commands]
-i18n_source: 'ccfa370e3b14'
+i18n_source: '53f7d51346ab'
 ---

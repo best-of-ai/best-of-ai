@@ -30,7 +30,7 @@ tags:
 - tool
 - service
 - solution
-i18n_source: 711a38df071f
+i18n_source: '711a38df071f'
 ---
 
 Persona permite que empresas verifiquem clientes e parceiros comerciais. A empresa configura um fluxo e escolhe as verificações necessárias: coletar e conferir um documento oficial, comparar uma selfie com a foto usando detecção de presença real, consultar bancos de dados e listas de observação, verificar uma empresa e seus proprietários ou confirmar um endereço. O fluxo pode se adaptar ao risco e solicitar mais evidências apenas quando algo parecer suspeito.

@@ -19,6 +19,7 @@ alternatives:
 - qodo-ai
 - github-copilot
 - bito-ai
+- openqodex
 date: '2026-11-05'
 tags:
 - code_generation
@@ -31,7 +32,7 @@ tags:
 - refactoring
 - ide
 - community_driven
-i18n_source: '9476168f6b19'
+i18n_source: 'cb586edd4e70'
 ---
 
 O Greptile é um revisor de código com IA que prioriza o contexto da base de código. Em vez de ler apenas as diferenças, ele cria uma compreensão de todo o repositório, incluindo as relações entre funções e módulos, para que os comentários apontem impactos em arquivos que a solicitação de pull request não alterou.

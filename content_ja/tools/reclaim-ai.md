@@ -18,9 +18,10 @@ alternatives:
   - sunsama
   - morgen
   - calendly
+  - bond-ai
 date: '2025-01-01'
 tags: [productivity, ai_assistant, efficiency, workflow, organization, tasks, focus, time_management, collaboration, fast]
-i18n_source: '70d050b190ea'
+i18n_source: 'd7cfa935ab97'
 ---
 
 Reclaimはスマートなスケジューリングアシスタントです。優先事項、期限付きのタスク、昼食や運動のような繰り返しの習慣、希望する会議の時間帯を伝えると、それらをカレンダーに配置します。新しい会議が入ると、動かせる予定を自動で移すので、手作業で何度も調整しなくてもカレンダーが破綻しません。

@@ -35,7 +35,7 @@ tags:
 - enterprise
 - integrations
 - voice_enabled
-i18n_source: ab9301c5f9d1
+i18n_source: 'ab9301c5f9d1'
 ---
 
 Phrase ajuda empresas a traduzir software e conteúdo para vários idiomas. Desenvolvedores conectam repositórios e ferramentas de design; novos textos são enviados a tradutores ou à tradução automática e retornam ao produto depois de aprovados. A memória de tradução reutiliza trabalhos anteriores, e glossários mantêm a terminologia consistente.

@@ -33,7 +33,7 @@ tags:
 - collaboration
 - integrations
 - training
-i18n_source: 15e86c283172
+i18n_source: '15e86c283172'
 ---
 
 Phrasee se concentra nas palavras usadas em mensagens de marketing. Uma equipe configura a voz da marca, e a plataforma gera várias versões de assuntos, mensagens push ou anúncios, prevê quais terão melhor desempenho e as testa com públicos. Os resultados são incorporados para melhorar sugestões futuras.

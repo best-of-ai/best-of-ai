@@ -12,9 +12,9 @@ install: 'In Claude Code, run /plugin marketplace add cathrynlavery/diagram-desi
 price: 'Free'
 open_source: true
 license: 'MIT'
-stars: 82650
-stars_this_week: 3341
-stars_updated: '2026-12-17'
+stars: 84243
+stars_this_week: 1223
+stars_updated: '2026-12-26'
 rank: 9
 date: '2026-11-04'
 tags: [diagrams, design]

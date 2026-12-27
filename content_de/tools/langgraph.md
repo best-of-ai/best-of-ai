@@ -20,6 +20,7 @@ alternatives:
 - llamaindex
 - smolagents
 - mastra
+- zots
 date: '2026-11-05'
 tags:
 - ai_agent
@@ -33,7 +34,7 @@ tags:
 - agentic
 - collaboration
 - model_based
-i18n_source: '50181c5f4cd8'
+i18n_source: '560cc2a3af25'
 ---
 
 LangGraph bildet einen Agenten als Graph ab. Jeder Knoten ist ein Schritt, etwa ein Modell aufzurufen, ein Werkzeug auszuführen oder eine Bedingung zu prüfen. Kanten legen den Ablauf zwischen den Schritten fest, einschließlich Schleifen und Verzweigungen. Ein gemeinsames Zustandsobjekt gibt Informationen weiter. Diese explizite Struktur ermöglicht Entwicklern zu steuern, was der Agent wann tut. Komplexe Agenten lassen sich dadurch besser nachvollziehen als freie Schleifen.

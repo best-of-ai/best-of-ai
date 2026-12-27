@@ -18,9 +18,9 @@ compatible_with:
 install: See the repository README for setup instructions.
 price: Free
 open_source: true
-stars: 5237
-stars_this_week: 239
-stars_updated: '2026-12-17'
+stars: 5370
+stars_this_week: 103
+stars_updated: '2026-12-26'
 rank: 6
 date: '2026-11-08'
 tags:
@@ -28,5 +28,5 @@ tags:
 - motion
 - launch
 - demo
-i18n_source: '3735110b83d2'
+i18n_source: '60c06867fb21'
 ---

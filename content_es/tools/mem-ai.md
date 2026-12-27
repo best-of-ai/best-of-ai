@@ -19,9 +19,11 @@ alternatives:
   - obsidian-ai
   - logseq
   - readwise-reader
+  - layerpx
+  - inflow-ai
 date: '2025-01-01'
 tags: [knowledge_base, productivity, note_taking, organization, information, second_brain, wiki, search, retrieval]
-i18n_source: 'a7fa1322ce77'
+i18n_source: '3716a552dc34'
 ---
 
 Mem se basa en la idea de que las notas deberían organizarse solas. Los usuarios guardan ideas, apuntes de reuniones y enlaces sin elegir carpetas, y el sistema conecta elementos relacionados y los muestra cuando son pertinentes. La búsqueda entiende el significado, por lo que no hace falta recordar las palabras exactas para encontrar una idea antigua.

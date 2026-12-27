@@ -21,9 +21,10 @@ alternatives:
   - koala-ai
   - quillbot
   - grammarly
+  - dfirst
 date: '2025-09-21'
 tags: [writing, text_generation, productivity, content, editing, grammar, paraphrasing, ai_writing, drafting, real_time, collaboration, templates]
-i18n_source: 'c473b3aad733'
+i18n_source: 'f9690a035f39'
 ---
 
 Writesonicは、マーケティングコピー向けのテンプレート型AIライターとして始まりました。ブログ記事、広告、商品説明、SNSのキャプションなどコンテンツの種類を選び、いくつか詳細を入力すると、下書きが出ます。長文向けの記事ライターは、アウトライン、見出し、任意のSEOガイダンスを備えた投稿全体を作り、チャットアシスタントは質問に答え、ウェブ検索もできます。ブラウザ拡張とWordPressなどとの連携が、コンテンツの公開を助けます。

@@ -25,9 +25,13 @@ alternatives:
   - fetra-ai
   - seedance-io
   - magi2-ai
+  - lumier
+  - kling-45
+  - wandvideo
+  - seedance-film
 date: '2025-01-01'
 tags: [video_generation, creative, text_to_video, animation, production, ai_video, generative, short_form, clips, image_based]
-i18n_source: '0878056737f0'
+i18n_source: '14cdc85c0696'
 ---
 
 Kling é o produto de vídeo com IA da Kuaishou, empresa chinesa de vídeos curtos responsável pelo aplicativo Kwai. Seus modelos geram clipes a partir de uma descrição em texto ou imagem inicial e são reconhecidos pelo movimento natural, pela física realista e pela consistência de rostos e corpos ao longo de uma cena. Quando surgiu, foi um dos concorrentes mais fortes das ferramentas ocidentais de vídeo e continua entre os principais enquanto o setor evolui rapidamente.

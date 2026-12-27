@@ -11,9 +11,9 @@ compatible_with: ['Claude Code']
 install: 'Browse the README and follow the install steps in each linked project.'
 price: 'Free'
 open_source: true
-stars: 60212
-stars_this_week: 453
-stars_updated: '2026-12-17'
+stars: 60843
+stars_this_week: 491
+stars_updated: '2026-12-26'
 rank: 9
 date: '2026-11-04'
 tags: [awesome-list, directory, plugins, claude-code]

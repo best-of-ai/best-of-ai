@@ -22,9 +22,12 @@ alternatives:
   - google-jules
   - openhandss
   - replit-agent-4
+  - revolte
+  - obvious
+  - paradev
 date: '2025-01-01'
 tags: [code_generation, developer_tools, productivity, coding, programming, autocomplete, debugging, refactoring, ide, collaboration, autonomous]
-i18n_source: '98a65981c7e3'
+i18n_source: '06dc99777e5c'
 ---
 
 Devin est conçu pour travailler comme un ingénieur junior capable de prendre un ticket et d'aller au bout. Il a son propre environnement cloud avec un terminal, un éditeur de code et un navigateur, donc il peut cloner un dépôt, installer les dépendances, écrire du code, lancer les tests, consulter la documentation et continuer d'essayer quand quelque chose échoue. Une fois fini, il ouvre une pull request avec ses changements et un résumé. On peut interagir avec lui pendant qu'il travaille, et lancer plusieurs sessions Devin en parallèle sur des tâches distinctes.

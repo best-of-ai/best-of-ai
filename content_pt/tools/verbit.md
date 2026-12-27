@@ -33,7 +33,7 @@ tags:
 - real_time
 - enterprise
 - powerful
-i18n_source: 35435c2940f0
+i18n_source: '35435c2940f0'
 ---
 Verbit combina trabalho automatizado e humano. A IA produz uma primeira versão da transcrição, e editores profissionais a revisam e corrigem, alcançando maior precisão do que a transcrição automática sozinha. Os serviços incluem legendagem de eventos ao vivo, transcrição judicial e transcrição de mídia gravada.
 

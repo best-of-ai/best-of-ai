@@ -18,6 +18,7 @@ alternatives:
 - snyk-ai
 - semgrep-ai
 - coderabbit
+- openqodex
 date: '2026-11-05'
 tags:
 - developer_tools
@@ -30,7 +31,7 @@ tags:
 - cloud
 - api
 - collaboration
-i18n_source: '22cab4c9103e'
+i18n_source: 'dc0dfec8d412'
 ---
 
 Codacy verbindet sich mit Repositories auf GitHub, GitLab und Bitbucket und analysiert Änderungen am Code. Die statische Analyse deckt viele Programmiersprachen ab und prüft Stilprobleme, Fehler, Sicherheitsrisiken und Komplexität. Ergebnisse erscheinen als Kommentare in Pull Requests. Teams können Qualitätsregeln festlegen, die Merges verhindern, wenn vereinbarte Standards nicht erfüllt sind.

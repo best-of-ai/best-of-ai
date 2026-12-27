@@ -28,7 +28,7 @@ tags:
 - fintech
 - reporting
 - secure
-i18n_source: c6aba00a4464
+i18n_source: 'c6aba00a4464'
 ---
 Yodlee permite que aplicativos financeiros acessem os dados das contas de clientes. Uma ferramenta de orçamento, credor ou plataforma de gestão patrimonial pode usar as APIs da Yodlee para se conectar a milhares de instituições financeiras, obter saldos e transações e mantê-los atualizados. Assim, cada empresa não precisa criar conexões separadas com cada banco.
 

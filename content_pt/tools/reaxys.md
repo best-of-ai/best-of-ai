@@ -29,7 +29,7 @@ tags:
 - citations
 - discovery
 - synthesis
-i18n_source: d01a19a448ce
+i18n_source: 'd01a19a448ce'
 ---
 
 Reaxys é uma base de dados de pesquisa em química da Elsevier. Químicos podem pesquisar por estrutura, reação ou propriedade e encontrar dados experimentais sobre compostos, as reações usadas para produzi-los e suas fontes. Isso ajuda a planejar sínteses e evitar repetir trabalhos já conhecidos.

@@ -12,9 +12,9 @@ install: 'Run npx cc-sdd@latest in your project. Flags such as --codex-skills, -
 price: 'Free'
 open_source: true
 license: 'MIT'
-stars: 3811
-stars_this_week: 10
-stars_updated: '2026-12-17'
+stars: 3821
+stars_this_week: 8
+stars_updated: '2026-12-26'
 rank: 5
 date: '2026-11-08'
 tags: [spec-driven, sdd, planning, harness]

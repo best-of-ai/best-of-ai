@@ -33,7 +33,7 @@ tags:
 - intelligence
 - collaboration
 - fast
-i18n_source: 33edc6f085f3
+i18n_source: '33edc6f085f3'
 ---
 
 Maze ajuda equipes de produto a aprender com os usuários. Designers importam um protótipo do Figma, definem tarefas para os participantes e compartilham um link para executar um teste que registra cliques, caminhos e taxas de sucesso. A plataforma também oferece pesquisas, classificação de cartões e entrevistas, além de um serviço de painel para recrutar participantes.

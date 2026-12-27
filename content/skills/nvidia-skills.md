@@ -12,9 +12,9 @@ install: 'Run npx skills add nvidia/skills with optional flags for specific skil
 price: 'Free'
 open_source: true
 license: 'Apache-2.0 (code); CC-BY-4.0 (documentation)'
-stars: 4483
-stars_this_week: 106
-stars_updated: '2026-12-17'
+stars: 4632
+stars_this_week: 116
+stars_updated: '2026-12-26'
 rank: 5
 date: '2026-11-04'
 tags: [nvidia, robotics, cuda]

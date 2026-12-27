@@ -26,7 +26,7 @@ tags:
 - production
 - machine_learning
 - voice_enabled
-i18n_source: 0fdc2ddc0a09
+i18n_source: '0fdc2ddc0a09'
 ---
 
 Songscription transforma música que você ouve em notação que pode ler. Você fornece um arquivo de áudio, link de vídeo ou foto de partitura e recebe partitura, MIDI, tablatura de guitarra ou MusicXML. A ferramenta processa vários instrumentos e pode produzir arranjos para piano e partituras melódicas com acordes.

@@ -20,6 +20,9 @@ alternatives:
 - vidu
 - moonvalley
 - genmo
+- kling-45
+- wandvideo
+- seedance-film
 date: '2026-12-17'
 tags:
 - video_generation
@@ -32,7 +35,7 @@ tags:
 - short_form
 - clips
 - model_based
-i18n_source: '9ac929c84b97'
+i18n_source: '901536e625eb'
 ---
 
 Eine einzelne Anfrage kann bis zu 10 Bilder, 5 Videoclips und 5 Audioclips als Referenzen kombinieren. Du kannst Schnitte per Zeitstempel im Prompt vorgeben, einen vorhandenen Clip in einfachen Worten bearbeiten, indem du ein Element ersetzt oder umstylst, oder eine kurze Beat-Liste liefern, aus der das Modell Einstellungen und Winkel plant. Nachträglich wird nichts zusammengefügt, daher bleiben Gesichter, Licht und Kulisse im ganzen Clip konsistent.

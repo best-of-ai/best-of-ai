@@ -16,9 +16,10 @@ alternatives:
   - openai-realtime-api
   - bland-ai
   - cartesia
+  - agentcall
 date: '2026-11-05'
 tags: [developer_tools, code_generation, infrastructure, deployment, development, devops, ci_cd, cloud, api, open_source, mobile_app, real_time]
-i18n_source: '505c1a864efe'
+i18n_source: 'ddf9bf6920f6'
 ---
 
 LiveKitは、オープンソースのWebRTCプラットフォームとして始まりました。多数の参加者の間で音声と映像をルーティングする、大きな部屋にスケールする、Webとモバイルの両方で動くといった、リアルタイム通信の難しい部分を引き受けます。開発者はSDKでビデオ会議、ライブ配信、遠隔医療、双方向の配信機能を作れます。自前のサーバーでも、ホスト型のLiveKit Cloudでも動かせます。

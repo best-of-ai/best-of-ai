@@ -35,7 +35,7 @@ tags:
 - retrieval
 - integrations
 - secure
-i18n_source: b822abcd6e18
+i18n_source: 'b822abcd6e18'
 ---
 
 Reflect busca oferecer um espaço rápido para registrar e conectar ideias. Você escreve notas, vincula-as com uma sintaxe simples e consulta backlinks que mostram onde cada ideia é mencionada. Notas diárias funcionam como caixa de entrada, uma visualização de calendário conecta notas a reuniões e um grafo ajuda a visualizar relações. O aplicativo prioriza velocidade e uma interface limpa, com sincronização entre dispositivos.

@@ -22,6 +22,9 @@ alternatives:
   - google-jules
   - openhandss
   - replit-agent-4
+  - revolte
+  - obvious
+  - paradev
 date: '2025-01-01'
 tags: [code_generation, developer_tools, productivity, coding, programming, autocomplete, debugging, refactoring, ide, collaboration, autonomous]
 ---

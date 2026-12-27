@@ -12,11 +12,11 @@ install: 'See the repository README for setup instructions.'
 price: 'Free'
 open_source: true
 license: 'MIT'
-stars: 3412
-stars_this_week: 288
-stars_updated: '2026-12-17'
+stars: 3873
+stars_this_week: 359
+stars_updated: '2026-12-26'
 rank: 5
 date: '2026-11-24'
 tags: [llm, inference, performance, local-llm]
-i18n_source: '782c11df4c0d'
+i18n_source: '23a1f346da06'
 ---

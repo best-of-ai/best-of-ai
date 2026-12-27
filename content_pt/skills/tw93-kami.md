@@ -18,9 +18,9 @@ install: Run npx skills add tw93/kami -a claude-code codex cursor -g -y.
 price: Free
 open_source: true
 license: MIT
-stars: 12854
-stars_this_week: 65
-stars_updated: '2026-12-17'
+stars: 12898
+stars_this_week: 34
+stars_updated: '2026-12-26'
 rank: 7
 date: '2026-11-08'
 tags:
@@ -28,5 +28,5 @@ tags:
 - pptx
 - typesetting
 - document-design
-i18n_source: 'c3b4a8e32475'
+i18n_source: '06b7c259d055'
 ---

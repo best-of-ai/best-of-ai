@@ -28,7 +28,7 @@ tags:
 - mortgage
 - valuation
 - market_data
-i18n_source: b3d9771997e7
+i18n_source: 'b3d9771997e7'
 ---
 
 Corretores e investidores pesquisam imóveis por critérios e depois consultam o proprietário por trás de uma LLC, vendas recentes e hipotecas. A busca em mapa ajuda a encontrar oportunidades fora do mercado. Dados de contato apoiam a prospecção.

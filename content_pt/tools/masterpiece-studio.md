@@ -37,7 +37,7 @@ tags:
 - sculpting
 - image_based
 - model_based
-i18n_source: 7507d177aa02
+i18n_source: '7507d177aa02'
 ---
 
 Masterpiece Studio começou com ferramentas de realidade virtual para esculpir, pintar e animar em 3D, tornando a criação tridimensional mais intuitiva para artistas. Depois, passou a trabalhar com IA generativa por meio do Masterpiece X, que gera modelos 3D a partir de texto ou imagens. A pessoa descreve um objeto, e o sistema produz uma malha com texturas que pode ser refinada ou usada como ponto de partida para recursos de jogos, mundos virtuais e protótipos.

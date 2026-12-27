@@ -19,9 +19,10 @@ alternatives:
   - character-ai
   - nomi-ai
   - meta-ai
+  - nico-ai
 date: '2025-09-21'
 tags: [ai_assistant, productivity, chatbot, support, helpful, personal, tasks, reminders, smart, mobile_app]
-i18n_source: '5d60f9789cae'
+i18n_source: 'a72518d35e12'
 ---
 
 Piは、生産性ツールではなく、優しくて好奇心のある会話相手になるように作られました。返答は短く、温かく、会話調で、よく追加の質問をします。そのため、考えや計画、気持ちを気楽に話したい人に好まれました。複数の声での音声会話に対応していて、気軽な使い方に合っています。

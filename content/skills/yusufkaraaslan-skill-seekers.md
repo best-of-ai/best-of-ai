@@ -12,9 +12,9 @@ install: 'Install with pip install skill-seekers.'
 price: 'Free'
 open_source: true
 license: 'MIT'
-stars: 15523
-stars_this_week: 48
-stars_updated: '2026-12-17'
+stars: 15560
+stars_this_week: 29
+stars_updated: '2026-12-26'
 rank: 7
 date: '2026-11-04'
 tags: [skill-generation, documentation, mcp, python]

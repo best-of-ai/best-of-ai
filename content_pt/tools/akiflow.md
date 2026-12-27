@@ -18,9 +18,10 @@ alternatives:
   - reclaim-ai
   - todoist
   - clockwise-ai
+  - bond-ai
 date: '2025-01-01'
 tags: [productivity, ai_assistant, efficiency, workflow, organization, tasks, focus, time_management, collaboration, powerful]
-i18n_source: 'ff78ed9a1c17'
+i18n_source: '33b7eefeed4e'
 ---
 Akiflow foi criado para pessoas cujas tarefas estão espalhadas por muitos aplicativos. Uma tarefa pode chegar por e-mail, mensagem do Slack, chamado do Jira ou item do Asana. Akiflow reúne tudo em uma caixa de entrada universal para você decidir o que fazer e quando. Você arrasta tarefas para o calendário e reserva tempo para elas, transformando uma longa lista de afazeres em um dia realista. Atalhos de teclado e uma barra de comandos tornam o uso rápido.
 

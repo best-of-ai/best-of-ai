@@ -12,9 +12,9 @@ install: 'Install a plugin with copilot plugin install <plugin-name>@awesome-cop
 price: 'Free'
 open_source: true
 license: 'MIT'
-stars: 42211
-stars_this_week: 211
-stars_updated: '2026-12-17'
+stars: 42462
+stars_this_week: 195
+stars_updated: '2026-12-26'
 rank: 8
 date: '2026-11-04'
 tags: [github-copilot, development]

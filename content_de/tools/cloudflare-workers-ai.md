@@ -22,6 +22,7 @@ alternatives:
 - deepinfra
 - fal-ai
 - baseten
+- createos-sandbox
 date: '2025-06-15'
 tags:
 - developer_tools
@@ -36,7 +37,7 @@ tags:
 - open_source
 - cloud_based
 - image_based
-i18n_source: '5b214030e133'
+i18n_source: '09891d0e94fa'
 ---
 
 Workers AI bringt Modellinferenz näher zu den Nutzer:innen. Entwickler:innen schreiben einen Cloudflare Worker, rufen ein Modell über eine Bindung oder REST-API auf und Cloudflare führt es auf GPUs in Rechenzentren weltweit aus. Server müssen nicht verwaltet werden; die Plattform skaliert automatisch.

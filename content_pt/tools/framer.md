@@ -21,9 +21,10 @@ alternatives:
   - dora-ai
   - plasmic
   - letter-dev
+  - openpencil
 date: '2025-09-21'
 tags: [website_builder, no_code, design, web, creation, cms, hosting, templates, publishing, image_based]
-i18n_source: 'd8db335aebdb'
+i18n_source: '1212c7114329'
 ---
 
 O Framer começou como uma ferramenta de prototipagem e se tornou um criador completo de sites. Designers organizam páginas em uma tela, como no Figma, definem o comportamento responsivo, adicionam animações e interações e publicam em um site hospedado de carregamento rápido, com domínio personalizado. Como oferece controle preciso sobre elementos visuais e movimento, é popular para portfólios, páginas de destino e sites de marketing.

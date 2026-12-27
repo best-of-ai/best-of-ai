@@ -12,9 +12,9 @@ install: 'In Codex, run codex plugin marketplace add cloudflare/skills, then cod
 price: 'Free'
 open_source: true
 license: 'Apache-2.0'
-stars: 3722
-stars_this_week: 84
-stars_updated: '2026-12-17'
+stars: 3793
+stars_this_week: 55
+stars_updated: '2026-12-26'
 rank: 5
 date: '2026-11-08'
 tags: [cloudflare, workers, cloud, official]

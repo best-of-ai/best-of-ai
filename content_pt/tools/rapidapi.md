@@ -28,7 +28,7 @@ tags:
 - service
 - solution
 - saas
-i18n_source: c92bbe71c9a7
+i18n_source: 'c92bbe71c9a7'
 ---
 
 RapidAPI facilitou a descoberta de APIs. Desenvolvedores navegam por um catálogo de milhares de APIs em áreas como clima, finanças, esportes, idiomas e IA, testam as ferramentas no navegador e assinam usando uma única chave e conta de cobrança. Isso evita criar uma conta com cada provedor, enquanto quem publica APIs ganha um canal de distribuição e cobrança.

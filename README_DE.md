@@ -7,8 +7,8 @@
 > Handverlesene KI-Tools, ohne Füllmaterial und mittelmäßige Apps. Jedes Tool wird nach Qualität, Innovation und praktischem Nutzen ausgewählt.
 
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
-[![Tools](https://img.shields.io/badge/tools-828-f97316?style=flat-square)](https://github.com/best-of-ai/best-of-ai)
-[![Categories](https://img.shields.io/badge/categories-136-f97316?style=flat-square)](https://github.com/best-of-ai/best-of-ai)
+[![Tools](https://img.shields.io/badge/tools-2248-f97316?style=flat-square)](https://github.com/best-of-ai/best-of-ai)
+[![Categories](https://img.shields.io/badge/categories-143-f97316?style=flat-square)](https://github.com/best-of-ai/best-of-ai)
 [![License](https://img.shields.io/badge/license-MIT-green?style=flat-square)](LICENSE)
 
 **[🌐 Website](https://bestofai.io/de/)** &nbsp;·&nbsp; **[➕ Tool einreichen](https://bestofai.io/de/submit/)** &nbsp;·&nbsp; **[🤝 Mitwirken](CONTRIBUTING.md)**
@@ -19,13 +19,13 @@
 
 ## Was ist das?
 
-**Best of AI** ist ein kuratiertes, gemeinschaftlich gepflegtes Verzeichnis der besten KI-Tools aus 136 Kategorien. Wir beobachten mehr als 828 Tools und wählen diejenigen aus, die deine Zeit wert sind.
+**Best of AI** ist ein kuratiertes, gemeinschaftlich gepflegtes Verzeichnis der besten KI-Tools aus 143 Kategorien. Wir beobachten mehr als 2248 Tools und wählen diejenigen aus, die deine Zeit wert sind.
 
 Was diese Liste auszeichnet:
 
 - **Qualität vor Quantität** — jedes Tool wird geprüft und bewertet, statt nur aus anderen Listen übernommen zu werden
 - **Praktischer Nutzen** — wir wählen Tools nach ihrem tatsächlichen Nutzen aus, nicht nach dem Hype
-- **Breite Auswahl** — 136 Kategorien, von [Code-Assistenten](https://bestofai.io/de/categories/code-assistant/) über [Video](https://bestofai.io/de/categories/video/) bis zu [Gesundheit](https://bestofai.io/de/categories/healthcare/)
+- **Breite Auswahl** — 143 Kategorien, von [Code-Assistenten](https://bestofai.io/de/categories/code-assistant/) über [Video](https://bestofai.io/de/categories/video/) bis zu [Gesundheit](https://bestofai.io/de/categories/healthcare/)
 - **Regelmäßig aktualisiert** — neue Tools kommen hinzu, wenn sich die KI-Landschaft verändert
 - **Nach Beruf stöbern** — ausgewählte Tool-Sammlungen für [Design, Entwicklung, Marketing und mehr](https://bestofai.io/de/professionals/)
 
@@ -37,142 +37,149 @@ Das vollständige interaktive Verzeichnis mit Suche, Filtern und ausführlichen 
 
 - [🏆 Rangliste](#rangliste)
 - **Kategorien**
-  - [Produktivität](#produktivität) (7)
-  - [Chatbots](#chatbots) (6)
-  - [Audio](#audio) (9)
-  - [Automatisierung](#automatisierung) (1)
-  - [Daten](#daten) (17)
-  - [Ernährung und Gastronomie](#ernährung-und-gastronomie) (6)
-  - [Forschung](#forschung) (16)
-  - [Gaming](#gaming) (8)
-  - [Gesundheitswesen](#gesundheitswesen) (27)
-  - [Grafikdesign](#grafikdesign) (10)
-  - [Kundenservice](#kundenservice) (16)
-  - [Lokale Suchmaschinen](#lokale-suchmaschinen) (1)
-  - [Marketing](#marketing) (15)
-  - [Meeting-Assistenten](#meeting-assistenten) (14)
-  - [Persönliche Assistenten](#persönliche-assistenten) (3)
-  - [Rechtsassistenz](#rechtsassistenz) (12)
-  - [SEO](#seo) (6)
-  - [Schreibassistenten](#schreibassistenten) (23)
-  - [Suchmaschinen](#suchmaschinen) (8)
-  - [Tabellenkalkulation](#tabellenkalkulation) (3)
-  - [Video](#video) (5)
-  - [Wetter](#wetter) (2)
-  - [Wissenschaft](#wissenschaft) (2)
-  - [Modelle](#modelle) (7)
-  - [KI-Verzeichnisse](#ki-verzeichnisse) (10)
-  - [Weitere Tools](#weitere-tools) (1)
-  - [3D](#3d) (8)
-  - [API-Tools](#api-tools) (1)
-  - [AR/VR](#arvr) (2)
-  - [Animation](#animation) (4)
-  - [Anzeigengeneratoren](#anzeigengeneratoren) (6)
-  - [App-Entwicklung](#app-entwicklung) (5)
-  - [Architektur](#architektur) (3)
-  - [Arzneimittelforschung](#arzneimittelforschung) (2)
-  - [Barrierefreiheit](#barrierefreiheit) (5)
-  - [Bauwesen](#bauwesen) (5)
-  - [Bildbearbeitung](#bildbearbeitung) (13)
-  - [Bildgenerierung](#bildgenerierung) (14)
-  - [Biotechnologie](#biotechnologie) (2)
-  - [Business-Tools](#business-tools) (16)
-  - [CRM](#crm) (7)
-  - [Chatbot-Baukästen](#chatbot-baukästen) (3)
-  - [Cloud-Verwaltung](#cloud-verwaltung) (1)
-  - [Compliance](#compliance) (6)
-  - [Computer Vision](#computer-vision) (5)
-  - [Cybersicherheit](#cybersicherheit) (3)
-  - [Datenbanken](#datenbanken) (3)
-  - [Datenlabeling](#datenlabeling) (3)
-  - [Datenschutz](#datenschutz) (3)
-  - [Dating](#dating) (1)
-  - [Diagramme](#diagramme) (1)
-  - [Dokument-KI](#dokument-ki) (6)
-  - [Dokumentation](#dokumentation) (3)
-  - [E-Commerce](#e-commerce) (6)
-  - [E-Mail-Assistenten](#e-mail-assistenten) (5)
-  - [Elternschaft](#elternschaft) (1)
-  - [Energie](#energie) (1)
-  - [Entwicklertools](#entwicklertools) (51)
-  - [Ernährung](#ernährung) (1)
-  - [Fehlersuche](#fehlersuche) (1)
-  - [Fertigung](#fertigung) (8)
-  - [Figurendesign](#figurendesign) (1)
-  - [FinTech](#fintech) (5)
-  - [Finanzen](#finanzen) (23)
-  - [Fitness](#fitness) (1)
-  - [Fuhrparkverwaltung](#fuhrparkverwaltung) (2)
-  - [Gemeinnützige Organisationen](#gemeinnützige-organisationen) (2)
-  - [Geodaten](#geodaten) (9)
-  - [Geschichtenerzählen](#geschichtenerzählen) (1)
-  - [Haustiere](#haustiere) (1)
-  - [Hintergrund entfernen](#hintergrund-entfernen) (2)
-  - [Identität](#identität) (4)
-  - [Immobilien](#immobilien) (10)
-  - [Infografiken](#infografiken) (1)
-  - [IoT](#iot) (2)
-  - [Jobsuche](#jobsuche) (4)
-  - [KI-Agenten](#ki-agenten) (32)
-  - [KI-Begleiter](#ki-begleiter) (2)
-  - [KI-Newsletter](#ki-newsletter) (3)
-  - [Kalender und Terminplanung](#kalender-und-terminplanung) (3)
-  - [Klima](#klima) (3)
-  - [Landwirtschaft](#landwirtschaft) (3)
-  - [Leadgenerierung](#leadgenerierung) (6)
-  - [Lebensläufe](#lebensläufe) (3)
-  - [Lernwerkzeuge](#lernwerkzeuge) (14)
-  - [Lesen](#lesen) (4)
-  - [Lieferketten](#lieferketten) (3)
-  - [Logogeneratoren](#logogeneratoren) (2)
-  - [Lokalisierung](#lokalisierung) (2)
-  - [Marktforschung](#marktforschung) (11)
-  - [Medizinische Bildgebung](#medizinische-bildgebung) (11)
-  - [Mindmaps](#mindmaps) (1)
-  - [Mode](#mode) (2)
-  - [Musikgenerierung](#musikgenerierung) (4)
-  - [No-Code](#no-code) (2)
-  - [Notiz-Apps](#notiz-apps) (5)
-  - [Observability](#observability) (2)
+  - [Produktivität](#produktivität) (25)
+  - [Chatbots](#chatbots) (23)
+  - [Audio](#audio) (28)
+  - [Automatisierung](#automatisierung) (14)
+  - [Daten](#daten) (45)
+  - [Ernährung und Gastronomie](#ernährung-und-gastronomie) (17)
+  - [Forschung](#forschung) (50)
+  - [Gaming](#gaming) (21)
+  - [Gesundheitswesen](#gesundheitswesen) (65)
+  - [Grafikdesign](#grafikdesign) (35)
+  - [Kundenservice](#kundenservice) (41)
+  - [Lokale Suchmaschinen](#lokale-suchmaschinen) (5)
+  - [Marketing](#marketing) (43)
+  - [Meeting-Assistenten](#meeting-assistenten) (24)
+  - [Persönliche Assistenten](#persönliche-assistenten) (16)
+  - [Rechtsassistenz](#rechtsassistenz) (28)
+  - [SEO](#seo) (23)
+  - [Schreibassistenten](#schreibassistenten) (54)
+  - [Suchmaschinen](#suchmaschinen) (18)
+  - [Tabellenkalkulation](#tabellenkalkulation) (4)
+  - [Video](#video) (11)
+  - [Wetter](#wetter) (7)
+  - [Wissenschaft](#wissenschaft) (9)
+  - [Modelle](#modelle) (17)
+  - [KI-Verzeichnisse](#ki-verzeichnisse) (22)
+  - [Weitere Tools](#weitere-tools) (2)
+  - [3D](#3d) (27)
+  - [3D-Druck](#3d-druck) (4)
+  - [API-Tools](#api-tools) (4)
+  - [AR/VR](#arvr) (5)
+  - [Animation](#animation) (13)
+  - [Anzeigengeneratoren](#anzeigengeneratoren) (9)
+  - [App-Entwicklung](#app-entwicklung) (16)
+  - [Architektur](#architektur) (11)
+  - [Arzneimittelforschung](#arzneimittelforschung) (5)
+  - [Barrierefreiheit](#barrierefreiheit) (10)
+  - [Bauwesen](#bauwesen) (13)
+  - [Bildbearbeitung](#bildbearbeitung) (35)
+  - [Bildgenerierung](#bildgenerierung) (38)
+  - [Biotechnologie](#biotechnologie) (7)
+  - [Business-Tools](#business-tools) (39)
+  - [CRM](#crm) (18)
+  - [Chatbot-Baukästen](#chatbot-baukästen) (6)
+  - [Cloud-Verwaltung](#cloud-verwaltung) (4)
+  - [Compliance](#compliance) (12)
+  - [Computer Vision](#computer-vision) (15)
+  - [Cybersicherheit](#cybersicherheit) (19)
+  - [Datenbanken](#datenbanken) (4)
+  - [Datenlabeling](#datenlabeling) (6)
+  - [Datenschutz](#datenschutz) (7)
+  - [Dating](#dating) (5)
+  - [Diagramme](#diagramme) (4)
+  - [Dokument-KI](#dokument-ki) (19)
+  - [Dokumentation](#dokumentation) (5)
+  - [E-Commerce](#e-commerce) (25)
+  - [E-Mail-Assistenten](#e-mail-assistenten) (18)
+  - [Elternschaft](#elternschaft) (3)
+  - [Energie](#energie) (6)
+  - [Entwicklertools](#entwicklertools) (145)
+  - [Ernährung](#ernährung) (4)
+  - [Fehlersuche](#fehlersuche) (3)
+  - [Fertigung](#fertigung) (15)
+  - [Figurendesign](#figurendesign) (4)
+  - [FinTech](#fintech) (15)
+  - [Finanzen](#finanzen) (47)
+  - [Fitness](#fitness) (8)
+  - [Fuhrparkverwaltung](#fuhrparkverwaltung) (4)
+  - [Gemeinnützige Organisationen](#gemeinnützige-organisationen) (11)
+  - [Geodaten](#geodaten) (18)
+  - [Geschichtenerzählen](#geschichtenerzählen) (4)
+  - [Haustiere](#haustiere) (5)
+  - [Hintergrund entfernen](#hintergrund-entfernen) (4)
+  - [Identität](#identität) (8)
+  - [Immobilien](#immobilien) (22)
+  - [Infografiken](#infografiken) (6)
+  - [Inhaltsmoderation](#inhaltsmoderation) (5)
+  - [IoT](#iot) (4)
+  - [Jobsuche](#jobsuche) (17)
+  - [KI-Agenten](#ki-agenten) (76)
+  - [KI-Begleiter](#ki-begleiter) (6)
+  - [KI-Newsletter](#ki-newsletter) (8)
+  - [Kalender und Terminplanung](#kalender-und-terminplanung) (9)
+  - [Klima](#klima) (10)
+  - [Landwirtschaft](#landwirtschaft) (8)
+  - [Leadgenerierung](#leadgenerierung) (10)
+  - [Lebensläufe](#lebensläufe) (7)
+  - [Lernwerkzeuge](#lernwerkzeuge) (43)
+  - [Lesen](#lesen) (7)
+  - [Lieferketten](#lieferketten) (16)
+  - [Logogeneratoren](#logogeneratoren) (5)
+  - [Lokalisierung](#lokalisierung) (3)
+  - [Marktforschung](#marktforschung) (26)
+  - [Medizinische Bildgebung](#medizinische-bildgebung) (22)
+  - [Meme-Generatoren](#meme-generatoren) (4)
+  - [Mindmaps](#mindmaps) (4)
+  - [Mode](#mode) (9)
+  - [Musikgenerierung](#musikgenerierung) (14)
+  - [No-Code](#no-code) (9)
+  - [Notiz-Apps](#notiz-apps) (8)
+  - [Observability](#observability) (9)
   - [Patentrecherche](#patentrecherche) (5)
-  - [Personalwesen](#personalwesen) (14)
-  - [Podcasts](#podcasts) (3)
-  - [Programmierassistenten](#programmierassistenten) (25)
-  - [Projektmanagement](#projektmanagement) (8)
-  - [Prompt-Tools](#prompt-tools) (1)
-  - [Präsentationen](#präsentationen) (4)
-  - [Raumfahrttechnik](#raumfahrttechnik) (1)
-  - [Reisen](#reisen) (5)
-  - [Robotik](#robotik) (3)
-  - [Softwaretests](#softwaretests) (5)
-  - [Soziale Medien](#soziale-medien) (8)
-  - [Sportanalyse](#sportanalyse) (3)
-  - [Sprachenlernen](#sprachenlernen) (3)
-  - [Sprechende Avatare](#sprechende-avatare) (5)
-  - [Steuern und Buchhaltung](#steuern-und-buchhaltung) (4)
-  - [Stimmenklonen](#stimmenklonen) (3)
-  - [Stimmungsanalyse](#stimmungsanalyse) (2)
-  - [Synchronisation](#synchronisation) (3)
-  - [Synthetische Daten](#synthetische-daten) (2)
+  - [Personalbeschaffung](#personalbeschaffung) (3)
+  - [Personalwesen](#personalwesen) (34)
+  - [Podcasts](#podcasts) (9)
+  - [Programmierassistenten](#programmierassistenten) (60)
+  - [Projektmanagement](#projektmanagement) (19)
+  - [Prompt-Tools](#prompt-tools) (6)
+  - [Präsentationen](#präsentationen) (13)
+  - [Psychische Gesundheit](#psychische-gesundheit) (6)
+  - [Raumfahrttechnik](#raumfahrttechnik) (3)
+  - [Reisen](#reisen) (13)
+  - [Robotik](#robotik) (9)
+  - [Softwaretests](#softwaretests) (10)
+  - [Soziale Medien](#soziale-medien) (27)
+  - [Sportanalyse](#sportanalyse) (5)
+  - [Sprachenlernen](#sprachenlernen) (11)
+  - [Sprechende Avatare](#sprechende-avatare) (10)
+  - [Steuern und Buchhaltung](#steuern-und-buchhaltung) (13)
+  - [Stimmenklonen](#stimmenklonen) (10)
+  - [Stimmungsanalyse](#stimmungsanalyse) (3)
+  - [Synchronisation](#synchronisation) (4)
+  - [Synthetische Daten](#synthetische-daten) (3)
   - [Telemedizin](#telemedizin) (3)
-  - [Text-to-Speech](#text-to-speech) (4)
-  - [Transkription](#transkription) (4)
-  - [Veranstaltungen](#veranstaltungen) (3)
-  - [Versicherungen](#versicherungen) (3)
-  - [Vertrieb](#vertrieb) (7)
-  - [Video-Untertitel](#video-untertitel) (5)
-  - [Videogenerierung](#videogenerierung) (20)
-  - [Videoschnitt](#videoschnitt) (9)
-  - [Videoverbesserung](#videoverbesserung) (2)
-  - [Web3](#web3) (4)
-  - [Website-Baukästen](#website-baukästen) (3)
-  - [Werbetexte](#werbetexte) (6)
-  - [Wissensmanagement](#wissensmanagement) (8)
-  - [Wohlbefinden](#wohlbefinden) (2)
-  - [Wohnen und Einrichtung](#wohnen-und-einrichtung) (4)
-  - [Workflow-Automatisierung](#workflow-automatisierung) (1)
-  - [Öffentlicher Sektor](#öffentlicher-sektor) (3)
-  - [Übersetzung](#übersetzung) (4)
+  - [Text-to-Speech](#text-to-speech) (13)
+  - [Transkription](#transkription) (12)
+  - [Umwelttechnologie](#umwelttechnologie) (4)
+  - [Veranstaltungen](#veranstaltungen) (8)
+  - [Versicherungen](#versicherungen) (7)
+  - [Vertragsverwaltung](#vertragsverwaltung) (5)
+  - [Vertrieb](#vertrieb) (27)
+  - [Video-Untertitel](#video-untertitel) (6)
+  - [Videogenerierung](#videogenerierung) (48)
+  - [Videoschnitt](#videoschnitt) (28)
+  - [Videoverbesserung](#videoverbesserung) (4)
+  - [Web3](#web3) (10)
+  - [Website-Baukästen](#website-baukästen) (8)
+  - [Werbetexte](#werbetexte) (8)
+  - [Wissensmanagement](#wissensmanagement) (21)
+  - [Wohlbefinden](#wohlbefinden) (6)
+  - [Wohnen und Einrichtung](#wohnen-und-einrichtung) (6)
+  - [Workflow-Automatisierung](#workflow-automatisierung) (9)
+  - [Öffentlicher Sektor](#öffentlicher-sektor) (7)
+  - [Übersetzung](#übersetzung) (11)
 - [👔 KI für Berufe](#ki-für-berufe)
 
 ---
@@ -181,30 +188,112 @@ Das vollständige interaktive Verzeichnis mit Suche, Filtern und ausführlichen 
 
 > Die bestbewerteten KI-Tools nach Qualität, Innovation und praktischem Nutzen.
 
+1. **[ChatGPT](https://chat.openai.com)** — [Eintrag](https://bestofai.io/de/tools/chatgpt/) — `Am häufigsten genutzt` ![Freemium](https://img.shields.io/badge/-Freemium-d29922?style=flat-square)
+2. **[Claude](https://claude.ai)** — [Eintrag](https://bestofai.io/de/tools/claude/) — `Bestes Gesamtmodell` ![Freemium](https://img.shields.io/badge/-Freemium-d29922?style=flat-square)
+3. **[Gemini](https://gemini.google.com)** — [Eintrag](https://bestofai.io/de/tools/gemini/) — `Beste Lösung von Google` ![Freemium](https://img.shields.io/badge/-Freemium-d29922?style=flat-square)
+4. **[Claude Code](https://claude.ai/code)** — [Eintrag](https://bestofai.io/de/tools/claude-code/) — `Bester Coding-Agent` ![Freemium](https://img.shields.io/badge/-Freemium-d29922?style=flat-square)
+5. **[Cursor](https://cursor.sh)** — [Eintrag](https://bestofai.io/de/tools/cursor/) — `Bester KI-Codeeditor` ![Freemium](https://img.shields.io/badge/-Freemium-d29922?style=flat-square)
+6. **[GitHub Copilot](https://github.com/copilot)** — [Eintrag](https://bestofai.io/de/tools/github-copilot/) — `Höchster Terminal-Bench-Wert` ![Kostenpflichtig](https://img.shields.io/badge/-Kostenpflichtig-8b949e?style=flat-square)
 7. **[Codex](https://chatgpt.com/codex)** — [Eintrag](https://bestofai.io/de/tools/codex/) — `Bester Coding-Agent von OpenAI` ![Freemium](https://img.shields.io/badge/-Freemium-d29922?style=flat-square)
+8. **[ChatGPT Work](https://chatgpt.com)** — [Eintrag](https://bestofai.io/de/tools/chatgpt-work/) — `Bester Agent für den Arbeitsplatz` ![Freemium](https://img.shields.io/badge/-Freemium-d29922?style=flat-square)
 9. **[GPT Image](https://openai.com/index/gpt-image-1/)** — [Eintrag](https://bestofai.io/de/tools/gpt-image/) — `Beste Bildgenerierung` ![Freemium](https://img.shields.io/badge/-Freemium-d29922?style=flat-square)
+10. **[Midjourney](https://midjourney.com)** — [Eintrag](https://bestofai.io/de/tools/midjourney/) — `Am besten für künstlerische Gestaltung` ![Kostenpflichtig](https://img.shields.io/badge/-Kostenpflichtig-8b949e?style=flat-square)
+11. **[Nano Banana Pro](https://gemini.google.com)** — [Eintrag](https://bestofai.io/de/tools/nano-banana-pro/) — `Bester Fotorealismus` ![Freemium](https://img.shields.io/badge/-Freemium-d29922?style=flat-square)
 12. **[Google Antigravity](https://antigravity.google)** — [Eintrag](https://bestofai.io/de/tools/google-antigravity/) — `Beste kostenlose agentische IDE` ![Kostenlos](https://img.shields.io/badge/-Kostenlos-3fb950?style=flat-square)
 13. **[Perplexity AI](https://perplexity.ai)** — [Eintrag](https://bestofai.io/de/tools/perplexity-search/) — `Beste KI-Suche` ![Freemium](https://img.shields.io/badge/-Freemium-d29922?style=flat-square)
 14. **[Comet](https://www.perplexity.ai/comet)** — [Eintrag](https://bestofai.io/de/tools/perplexity-comet/) — `Erster KI-nativer Browser` ![Freemium](https://img.shields.io/badge/-Freemium-d29922?style=flat-square)
+15. **[DeepSeek](https://deepseek.com)** — [Eintrag](https://bestofai.io/de/tools/deepseek/) — `Bestes offenes Schlussfolgern` ![Kostenlos](https://img.shields.io/badge/-Kostenlos-3fb950?style=flat-square)
+16. **[Meta Muse](https://ai.meta.com/muse/)** — [Eintrag](https://bestofai.io/de/tools/meta-muse/) — `Bester persönlicher Agent` ![Freemium](https://img.shields.io/badge/-Freemium-d29922?style=flat-square)
 17. **[OpenAI Dots](https://openai.com)** — [Eintrag](https://bestofai.io/de/tools/openai-dots/) — `Bester ständig aktiver Agent` ![Kostenpflichtig](https://img.shields.io/badge/-Kostenpflichtig-8b949e?style=flat-square)
+18. **[Claude Duet](https://claude.com/resources/articles/claude-duet)** — [Eintrag](https://bestofai.io/de/tools/claude-duet/) — `Bester proaktiver Agent` ![Kostenpflichtig](https://img.shields.io/badge/-Kostenpflichtig-8b949e?style=flat-square)
+19. **[Gemini Spark](https://gemini.google.com)** — [Eintrag](https://bestofai.io/de/tools/gemini-spark/) — `Bester Agent für Google-Nutzer:innen` ![Kostenpflichtig](https://img.shields.io/badge/-Kostenpflichtig-8b949e?style=flat-square)
+20. **[ChatGPT Atlas](https://chatgpt.com/atlas)** — [Eintrag](https://bestofai.io/de/tools/chatgpt-atlas/) — `Bester nativer ChatGPT-Browser` ![Freemium](https://img.shields.io/badge/-Freemium-d29922?style=flat-square)
+21. **[OpenClaw](https://openclaw.ai)** — [Eintrag](https://bestofai.io/de/tools/openclaw/) — `Viral gegangener offener Agent` ![Freemium](https://img.shields.io/badge/-Freemium-d29922?style=flat-square)
+22. **[Kling AI](https://klingai.com)** — [Eintrag](https://bestofai.io/de/tools/kling-ai/) — `Beste preiswerte Video-KI` ![Freemium](https://img.shields.io/badge/-Freemium-d29922?style=flat-square)
+23. **[Veo 3](https://deepmind.google/technologies/veo/)** — [Eintrag](https://bestofai.io/de/tools/veo-3/) — `Erste Video-KI mit nativem Ton` ![Kostenpflichtig](https://img.shields.io/badge/-Kostenpflichtig-8b949e?style=flat-square)
 24. **[Wan Video](https://wanvideo.ai)** — [Eintrag](https://bestofai.io/de/tools/wan-video/) — `Höchster Wert bei Text-zu-Video` ![Freemium](https://img.shields.io/badge/-Freemium-d29922?style=flat-square)
+25. **[Google Genie](https://deepmind.google/models/genie/)** — [Eintrag](https://bestofai.io/de/tools/google-genie/) — `Bestes Weltmodell` ![Kostenpflichtig](https://img.shields.io/badge/-Kostenpflichtig-8b949e?style=flat-square)
+26. **[ElevenLabs](https://elevenlabs.io)** — [Eintrag](https://bestofai.io/de/tools/elevenlabs/) — `Beste Sprach-KI` ![Freemium](https://img.shields.io/badge/-Freemium-d29922?style=flat-square)
 27. **[Suno](https://suno.com)** — [Eintrag](https://bestofai.io/de/tools/suno/) — `Beste Musik-KI` ![Freemium](https://img.shields.io/badge/-Freemium-d29922?style=flat-square)
 28. **[Gemini Notebook](https://notebooklm.google/)** — [Eintrag](https://bestofai.io/de/tools/gemini-notebook/) — `Beste Recherche-KI` ![Freemium](https://img.shields.io/badge/-Freemium-d29922?style=flat-square)
+29. **[Lovable](https://lovable.dev)** — [Eintrag](https://bestofai.io/de/tools/lovable/) — `Bester App-Baukasten` ![Freemium](https://img.shields.io/badge/-Freemium-d29922?style=flat-square)
+30. **[Replit](https://replit.com)** — [Eintrag](https://bestofai.io/de/tools/replit/) — `Beste Online-IDE` ![Freemium](https://img.shields.io/badge/-Freemium-d29922?style=flat-square)
+31. **[Bolt.new](https://bolt.new)** — [Eintrag](https://bestofai.io/de/tools/bolt-new/) — `Am besten für Prototyping` ![Freemium](https://img.shields.io/badge/-Freemium-d29922?style=flat-square)
+32. **[v0 by Vercel](https://v0.dev)** — [Eintrag](https://bestofai.io/de/tools/v0/) — `Beste UI-Generierung` ![Freemium](https://img.shields.io/badge/-Freemium-d29922?style=flat-square)
+33. **[Kiro](https://kiro.dev)** — [Eintrag](https://bestofai.io/de/tools/kiro/) — `Beste spezifikationsbasierte IDE` ![Freemium](https://img.shields.io/badge/-Freemium-d29922?style=flat-square)
+34. **[Devin](https://devin.ai)** — [Eintrag](https://bestofai.io/de/tools/devin/) — `Windsurf IDE übernommen` ![Kostenpflichtig](https://img.shields.io/badge/-Kostenpflichtig-8b949e?style=flat-square)
+35. **[FLUX](https://blackforestlabs.ai)** — [Eintrag](https://bestofai.io/de/tools/flux/) — `Bestes offenes Bildmodell` ![Kostenlos](https://img.shields.io/badge/-Kostenlos-3fb950?style=flat-square)
 36. **[Stable Diffusion](https://stability.ai/stable-diffusion)** — [Eintrag](https://bestofai.io/de/tools/stable-diffusion/) — `Beste Open-Source-Lösung` ![Kostenlos](https://img.shields.io/badge/-Kostenlos-3fb950?style=flat-square)
+37. **[Runway](https://runwayml.com)** — [Eintrag](https://bestofai.io/de/tools/runway/) — `Beste Videoplattform` ![Freemium](https://img.shields.io/badge/-Freemium-d29922?style=flat-square)
+38. **[Grok](https://x.ai/grok)** — [Eintrag](https://bestofai.io/de/tools/grok/) — `Beste Echtzeit-KI` ![Freemium](https://img.shields.io/badge/-Freemium-d29922?style=flat-square)
+39. **[Claude Docs](https://claude.ai)** — [Eintrag](https://bestofai.io/de/tools/claude-docs/) — `Bester KI-Dokumenteditor` ![Freemium](https://img.shields.io/badge/-Freemium-d29922?style=flat-square)
+40. **[Notion AI](https://notion.so/product/ai)** — [Eintrag](https://bestofai.io/de/tools/notion-ai/) — `Beste Produktivität` ![Freemium](https://img.shields.io/badge/-Freemium-d29922?style=flat-square)
+41. **[Grammarly](https://grammarly.com)** — [Eintrag](https://bestofai.io/de/tools/grammarly/) — `Beste KI fürs Schreiben` ![Freemium](https://img.shields.io/badge/-Freemium-d29922?style=flat-square)
+42. **[Canva](https://canva.com)** — [Eintrag](https://bestofai.io/de/tools/canva/) — `Beste Design-KI` ![Freemium](https://img.shields.io/badge/-Freemium-d29922?style=flat-square)
+43. **[Gamma](https://gamma.app)** — [Eintrag](https://bestofai.io/de/tools/gamma/) — `Beste KI-Präsentationen` ![Freemium](https://img.shields.io/badge/-Freemium-d29922?style=flat-square)
+44. **[Claude Slides](https://claude.ai)** — [Eintrag](https://bestofai.io/de/tools/claude-slides/) — `Beste native Claude-Präsentationen` ![Freemium](https://img.shields.io/badge/-Freemium-d29922?style=flat-square)
+45. **[Adobe Firefly](https://firefly.adobe.com)** — [Eintrag](https://bestofai.io/de/tools/adobe-firefly/) — `Beste Kreativ-KI` ![Kostenpflichtig](https://img.shields.io/badge/-Kostenpflichtig-8b949e?style=flat-square)
+46. **[Ideogram](https://ideogram.ai)** — [Eintrag](https://bestofai.io/de/tools/ideogram/) — `Bester Text in Bildern` ![Freemium](https://img.shields.io/badge/-Freemium-d29922?style=flat-square)
 47. **[HeyGen](https://heygen.com)** — [Eintrag](https://bestofai.io/de/tools/heygen/) — `Beste Avatar-KI` ![Kostenpflichtig](https://img.shields.io/badge/-Kostenpflichtig-8b949e?style=flat-square)
+48. **[Descript](https://descript.com)** — [Eintrag](https://bestofai.io/de/tools/descript/) — `Beste Podcast-KI` ![Freemium](https://img.shields.io/badge/-Freemium-d29922?style=flat-square)
+49. **[Otter.ai](https://otter.ai)** — [Eintrag](https://bestofai.io/de/tools/otter-ai/) — `Beste KI für Meetings` ![Freemium](https://img.shields.io/badge/-Freemium-d29922?style=flat-square)
+50. **[Zapier](https://zapier.com)** — [Eintrag](https://bestofai.io/de/tools/zapier/) — `Beste Automatisierung` ![Freemium](https://img.shields.io/badge/-Freemium-d29922?style=flat-square)
 51. **[CodeRabbit](https://coderabbit.ai)** — [Eintrag](https://bestofai.io/de/tools/coderabbit/) — `Bestes Code-Review` ![Freemium](https://img.shields.io/badge/-Freemium-d29922?style=flat-square)
+52. **[Leonardo AI](https://leonardo.ai)** — [Eintrag](https://bestofai.io/de/tools/leonardo-ai/) — `Beste KI für Game-Art` ![Freemium](https://img.shields.io/badge/-Freemium-d29922?style=flat-square)
+53. **[Luma Dream Machine](https://lumalabs.ai/dream-machine)** — [Eintrag](https://bestofai.io/de/tools/luma-dream-machine/) — `Beste Videoqualität` ![Freemium](https://img.shields.io/badge/-Freemium-d29922?style=flat-square)
+54. **[Cursor Composer](https://cursor.sh)** — [Eintrag](https://bestofai.io/de/tools/cursor-composer/) — `Beste agentische Programmierung` ![Freemium](https://img.shields.io/badge/-Freemium-d29922?style=flat-square)
+55. **[Genspark](https://genspark.ai)** — [Eintrag](https://bestofai.io/de/tools/genspark/) — `Bester No-Code-Superagent` ![Freemium](https://img.shields.io/badge/-Freemium-d29922?style=flat-square)
+56. **[Codeium](https://codeium.com)** — [Eintrag](https://bestofai.io/de/tools/codeium/) — `Bester kostenloser Copilot` ![Freemium](https://img.shields.io/badge/-Freemium-d29922?style=flat-square)
+57. **[Aider](https://aider.chat)** — [Eintrag](https://bestofai.io/de/tools/aider/) — `Beste CLI-Programmierung` ![Kostenlos](https://img.shields.io/badge/-Kostenlos-3fb950?style=flat-square)
+58. **[OpenCode](https://opencode.ai)** — [Eintrag](https://bestofai.io/de/tools/opencode/) — `Bester Open-Source-Coding-Agent` ![Kostenlos](https://img.shields.io/badge/-Kostenlos-3fb950?style=flat-square)
 59. **[Kimi Code](https://kimi.ai)** — [Eintrag](https://bestofai.io/de/tools/kimi-code/) — `Beste Programmierung mit Open-Weight-Modellen` ![Freemium](https://img.shields.io/badge/-Freemium-d29922?style=flat-square)
+60. **[Warp](https://warp.dev)** — [Eintrag](https://bestofai.io/de/tools/warp/) — `Bestes KI-Terminal` ![Freemium](https://img.shields.io/badge/-Freemium-d29922?style=flat-square)
+61. **[Tabnine](https://tabnine.com)** — [Eintrag](https://bestofai.io/de/tools/tabnine/) — `Bester privater Copilot` ![Freemium](https://img.shields.io/badge/-Freemium-d29922?style=flat-square)
 62. **[DeepL](https://deepl.com)** — [Eintrag](https://bestofai.io/de/tools/deepl/) — `Bester Übersetzer` ![Freemium](https://img.shields.io/badge/-Freemium-d29922?style=flat-square)
 63. **[Notion](https://notion.com)** — [Eintrag](https://bestofai.io/de/tools/notion/) — `Beste Wissensdatenbank` ![Kostenlos](https://img.shields.io/badge/-Kostenlos-3fb950?style=flat-square)
+64. **[Linear](https://linear.app)** — [Eintrag](https://bestofai.io/de/tools/linear/) — `Am besten für Engineers` ![Kostenpflichtig](https://img.shields.io/badge/-Kostenpflichtig-8b949e?style=flat-square)
+65. **[Clickup](https://clickup.com)** — [Eintrag](https://bestofai.io/de/tools/clickup/) — `Bestes Projektmanagement` ![Freemium](https://img.shields.io/badge/-Freemium-d29922?style=flat-square)
+66. **[Asana](https://asana.com)** — [Eintrag](https://bestofai.io/de/tools/asana-pm/) — `Bestes Teammanagement` ![Freemium](https://img.shields.io/badge/-Freemium-d29922?style=flat-square)
+67. **[Make](https://make.com)** — [Eintrag](https://bestofai.io/de/tools/make/) — `Beste No-Code-Automatisierung` ![Freemium](https://img.shields.io/badge/-Freemium-d29922?style=flat-square)
+68. **[n8n](https://n8n.io)** — [Eintrag](https://bestofai.io/de/tools/n8n/) — `Beste selbst gehostete Automatisierung` ![Freemium](https://img.shields.io/badge/-Freemium-d29922?style=flat-square)
+69. **[Fireflies.ai](https://fireflies.ai)** — [Eintrag](https://bestofai.io/de/tools/fireflies-ai/) — `Beste Sitzungsnotizen` ![Freemium](https://img.shields.io/badge/-Freemium-d29922?style=flat-square)
+70. **[Fathom](https://fathom.video)** — [Eintrag](https://bestofai.io/de/tools/fathom/) — `Beste kostenlose Meetings` ![Freemium](https://img.shields.io/badge/-Freemium-d29922?style=flat-square)
+71. **[Figma](https://figma.com)** — [Eintrag](https://bestofai.io/de/tools/figma/) — `Bestes UI-Design` ![Freemium](https://img.shields.io/badge/-Freemium-d29922?style=flat-square)
+72. **[Adobe Express](https://express.adobe.com)** — [Eintrag](https://bestofai.io/de/tools/adobe-express/) — `Bestes schnelles Design` ![Freemium](https://img.shields.io/badge/-Freemium-d29922?style=flat-square)
 73. **[Photoroom](https://photoroom.com)** — [Eintrag](https://bestofai.io/de/tools/photoroom/) — `Beste Hintergrund-KI` ![Freemium](https://img.shields.io/badge/-Freemium-d29922?style=flat-square)
+74. **[Krea AI](https://krea.ai)** — [Eintrag](https://bestofai.io/de/tools/krea-ai/) — `Bestes Echtzeitbild` ![Freemium](https://img.shields.io/badge/-Freemium-d29922?style=flat-square)
+75. **[Jasper](https://jasper.ai)** — [Eintrag](https://bestofai.io/de/tools/jasper/) — `Beste Marketingtexte` ![Kostenpflichtig](https://img.shields.io/badge/-Kostenpflichtig-8b949e?style=flat-square)
+76. **[Copy.ai](https://copy.ai)** — [Eintrag](https://bestofai.io/de/tools/copy-ai/) — `Beste Werbetexte` ![Freemium](https://img.shields.io/badge/-Freemium-d29922?style=flat-square)
+77. **[QuillBot](https://quillbot.com)** — [Eintrag](https://bestofai.io/de/tools/quillbot/) — `Beste Umformulierung` ![Freemium](https://img.shields.io/badge/-Freemium-d29922?style=flat-square)
+78. **[Wordtune](https://wordtune.com)** — [Eintrag](https://bestofai.io/de/tools/wordtune/) — `Beste Überarbeitung` ![Freemium](https://img.shields.io/badge/-Freemium-d29922?style=flat-square)
+79. **[Beautiful.ai](https://beautiful.ai)** — [Eintrag](https://bestofai.io/de/tools/beautiful-ai/) — `Beste Präsentationen` ![Kostenpflichtig](https://img.shields.io/badge/-Kostenpflichtig-8b949e?style=flat-square)
+80. **[Gemini Pro](https://deepmind.google/technologies/gemini/pro/)** — [Eintrag](https://bestofai.io/de/tools/gemini-pro/) — `Beste Vision-KI` ![Freemium](https://img.shields.io/badge/-Freemium-d29922?style=flat-square)
+81. **[Mistral](https://mistral.ai)** — [Eintrag](https://bestofai.io/de/tools/mistral/) — `Beste europäische KI` ![Freemium](https://img.shields.io/badge/-Freemium-d29922?style=flat-square)
+82. **[Hugging Face](https://huggingface.co)** — [Eintrag](https://bestofai.io/de/tools/hugging-face/) — `Bester Modell-Hub` ![Freemium](https://img.shields.io/badge/-Freemium-d29922?style=flat-square)
+83. **[LangChain](https://langchain.com)** — [Eintrag](https://bestofai.io/de/tools/langchain/) — `Bestes KI-Framework` ![Kostenlos](https://img.shields.io/badge/-Kostenlos-3fb950?style=flat-square)
+84. **[Groq](https://groq.com)** — [Eintrag](https://bestofai.io/de/tools/groq/) — `Schnellste Inferenz` ![Freemium](https://img.shields.io/badge/-Freemium-d29922?style=flat-square)
 85. **[OpenRouter](https://openrouter.ai)** — [Eintrag](https://bestofai.io/de/tools/openrouter/) — `Bester Modell-Router` ![Freemium](https://img.shields.io/badge/-Freemium-d29922?style=flat-square)
+86. **[Together AI](https://together.ai)** — [Eintrag](https://bestofai.io/de/tools/together-ai/) — `Beste offene Modelle` ![Freemium](https://img.shields.io/badge/-Freemium-d29922?style=flat-square)
 87. **[Replicate](https://replicate.com)** — [Eintrag](https://bestofai.io/de/tools/replicate/) — `Beste Modell-API` ![Kostenpflichtig](https://img.shields.io/badge/-Kostenpflichtig-8b949e?style=flat-square)
+88. **[Amazon Bedrock](https://aws.amazon.com/bedrock)** — [Eintrag](https://bestofai.io/de/tools/amazon-bedrock/) — `Beste KI für Unternehmen` ![Freemium](https://img.shields.io/badge/-Freemium-d29922?style=flat-square)
+89. **[Azure OpenAI Service](https://azure.microsoft.com/products/ai-services/openai-service)** — [Eintrag](https://bestofai.io/de/tools/azure-openai/) — `Beste Cloud-KI` ![Freemium](https://img.shields.io/badge/-Freemium-d29922?style=flat-square)
+90. **[Vertex AI](https://cloud.google.com/vertex-ai)** — [Eintrag](https://bestofai.io/de/tools/vertex-ai/) — `Beste GCP-KI` ![Freemium](https://img.shields.io/badge/-Freemium-d29922?style=flat-square)
+91. **[Pinecone](https://pinecone.io)** — [Eintrag](https://bestofai.io/de/tools/pinecone/) — `Beste Vektordatenbank` ![Freemium](https://img.shields.io/badge/-Freemium-d29922?style=flat-square)
+92. **[Perplexity](https://perplexity.ai)** — [Eintrag](https://bestofai.io/de/tools/perplexity/) — `Bester KI-Chat` ![Freemium](https://img.shields.io/badge/-Freemium-d29922?style=flat-square)
 93. **[Perplexity Pro](https://perplexity.ai/pro)** — [Eintrag](https://bestofai.io/de/tools/perplexity-pro/) — `Beste professionelle Recherche` ![Kostenpflichtig](https://img.shields.io/badge/-Kostenpflichtig-8b949e?style=flat-square)
 94. **[Synthesia](https://synthesia.io)** — [Eintrag](https://bestofai.io/de/tools/synthesia/) — `Bester Video-Avatar` ![Kostenpflichtig](https://img.shields.io/badge/-Kostenpflichtig-8b949e?style=flat-square)
+95. **[D-ID](https://d-id.com)** — [Eintrag](https://bestofai.io/de/tools/d-id/) — `Bestes sprechendes Foto` ![Kostenpflichtig](https://img.shields.io/badge/-Kostenpflichtig-8b949e?style=flat-square)
+96. **[Murf](https://murf.ai)** — [Eintrag](https://bestofai.io/de/tools/murf/) — `Bestes Sprachsynthese-Studio` ![Freemium](https://img.shields.io/badge/-Freemium-d29922?style=flat-square)
 97. **[Deepgram](https://deepgram.com)** — [Eintrag](https://bestofai.io/de/tools/deepgram/) — `Beste Sprach-API` ![Kostenpflichtig](https://img.shields.io/badge/-Kostenpflichtig-8b949e?style=flat-square)
+98. **[Whisper](https://openai.com/research/whisper)** — [Eintrag](https://bestofai.io/de/tools/whisper/) — `Beste offene Transkription` ![Kostenlos](https://img.shields.io/badge/-Kostenlos-3fb950?style=flat-square)
+99. **[AssemblyAI](https://assemblyai.com)** — [Eintrag](https://bestofai.io/de/tools/assemblyai/) — `Beste Transkriptions-API` ![Kostenpflichtig](https://img.shields.io/badge/-Kostenpflichtig-8b949e?style=flat-square)
+100. **[Adobe Podcast](https://podcast.adobe.com)** — [Eintrag](https://bestofai.io/de/tools/adobe-podcast/) — `Beste Audioverbesserung` ![Kostenlos](https://img.shields.io/badge/-Kostenlos-3fb950?style=flat-square)
 101. **[Stable Audio](https://stableaudio.com)** — [Eintrag](https://bestofai.io/de/tools/stable-audio/) — `Beste Audiogenerierung` ![Freemium](https://img.shields.io/badge/-Freemium-d29922?style=flat-square)
+102. **[Luma AI](https://lumalabs.ai)** — [Eintrag](https://bestofai.io/de/tools/luma-ai/) — `Beste 3D-KI` ![Freemium](https://img.shields.io/badge/-Freemium-d29922?style=flat-square)
 103. **[InVideo](https://invideo.io)** — [Eintrag](https://bestofai.io/de/tools/invideo/) — `Bester Video-Creator` ![Freemium](https://img.shields.io/badge/-Freemium-d29922?style=flat-square)
 104. **[Pika Labs](https://pika.art)** — [Eintrag](https://bestofai.io/de/tools/pika-video/) — `Bestes kreatives Video` ![Freemium](https://img.shields.io/badge/-Freemium-d29922?style=flat-square)
+105. **[Miro AI](https://miro.com)** — [Eintrag](https://bestofai.io/de/tools/miro-ai/) — `Bestes KI-Whiteboard` ![Freemium](https://img.shields.io/badge/-Freemium-d29922?style=flat-square)
+106. **[Raycast AI](https://raycast.com/ai)** — [Eintrag](https://bestofai.io/de/tools/raycast-ai/) — `Bestes Produktivitätstool` ![Freemium](https://img.shields.io/badge/-Freemium-d29922?style=flat-square)
 107. **[Superhuman](https://superhuman.com)** — [Eintrag](https://bestofai.io/de/tools/superhuman/) — `Beste KI-E-Mail` ![Kostenpflichtig](https://img.shields.io/badge/-Kostenpflichtig-8b949e?style=flat-square)
 
 ---
@@ -213,11 +302,11 @@ Das vollständige interaktive Verzeichnis mit Suche, Filtern und ausführlichen 
 
 > KI-Tools, die beim Fokussieren, Aufgabenverwalten und Erledigen des Tagesgeschäfts helfen.
 
-- **[Sunsama](https://sunsama.com)** — [Eintrag](https://bestofai.io/de/tools/sunsama/) — Tagesplaner, der Aufgaben, Kalender und Fokus zusammenführt ![Kostenpflichtig](https://img.shields.io/badge/-Kostenpflichtig-8b949e?style=flat-square)
-- **[Coda AI](https://coda.io)** — [Eintrag](https://bestofai.io/de/tools/coda-ai/) — KI-gestützte Dokumentplattform mit Wikis, Tabellen und Apps ![Freemium](https://img.shields.io/badge/-Freemium-d29922?style=flat-square)
-- **[Notion](https://notion.com)** — [Eintrag](https://bestofai.io/de/tools/notion/) — Flexibler Produktivitäts- und Notiz-Arbeitsbereich ![Kostenlos](https://img.shields.io/badge/-Kostenlos-3fb950?style=flat-square)
-- **[Reclaim AI](https://reclaim.ai)** — [Eintrag](https://bestofai.io/de/tools/reclaim-ai/) — KI-Kalenderassistent, der Zeit für konzentriertes Arbeiten schützt ![Freemium](https://img.shields.io/badge/-Freemium-d29922?style=flat-square)
-- *[Alle 7 Produktivität-Tools auf bestofai.io ansehen →](https://bestofai.io/de/categories/productivity/)*
+- **[Clickup](https://clickup.com)** — [Eintrag](https://bestofai.io/de/tools/clickup/) — Umfassende Plattform für Projektmanagement und Produktivität ![Freemium](https://img.shields.io/badge/-Freemium-d29922?style=flat-square)
+- **[Microsoft 365 Copilot](https://www.microsoft.com/en-us/microsoft-365/copilot)** — [Eintrag](https://bestofai.io/de/tools/microsoft-365-copilot/) — KI-Assistent in Word, Excel, PowerPoint, Outlook und Teams ![Kostenpflichtig](https://img.shields.io/badge/-Kostenpflichtig-8b949e?style=flat-square)
+- **[Todoist](https://todoist.com)** — [Eintrag](https://bestofai.io/de/tools/todoist/) — Intelligente Aufgabenverwaltung und To-do-App mit KI-Funktionen ![Freemium](https://img.shields.io/badge/-Freemium-d29922?style=flat-square)
+- **[Akiflow](https://akiflow.com)** — [Eintrag](https://bestofai.io/de/tools/akiflow/) — Zentrale Aufgabenverwaltung und Tagesplanung ![Kostenpflichtig](https://img.shields.io/badge/-Kostenpflichtig-8b949e?style=flat-square)
+- *[Alle 25 Produktivität-Tools auf bestofai.io ansehen →](https://bestofai.io/de/categories/productivity/)*
 
 ---
 
@@ -225,11 +314,11 @@ Das vollständige interaktive Verzeichnis mit Suche, Filtern und ausführlichen 
 
 > KI-Chatbots zur Automatisierung von Gesprächen, Beantwortung von Fragen und Verbesserung des Kundenservice.
 
-- **[Gemini Advanced](https://gemini.google.com/advanced)** — [Eintrag](https://bestofai.io/de/tools/gemini-advanced/) — Googles leistungsfähigster KI-Assistent mit Gemini Ultra ![Kostenpflichtig](https://img.shields.io/badge/-Kostenpflichtig-8b949e?style=flat-square)
-- **[Kimi](https://kimi.ai)** — [Eintrag](https://bestofai.io/de/tools/kimi/) — Moonshot-AI-Chatbot mit großem Kontextfenster ![Freemium](https://img.shields.io/badge/-Freemium-d29922?style=flat-square)
-- **[Duck.ai](https://duck.ai)** — [Eintrag](https://bestofai.io/de/tools/duck-ai/) — Der private KI-Chat von DuckDuckGo, ganz ohne Konto ![Freemium](https://img.shields.io/badge/-Freemium-d29922?style=flat-square)
-- **[Lumo by Proton](https://lumo.proton.me)** — [Eintrag](https://bestofai.io/de/tools/lumo-proton/) — Protons datenschutzorientierter KI-Assistent mit verschlüsseltem Chatverlauf ![Freemium](https://img.shields.io/badge/-Freemium-d29922?style=flat-square)
-- *[Alle 6 Chatbots-Tools auf bestofai.io ansehen →](https://bestofai.io/de/categories/chatbots/)*
+- **[ChatGPT](https://chat.openai.com)** — [Eintrag](https://bestofai.io/de/tools/chatgpt/) — Leistungsstarker KI-Chatbot von OpenAI für Gespräche und Unterstützung ![Freemium](https://img.shields.io/badge/-Freemium-d29922?style=flat-square)
+- **[Claude](https://claude.ai)** — [Eintrag](https://bestofai.io/de/tools/claude/) — KI-Assistent von Anthropic für hilfreiche, harmlose und ehrliche Gespräche ![Freemium](https://img.shields.io/badge/-Freemium-d29922?style=flat-square)
+- **[DeepSeek](https://deepseek.com)** — [Eintrag](https://bestofai.io/de/tools/deepseek/) — Open-Weight-Reasoning-Modelle des chinesischen KI-Labors DeepSeek ![Kostenlos](https://img.shields.io/badge/-Kostenlos-3fb950?style=flat-square)
+- **[Gemini](https://gemini.google.com)** — [Eintrag](https://bestofai.io/de/tools/gemini/) — Googles KI-Chatbot mit multimodalen Funktionen ![Freemium](https://img.shields.io/badge/-Freemium-d29922?style=flat-square)
+- *[Alle 23 Chatbots-Tools auf bestofai.io ansehen →](https://bestofai.io/de/categories/chatbots/)*
 
 ---
 
@@ -237,11 +326,11 @@ Das vollständige interaktive Verzeichnis mit Suche, Filtern und ausführlichen 
 
 > KI-Audiotools zum Bearbeiten, Verbessern, Bereinigen und Erzeugen von Klang und Musik.
 
-- **[Audacity](https://www.audacityteam.org)** — [Eintrag](https://bestofai.io/de/tools/audacity/) — Kostenloser Audioeditor für Aufnahme und Bearbeitung ![Kostenlos](https://img.shields.io/badge/-Kostenlos-3fb950?style=flat-square)
-- **[Auphonic](https://auphonic.com)** — [Eintrag](https://bestofai.io/de/tools/auphonic/) — Automatische Audiobearbeitung für Lautstärke, Rauschen und Sprache ![Freemium](https://img.shields.io/badge/-Freemium-d29922?style=flat-square)
-- **[Descript Studio Sound](https://descript.com/studio-sound)** — [Eintrag](https://bestofai.io/de/tools/descript-studio-sound/) — KI-gestützte Sprachverbesserung in Studioqualität ![Freemium](https://img.shields.io/badge/-Freemium-d29922?style=flat-square)
-- **[iZotope Ozone](https://www.izotope.com/en/products/ozone.html)** — [Eintrag](https://bestofai.io/de/tools/izotope-ozone/) — KI-gestütztes Mastering-Paket für den finalen Mix ![Kostenpflichtig](https://img.shields.io/badge/-Kostenpflichtig-8b949e?style=flat-square)
-- *[Alle 9 Audio-Tools auf bestofai.io ansehen →](https://bestofai.io/de/categories/audio/)*
+- **[Adobe Podcast](https://podcast.adobe.com)** — [Eintrag](https://bestofai.io/de/tools/adobe-podcast/) — KI-gestütztes Werkzeug für Audioaufnahme und -bearbeitung ![Kostenlos](https://img.shields.io/badge/-Kostenlos-3fb950?style=flat-square)
+- **[Descript](https://descript.com)** — [Eintrag](https://bestofai.io/de/tools/descript/) — KI-gestützter Audio- und Videoschnitt mit Transkription ![Freemium](https://img.shields.io/badge/-Freemium-d29922?style=flat-square)
+- **[Krisp](https://krisp.ai)** — [Eintrag](https://bestofai.io/de/tools/krisp/) — KI-Rauschunterdrückung für Anrufe in Echtzeit ![Freemium](https://img.shields.io/badge/-Freemium-d29922?style=flat-square)
+- **[Murf](https://murf.ai)** — [Eintrag](https://bestofai.io/de/tools/murf/) — KI-Stimmengenerator für realistische Voiceovers ![Freemium](https://img.shields.io/badge/-Freemium-d29922?style=flat-square)
+- *[Alle 28 Audio-Tools auf bestofai.io ansehen →](https://bestofai.io/de/categories/audio/)*
 
 ---
 
@@ -249,8 +338,11 @@ Das vollständige interaktive Verzeichnis mit Suche, Filtern und ausführlichen 
 
 > KI-Tools zur Vereinfachung wiederkehrender Aufgaben und Optimierung von Geschäftsabläufen.
 
-- **[SAP Signavio](https://www.signavio.com)** — [Eintrag](https://bestofai.io/de/tools/sap-signavio/) — Process Mining und Management von Geschäftsprozessen ![Kostenpflichtig](https://img.shields.io/badge/-Kostenpflichtig-8b949e?style=flat-square)
-- *[Alle 1 Automatisierung-Tools auf bestofai.io ansehen →](https://bestofai.io/de/categories/automation/)*
+- **[Zapier](https://zapier.com)** — [Eintrag](https://bestofai.io/de/tools/zapier/) — KI-gestützte Plattform zur Workflow-Automatisierung ![Freemium](https://img.shields.io/badge/-Freemium-d29922?style=flat-square)
+- **[Make](https://make.com)** — [Eintrag](https://bestofai.io/de/tools/make/) — Visuelle Automatisierungsplattform mit KI-Integrationen ![Freemium](https://img.shields.io/badge/-Freemium-d29922?style=flat-square)
+- **[n8n](https://n8n.io)** — [Eintrag](https://bestofai.io/de/tools/n8n/) — Open-Source-Workflow-Automatisierung mit KI-Nodes ![Freemium](https://img.shields.io/badge/-Freemium-d29922?style=flat-square)
+- **[Ansible](https://www.ansible.com)** — [Eintrag](https://bestofai.io/de/tools/ansible/) — Quelloffene Automatisierung für Konfigurationsverwaltung und Bereitstellung ![Freemium](https://img.shields.io/badge/-Freemium-d29922?style=flat-square)
+- *[Alle 14 Automatisierung-Tools auf bestofai.io ansehen →](https://bestofai.io/de/categories/automation/)*
 
 ---
 
@@ -258,11 +350,11 @@ Das vollständige interaktive Verzeichnis mit Suche, Filtern und ausführlichen 
 
 > KI-Datentools für Analyse, Visualisierung und Erkenntnisse aus großen Datensätzen.
 
-- **[Kaggle](https://www.kaggle.com)** — [Eintrag](https://bestofai.io/de/tools/kaggle/) — Data-Science-Community mit Wettbewerben, Datensätzen und Notebooks ![Kostenlos](https://img.shields.io/badge/-Kostenlos-3fb950?style=flat-square)
-- **[Streamlit](https://streamlit.io)** — [Eintrag](https://bestofai.io/de/tools/streamlit/) — Open-Source-Python-Framework zum Erstellen von Daten-Apps ![Kostenlos](https://img.shields.io/badge/-Kostenlos-3fb950?style=flat-square)
-- **[DataRobot](https://datarobot.com)** — [Eintrag](https://bestofai.io/de/tools/datarobot/) — Plattform für automatisiertes maschinelles Lernen und Unternehmens-KI ![Kostenpflichtig](https://img.shields.io/badge/-Kostenpflichtig-8b949e?style=flat-square)
-- **[dbt Cloud](https://getdbt.com)** — [Eintrag](https://bestofai.io/de/tools/dbt-cloud/) — Plattform für Analytics Engineering und Datentransformation ![Freemium](https://img.shields.io/badge/-Freemium-d29922?style=flat-square)
-- *[Alle 17 Daten-Tools auf bestofai.io ansehen →](https://bestofai.io/de/categories/data/)*
+- **[Amplitude AI](https://amplitude.com)** — [Eintrag](https://bestofai.io/de/tools/amplitude-ai/) — KI-gestützte Produktanalysen und Einblicke in das Nutzerverhalten ![Freemium](https://img.shields.io/badge/-Freemium-d29922?style=flat-square)
+- **[Google Analytics](https://marketingplatform.google.com/about/analytics/)** — [Eintrag](https://bestofai.io/de/tools/google-analytics/) — Web- und App-Analysen von Google ![Freemium](https://img.shields.io/badge/-Freemium-d29922?style=flat-square)
+- **[Power BI](https://powerbi.microsoft.com)** — [Eintrag](https://bestofai.io/de/tools/power-bi/) — KI-gestütztes Business-Intelligence-Werkzeug von Microsoft ![Kostenpflichtig](https://img.shields.io/badge/-Kostenpflichtig-8b949e?style=flat-square)
+- **[Scale AI](https://scale.com)** — [Eintrag](https://bestofai.io/de/tools/scale-ai/) — Plattform für Datenbeschriftung und KI-Bewertung zum Trainieren von Basismodellen ![Kostenpflichtig](https://img.shields.io/badge/-Kostenpflichtig-8b949e?style=flat-square)
+- *[Alle 45 Daten-Tools auf bestofai.io ansehen →](https://bestofai.io/de/categories/data/)*
 
 ---
 
@@ -270,11 +362,11 @@ Das vollständige interaktive Verzeichnis mit Suche, Filtern und ausführlichen 
 
 > KI-Tools für Rezeptideen, Essenssuche, Ernährungsplanung und Restaurantverwaltung.
 
+- **[PlantNet](https://plantnet.org)** — [Eintrag](https://bestofai.io/de/tools/plantnet/) — KI-Pflanzenbestimmung für Naturbeobachtung und Botanik ![Kostenlos](https://img.shields.io/badge/-Kostenlos-3fb950?style=flat-square)
 - **[SideChef](https://sidechef.com)** — [Eintrag](https://bestofai.io/de/tools/sidechef/) — KI-Kochassistent und Rezeptplattform ![Freemium](https://img.shields.io/badge/-Freemium-d29922?style=flat-square)
 - **[Whisk](https://whisk.com)** — [Eintrag](https://bestofai.io/de/tools/whisk/) — KI-Rezeptempfehlungen und Essensplanung ![Freemium](https://img.shields.io/badge/-Freemium-d29922?style=flat-square)
 - **[Yuka](https://yuka.io)** — [Eintrag](https://bestofai.io/de/tools/yuka/) — KI-Scanner für Lebensmittel und Inhaltsstoffanalyse ![Kostenlos](https://img.shields.io/badge/-Kostenlos-3fb950?style=flat-square)
-- **[Lifesum](https://lifesum.com)** — [Eintrag](https://bestofai.io/de/tools/lifesum/) — Lifesum ist eine Ernährungs- und Diät-App mit Kalorienprotokoll, Makrotracking und personalisierten Ernährungsplänen.... ![Freemium](https://img.shields.io/badge/-Freemium-d29922?style=flat-square)
-- *[Alle 6 Ernährung und Gastronomie-Tools auf bestofai.io ansehen →](https://bestofai.io/de/categories/food/)*
+- *[Alle 17 Ernährung und Gastronomie-Tools auf bestofai.io ansehen →](https://bestofai.io/de/categories/food/)*
 
 ---
 
@@ -282,11 +374,11 @@ Das vollständige interaktive Verzeichnis mit Suche, Filtern und ausführlichen 
 
 > KI-Forschungstools für schnellere Literaturrecherche, Zusammenfassungen und Wissensentdeckung.
 
-- **[Inciteful](https://inciteful.xyz)** — [Eintrag](https://bestofai.io/de/tools/inciteful/) — KI-gestützte Suche nach Fachartikeln über Zitationsnetzwerke ![Kostenlos](https://img.shields.io/badge/-Kostenlos-3fb950?style=flat-square)
-- **[Iris.ai](https://iris.ai)** — [Eintrag](https://bestofai.io/de/tools/iris-ai/) — KI-Rechercheplattform für wissenschaftliche und technische Literatur ![Kostenpflichtig](https://img.shields.io/badge/-Kostenpflichtig-8b949e?style=flat-square)
-- **[OpenRead](https://openread.academy)** — [Eintrag](https://bestofai.io/de/tools/openread/) — KI-gestützter Artikel-Reader und Forschungsfragen und -antworten ![Freemium](https://img.shields.io/badge/-Freemium-d29922?style=flat-square)
-- **[Paper Digest](https://paper-digest.com)** — [Eintrag](https://bestofai.io/de/tools/paper-digest/) — KI-Tagesüberblick über die neuesten Forschungsarbeiten ![Kostenlos](https://img.shields.io/badge/-Kostenlos-3fb950?style=flat-square)
-- *[Alle 16 Forschung-Tools auf bestofai.io ansehen →](https://bestofai.io/de/categories/research-tools/)*
+- **[arXiv](https://arxiv.org)** — [Eintrag](https://bestofai.io/de/tools/arxiv/) — Open-Access-Preprint-Server für Physik, Mathematik und Informatik ![Kostenlos](https://img.shields.io/badge/-Kostenlos-3fb950?style=flat-square)
+- **[Perplexity](https://perplexity.ai)** — [Eintrag](https://bestofai.io/de/tools/perplexity-research/) — AI research assistant and search engine ![Freemium](https://img.shields.io/badge/-Freemium-d29922?style=flat-square)
+- **[SciSpace](https://scispace.com)** — [Eintrag](https://bestofai.io/de/tools/scispace/) — KI-gestützte Analyse und Erklärung wissenschaftlicher Arbeiten ![Freemium](https://img.shields.io/badge/-Freemium-d29922?style=flat-square)
+- **[Semantic Scholar](https://semanticscholar.org)** — [Eintrag](https://bestofai.io/de/tools/semantic-scholar/) — KI-gestützte wissenschaftliche Suchmaschine ![Kostenlos](https://img.shields.io/badge/-Kostenlos-3fb950?style=flat-square)
+- *[Alle 50 Forschung-Tools auf bestofai.io ansehen →](https://bestofai.io/de/categories/research-tools/)*
 
 ---
 
@@ -294,11 +386,11 @@ Das vollständige interaktive Verzeichnis mit Suche, Filtern und ausführlichen 
 
 > KI-Tools für Spieleentwicklung, NPC-Verhalten und personalisierte Spielerlebnisse.
 
-- **[Inworld AI](https://inworld.ai)** — [Eintrag](https://bestofai.io/de/tools/inworld-ai/) — KI-NPCs und interaktive Figuren für Spiele ![Kostenpflichtig](https://img.shields.io/badge/-Kostenpflichtig-8b949e?style=flat-square)
-- **[Roll20](https://roll20.net)** — [Eintrag](https://bestofai.io/de/tools/roll20/) — Virtueller Spieltisch für Online-Rollenspiele ![Freemium](https://img.shields.io/badge/-Freemium-d29922?style=flat-square)
-- **[Scenario](https://scenario.gg)** — [Eintrag](https://bestofai.io/de/tools/scenario/) — KI-Erstellung von Spielinhalten für Entwickler ![Freemium](https://img.shields.io/badge/-Freemium-d29922?style=flat-square)
-- **[Convai](https://convai.com)** — [Eintrag](https://bestofai.io/de/tools/convai/) — KI-Plattform für interaktive NPCs in Spielen und virtuellen Welten ![Freemium](https://img.shields.io/badge/-Freemium-d29922?style=flat-square)
-- *[Alle 8 Gaming-Tools auf bestofai.io ansehen →](https://bestofai.io/de/categories/gaming/)*
+- **[Unity](https://unity.com)** — [Eintrag](https://bestofai.io/de/tools/unity/) — Plattformübergreifende Game-Engine für 2D-, 3D- und Mobilspiele ![Freemium](https://img.shields.io/badge/-Freemium-d29922?style=flat-square)
+- **[Unreal Engine](https://www.unrealengine.com)** — [Eintrag](https://bestofai.io/de/tools/unreal-engine/) — 3D-Engine in Echtzeit von Epic Games für Spiele, Film und Visualisierung ![Freemium](https://img.shields.io/badge/-Freemium-d29922?style=flat-square)
+- **[AI Dungeon](https://aidungeon.com)** — [Eintrag](https://bestofai.io/de/tools/ai-dungeon/) — KI-gestütztes, endloses Text-Adventure ![Freemium](https://img.shields.io/badge/-Freemium-d29922?style=flat-square)
+- **[Charisma.ai](https://charisma.ai)** — [Eintrag](https://bestofai.io/de/tools/charisma-ai/) — KI-Figuren und Dialogsystem für Spiele ![Kostenpflichtig](https://img.shields.io/badge/-Kostenpflichtig-8b949e?style=flat-square)
+- *[Alle 21 Gaming-Tools auf bestofai.io ansehen →](https://bestofai.io/de/categories/gaming/)*
 
 ---
 
@@ -306,11 +398,11 @@ Das vollständige interaktive Verzeichnis mit Suche, Filtern und ausführlichen 
 
 > KI-Tools zur Unterstützung klinischer Entscheidungen, Patientenbegleitung und Analyse von Gesundheitsdaten.
 
-- **[AlphaFold](https://alphafold.ebi.ac.uk)** — [Eintrag](https://bestofai.io/de/tools/alphafold-ai/) — KI-System zur Vorhersage von Proteinstrukturen ![Kostenlos](https://img.shields.io/badge/-Kostenlos-3fb950?style=flat-square)
-- **[Doximity](https://doximity.com)** — [Eintrag](https://bestofai.io/de/tools/doximity/) — Berufsnetzwerk und Werkzeuge für Ärzte mit KI-Unterstützung ![Freemium](https://img.shields.io/badge/-Freemium-d29922?style=flat-square)
-- **[Insilico Medicine](https://insilico.com)** — [Eintrag](https://bestofai.io/de/tools/insilico-medicine/) — KI-Plattform zur Wirkstoffentdeckung und Arzneimittelentwicklung ![Kostenpflichtig](https://img.shields.io/badge/-Kostenpflichtig-8b949e?style=flat-square)
-- **[IQVIA](https://www.iqvia.com)** — [Eintrag](https://bestofai.io/de/tools/iqvia/) — Daten, Analysen und klinische Forschungsdienste im Gesundheitswesen ![Kostenpflichtig](https://img.shields.io/badge/-Kostenpflichtig-8b949e?style=flat-square)
-- *[Alle 27 Gesundheitswesen-Tools auf bestofai.io ansehen →](https://bestofai.io/de/categories/healthcare/)*
+- **[Epic](https://www.epic.com)** — [Eintrag](https://bestofai.io/de/tools/epic-systems/) — Elektronische Patientenakte für große Krankenhäuser und Gesundheitssysteme ![Kostenpflichtig](https://img.shields.io/badge/-Kostenpflichtig-8b949e?style=flat-square)
+- **[UpToDate](https://www.wolterskluwer.com/en/solutions/uptodate)** — [Eintrag](https://bestofai.io/de/tools/uptodate/) — Klinische Entscheidungshilfe mit evidenzbasierten medizinischen Themen ![Kostenpflichtig](https://img.shields.io/badge/-Kostenpflichtig-8b949e?style=flat-square)
+- **[Abridge](https://abridge.com)** — [Eintrag](https://bestofai.io/de/tools/abridge-ai/) — KI-Zusammenfassung medizinischer Gespräche für Kliniker:innen ![Kostenpflichtig](https://img.shields.io/badge/-Kostenpflichtig-8b949e?style=flat-square)
+- **[Ada Health](https://ada.com)** — [Eintrag](https://bestofai.io/de/tools/ada-health/) — KI-Symptomcheck und Gesundheitsbewertung ![Kostenlos](https://img.shields.io/badge/-Kostenlos-3fb950?style=flat-square)
+- *[Alle 65 Gesundheitswesen-Tools auf bestofai.io ansehen →](https://bestofai.io/de/categories/healthcare/)*
 
 ---
 
@@ -318,11 +410,11 @@ Das vollständige interaktive Verzeichnis mit Suche, Filtern und ausführlichen 
 
 > KI-Tools für Logos, Illustrationen, Banner und visuelle Inhalte.
 
-- **[Procreate](https://procreate.com)** — [Eintrag](https://bestofai.io/de/tools/procreate/) — App für digitales Malen und Illustration auf dem iPad ![Kostenpflichtig](https://img.shields.io/badge/-Kostenpflichtig-8b949e?style=flat-square)
-- **[Coolors](https://coolors.co)** — [Eintrag](https://bestofai.io/de/tools/coolors/) — Farbpalettengenerator für Designer ![Freemium](https://img.shields.io/badge/-Freemium-d29922?style=flat-square)
-- **[Inkscape](https://inkscape.org)** — [Eintrag](https://bestofai.io/de/tools/inkscape/) — Kostenloser Open-Source-Vektorgrafikeditor ![Kostenlos](https://img.shields.io/badge/-Kostenlos-3fb950?style=flat-square)
-- **[Khroma](https://khroma.co)** — [Eintrag](https://bestofai.io/de/tools/khroma/) — KI-Farbpalettengenerator, der persönliche Vorlieben lernt ![Kostenlos](https://img.shields.io/badge/-Kostenlos-3fb950?style=flat-square)
-- *[Alle 10 Grafikdesign-Tools auf bestofai.io ansehen →](https://bestofai.io/de/categories/graphic-design/)*
+- **[Canva](https://canva.com)** — [Eintrag](https://bestofai.io/de/tools/canva/) — KI-gestützte Grafikdesign-Plattform mit Vorlagen und Werkzeugen ![Freemium](https://img.shields.io/badge/-Freemium-d29922?style=flat-square)
+- **[Figma](https://figma.com)** — [Eintrag](https://bestofai.io/de/tools/figma/) — Kollaborative Designplattform mit KI-Funktionen ![Freemium](https://img.shields.io/badge/-Freemium-d29922?style=flat-square)
+- **[Adobe Express](https://express.adobe.com)** — [Eintrag](https://bestofai.io/de/tools/adobe-express/) — Schnelle KI-Inhaltserstellung für soziale Medien und Marketing ![Freemium](https://img.shields.io/badge/-Freemium-d29922?style=flat-square)
+- **[Adobe Illustrator](https://www.adobe.com/products/illustrator.html)** — [Eintrag](https://bestofai.io/de/tools/adobe-illustrator/) — Vektorzeichenprogramm nach Branchenstandard ![Kostenpflichtig](https://img.shields.io/badge/-Kostenpflichtig-8b949e?style=flat-square)
+- *[Alle 35 Grafikdesign-Tools auf bestofai.io ansehen →](https://bestofai.io/de/categories/graphic-design/)*
 
 ---
 
@@ -330,11 +422,11 @@ Das vollständige interaktive Verzeichnis mit Suche, Filtern und ausführlichen 
 
 > KI-Tools zur Automatisierung des Kundenservice mit Chatbots, Ticketzuweisung und Helpdesk-Abläufen.
 
-- **[Gorgias](https://gorgias.com)** — [Eintrag](https://bestofai.io/de/tools/gorgias/) — KI-gestützter Kundensupport-Helpdesk für E-Commerce-Marken ![Kostenpflichtig](https://img.shields.io/badge/-Kostenpflichtig-8b949e?style=flat-square)
-- **[Observe.AI](https://observe.ai)** — [Eintrag](https://bestofai.io/de/tools/observe-ai/) — KI-Qualitätssicherung für Kontaktcenter ![Kostenpflichtig](https://img.shields.io/badge/-Kostenpflichtig-8b949e?style=flat-square)
-- **[Tidio](https://tidio.com)** — [Eintrag](https://bestofai.io/de/tools/tidio/) — KI-Chatbot für Kundensupport in kleinen Unternehmen ![Freemium](https://img.shields.io/badge/-Freemium-d29922?style=flat-square)
-- **[Aisera](https://aisera.com)** — [Eintrag](https://bestofai.io/de/tools/aisera/) — KI-Agenten für Kunden- und Mitarbeiterservice in Unternehmen ![Kostenpflichtig](https://img.shields.io/badge/-Kostenpflichtig-8b949e?style=flat-square)
-- *[Alle 16 Kundenservice-Tools auf bestofai.io ansehen →](https://bestofai.io/de/categories/customer-support/)*
+- **[Drift](https://drift.com)** — [Eintrag](https://bestofai.io/de/tools/drift/) — Conversational Marketing und KI-Vertriebsassistent ![Kostenpflichtig](https://img.shields.io/badge/-Kostenpflichtig-8b949e?style=flat-square)
+- **[Freshdesk](https://freshdesk.com)** — [Eintrag](https://bestofai.io/de/tools/freshdesk/) — KI-gestützte Kundenservice-Software mit Automatisierung ![Freemium](https://img.shields.io/badge/-Freemium-d29922?style=flat-square)
+- **[Intercom](https://intercom.com)** — [Eintrag](https://bestofai.io/de/tools/intercom/) — KI-gestützte Plattform für Kundenkommunikation und Support ![Kostenpflichtig](https://img.shields.io/badge/-Kostenpflichtig-8b949e?style=flat-square)
+- **[Zendesk](https://zendesk.com)** — [Eintrag](https://bestofai.io/de/tools/zendesk/) — KI-gestützte Plattform für Kundenservice und Support ![Kostenpflichtig](https://img.shields.io/badge/-Kostenpflichtig-8b949e?style=flat-square)
+- *[Alle 41 Kundenservice-Tools auf bestofai.io ansehen →](https://bestofai.io/de/categories/customer-support/)*
 
 ---
 
@@ -342,8 +434,11 @@ Das vollständige interaktive Verzeichnis mit Suche, Filtern und ausführlichen 
 
 > KI-Suchmaschinen, die passende Unternehmen und Dienstleistungen in der Nähe finden.
 
+- **[Apple Maps](https://maps.apple.com)** — [Eintrag](https://bestofai.io/de/tools/apple-maps/) — Kartendienst von Apple mit lokaler Suche ![Kostenlos](https://img.shields.io/badge/-Kostenlos-3fb950?style=flat-square)
+- **[Foursquare](https://foursquare.com)** — [Eintrag](https://bestofai.io/de/tools/foursquare/) — Standortbezogene soziale Netzwerke und lokale Entdeckungen ![Kostenlos](https://img.shields.io/badge/-Kostenlos-3fb950?style=flat-square)
 - **[Google Maps](https://maps.google.com)** — [Eintrag](https://bestofai.io/de/tools/google-maps/) — Umfassender Kartendienst mit Informationen zu lokalen Unternehmen ![Kostenlos](https://img.shields.io/badge/-Kostenlos-3fb950?style=flat-square)
-- *[Alle 1 Lokale Suchmaschinen-Tools auf bestofai.io ansehen →](https://bestofai.io/de/categories/local-search-engines/)*
+- **[Waze](https://www.waze.com)** — [Eintrag](https://bestofai.io/de/tools/waze/) — Communitybasierte Navigations-App mit Live-Verkehrsmeldungen ![Kostenlos](https://img.shields.io/badge/-Kostenlos-3fb950?style=flat-square)
+- *[Alle 5 Lokale Suchmaschinen-Tools auf bestofai.io ansehen →](https://bestofai.io/de/categories/local-search-engines/)*
 
 ---
 
@@ -351,11 +446,11 @@ Das vollständige interaktive Verzeichnis mit Suche, Filtern und ausführlichen 
 
 > KI-Marketingtools für Kampagnenautomatisierung, Analysen und personalisierte Kundenansprache.
 
+- **[HubSpot](https://hubspot.com)** — [Eintrag](https://bestofai.io/de/tools/hubspot/) — KI-gestützte Plattform für Marketing, Vertrieb und Kundenservice ![Freemium](https://img.shields.io/badge/-Freemium-d29922?style=flat-square)
+- **[Typeform](https://typeform.com)** — [Eintrag](https://bestofai.io/de/tools/typeform/) — Typeform ist ein Formular- und Umfragetool, das Fragen einzeln und im Gesprächsstil anzeigt. Es unterstützt Logik, ![Freemium](https://img.shields.io/badge/-Freemium-d29922?style=flat-square)
+- **[6sense](https://6sense.com)** — [Eintrag](https://bestofai.io/de/tools/6sense-ai/) — KI-Plattform für B2B-Kundenansprache und Kaufabsichtsdaten ![Kostenpflichtig](https://img.shields.io/badge/-Kostenpflichtig-8b949e?style=flat-square)
 - **[Crayon](https://crayon.co)** — [Eintrag](https://bestofai.io/de/tools/crayon/) — KI-Plattform für Wettbewerbsbeobachtung ![Kostenpflichtig](https://img.shields.io/badge/-Kostenpflichtig-8b949e?style=flat-square)
-- **[Jasper](https://jasper.ai)** — [Eintrag](https://bestofai.io/de/tools/jasper-marketing/) — KI-Marketingplattform für Kampagnen und Inhalte ![Kostenpflichtig](https://img.shields.io/badge/-Kostenpflichtig-8b949e?style=flat-square)
-- **[Optimizely](https://www.optimizely.com)** — [Eintrag](https://bestofai.io/de/tools/optimizely/) — Experimentier- und Contentplattform für digitale Teams ![Kostenpflichtig](https://img.shields.io/badge/-Kostenpflichtig-8b949e?style=flat-square)
-- **[Keap](https://keap.com)** — [Eintrag](https://bestofai.io/de/tools/keap/) — CRM und Marketingautomatisierung für kleine Unternehmen ![Kostenpflichtig](https://img.shields.io/badge/-Kostenpflichtig-8b949e?style=flat-square)
-- *[Alle 15 Marketing-Tools auf bestofai.io ansehen →](https://bestofai.io/de/categories/marketing/)*
+- *[Alle 43 Marketing-Tools auf bestofai.io ansehen →](https://bestofai.io/de/categories/marketing/)*
 
 ---
 
@@ -363,11 +458,11 @@ Das vollständige interaktive Verzeichnis mit Suche, Filtern und ausführlichen 
 
 > KI-Tools für Transkription, Notizen, Aufgabenverfolgung und automatische Nachbereitung von Meetings.
 
-- **[Grain](https://grain.com)** — [Eintrag](https://bestofai.io/de/tools/grain/) — KI-gestützter Meeting-Recorder und Gesprächsanalyse ![Kostenpflichtig](https://img.shields.io/badge/-Kostenpflichtig-8b949e?style=flat-square)
-- **[Noty.ai](https://noty.ai)** — [Eintrag](https://bestofai.io/de/tools/noty-ai/) — KI-Meetingnotizen und Aufgabenextraktion für Google Meet ![Freemium](https://img.shields.io/badge/-Freemium-d29922?style=flat-square)
-- **[Read AI](https://read.ai)** — [Eintrag](https://bestofai.io/de/tools/read-ai/) — KI-Meetingassistent mit Engagement-Bewertung ![Freemium](https://img.shields.io/badge/-Freemium-d29922?style=flat-square)
-- **[Supernormal](https://supernormal.com)** — [Eintrag](https://bestofai.io/de/tools/supernormal/) — KI-Notizassistent, der Meetingnotizen automatisch erstellt ![Freemium](https://img.shields.io/badge/-Freemium-d29922?style=flat-square)
-- *[Alle 14 Meeting-Assistenten-Tools auf bestofai.io ansehen →](https://bestofai.io/de/categories/meeting-assistants/)*
+- **[Zoom AI Companion](https://zoom.us/ai-assistant)** — [Eintrag](https://bestofai.io/de/tools/zoom-ai/) — In Zoom integrierter KI-Assistent für Zusammenfassungen und Entwürfe ![Freemium](https://img.shields.io/badge/-Freemium-d29922?style=flat-square)
+- **[Fireflies.ai](https://fireflies.ai)** — [Eintrag](https://bestofai.io/de/tools/fireflies-ai/) — KI-Notizassistent für Besprechungen mit Transkription und Analyse ![Freemium](https://img.shields.io/badge/-Freemium-d29922?style=flat-square)
+- **[Otter.ai](https://otter.ai)** — [Eintrag](https://bestofai.io/de/tools/otter-ai/) — KI-Assistent für Besprechungstranskription und Notizen ![Freemium](https://img.shields.io/badge/-Freemium-d29922?style=flat-square)
+- **[Avoma](https://avoma.com)** — [Eintrag](https://bestofai.io/de/tools/avoma/) — KI-Meetingassistent mit Coaching und Vertriebsanalysen ![Freemium](https://img.shields.io/badge/-Freemium-d29922?style=flat-square)
+- *[Alle 24 Meeting-Assistenten-Tools auf bestofai.io ansehen →](https://bestofai.io/de/categories/meeting-assistants/)*
 
 ---
 
@@ -375,10 +470,11 @@ Das vollständige interaktive Verzeichnis mit Suche, Filtern und ausführlichen 
 
 > KI-Assistenten für Terminplanung, Erinnerungen und die freihändige Organisation des Alltags.
 
-- **[Alexa AI](https://amazon.com/alexa)** — [Eintrag](https://bestofai.io/de/tools/alexa-ai/) — Sprachassistent von Amazon für Echo-Geräte und Smart Homes ![Freemium](https://img.shields.io/badge/-Freemium-d29922?style=flat-square)
-- **[CC](https://labs.google.com/)** — [Eintrag](https://bestofai.io/de/tools/google-cc/) — Google-Labs-Agent für gemeinsame Kalender und Haushaltsaufgaben ![Kostenlos](https://img.shields.io/badge/-Kostenlos-3fb950?style=flat-square)
-- **[Littlebird](https://littlebird.ai)** — [Eintrag](https://bestofai.io/de/tools/littlebird-ai/) — Immer verfügbarer, kontextsensitiver KI-Assistent für den Arbeitsablauf ![Freemium](https://img.shields.io/badge/-Freemium-d29922?style=flat-square)
-- *[Alle 3 Persönliche Assistenten-Tools auf bestofai.io ansehen →](https://bestofai.io/de/categories/personal-assistants/)*
+- **[Google Assistant](https://assistant.google.com)** — [Eintrag](https://bestofai.io/de/tools/google-assistant/) — KI-Sprachassistent für Smart-Home-Geräte und Aufgaben ![Kostenlos](https://img.shields.io/badge/-Kostenlos-3fb950?style=flat-square)
+- **[Siri](https://apple.com/siri)** — [Eintrag](https://bestofai.io/de/tools/siri/) — Apples KI-Sprachassistent für iOS und macOS ![Kostenlos](https://img.shields.io/badge/-Kostenlos-3fb950?style=flat-square)
+- **[Meta AI](https://ai.meta.com)** — [Eintrag](https://bestofai.io/de/tools/meta-ai/) — KI-Assistent von Meta in Facebook, Instagram und WhatsApp ![Kostenlos](https://img.shields.io/badge/-Kostenlos-3fb950?style=flat-square)
+- **[Replika](https://replika.ai)** — [Eintrag](https://bestofai.io/de/tools/replika/) — KI-Begleiter und persönlicher Chatbot ![Freemium](https://img.shields.io/badge/-Freemium-d29922?style=flat-square)
+- *[Alle 16 Persönliche Assistenten-Tools auf bestofai.io ansehen →](https://bestofai.io/de/categories/personal-assistants/)*
 
 ---
 
@@ -386,11 +482,11 @@ Das vollständige interaktive Verzeichnis mit Suche, Filtern und ausführlichen 
 
 > KI-Rechtstools für Vertragsanalyse, juristische Recherche und Dokumententwürfe.
 
+- **[Casetext](https://casetext.com)** — [Eintrag](https://bestofai.io/de/tools/casetext/) — Juristischer KI-Assistent für Recherche, Verträge und Vorbereitung von Zeugenaussagen ![Kostenpflichtig](https://img.shields.io/badge/-Kostenpflichtig-8b949e?style=flat-square)
+- **[Clio](https://www.clio.com)** — [Eintrag](https://bestofai.io/de/tools/clio/) — Praxisverwaltungssoftware für Anwaltskanzleien ![Kostenpflichtig](https://img.shields.io/badge/-Kostenpflichtig-8b949e?style=flat-square)
 - **[DoNotPay](https://donotpay.com)** — [Eintrag](https://bestofai.io/de/tools/donotpay/) — KI-Assistent für Verbraucherrechte und Rechtsfragen ![Kostenpflichtig](https://img.shields.io/badge/-Kostenpflichtig-8b949e?style=flat-square)
 - **[Harvey](https://harvey.ai)** — [Eintrag](https://bestofai.io/de/tools/harvey/) — KI-Rechtsassistent für Kanzleien und Juristen ![Kostenpflichtig](https://img.shields.io/badge/-Kostenpflichtig-8b949e?style=flat-square)
-- **[Robin AI](https://robinai.com)** — [Eintrag](https://bestofai.io/de/tools/robin-ai/) — KI-gestützte Vertragsprüfung und Verhandlung ![Kostenpflichtig](https://img.shields.io/badge/-Kostenpflichtig-8b949e?style=flat-square)
-- **[LegalZoom](https://www.legalzoom.com)** — [Eintrag](https://bestofai.io/de/tools/legalzoom/) — Online-Rechtsdokumente und Unternehmensgründung ![Kostenpflichtig](https://img.shields.io/badge/-Kostenpflichtig-8b949e?style=flat-square)
-- *[Alle 12 Rechtsassistenz-Tools auf bestofai.io ansehen →](https://bestofai.io/de/categories/legal-assistants/)*
+- *[Alle 28 Rechtsassistenz-Tools auf bestofai.io ansehen →](https://bestofai.io/de/categories/legal-assistants/)*
 
 ---
 
@@ -398,11 +494,11 @@ Das vollständige interaktive Verzeichnis mit Suche, Filtern und ausführlichen 
 
 > KI-SEO-Tools für Keyword-Recherche, Inhaltsoptimierung und bessere Suchmaschinenplatzierungen.
 
-- **[Alli AI](https://alliai.com)** — [Eintrag](https://bestofai.io/de/tools/alli-ai/) — Alli AI hilft SEO-Teams, Änderungen an Seiten und Metadaten vorzunehmen, zu testen und auf vielen URLs auszurollen. ![Kostenpflichtig](https://img.shields.io/badge/-Kostenpflichtig-8b949e?style=flat-square)
-- **[Mangools](https://mangools.com)** — [Eintrag](https://bestofai.io/de/tools/mangools/) — Einsteigerfreundliche SEO-Werkzeuge für Keywords und SERP-Analysen ![Kostenpflichtig](https://img.shields.io/badge/-Kostenpflichtig-8b949e?style=flat-square)
-- **[SpyFu](https://www.spyfu.com)** — [Eintrag](https://bestofai.io/de/tools/spyfu/) — Werkzeug zur Recherche von Wettbewerber-Keywords und Anzeigen ![Freemium](https://img.shields.io/badge/-Freemium-d29922?style=flat-square)
-- **[Moz Pro](https://moz.com)** — [Eintrag](https://bestofai.io/de/tools/moz-ai/) — SEO-Softwarepaket mit KI-gestützten Erkenntnissen ![Kostenpflichtig](https://img.shields.io/badge/-Kostenpflichtig-8b949e?style=flat-square)
-- *[Alle 6 SEO-Tools auf bestofai.io ansehen →](https://bestofai.io/de/categories/seo/)*
+- **[Ahrefs](https://ahrefs.com)** — [Eintrag](https://bestofai.io/de/tools/ahrefs/) — Erweitertes SEO-Toolkit mit KI-Funktionen ![Kostenpflichtig](https://img.shields.io/badge/-Kostenpflichtig-8b949e?style=flat-square)
+- **[Clearscope](https://clearscope.io)** — [Eintrag](https://bestofai.io/de/tools/clearscope/) — KI-gestützter Content-Optimierer für SEO-Texter:innen ![Kostenpflichtig](https://img.shields.io/badge/-Kostenpflichtig-8b949e?style=flat-square)
+- **[SEMrush](https://semrush.com)** — [Eintrag](https://bestofai.io/de/tools/semrush/) — Umfangreiches SEO-Werkzeugpaket mit KI-gestützten Einblicken ![Kostenpflichtig](https://img.shields.io/badge/-Kostenpflichtig-8b949e?style=flat-square)
+- **[Surfer SEO](https://surferseo.com)** — [Eintrag](https://bestofai.io/de/tools/surfer-seo/) — KI-gestützte Optimierung und Analyse von SEO-Inhalten ![Kostenpflichtig](https://img.shields.io/badge/-Kostenpflichtig-8b949e?style=flat-square)
+- *[Alle 23 SEO-Tools auf bestofai.io ansehen →](https://bestofai.io/de/categories/seo/)*
 
 ---
 
@@ -410,11 +506,11 @@ Das vollständige interaktive Verzeichnis mit Suche, Filtern und ausführlichen 
 
 > KI-Schreibassistenten zum Entwerfen, Bearbeiten und Verbessern verschiedenster Texte.
 
-- **[Substack](https://substack.com)** — [Eintrag](https://bestofai.io/de/tools/substack/) — Newsletter-Veröffentlichung mit integrierten kostenpflichtigen Abos ![Freemium](https://img.shields.io/badge/-Freemium-d29922?style=flat-square)
-- **[Article Forge](https://articleforge.com)** — [Eintrag](https://bestofai.io/de/tools/article-forge/) — Automatische Erstellung ausführlicher Artikel anhand von Stichwörtern ![Kostenpflichtig](https://img.shields.io/badge/-Kostenpflichtig-8b949e?style=flat-square)
-- **[ChatGPT Canvas](https://openai.com/index/introducing-canvas)** — [Eintrag](https://bestofai.io/de/tools/openai-canvas/) — Gemeinsamer Schreib- und Programmierarbeitsbereich in ChatGPT ![Freemium](https://img.shields.io/badge/-Freemium-d29922?style=flat-square)
-- **[Compose AI](https://compose.ai)** — [Eintrag](https://bestofai.io/de/tools/compose-ai/) — KI-Autovervollständigung und Textgenerierung in beliebigen Textfeldern ![Freemium](https://img.shields.io/badge/-Freemium-d29922?style=flat-square)
-- *[Alle 23 Schreibassistenten-Tools auf bestofai.io ansehen →](https://bestofai.io/de/categories/writing-assistants/)*
+- **[Copy.ai](https://copy.ai)** — [Eintrag](https://bestofai.io/de/tools/copy-ai/) — KI-Copywriting für Marketing- und Vertriebsinhalte ![Freemium](https://img.shields.io/badge/-Freemium-d29922?style=flat-square)
+- **[Grammarly](https://grammarly.com)** — [Eintrag](https://bestofai.io/de/tools/grammarly/) — KI-Schreibassistent für Grammatik, Stil und Verständlichkeit ![Freemium](https://img.shields.io/badge/-Freemium-d29922?style=flat-square)
+- **[Jasper](https://jasper.ai)** — [Eintrag](https://bestofai.io/de/tools/jasper/) — KI-Schreibassistent für Marketingtexte und Content-Erstellung ![Kostenpflichtig](https://img.shields.io/badge/-Kostenpflichtig-8b949e?style=flat-square)
+- **[QuillBot](https://quillbot.com)** — [Eintrag](https://bestofai.io/de/tools/quillbot/) — KI-Werkzeug zum Umformulieren und Verbessern von Texten ![Freemium](https://img.shields.io/badge/-Freemium-d29922?style=flat-square)
+- *[Alle 54 Schreibassistenten-Tools auf bestofai.io ansehen →](https://bestofai.io/de/categories/writing-assistants/)*
 
 ---
 
@@ -422,11 +518,11 @@ Das vollständige interaktive Verzeichnis mit Suche, Filtern und ausführlichen 
 
 > KI-Suchmaschinen mit intelligenteren und kontextbezogeneren Websuchergebnissen.
 
+- **[Elasticsearch](https://www.elastic.co/elasticsearch)** — [Eintrag](https://bestofai.io/de/tools/elasticsearch/) — Verteilte Such- und Vektordatenbank-Engine ![Freemium](https://img.shields.io/badge/-Freemium-d29922?style=flat-square)
+- **[Arc Browser](https://arc.net)** — [Eintrag](https://bestofai.io/de/tools/arc-browser/) — Browser der nächsten Generation mit integrierter KI für Suche und Webnutzung ![Kostenlos](https://img.shields.io/badge/-Kostenlos-3fb950?style=flat-square)
 - **[Devv.ai](https://devv.ai)** — [Eintrag](https://bestofai.io/de/tools/devv-ai/) — KI-Suchmaschine für Entwickler:innen ![Freemium](https://img.shields.io/badge/-Freemium-d29922?style=flat-square)
-- **[Kagi](https://kagi.com)** — [Eintrag](https://bestofai.io/de/tools/kagi/) — Werbefreie Suchmaschine mit KI-Zusammenfassungen und ohne Tracking ![Kostenpflichtig](https://img.shields.io/badge/-Kostenpflichtig-8b949e?style=flat-square)
-- **[Perplexity AI](https://perplexity.ai)** — [Eintrag](https://bestofai.io/de/tools/perplexity-search/) — KI-gestützte Suchmaschine mit dialogorientierter Oberfläche ![Freemium](https://img.shields.io/badge/-Freemium-d29922?style=flat-square)
-- **[Phind](https://phind.com)** — [Eintrag](https://bestofai.io/de/tools/phind/) — KI-Suchmaschine für Entwickler und technische Fragen ![Freemium](https://img.shields.io/badge/-Freemium-d29922?style=flat-square)
-- *[Alle 8 Suchmaschinen-Tools auf bestofai.io ansehen →](https://bestofai.io/de/categories/search-engines/)*
+- **[Exa AI](https://exa.ai)** — [Eintrag](https://bestofai.io/de/tools/exa-ai/) — Semantische Such-API für KI-Anwendungen ![Freemium](https://img.shields.io/badge/-Freemium-d29922?style=flat-square)
+- *[Alle 18 Suchmaschinen-Tools auf bestofai.io ansehen →](https://bestofai.io/de/categories/search-engines/)*
 
 ---
 
@@ -435,9 +531,10 @@ Das vollständige interaktive Verzeichnis mit Suche, Filtern und ausführlichen 
 > KI-Tools für natürlichsprachliche Abfragen und Automatisierung in Tabellen.
 
 - **[Ajelix](https://ajelix.com)** — [Eintrag](https://bestofai.io/de/tools/ajelix/) — KI-Assistent für Excel- und Google-Sheets-Formeln und Tabellen ![Freemium](https://img.shields.io/badge/-Freemium-d29922?style=flat-square)
+- **[Formula Bot](https://formulabot.com)** — [Eintrag](https://bestofai.io/de/tools/formula-bot/) — KI-Generator und Erklärer für Tabellenformeln ![Freemium](https://img.shields.io/badge/-Freemium-d29922?style=flat-square)
 - **[Numerous](https://numerous.ai)** — [Eintrag](https://bestofai.io/de/tools/numerous/) — KI-Funktionen für Google Sheets und Excel ![Kostenpflichtig](https://img.shields.io/badge/-Kostenpflichtig-8b949e?style=flat-square)
 - **[Sheet+](https://sheetplus.ai)** — [Eintrag](https://bestofai.io/de/tools/sheet-plus/) — KI-gestützte Tabellenanalyse und Automatisierung ![Kostenpflichtig](https://img.shields.io/badge/-Kostenpflichtig-8b949e?style=flat-square)
-- *[Alle 3 Tabellenkalkulation-Tools auf bestofai.io ansehen →](https://bestofai.io/de/categories/spreadsheets/)*
+- *[Alle 4 Tabellenkalkulation-Tools auf bestofai.io ansehen →](https://bestofai.io/de/categories/spreadsheets/)*
 
 ---
 
@@ -448,8 +545,8 @@ Das vollständige interaktive Verzeichnis mit Suche, Filtern und ausführlichen 
 - **[OBS Studio](https://obsproject.com)** — [Eintrag](https://bestofai.io/de/tools/obs-studio/) — Kostenlose Software für Videoaufnahmen und Livestreaming ![Kostenlos](https://img.shields.io/badge/-Kostenlos-3fb950?style=flat-square)
 - **[Synthesia](https://synthesia.io)** — [Eintrag](https://bestofai.io/de/tools/synthesia/) — KI-Videoplattform mit virtuellen Präsentierenden ![Kostenpflichtig](https://img.shields.io/badge/-Kostenpflichtig-8b949e?style=flat-square)
 - **[Twitch](https://www.twitch.tv)** — [Eintrag](https://bestofai.io/de/tools/twitch/) — Livestreaming-Plattform, beliebt bei Gamern und Kreativen ![Kostenlos](https://img.shields.io/badge/-Kostenlos-3fb950?style=flat-square)
-- **[IMDbPro](https://pro.imdb.com)** — [Eintrag](https://bestofai.io/de/tools/imdbpro/) — Datenbank der Unterhaltungsbranche mit Kontakten und Filmografie ![Kostenpflichtig](https://img.shields.io/badge/-Kostenpflichtig-8b949e?style=flat-square)
-- *[Alle 5 Video-Tools auf bestofai.io ansehen →](https://bestofai.io/de/categories/video/)*
+- **[Frame.io](https://frame.io)** — [Eintrag](https://bestofai.io/de/tools/frame-io/) — Video-Review- und Kollaborationsplattform von Adobe ![Freemium](https://img.shields.io/badge/-Freemium-d29922?style=flat-square)
+- *[Alle 11 Video-Tools auf bestofai.io ansehen →](https://bestofai.io/de/categories/video/)*
 
 ---
 
@@ -457,9 +554,11 @@ Das vollständige interaktive Verzeichnis mit Suche, Filtern und ausführlichen 
 
 > KI-Wettertools für Prognosen, Klimadatenanalysen und Umweltbeobachtung.
 
+- **[AccuWeather](https://www.accuweather.com)** — [Eintrag](https://bestofai.io/de/tools/accuweather/) — Wettervorhersagen und APIs ![Freemium](https://img.shields.io/badge/-Freemium-d29922?style=flat-square)
+- **[ClimaCell](https://tomorrow.io)** — [Eintrag](https://bestofai.io/de/tools/tomorrow-io/) — KI-gestützte Wetterinformationen für Unternehmen ![Kostenpflichtig](https://img.shields.io/badge/-Kostenpflichtig-8b949e?style=flat-square)
 - **[Dark Sky](https://darksky.net)** — [Eintrag](https://bestofai.io/de/tools/dark-sky/) — Hyperlokale Wettervorhersagen mit KI-Prognosen ![Kostenpflichtig](https://img.shields.io/badge/-Kostenpflichtig-8b949e?style=flat-square)
-- **[WeatherBug](https://weatherbug.com)** — [Eintrag](https://bestofai.io/de/tools/weatherbug/) — KI-gestützte Wettervorhersagen und Warnmeldungen ![Freemium](https://img.shields.io/badge/-Freemium-d29922?style=flat-square)
-- *[Alle 2 Wetter-Tools auf bestofai.io ansehen →](https://bestofai.io/de/categories/weather/)*
+- **[ECMWF](https://www.ecmwf.int)** — [Eintrag](https://bestofai.io/de/tools/ecmwf/) — Europäisches Zentrum für Wettervorhersagen und Datenanbieter ![Freemium](https://img.shields.io/badge/-Freemium-d29922?style=flat-square)
+- *[Alle 7 Wetter-Tools auf bestofai.io ansehen →](https://bestofai.io/de/categories/weather/)*
 
 ---
 
@@ -467,9 +566,11 @@ Das vollständige interaktive Verzeichnis mit Suche, Filtern und ausführlichen 
 
 > KI-Tools für akademische Forschung, Zitationsverwaltung, Literaturrecherche und wissenschaftliches Schreiben.
 
+- **[Consensus](https://consensus.app)** — [Eintrag](https://bestofai.io/de/tools/consensus/) — KI-Suchmaschine für wissenschaftliche Arbeiten ![Freemium](https://img.shields.io/badge/-Freemium-d29922?style=flat-square)
+- **[Elicit](https://elicit.org)** — [Eintrag](https://bestofai.io/de/tools/elicit/) — KI-Rechercheassistent zum Finden und Zusammenfassen wissenschaftlicher Arbeiten ![Freemium](https://img.shields.io/badge/-Freemium-d29922?style=flat-square)
+- **[Litmaps](https://litmaps.com)** — [Eintrag](https://bestofai.io/de/tools/litmaps/) — Visuelle Literaturkarten für wissenschaftliche Recherche ![Freemium](https://img.shields.io/badge/-Freemium-d29922?style=flat-square)
 - **[ResearchRabbit](https://researchrabbitapp.com)** — [Eintrag](https://bestofai.io/de/tools/research-rabbit/) — KI-gestützte Forschungssuche und Empfehlungen für wissenschaftliche Arbeiten ![Kostenlos](https://img.shields.io/badge/-Kostenlos-3fb950?style=flat-square)
-- **[Scoir](https://scoir.com)** — [Eintrag](https://bestofai.io/de/tools/scoir/) — Plattform für Studienwahl und Bewerbungsverwaltung an Schulen ![Kostenpflichtig](https://img.shields.io/badge/-Kostenpflichtig-8b949e?style=flat-square)
-- *[Alle 2 Wissenschaft-Tools auf bestofai.io ansehen →](https://bestofai.io/de/categories/academia/)*
+- *[Alle 9 Wissenschaft-Tools auf bestofai.io ansehen →](https://bestofai.io/de/categories/academia/)*
 
 ---
 
@@ -477,11 +578,11 @@ Das vollständige interaktive Verzeichnis mit Suche, Filtern und ausführlichen 
 
 > KI-Grundlagenmodelle und große Sprachmodelle für die nächste Generation von KI-Anwendungen.
 
-- **[Aleph Alpha](https://aleph-alpha.com)** — [Eintrag](https://bestofai.io/de/tools/aleph-alpha/) — Deutsches KI-Unternehmen für souveräne Unternehmensplattformen ![Kostenpflichtig](https://img.shields.io/badge/-Kostenpflichtig-8b949e?style=flat-square)
-- **[Lambda Labs](https://lambdalabs.com)** — [Eintrag](https://bestofai.io/de/tools/lambda-labs/) — GPU-Cloud und Workstations für Deep Learning ![Kostenpflichtig](https://img.shields.io/badge/-Kostenpflichtig-8b949e?style=flat-square)
-- **[CoreWeave](https://coreweave.com)** — [Eintrag](https://bestofai.io/de/tools/coreweave-ai/) — GPU-Cloudinfrastruktur für KI-Arbeitslasten ![Kostenpflichtig](https://img.shields.io/badge/-Kostenpflichtig-8b949e?style=flat-square)
-- **[Modal](https://modal.com)** — [Eintrag](https://bestofai.io/de/tools/modal-ai/) — Serverlose GPU-Cloud für KI- und Datenarbeitslasten ![Freemium](https://img.shields.io/badge/-Freemium-d29922?style=flat-square)
-- *[Alle 7 Modelle-Tools auf bestofai.io ansehen →](https://bestofai.io/de/categories/models/)*
+- **[AI21 Labs](https://ai21.com)** — [Eintrag](https://bestofai.io/de/tools/ai21-labs/) — Enterprise-KI-Plattform mit hybriden State-Space-Modellen der Jamba-Familie ![Freemium](https://img.shields.io/badge/-Freemium-d29922?style=flat-square)
+- **[Cohere](https://cohere.com)** — [Eintrag](https://bestofai.io/de/tools/cohere/) — Enterprise-LLMs für Suche, Zusammenfassungen und Klassifizierung ![Kostenpflichtig](https://img.shields.io/badge/-Kostenpflichtig-8b949e?style=flat-square)
+- **[Hugging Face](https://huggingface.co)** — [Eintrag](https://bestofai.io/de/tools/hugging-face/) — Die KI-Community-Plattform für Modelle, Datensätze und Spaces ![Freemium](https://img.shields.io/badge/-Freemium-d29922?style=flat-square)
+- **[01.AI](https://01.ai)** — [Eintrag](https://bestofai.io/de/tools/01-ai/) — Open-Source-Yi-Sprachmodelle von 01.AI ![Kostenlos](https://img.shields.io/badge/-Kostenlos-3fb950?style=flat-square)
+- *[Alle 17 Modelle-Tools auf bestofai.io ansehen →](https://bestofai.io/de/categories/models/)*
 
 ---
 
@@ -489,11 +590,11 @@ Das vollständige interaktive Verzeichnis mit Suche, Filtern und ausführlichen 
 
 > Umfassende Verzeichnisse und Übersichten zu KI-Tools und -Diensten.
 
+- **[Best of AI](https://bestofai.io)** — [Eintrag](https://bestofai.io/de/tools/best-of-ai/) — Quelloffenes Verzeichnis ausgewählter und bewerteter KI-Werkzeuge ![Kostenlos](https://img.shields.io/badge/-Kostenlos-3fb950?style=flat-square)
+- **[LMArena](https://arena.ai)** — [Eintrag](https://bestofai.io/de/tools/lmarena/) — Durch Abstimmungen erstellte Rangliste für den direkten Vergleich von KI-Modellen ![Kostenlos](https://img.shields.io/badge/-Kostenlos-3fb950?style=flat-square)
 - **[Product Hunt](https://www.producthunt.com)** — [Eintrag](https://bestofai.io/de/tools/product-hunt/) — Täglich sortierte Starts neuer Technologieprodukte, darunter KI-Werkzeuge ![Kostenlos](https://img.shields.io/badge/-Kostenlos-3fb950?style=flat-square)
-- **[Altern](https://altern.ai)** — [Eintrag](https://bestofai.io/de/tools/altern/) — Verzeichnis und Entdeckungsplattform für KI-Tools ![Kostenlos](https://img.shields.io/badge/-Kostenlos-3fb950?style=flat-square)
-- **[AlternativeTo](https://alternativeto.net)** — [Eintrag](https://bestofai.io/de/tools/alternativeto/) — Community-Verzeichnis für Software und deren Alternativen ![Kostenlos](https://img.shields.io/badge/-Kostenlos-3fb950?style=flat-square)
-- **[AI Directory](https://aidirectory.website)** — [Eintrag](https://bestofai.io/de/tools/ai-directory/) — Verzeichnis für KI-Werkzeuge ![Kostenlos](https://img.shields.io/badge/-Kostenlos-3fb950?style=flat-square)
-- *[Alle 10 KI-Verzeichnisse-Tools auf bestofai.io ansehen →](https://bestofai.io/de/categories/ai-directories/)*
+- **[AI For Developer](https://aifordevelopers.org)** — [Eintrag](https://bestofai.io/de/tools/ai-for-developer/) — KI-Tools und Ressourcen speziell für Entwickler:innen ![Kostenlos](https://img.shields.io/badge/-Kostenlos-3fb950?style=flat-square)
+- *[Alle 22 KI-Verzeichnisse-Tools auf bestofai.io ansehen →](https://bestofai.io/de/categories/ai-directories/)*
 
 ---
 
@@ -501,8 +602,9 @@ Das vollständige interaktive Verzeichnis mit Suche, Filtern und ausführlichen 
 
 > Zusätzliche Tools und Ressourcen.
 
+- **[GCS Cheats](https://gcscheats.com/)** — [Eintrag](https://bestofai.io/de/tools/gcs-cheats/) — Spiel-Cheats und Modifikationen für Online-Multiplayer-Spiele ![Kostenpflichtig](https://img.shields.io/badge/-Kostenpflichtig-8b949e?style=flat-square)
 - **[Marketinguys](https://marketinguys.com)** — [Eintrag](https://bestofai.io/de/tools/marketinguys/) — Marketingfachleute und Kreativagenturen entdecken und kontaktieren ![Kostenlos](https://img.shields.io/badge/-Kostenlos-3fb950?style=flat-square)
-- *[Alle 1 Weitere Tools-Tools auf bestofai.io ansehen →](https://bestofai.io/de/categories/others/)*
+- *[Alle 2 Weitere Tools-Tools auf bestofai.io ansehen →](https://bestofai.io/de/categories/others/)*
 
 ---
 
@@ -510,11 +612,23 @@ Das vollständige interaktive Verzeichnis mit Suche, Filtern und ausführlichen 
 
 > KI-Tools für 3D-Modellierung, Rendering, Texturierung und automatisiertes Design.
 
-- **[Kaedim](https://kaedim3d.com)** — [Eintrag](https://bestofai.io/de/tools/kaedim/) — KI-Generierung von 3D-Modellen aus 2D-Bildern ![Kostenpflichtig](https://img.shields.io/badge/-Kostenpflichtig-8b949e?style=flat-square)
-- **[Tripo3D](https://tripo3d.ai)** — [Eintrag](https://bestofai.io/de/tools/tripo3d/) — Schnelle KI-Generierung von 3D-Assets für Spiele und AR ![Freemium](https://img.shields.io/badge/-Freemium-d29922?style=flat-square)
-- **[KeyShot](https://www.keyshot.com)** — [Eintrag](https://bestofai.io/de/tools/keyshot/) — Echtzeit-3D-Rendering für Produktvisualisierung ![Kostenpflichtig](https://img.shields.io/badge/-Kostenpflichtig-8b949e?style=flat-square)
-- **[CSM AI](https://csm.ai)** — [Eintrag](https://bestofai.io/de/tools/csm-ai/) — KI verwandelt Bilder und Text in 3D-Modelle ![Freemium](https://img.shields.io/badge/-Freemium-d29922?style=flat-square)
-- *[Alle 8 3D-Tools auf bestofai.io ansehen →](https://bestofai.io/de/categories/3d/)*
+- **[Blender](https://www.blender.org)** — [Eintrag](https://bestofai.io/de/tools/blender/) — Kostenlose Open-Source-Suite für 3D-Erstellung ![Kostenlos](https://img.shields.io/badge/-Kostenlos-3fb950?style=flat-square)
+- **[Adobe Substance 3D](https://www.adobe.com/products/substance3d.html)** — [Eintrag](https://bestofai.io/de/tools/adobe-substance-3d/) — Werkzeuge für Texturierung, Materialerstellung und 3D-Szenen für Künstler ![Kostenpflichtig](https://img.shields.io/badge/-Kostenpflichtig-8b949e?style=flat-square)
+- **[Alpha3D](https://alpha3d.io)** — [Eintrag](https://bestofai.io/de/tools/alpha3d/) — 2D-Produktbilder mit KI in 3D-Modelle umwandeln ![Freemium](https://img.shields.io/badge/-Freemium-d29922?style=flat-square)
+- **[Autodesk Fusion](https://www.autodesk.com/products/fusion-360/overview)** — [Eintrag](https://bestofai.io/de/tools/autodesk-fusion/) — Cloudverbundenes CAD, CAM und Simulation mit generativem Design ![Freemium](https://img.shields.io/badge/-Freemium-d29922?style=flat-square)
+- *[Alle 27 3D-Tools auf bestofai.io ansehen →](https://bestofai.io/de/categories/3d/)*
+
+---
+
+## [3D-Druck](https://bestofai.io/de/categories/3d-printing/)
+
+> KI-Tools für generatives Design, Modellvorbereitung und additive Fertigung.
+
+- **[Bambu Studio](https://bambulab.com/en/software/bambuStudio)** — [Eintrag](https://bestofai.io/de/tools/bambu-studio/) — Kostenlose Slicer-Software für Bambu-Lab-Drucker mit KI-Druckoptimierung ![Kostenlos](https://img.shields.io/badge/-Kostenlos-3fb950?style=flat-square)
+- **[PrusaSlicer](https://www.prusa3d.com/page/prusaslicer_424/)** — [Eintrag](https://bestofai.io/de/tools/prusaslicer/) — Open-Source-Slicer von Prusa Research für FDM-, SLA- und SLS-Druckabläufe ![Kostenlos](https://img.shields.io/badge/-Kostenlos-3fb950?style=flat-square)
+- **[Ultimaker Cura](https://ultimaker.com/software/ultimaker-cura/)** — [Eintrag](https://bestofai.io/de/tools/ultimaker-cura/) — Kostenloser Open-Source-Slicer für den 3D-Druck, weltweit von Millionen Maker:innen und Fachleuten genutzt ![Kostenlos](https://img.shields.io/badge/-Kostenlos-3fb950?style=flat-square)
+- **[OrcaSlicer](https://github.com/SoftFever/OrcaSlicer)** — [Eintrag](https://bestofai.io/de/tools/orca-slicer/) — Open-Source-Slicer für den 3D-Druck, aus Bambu Studio hervorgegangen ![Kostenlos](https://img.shields.io/badge/-Kostenlos-3fb950?style=flat-square)
+- *[Alle 4 3D-Druck-Tools auf bestofai.io ansehen →](https://bestofai.io/de/categories/3d-printing/)*
 
 ---
 
@@ -522,8 +636,11 @@ Das vollständige interaktive Verzeichnis mit Suche, Filtern und ausführlichen 
 
 > KI-Tools für API-Design, Tests, Dokumentation und Verwaltung.
 
+- **[Postman](https://www.postman.com)** — [Eintrag](https://bestofai.io/de/tools/postman/) — Die weltweit beliebteste API-Plattform zum Entwickeln, Testen und Dokumentieren von APIs ![Freemium](https://img.shields.io/badge/-Freemium-d29922?style=flat-square)
 - **[Insomnia](https://insomnia.rest)** — [Eintrag](https://bestofai.io/de/tools/insomnia/) — Open-Source-API-Client zum Entwerfen, Debuggen und Testen von APIs ![Freemium](https://img.shields.io/badge/-Freemium-d29922?style=flat-square)
-- *[Alle 1 API-Tools-Tools auf bestofai.io ansehen →](https://bestofai.io/de/categories/api-tools/)*
+- **[RapidAPI](https://rapidapi.com)** — [Eintrag](https://bestofai.io/de/tools/rapidapi/) — Der weltweit größte API-Hub: APIs entdecken, testen und integrieren ![Freemium](https://img.shields.io/badge/-Freemium-d29922?style=flat-square)
+- **[Bruno](https://www.usebruno.com)** — [Eintrag](https://bestofai.io/de/tools/bruno/) — Open-Source-API-Client, der Sammlungen als einfache Dateien speichert ![Freemium](https://img.shields.io/badge/-Freemium-d29922?style=flat-square)
+- *[Alle 4 API-Tools-Tools auf bestofai.io ansehen →](https://bestofai.io/de/categories/api-tools/)*
 
 ---
 
@@ -531,9 +648,11 @@ Das vollständige interaktive Verzeichnis mit Suche, Filtern und ausführlichen 
 
 > KI-Tools für Augmented-Reality- und Virtual-Reality-Erlebnisse.
 
+- **[8th Wall](https://www.8thwall.com)** — [Eintrag](https://bestofai.io/de/tools/8th-wall/) — Webbasierte Augmented-Reality-Plattform für Marken und Entwickler:innen ![Kostenpflichtig](https://img.shields.io/badge/-Kostenpflichtig-8b949e?style=flat-square)
 - **[Apple Vision Pro](https://www.apple.com/apple-vision-pro/)** — [Eintrag](https://bestofai.io/de/tools/apple-vision-pro/) — Apples Headset für räumliches Computing ![Kostenpflichtig](https://img.shields.io/badge/-Kostenpflichtig-8b949e?style=flat-square)
+- **[Meta Quest](https://www.meta.com/quest/)** — [Eintrag](https://bestofai.io/de/tools/meta-quest/) — Eigenständige VR-Headset-Plattform von Meta für Spiele und Produktivität ![Kostenpflichtig](https://img.shields.io/badge/-Kostenpflichtig-8b949e?style=flat-square)
 - **[Niantic Lightship](https://lightship.dev)** — [Eintrag](https://bestofai.io/de/tools/niantic-lightship/) — AR-Entwicklungsplattform mit Kartierung und gemeinsamem Augmented Reality ![Freemium](https://img.shields.io/badge/-Freemium-d29922?style=flat-square)
-- *[Alle 2 AR/VR-Tools auf bestofai.io ansehen →](https://bestofai.io/de/categories/ar-vr/)*
+- *[Alle 5 AR/VR-Tools auf bestofai.io ansehen →](https://bestofai.io/de/categories/ar-vr/)*
 
 ---
 
@@ -541,11 +660,11 @@ Das vollständige interaktive Verzeichnis mit Suche, Filtern und ausführlichen 
 
 > KI-gestützte Animationstools für Motion Graphics, animierte Videos und Figurenanimationen.
 
+- **[Adobe After Effects](https://adobe.com/aftereffects)** — [Eintrag](https://bestofai.io/de/tools/after-effects/) — KI-gestützte Motion Graphics und Animation ![Kostenpflichtig](https://img.shields.io/badge/-Kostenpflichtig-8b949e?style=flat-square)
+- **[Animaker](https://animaker.com)** — [Eintrag](https://bestofai.io/de/tools/animaker/) — Werkzeug zum Erstellen animierter Videos mit KI-Sprachaufnahme ![Freemium](https://img.shields.io/badge/-Freemium-d29922?style=flat-square)
+- **[Lottie](https://lottiefiles.com)** — [Eintrag](https://bestofai.io/de/tools/lottie/) — KI-gestützte Animationsbibliothek und Tools ![Freemium](https://img.shields.io/badge/-Freemium-d29922?style=flat-square)
 - **[Powtoon](https://powtoon.com)** — [Eintrag](https://bestofai.io/de/tools/powtoon/) — KI-Plattform für animierte Präsentationen und Videos ![Freemium](https://img.shields.io/badge/-Freemium-d29922?style=flat-square)
-- **[Rive](https://rive.app)** — [Eintrag](https://bestofai.io/de/tools/rive/) — KI-gestützte Plattform für interaktive Animationen ![Freemium](https://img.shields.io/badge/-Freemium-d29922?style=flat-square)
-- **[Adobe Animate](https://www.adobe.com/products/animate.html)** — [Eintrag](https://bestofai.io/de/tools/adobe-animate/) — 2D-Animationssoftware für Web, Spiele und Video ![Kostenpflichtig](https://img.shields.io/badge/-Kostenpflichtig-8b949e?style=flat-square)
-- **[Moho](https://moho.lostmarble.com)** — [Eintrag](https://bestofai.io/de/tools/moho/) — 2D-Animationssoftware mit Skelett-Rigging und Vektorwerkzeugen ![Kostenpflichtig](https://img.shields.io/badge/-Kostenpflichtig-8b949e?style=flat-square)
-- *[Alle 4 Animation-Tools auf bestofai.io ansehen →](https://bestofai.io/de/categories/animation/)*
+- *[Alle 13 Animation-Tools auf bestofai.io ansehen →](https://bestofai.io/de/categories/animation/)*
 
 ---
 
@@ -553,11 +672,11 @@ Das vollständige interaktive Verzeichnis mit Suche, Filtern und ausführlichen 
 
 > KI-Tools zum Erstellen und Optimieren digitaler Anzeigen auf Google, Meta und sozialen Plattformen.
 
+- **[AdCreative.ai](https://adcreative.ai)** — [Eintrag](https://bestofai.io/de/tools/adcreative-ai/) — KI-generierte Werbemotive für Marketingkampagnen ![Kostenpflichtig](https://img.shields.io/badge/-Kostenpflichtig-8b949e?style=flat-square)
 - **[Pattern89](https://pattern89.com)** — [Eintrag](https://bestofai.io/de/tools/pattern89/) — KI-gestützte Kreativanalysen für digitale Werbung ![Kostenpflichtig](https://img.shields.io/badge/-Kostenpflichtig-8b949e?style=flat-square)
 - **[Pencil](https://trypencil.com)** — [Eintrag](https://bestofai.io/de/tools/pencil/) — KI-Anzeigengenerator für E-Commerce und Performance-Marketing ![Kostenpflichtig](https://img.shields.io/badge/-Kostenpflichtig-8b949e?style=flat-square)
-- **[Creatify](https://creatify.ai/)** — [Eintrag](https://bestofai.io/de/tools/creatify/) — KI-Anzeigenersteller und Werbeagent: macht aus einem Produktlink Video- und Bildanzeigen, startet und optimiert sie ![Freemium](https://img.shields.io/badge/-Freemium-d29922?style=flat-square)
-- **[Aiter.io](https://aiter.io)** — [Eintrag](https://bestofai.io/de/tools/aiter-io/) — Website einfügen und eine markengerechte Kampagne erstellen ![Freemium](https://img.shields.io/badge/-Freemium-d29922?style=flat-square)
-- *[Alle 6 Anzeigengeneratoren-Tools auf bestofai.io ansehen →](https://bestofai.io/de/categories/ad-generator/)*
+- **[Smartly.io](https://smartly.io)** — [Eintrag](https://bestofai.io/de/tools/smartly/) — KI-gestützte Plattform für Social-Media-Werbung ![Kostenpflichtig](https://img.shields.io/badge/-Kostenpflichtig-8b949e?style=flat-square)
+- *[Alle 9 Anzeigengeneratoren-Tools auf bestofai.io ansehen →](https://bestofai.io/de/categories/ad-generator/)*
 
 ---
 
@@ -565,11 +684,11 @@ Das vollständige interaktive Verzeichnis mit Suche, Filtern und ausführlichen 
 
 > KI-Plattformen zum Erstellen mobiler Apps und Web-Apps ohne klassische Programmierkenntnisse.
 
+- **[Bolt.new](https://bolt.new)** — [Eintrag](https://bestofai.io/de/tools/bolt-new/) — KI-Builder für Full-Stack-Web-Apps im Browser ![Freemium](https://img.shields.io/badge/-Freemium-d29922?style=flat-square)
+- **[Bubble](https://bubble.io)** — [Eintrag](https://bestofai.io/de/tools/bubble/) — No-Code-App-Builder mit KI-Funktionen ![Freemium](https://img.shields.io/badge/-Freemium-d29922?style=flat-square)
+- **[Lovable](https://lovable.dev)** — [Eintrag](https://bestofai.io/de/tools/lovable/) — KI-Builder für Full-Stack-Apps mit natürlichsprachigen Prompts ![Freemium](https://img.shields.io/badge/-Freemium-d29922?style=flat-square)
 - **[Microsoft Power Apps](https://powerapps.microsoft.com)** — [Eintrag](https://bestofai.io/de/tools/power-apps/) — Low-Code-App-Builder der Microsoft Power Platform ![Kostenpflichtig](https://img.shields.io/badge/-Kostenpflichtig-8b949e?style=flat-square)
-- **[AppSheet](https://appsheet.com)** — [Eintrag](https://bestofai.io/de/tools/appsheet/) — Googles No-Code-Plattform zur Entwicklung von Apps ![Freemium](https://img.shields.io/badge/-Freemium-d29922?style=flat-square)
-- **[Retool AI](https://retool.com)** — [Eintrag](https://bestofai.io/de/tools/retool-ai/) — Visuell interne KI-Werkzeuge und Apps erstellen ![Freemium](https://img.shields.io/badge/-Freemium-d29922?style=flat-square)
-- **[DhiWise](https://www.dhiwise.com)** — [Eintrag](https://bestofai.io/de/tools/dhiwise/) — KI-Plattform erstellt produktionsreifen Mobile-App-Code aus Designs ![Freemium](https://img.shields.io/badge/-Freemium-d29922?style=flat-square)
-- *[Alle 5 App-Entwicklung-Tools auf bestofai.io ansehen →](https://bestofai.io/de/categories/app-builders/)*
+- *[Alle 16 App-Entwicklung-Tools auf bestofai.io ansehen →](https://bestofai.io/de/categories/app-builders/)*
 
 ---
 
@@ -577,10 +696,11 @@ Das vollständige interaktive Verzeichnis mit Suche, Filtern und ausführlichen 
 
 > KI-Tools für Architekturentwurf, Gebäudeplanung und räumliche Visualisierung.
 
+- **[Autodesk Revit](https://www.autodesk.com/products/revit)** — [Eintrag](https://bestofai.io/de/tools/autodesk-revit/) — BIM-Software für Architektur, Tragwerksplanung und Gebäudetechnik ![Kostenpflichtig](https://img.shields.io/badge/-Kostenpflichtig-8b949e?style=flat-square)
 - **[CSI ETABS](https://www.csiamerica.com/products/etabs)** — [Eintrag](https://bestofai.io/de/tools/csi-etabs/) — Software für Tragwerksanalyse und Gebäudekonstruktion ![Kostenpflichtig](https://img.shields.io/badge/-Kostenpflichtig-8b949e?style=flat-square)
+- **[Finch3D](https://www.finch3d.com)** — [Eintrag](https://bestofai.io/de/tools/finch3d/) — KI-gestütztes Architekturwerkzeug zur Erstellung optimierter Grundrisse ![Freemium](https://img.shields.io/badge/-Freemium-d29922?style=flat-square)
 - **[Rhino](https://www.rhino3d.com)** — [Eintrag](https://bestofai.io/de/tools/rhino/) — 3D-Modellierungssoftware für Freiformflächen mit parametrischem Grasshopper ![Kostenpflichtig](https://img.shields.io/badge/-Kostenpflichtig-8b949e?style=flat-square)
-- **[D5 Render](https://www.d5render.com)** — [Eintrag](https://bestofai.io/de/tools/d5-render/) — Echtzeit-Raytracing-Renderer mit KI für Architektur und Design ![Freemium](https://img.shields.io/badge/-Freemium-d29922?style=flat-square)
-- *[Alle 3 Architektur-Tools auf bestofai.io ansehen →](https://bestofai.io/de/categories/architecture/)*
+- *[Alle 11 Architektur-Tools auf bestofai.io ansehen →](https://bestofai.io/de/categories/architecture/)*
 
 ---
 
@@ -588,9 +708,11 @@ Das vollständige interaktive Verzeichnis mit Suche, Filtern und ausführlichen 
 
 > KI-Tools für pharmazeutische Forschung, Moleküldesign und klinische Studien.
 
+- **[Atomwise](https://www.atomwise.com)** — [Eintrag](https://bestofai.io/de/tools/atomwise/) — KI-gestützte Wirkstoffforschung mit Deep Learning zur Vorhersage der Bindung von Molekülen an Proteine ![Kostenpflichtig](https://img.shields.io/badge/-Kostenpflichtig-8b949e?style=flat-square)
 - **[Recursion Pharmaceuticals](https://www.recursion.com)** — [Eintrag](https://bestofai.io/de/tools/recursion/) — Biotechnologieunternehmen mit KI und Hochdurchsatzbiologie zur Entschlüsselung von Krankheitsmechanismen ![Kostenpflichtig](https://img.shields.io/badge/-Kostenpflichtig-8b949e?style=flat-square)
+- **[Schrödinger](https://www.schrodinger.com)** — [Eintrag](https://bestofai.io/de/tools/schrodinger/) — Physikbasierte Computersoftware für Wirkstoffforschung und Materialwissenschaft ![Kostenpflichtig](https://img.shields.io/badge/-Kostenpflichtig-8b949e?style=flat-square)
 - **[Exscientia](https://www.exscientia.ai)** — [Eintrag](https://bestofai.io/de/tools/exscientia/) — KI-entworfene Wirkstoffkandidaten mit automatisierten Labor-Feedbackschleifen ![Kostenpflichtig](https://img.shields.io/badge/-Kostenpflichtig-8b949e?style=flat-square)
-- *[Alle 2 Arzneimittelforschung-Tools auf bestofai.io ansehen →](https://bestofai.io/de/categories/drug-discovery/)*
+- *[Alle 5 Arzneimittelforschung-Tools auf bestofai.io ansehen →](https://bestofai.io/de/categories/drug-discovery/)*
 
 ---
 
@@ -598,11 +720,11 @@ Das vollständige interaktive Verzeichnis mit Suche, Filtern und ausführlichen 
 
 > KI-Tools für Assistenztechnologien und barrierefreie Inhalte.
 
+- **[accessiBe](https://accessibe.com)** — [Eintrag](https://bestofai.io/de/tools/accessibe/) — KI-Lösung für digitale Barrierefreiheit ![Kostenpflichtig](https://img.shields.io/badge/-Kostenpflichtig-8b949e?style=flat-square)
+- **[Be My Eyes](https://www.bemyeyes.com)** — [Eintrag](https://bestofai.io/de/tools/be-my-eyes/) — KI-gestützte visuelle Assistenz-App für blinde und sehbehinderte Menschen ![Kostenlos](https://img.shields.io/badge/-Kostenlos-3fb950?style=flat-square)
 - **[Deque axe](https://www.deque.com/axe/)** — [Eintrag](https://bestofai.io/de/tools/deque-axe/) — Automatisierte Barrierefreiheitstests für Websites und Apps ![Freemium](https://img.shields.io/badge/-Freemium-d29922?style=flat-square)
 - **[NaturalReader](https://www.naturalreaders.com)** — [Eintrag](https://bestofai.io/de/tools/naturalreader/) — Text-to-Speech-Software für Dokumente, PDFs und Webseiten ![Freemium](https://img.shields.io/badge/-Freemium-d29922?style=flat-square)
-- **[Seeing AI](https://www.microsoft.com/en-us/ai/seeing-ai)** — [Eintrag](https://bestofai.io/de/tools/seeing-ai/) — Kostenlose Microsoft-App, die blinden Menschen die Umgebung beschreibt ![Kostenlos](https://img.shields.io/badge/-Kostenlos-3fb950?style=flat-square)
-- **[Envision](https://www.letsenvision.com)** — [Eintrag](https://bestofai.io/de/tools/envision-ai/) — Smarte Brille und App lesen Texte und beschreiben die Umgebung ![Freemium](https://img.shields.io/badge/-Freemium-d29922?style=flat-square)
-- *[Alle 5 Barrierefreiheit-Tools auf bestofai.io ansehen →](https://bestofai.io/de/categories/accessibility/)*
+- *[Alle 10 Barrierefreiheit-Tools auf bestofai.io ansehen →](https://bestofai.io/de/categories/accessibility/)*
 
 ---
 
@@ -610,11 +732,11 @@ Das vollständige interaktive Verzeichnis mit Suche, Filtern und ausführlichen 
 
 > KI-Tools für Bauprojektmanagement, Planung und Baustellenüberwachung.
 
+- **[AutoCAD](https://www.autodesk.com/products/autocad)** — [Eintrag](https://bestofai.io/de/tools/autocad/) — 2D- und 3D-CAD-Software für Zeichnung und Design ![Kostenpflichtig](https://img.shields.io/badge/-Kostenpflichtig-8b949e?style=flat-square)
+- **[Autodesk Construction Cloud](https://construction.autodesk.com)** — [Eintrag](https://bestofai.io/de/tools/autodesk-construction/) — Einheitliche Plattform für Bauverwaltung vom Entwurf über den Bau bis zum Betrieb ![Kostenpflichtig](https://img.shields.io/badge/-Kostenpflichtig-8b949e?style=flat-square)
 - **[Procore](https://www.procore.com)** — [Eintrag](https://bestofai.io/de/tools/procore/) — Führende Bauprojektmanagement-Plattform für Bauherren, Generalunternehmer und Subunternehmer ![Kostenpflichtig](https://img.shields.io/badge/-Kostenpflichtig-8b949e?style=flat-square)
 - **[Autodesk Civil 3D](https://www.autodesk.com/products/civil-3d)** — [Eintrag](https://bestofai.io/de/tools/autodesk-civil-3d/) — CAD-Software für Tiefbau, Straßen und Infrastruktur ![Kostenpflichtig](https://img.shields.io/badge/-Kostenpflichtig-8b949e?style=flat-square)
-- **[ICC Digital Codes](https://codes.iccsafe.org)** — [Eintrag](https://bestofai.io/de/tools/icc-digital-codes/) — Online-Bibliothek für Bauvorschriften des International Code Council ![Freemium](https://img.shields.io/badge/-Freemium-d29922?style=flat-square)
-- **[Aquant](https://www.aquant.ai)** — [Eintrag](https://bestofai.io/de/tools/aquant/) — KI-Serviceinformationen für Gerätetechniker ![Kostenpflichtig](https://img.shields.io/badge/-Kostenpflichtig-8b949e?style=flat-square)
-- *[Alle 5 Bauwesen-Tools auf bestofai.io ansehen →](https://bestofai.io/de/categories/construction/)*
+- *[Alle 13 Bauwesen-Tools auf bestofai.io ansehen →](https://bestofai.io/de/categories/construction/)*
 
 ---
 
@@ -622,11 +744,11 @@ Das vollständige interaktive Verzeichnis mit Suche, Filtern und ausführlichen 
 
 > KI-Tools zum Bearbeiten, Verbessern und Umgestalten vorhandener Bilder.
 
-- **[ON1 Photo AI](https://on1.com)** — [Eintrag](https://bestofai.io/de/tools/on1-photo-ai/) — KI-gestütztes Paket zur Fotobearbeitung und -verwaltung ![Kostenpflichtig](https://img.shields.io/badge/-Kostenpflichtig-8b949e?style=flat-square)
-- **[Photoroom](https://photoroom.com)** — [Eintrag](https://bestofai.io/de/tools/photoroom/) — KI-Bildbearbeitung für Produkt- und Porträtfotos ![Freemium](https://img.shields.io/badge/-Freemium-d29922?style=flat-square)
-- **[Picsart AI](https://picsart.com)** — [Eintrag](https://bestofai.io/de/tools/picsart-ai/) — KI-gestützte Bildbearbeitung und Kreativstudio ![Freemium](https://img.shields.io/badge/-Freemium-d29922?style=flat-square)
-- **[Pixlr](https://pixlr.com)** — [Eintrag](https://bestofai.io/de/tools/pixlr/) — KI-gestützte Online-Bildbearbeitung ![Freemium](https://img.shields.io/badge/-Freemium-d29922?style=flat-square)
-- *[Alle 13 Bildbearbeitung-Tools auf bestofai.io ansehen →](https://bestofai.io/de/categories/image-editing/)*
+- **[Adobe Photoshop](https://www.adobe.com/products/photoshop.html)** — [Eintrag](https://bestofai.io/de/tools/adobe-photoshop/) — Bildbearbeitung nach Branchenstandard mit generativer Füllung ![Kostenpflichtig](https://img.shields.io/badge/-Kostenpflichtig-8b949e?style=flat-square)
+- **[Adobe Lightroom AI](https://lightroom.adobe.com)** — [Eintrag](https://bestofai.io/de/tools/adobe-lightroom-ai/) — KI-Fotobearbeitung mit Optimierungen per Klick und generativen Werkzeugen ![Kostenpflichtig](https://img.shields.io/badge/-Kostenpflichtig-8b949e?style=flat-square)
+- **[BeFunky](https://befunky.com)** — [Eintrag](https://bestofai.io/de/tools/befunky/) — Online-Bildbearbeitung und Grafikdesign mit KI ![Freemium](https://img.shields.io/badge/-Freemium-d29922?style=flat-square)
+- **[Cleanup.pictures](https://cleanup.pictures)** — [Eintrag](https://bestofai.io/de/tools/cleanup-pictures/) — KI-Werkzeug zum Entfernen von Objekten und Wasserzeichen ![Freemium](https://img.shields.io/badge/-Freemium-d29922?style=flat-square)
+- *[Alle 35 Bildbearbeitung-Tools auf bestofai.io ansehen →](https://bestofai.io/de/categories/image-editing/)*
 
 ---
 
@@ -634,11 +756,11 @@ Das vollständige interaktive Verzeichnis mit Suche, Filtern und ausführlichen 
 
 > KI-Tools, die Bilder und Grafiken aus Text-Prompts erstellen.
 
-- **[Dream by WOMBO](https://dream.ai)** — [Eintrag](https://bestofai.io/de/tools/dream-wombo/) — Unterhaltsamer KI-Kunstgenerator für alle ![Freemium](https://img.shields.io/badge/-Freemium-d29922?style=flat-square)
-- **[Playground AI](https://playground.com)** — [Eintrag](https://bestofai.io/de/tools/playground-ai/) — Kostenloser KI-Bildgenerator mit leistungsfähigen Bearbeitungswerkzeugen ![Freemium](https://img.shields.io/badge/-Freemium-d29922?style=flat-square)
-- **[Stable Diffusion](https://stability.ai/stable-diffusion)** — [Eintrag](https://bestofai.io/de/tools/stable-diffusion/) — Das Open-Source-Text-zu-Bild-Modell von Stability AI ![Kostenlos](https://img.shields.io/badge/-Kostenlos-3fb950?style=flat-square)
-- **[StarryAI](https://starryai.com)** — [Eintrag](https://bestofai.io/de/tools/starryai/) — KI-Kunstgenerator für Kreative auf Mobilgeräten ![Freemium](https://img.shields.io/badge/-Freemium-d29922?style=flat-square)
-- *[Alle 14 Bildgenerierung-Tools auf bestofai.io ansehen →](https://bestofai.io/de/categories/image-generation/)*
+- **[FLUX](https://blackforestlabs.ai)** — [Eintrag](https://bestofai.io/de/tools/flux/) — Open-Weight-Bildgenerierungsmodell von Black Forest Labs ![Kostenlos](https://img.shields.io/badge/-Kostenlos-3fb950?style=flat-square)
+- **[Ideogram](https://ideogram.ai)** — [Eintrag](https://bestofai.io/de/tools/ideogram/) — KI-Bildgenerator mit besonders guter Textdarstellung ![Freemium](https://img.shields.io/badge/-Freemium-d29922?style=flat-square)
+- **[Artbreeder](https://artbreeder.com)** — [Eintrag](https://bestofai.io/de/tools/artbreeder/) — Gemeinsame KI-Kunstgestaltung durch das Mischen von Bildern ![Freemium](https://img.shields.io/badge/-Freemium-d29922?style=flat-square)
+- **[Bing Image Creator](https://bing.com/create)** — [Eintrag](https://bestofai.io/de/tools/bing-image-creator/) — Kostenlose KI-Bilderzeugung mit DALL-E 3 ![Kostenlos](https://img.shields.io/badge/-Kostenlos-3fb950?style=flat-square)
+- *[Alle 38 Bildgenerierung-Tools auf bestofai.io ansehen →](https://bestofai.io/de/categories/image-generation/)*
 
 ---
 
@@ -646,9 +768,11 @@ Das vollständige interaktive Verzeichnis mit Suche, Filtern und ausführlichen 
 
 > KI-Tools für Genomik, Proteomik und Forschung in den Lebenswissenschaften.
 
+- **[Benchling](https://www.benchling.com)** — [Eintrag](https://bestofai.io/de/tools/benchling/) — Cloudbasierte Forschungs- und Entwicklungsplattform für Biotechnologie-Teams ![Freemium](https://img.shields.io/badge/-Freemium-d29922?style=flat-square)
 - **[DNAnexus](https://www.dnanexus.com)** — [Eintrag](https://bestofai.io/de/tools/dnanexus/) — Cloud-Genomikplattform für die sichere Speicherung, Analyse und Zusammenarbeit mit großen Genomdatensätzen ![Kostenpflichtig](https://img.shields.io/badge/-Kostenpflichtig-8b949e?style=flat-square)
-- **[RoseTTAFold](https://github.com/RosettaCommons/RoseTTAFold)** — [Eintrag](https://bestofai.io/de/tools/rosettafold/) — Offene Vorhersage von Proteinstrukturen aus dem Baker-Labor ![Kostenlos](https://img.shields.io/badge/-Kostenlos-3fb950?style=flat-square)
-- *[Alle 2 Biotechnologie-Tools auf bestofai.io ansehen →](https://bestofai.io/de/categories/biotech/)*
+- **[Geneious](https://www.geneious.com)** — [Eintrag](https://bestofai.io/de/tools/geneious/) — Umfassende Bioinformatik-Software für Sequenzanalyse, molekulares Klonen und Phylogenetik ![Kostenpflichtig](https://img.shields.io/badge/-Kostenpflichtig-8b949e?style=flat-square)
+- **[SnapGene](https://www.snapgene.com)** — [Eintrag](https://bestofai.io/de/tools/snapgene/) — Molekularbiologie-Software zur Planung und Visualisierung von DNA-Konstrukten ![Kostenpflichtig](https://img.shields.io/badge/-Kostenpflichtig-8b949e?style=flat-square)
+- *[Alle 7 Biotechnologie-Tools auf bestofai.io ansehen →](https://bestofai.io/de/categories/biotech/)*
 
 ---
 
@@ -656,11 +780,11 @@ Das vollständige interaktive Verzeichnis mit Suche, Filtern und ausführlichen 
 
 > KI-Tools, die Geschäftsabläufe, Strategie und datengestützte Entscheidungen vereinfachen.
 
+- **[HubSpot](https://hubspot.com)** — [Eintrag](https://bestofai.io/de/tools/hubspot-business/) — KI-gestützte Plattform für Unternehmenswachstum ![Freemium](https://img.shields.io/badge/-Freemium-d29922?style=flat-square)
 - **[DocuSign AI](https://docusign.com)** — [Eintrag](https://bestofai.io/de/tools/docusign-ai/) — KI-gestützte Vertragsanalyse und elektronische Signaturen ![Kostenpflichtig](https://img.shields.io/badge/-Kostenpflichtig-8b949e?style=flat-square)
+- **[Mindbody](https://www.mindbodyonline.com)** — [Eintrag](https://bestofai.io/de/tools/mindbody/) — Buchungs- und Geschäftssoftware für Fitness-, Yoga- und Wellnessstudios ![Kostenpflichtig](https://img.shields.io/badge/-Kostenpflichtig-8b949e?style=flat-square)
 - **[PandaDoc AI](https://pandadoc.com)** — [Eintrag](https://bestofai.io/de/tools/pandadoc-ai/) — KI-gestützte Dokumentenautomatisierung und elektronische Signaturen ![Freemium](https://img.shields.io/badge/-Freemium-d29922?style=flat-square)
-- **[Salesforce Einstein](https://salesforce.com/einstein)** — [Eintrag](https://bestofai.io/de/tools/salesforce-einstein/) — KI-gestütztes CRM und Geschäftsinformationen ![Kostenpflichtig](https://img.shields.io/badge/-Kostenpflichtig-8b949e?style=flat-square)
-- **[ServiceNow](https://servicenow.com)** — [Eintrag](https://bestofai.io/de/tools/servicenow/) — KI-gestützte Automatisierung von Geschäftsabläufen ![Kostenpflichtig](https://img.shields.io/badge/-Kostenpflichtig-8b949e?style=flat-square)
-- *[Alle 16 Business-Tools-Tools auf bestofai.io ansehen →](https://bestofai.io/de/categories/business-tools/)*
+- *[Alle 39 Business-Tools-Tools auf bestofai.io ansehen →](https://bestofai.io/de/categories/business-tools/)*
 
 ---
 
@@ -668,11 +792,11 @@ Das vollständige interaktive Verzeichnis mit Suche, Filtern und ausführlichen 
 
 > KI-gestützte Kundenverwaltung für Vertrieb, Kontaktpflege und Pipeline-Tracking.
 
-- **[Conduyt](https://conduyt.com)** — [Eintrag](https://bestofai.io/de/tools/conduyt/) — KI-natives CRM zum Festpreis mit unbegrenzt vielen Nutzern ![Kostenpflichtig](https://img.shields.io/badge/-Kostenpflichtig-8b949e?style=flat-square)
-- **[Copper](https://copper.com)** — [Eintrag](https://bestofai.io/de/tools/copper/) — CRM für Google Workspace mit KI-Automatisierung ![Kostenpflichtig](https://img.shields.io/badge/-Kostenpflichtig-8b949e?style=flat-square)
-- **[HawkSoft](https://www.hawksoft.com)** — [Eintrag](https://bestofai.io/de/tools/hawksoft/) — Agenturverwaltung für unabhängige Versicherungsagenturen ![Kostenpflichtig](https://img.shields.io/badge/-Kostenpflichtig-8b949e?style=flat-square)
-- **[Lightfield](https://getlightfield.com)** — [Eintrag](https://bestofai.io/de/tools/lightfield-ai/) — KI-natives CRM für moderne Vertriebsteams ![Kostenpflichtig](https://img.shields.io/badge/-Kostenpflichtig-8b949e?style=flat-square)
-- *[Alle 7 CRM-Tools auf bestofai.io ansehen →](https://bestofai.io/de/categories/crm/)*
+- **[HubSpot CRM](https://hubspot.com/crm)** — [Eintrag](https://bestofai.io/de/tools/hubspot-crm/) — KI-gestütztes Kundenbeziehungsmanagement ![Freemium](https://img.shields.io/badge/-Freemium-d29922?style=flat-square)
+- **[Salesforce](https://salesforce.com)** — [Eintrag](https://bestofai.io/de/tools/salesforce/) — KI-gestütztes CRM mit Einstein-Intelligenz ![Kostenpflichtig](https://img.shields.io/badge/-Kostenpflichtig-8b949e?style=flat-square)
+- **[Pipedrive](https://pipedrive.com)** — [Eintrag](https://bestofai.io/de/tools/pipedrive/) — KI-gestütztes Vertriebs-CRM mit vorausschauenden Einblicken ![Kostenpflichtig](https://img.shields.io/badge/-Kostenpflichtig-8b949e?style=flat-square)
+- **[Zoho CRM](https://zoho.com/crm)** — [Eintrag](https://bestofai.io/de/tools/zoho-crm/) — KI-gestütztes System für Kundenbeziehungsmanagement ![Freemium](https://img.shields.io/badge/-Freemium-d29922?style=flat-square)
+- *[Alle 18 CRM-Tools auf bestofai.io ansehen →](https://bestofai.io/de/categories/crm/)*
 
 ---
 
@@ -680,10 +804,11 @@ Das vollständige interaktive Verzeichnis mit Suche, Filtern und ausführlichen 
 
 > Plattformen und Tools zum Erstellen, Einführen und Verwalten von KI-Chatbots.
 
+- **[Botpress](https://botpress.com)** — [Eintrag](https://bestofai.io/de/tools/botpress/) — Quelloffene Plattform zum Erstellen KI-gestützter Chatbots ![Freemium](https://img.shields.io/badge/-Freemium-d29922?style=flat-square)
+- **[ManyChat](https://manychat.com)** — [Eintrag](https://bestofai.io/de/tools/manychat/) — ManyChat ist eine Chat-Marketing-Plattform, die Gespräche auf Instagram, Facebook Messenger, WhatsApp und per ![Freemium](https://img.shields.io/badge/-Freemium-d29922?style=flat-square)
+- **[Voiceflow](https://voiceflow.com)** — [Eintrag](https://bestofai.io/de/tools/voiceflow/) — Plattform zum Entwerfen und Bereitstellen dialogfähiger KI-Agenten ![Freemium](https://img.shields.io/badge/-Freemium-d29922?style=flat-square)
 - **[Rasa](https://rasa.com)** — [Eintrag](https://bestofai.io/de/tools/rasa/) — Open-Source-Framework für dialogbasierte Assistenten ![Freemium](https://img.shields.io/badge/-Freemium-d29922?style=flat-square)
-- **[FastBots](https://fastbots.ai)** — [Eintrag](https://bestofai.io/de/tools/fastbots-ai/) — No-Code-Plattform für Chatbots mit eigenen Unternehmensdaten ![Freemium](https://img.shields.io/badge/-Freemium-d29922?style=flat-square)
-- **[scalerX](https://scalerx.com)** — [Eintrag](https://bestofai.io/de/tools/scalerx/) — KI-Agenten mit RAG direkt auf Telegram bereitstellen ![Freemium](https://img.shields.io/badge/-Freemium-d29922?style=flat-square)
-- *[Alle 3 Chatbot-Baukästen-Tools auf bestofai.io ansehen →](https://bestofai.io/de/categories/chatbot-builders/)*
+- *[Alle 6 Chatbot-Baukästen-Tools auf bestofai.io ansehen →](https://bestofai.io/de/categories/chatbot-builders/)*
 
 ---
 
@@ -691,8 +816,11 @@ Das vollständige interaktive Verzeichnis mit Suche, Filtern und ausführlichen 
 
 > KI-Tools für Cloud-Infrastruktur, Kostenmanagement und Betrieb.
 
+- **[CloudHealth by VMware](https://cloudhealth.vmware.com)** — [Eintrag](https://bestofai.io/de/tools/cloudhealth/) — Multi-Cloud-Verwaltung zur Kostenoptimierung, Sicherheitsverbesserung und Leistungskontrolle ![Kostenpflichtig](https://img.shields.io/badge/-Kostenpflichtig-8b949e?style=flat-square)
 - **[Turbonomic](https://www.ibm.com/products/turbonomic)** — [Eintrag](https://bestofai.io/de/tools/turbonomic/) — KI-gestützte Plattform von IBM zur kontinuierlichen Optimierung von Anwendungsressourcen in Cloud- und On-Premises-Um... ![Kostenpflichtig](https://img.shields.io/badge/-Kostenpflichtig-8b949e?style=flat-square)
-- *[Alle 1 Cloud-Verwaltung-Tools auf bestofai.io ansehen →](https://bestofai.io/de/categories/cloud-management/)*
+- **[Spot.io](https://spot.io)** — [Eintrag](https://bestofai.io/de/tools/spot-io/) — Cloud-Infrastruktur-Optimierung von NetApp, inzwischen bei Flexera ![Kostenpflichtig](https://img.shields.io/badge/-Kostenpflichtig-8b949e?style=flat-square)
+- **[CAST AI](https://cast.ai)** — [Eintrag](https://bestofai.io/de/tools/cast-ai/) — KI-gestützte Kostenoptimierung und Autoskalierung für Kubernetes ![Freemium](https://img.shields.io/badge/-Freemium-d29922?style=flat-square)
+- *[Alle 4 Cloud-Verwaltung-Tools auf bestofai.io ansehen →](https://bestofai.io/de/categories/cloud-management/)*
 
 ---
 
@@ -702,9 +830,9 @@ Das vollständige interaktive Verzeichnis mit Suche, Filtern und ausführlichen 
 
 - **[OneTrust](https://www.onetrust.com)** — [Eintrag](https://bestofai.io/de/tools/onetrust/) — Unternehmensplattform für Datenschutz, Sicherheit, Data Governance und ESG-Compliance ![Kostenpflichtig](https://img.shields.io/badge/-Kostenpflichtig-8b949e?style=flat-square)
 - **[Drata](https://drata.com)** — [Eintrag](https://bestofai.io/de/tools/drata/) — Plattform zur kontinuierlichen Automatisierung von Sicherheit und Compliance ![Kostenpflichtig](https://img.shields.io/badge/-Kostenpflichtig-8b949e?style=flat-square)
-- **[ComplyAdvantage](https://complyadvantage.com)** — [Eintrag](https://bestofai.io/de/tools/complyadvantage/) — Echtzeitprüfung zur Geldwäschebekämpfung und Transaktionsüberwachung ![Kostenpflichtig](https://img.shields.io/badge/-Kostenpflichtig-8b949e?style=flat-square)
-- **[Credo AI](https://www.credo.ai)** — [Eintrag](https://bestofai.io/de/tools/credo-ai/) — Plattform für KI-Governance, Risiken, Richtlinien und Compliance ![Kostenpflichtig](https://img.shields.io/badge/-Kostenpflichtig-8b949e?style=flat-square)
-- *[Alle 6 Compliance-Tools auf bestofai.io ansehen →](https://bestofai.io/de/categories/compliance/)*
+- **[Vanta](https://www.vanta.com)** — [Eintrag](https://bestofai.io/de/tools/vanta/) — Automatisierte Sicherheits- und Compliance-Plattform für SOC 2, ISO 27001, HIPAA und weitere Prüfungen … ![Kostenpflichtig](https://img.shields.io/badge/-Kostenpflichtig-8b949e?style=flat-square)
+- **[AuditBoard](https://www.auditboard.com)** — [Eintrag](https://bestofai.io/de/tools/auditboard/) — Vernetzte Plattform für Risiko, interne Revision und Compliance ![Kostenpflichtig](https://img.shields.io/badge/-Kostenpflichtig-8b949e?style=flat-square)
+- *[Alle 12 Compliance-Tools auf bestofai.io ansehen →](https://bestofai.io/de/categories/compliance/)*
 
 ---
 
@@ -712,11 +840,11 @@ Das vollständige interaktive Verzeichnis mit Suche, Filtern und ausführlichen 
 
 > KI-Tools zur Bilderkennung, Objekterkennung und visuellen Analyse.
 
-- **[Landing AI](https://landing.ai)** — [Eintrag](https://bestofai.io/de/tools/landing-ai/) — KI-Unternehmen von Andrew Ng für Computer Vision und Dokumentenverarbeitung ![Kostenpflichtig](https://img.shields.io/badge/-Kostenpflichtig-8b949e?style=flat-square)
-- **[Datarock](https://www.datarock.com.au)** — [Eintrag](https://bestofai.io/de/tools/datarock/) — KI-Analyse von Bohrkernen und geologischen Bildern im Bergbau ![Kostenpflichtig](https://img.shields.io/badge/-Kostenpflichtig-8b949e?style=flat-square)
-- **[PictureThis](https://www.picturethisai.com)** — [Eintrag](https://bestofai.io/de/tools/picturethis/) — App zur Pflanzenbestimmung und Pflanzenpflege ![Freemium](https://img.shields.io/badge/-Freemium-d29922?style=flat-square)
-- **[Wildbook](https://www.wildme.org)** — [Eintrag](https://bestofai.io/de/tools/wildbook/) — KI-Fotoidentifikation einzelner Meerestiere und Wildtiere ![Kostenlos](https://img.shields.io/badge/-Kostenlos-3fb950?style=flat-square)
-- *[Alle 5 Computer Vision-Tools auf bestofai.io ansehen →](https://bestofai.io/de/categories/computer-vision/)*
+- **[AWS Rekognition](https://aws.amazon.com/rekognition/)** — [Eintrag](https://bestofai.io/de/tools/aws-rekognition/) — Cloudbasierter Computer-Vision-Dienst von Amazon zur Bild- und Videoanalyse ![Kostenpflichtig](https://img.shields.io/badge/-Kostenpflichtig-8b949e?style=flat-square)
+- **[Clarifai](https://www.clarifai.com)** — [Eintrag](https://bestofai.io/de/tools/clarifai/) — KI-Plattform für Computer Vision, NLP und Audioerkennung mit fertigen und eigenen Modellen ![Freemium](https://img.shields.io/badge/-Freemium-d29922?style=flat-square)
+- **[Azure AI Vision](https://azure.microsoft.com/products/ai-services/ai-vision)** — [Eintrag](https://bestofai.io/de/tools/azure-ai-vision/) — Microsofts Dienst für Bildanalyse, OCR und Videoverständnis ![Kostenpflichtig](https://img.shields.io/badge/-Kostenpflichtig-8b949e?style=flat-square)
+- **[Google Cloud Vision](https://cloud.google.com/vision)** — [Eintrag](https://bestofai.io/de/tools/google-cloud-vision/) — API zur Bildbeschriftung, OCR und Objekterkennung ![Kostenpflichtig](https://img.shields.io/badge/-Kostenpflichtig-8b949e?style=flat-square)
+- *[Alle 15 Computer Vision-Tools auf bestofai.io ansehen →](https://bestofai.io/de/categories/computer-vision/)*
 
 ---
 
@@ -724,10 +852,11 @@ Das vollständige interaktive Verzeichnis mit Suche, Filtern und ausführlichen 
 
 > KI-Tools zur Bedrohungserkennung, Schwachstellenprüfung und Sicherheitsüberwachung.
 
-- **[Recorded Future](https://www.recordedfuture.com)** — [Eintrag](https://bestofai.io/de/tools/recorded-future/) — Bedrohungsanalyseplattform für Sicherheitsteams ![Kostenpflichtig](https://img.shields.io/badge/-Kostenpflichtig-8b949e?style=flat-square)
-- **[Magnet Forensics](https://www.magnetforensics.com)** — [Eintrag](https://bestofai.io/de/tools/magnet-forensics/) — Software für digitale Forensik und Ermittlungen ![Kostenpflichtig](https://img.shields.io/badge/-Kostenpflichtig-8b949e?style=flat-square)
-- **[Ghostwall](https://ghostwall.io)** — [Eintrag](https://bestofai.io/de/tools/ghostwall/) — KI-Schutz für Werbebudgets vor Klickbetrug ![Freemium](https://img.shields.io/badge/-Freemium-d29922?style=flat-square)
-- *[Alle 3 Cybersicherheit-Tools auf bestofai.io ansehen →](https://bestofai.io/de/categories/cybersecurity/)*
+- **[Wiz](https://www.wiz.io)** — [Eintrag](https://bestofai.io/de/tools/wiz/) — Cloud-Sicherheitsplattform mit umfassender Transparenz und Priorisierung von Risiken in Multi-Cloud-Umgebungen ![Kostenpflichtig](https://img.shields.io/badge/-Kostenpflichtig-8b949e?style=flat-square)
+- **[Burp Suite](https://portswigger.net/burp)** — [Eintrag](https://bestofai.io/de/tools/burp-suite/) — Werkzeugpaket zum Sicherheitstest von Webanwendungen ![Freemium](https://img.shields.io/badge/-Freemium-d29922?style=flat-square)
+- **[CrowdStrike](https://www.crowdstrike.com)** — [Eintrag](https://bestofai.io/de/tools/crowdstrike/) — Führende, KI-native Cybersicherheitsplattform für Endgeräteschutz, Bedrohungsinformationen und Reaktion ![Kostenpflichtig](https://img.shields.io/badge/-Kostenpflichtig-8b949e?style=flat-square)
+- **[Darktrace](https://darktrace.com)** — [Eintrag](https://bestofai.io/de/tools/darktrace/) — KI-Cybersicherheitsplattform zur autonomen Erkennung von Bedrohungen ![Kostenpflichtig](https://img.shields.io/badge/-Kostenpflichtig-8b949e?style=flat-square)
+- *[Alle 19 Cybersicherheit-Tools auf bestofai.io ansehen →](https://bestofai.io/de/categories/cybersecurity/)*
 
 ---
 
@@ -735,10 +864,11 @@ Das vollständige interaktive Verzeichnis mit Suche, Filtern und ausführlichen 
 
 > KI-Tools für Datenbankdesign, Abfragen, Optimierung und Verwaltung.
 
+- **[Neon](https://neon.tech)** — [Eintrag](https://bestofai.io/de/tools/neon-db/) — Neon ist ein serverloser PostgreSQL-Datenbankdienst mit automatischer Skalierung, Scale-to-Zero und sofortigen ![Freemium](https://img.shields.io/badge/-Freemium-d29922?style=flat-square)
 - **[PlanetScale](https://planetscale.com)** — [Eintrag](https://bestofai.io/de/tools/planetscale/) — Serverlose MySQL-kompatible Datenbankplattform mit Branching-Abläufen und KI-gestützten Abfrageanalysen ![Freemium](https://img.shields.io/badge/-Freemium-d29922?style=flat-square)
 - **[DBeaver](https://dbeaver.io)** — [Eintrag](https://bestofai.io/de/tools/dbeaver/) — Universeller Datenbankclient für SQL und Datenexploration ![Freemium](https://img.shields.io/badge/-Freemium-d29922?style=flat-square)
 - **[Fauna](https://fauna.com)** — [Eintrag](https://bestofai.io/de/tools/fauna/) — Verteilte dokumentrelationale Datenbank als Cloud-API mit starker Konsistenz ![Kostenpflichtig](https://img.shields.io/badge/-Kostenpflichtig-8b949e?style=flat-square)
-- *[Alle 3 Datenbanken-Tools auf bestofai.io ansehen →](https://bestofai.io/de/categories/database-tools/)*
+- *[Alle 4 Datenbanken-Tools auf bestofai.io ansehen →](https://bestofai.io/de/categories/database-tools/)*
 
 ---
 
@@ -746,10 +876,11 @@ Das vollständige interaktive Verzeichnis mit Suche, Filtern und ausführlichen 
 
 > KI-Tools zum Annotieren und Kennzeichnen von Datensätzen für das Training von Machine-Learning-Modellen.
 
+- **[Appen](https://appen.com)** — [Eintrag](https://bestofai.io/de/tools/appen/) — Globaler Anbieter von Datenbeschriftung und Datensammlung für KI-Trainingsdaten ![Kostenpflichtig](https://img.shields.io/badge/-Kostenpflichtig-8b949e?style=flat-square)
+- **[CVAT](https://www.cvat.ai)** — [Eintrag](https://bestofai.io/de/tools/cvat/) — Quelloffenes, webbasiertes Werkzeug von Intel zum Beschriften von Bildern und Videos ![Kostenlos](https://img.shields.io/badge/-Kostenlos-3fb950?style=flat-square)
+- **[Labelbox](https://labelbox.com)** — [Eintrag](https://bestofai.io/de/tools/labelbox/) — Plattform für KI-Trainingsdaten mit Beschriftung, Modellbewertung und aktivem Lernen ![Freemium](https://img.shields.io/badge/-Freemium-d29922?style=flat-square)
 - **[Label Studio](https://labelstud.io)** — [Eintrag](https://bestofai.io/de/tools/label-studio/) — Open-Source-Datenannotation für Text, Bilder, Audio und Video ![Freemium](https://img.shields.io/badge/-Freemium-d29922?style=flat-square)
-- **[Snorkel AI](https://snorkel.ai)** — [Eintrag](https://bestofai.io/de/tools/snorkel-ai/) — Programmierbare Datenbeschriftung und Entwicklungsplattform ![Kostenpflichtig](https://img.shields.io/badge/-Kostenpflichtig-8b949e?style=flat-square)
-- **[Surge AI](https://surgehq.ai)** — [Eintrag](https://bestofai.io/de/tools/surge-ai/) — Hochwertige menschliche Daten zum Trainieren und Bewerten von Modellen ![Kostenpflichtig](https://img.shields.io/badge/-Kostenpflichtig-8b949e?style=flat-square)
-- *[Alle 3 Datenlabeling-Tools auf bestofai.io ansehen →](https://bestofai.io/de/categories/data-labeling/)*
+- *[Alle 6 Datenlabeling-Tools auf bestofai.io ansehen →](https://bestofai.io/de/categories/data-labeling/)*
 
 ---
 
@@ -757,10 +888,11 @@ Das vollständige interaktive Verzeichnis mit Suche, Filtern und ausführlichen 
 
 > KI-Tools für Datenschutz, Anonymisierung und den Schutz persönlicher Informationen.
 
+- **[BigID](https://bigid.com)** — [Eintrag](https://bestofai.io/de/tools/bigid/) — KI-gestützte Datenplattform zum Finden, Klassifizieren und Verwalten sensibler Informationen ![Kostenpflichtig](https://img.shields.io/badge/-Kostenpflichtig-8b949e?style=flat-square)
 - **[Osano](https://www.osano.com)** — [Eintrag](https://bestofai.io/de/tools/osano/) — Datenschutzplattform zur Verwaltung von Einwilligungen, Überwachung von Anbietern und mehr ![Kostenpflichtig](https://img.shields.io/badge/-Kostenpflichtig-8b949e?style=flat-square)
+- **[Transcend](https://transcend.io)** — [Eintrag](https://bestofai.io/de/tools/transcend-privacy/) — Datenschutzinfrastruktur für Entwickler:innen zur Automatisierung von Betroffenenanfragen, Einwilligungsverwaltung ![Kostenpflichtig](https://img.shields.io/badge/-Kostenpflichtig-8b949e?style=flat-square)
 - **[Alation](https://www.alation.com)** — [Eintrag](https://bestofai.io/de/tools/alation/) — Plattform für Datenkatalog und Data Governance ![Kostenpflichtig](https://img.shields.io/badge/-Kostenpflichtig-8b949e?style=flat-square)
-- **[Securiti](https://securiti.ai)** — [Eintrag](https://bestofai.io/de/tools/securiti/) — Plattform für Datensicherheit, Datenschutz und KI-Governance ![Kostenpflichtig](https://img.shields.io/badge/-Kostenpflichtig-8b949e?style=flat-square)
-- *[Alle 3 Datenschutz-Tools auf bestofai.io ansehen →](https://bestofai.io/de/categories/privacy/)*
+- *[Alle 7 Datenschutz-Tools auf bestofai.io ansehen →](https://bestofai.io/de/categories/privacy/)*
 
 ---
 
@@ -768,8 +900,11 @@ Das vollständige interaktive Verzeichnis mit Suche, Filtern und ausführlichen 
 
 > KI-Tools für Dating-Profile, Partnervermittlung und Beziehungsberatung.
 
-- **[Wingman](https://wingmanapp.com)** — [Eintrag](https://bestofai.io/de/tools/wingman/) — KI-Datingassistent analysiert Profile und Gespräche und schlägt Verbesserungen vor ![Freemium](https://img.shields.io/badge/-Freemium-d29922?style=flat-square)
-- *[Alle 1 Dating-Tools auf bestofai.io ansehen →](https://bestofai.io/de/categories/dating/)*
+- **[Tinder](https://tinder.com)** — [Eintrag](https://bestofai.io/de/tools/tinder/) — Dating-App mit Wischgesten ![Freemium](https://img.shields.io/badge/-Freemium-d29922?style=flat-square)
+- **[Bumble](https://bumble.com)** — [Eintrag](https://bestofai.io/de/tools/bumble/) — Dating-App, in der Frauen den ersten Schritt machen ![Freemium](https://img.shields.io/badge/-Freemium-d29922?style=flat-square)
+- **[Hinge](https://hinge.co)** — [Eintrag](https://bestofai.io/de/tools/hinge/) — Dating-App mit Fokus auf Beziehungen und KI-gestützte Kompatibilitätsvorschläge ![Freemium](https://img.shields.io/badge/-Freemium-d29922?style=flat-square)
+- **[Iris Dating](https://iris-dating.com)** — [Eintrag](https://bestofai.io/de/tools/iris-dating/) — KI-Dating-App, die mithilfe von Gesichtserkennung und Attraktionsforschung passende Kontakte vorschlägt ![Freemium](https://img.shields.io/badge/-Freemium-d29922?style=flat-square)
+- *[Alle 5 Dating-Tools auf bestofai.io ansehen →](https://bestofai.io/de/categories/dating/)*
 
 ---
 
@@ -777,8 +912,11 @@ Das vollständige interaktive Verzeichnis mit Suche, Filtern und ausführlichen 
 
 > KI-Tools für Flussdiagramme, Architekturdiagramme und visuelle Dokumentation.
 
+- **[Creately](https://creately.com)** — [Eintrag](https://bestofai.io/de/tools/creately/) — Plattform für visuelle Zusammenarbeit mit Diagrammen, Whiteboards und Projektplanung ![Freemium](https://img.shields.io/badge/-Freemium-d29922?style=flat-square)
 - **[Draw.io](https://www.drawio.com)** — [Eintrag](https://bestofai.io/de/tools/drawio/) — Kostenloses Open-Source-Diagrammtool für Flussdiagramme, Netzwerke, UML und Systemarchitektur ![Kostenlos](https://img.shields.io/badge/-Kostenlos-3fb950?style=flat-square)
-- *[Alle 1 Diagramme-Tools auf bestofai.io ansehen →](https://bestofai.io/de/categories/diagramming/)*
+- **[Excalidraw](https://excalidraw.com)** — [Eintrag](https://bestofai.io/de/tools/excalidraw/) — Open-Source-Whiteboard mit handgezeichnetem Stil ![Kostenlos](https://img.shields.io/badge/-Kostenlos-3fb950?style=flat-square)
+- **[Mermaid Chart](https://www.mermaidchart.com)** — [Eintrag](https://bestofai.io/de/tools/mermaid-chart/) — KI-gestützte Diagrammplattform auf Basis der Mermaid-Syntax ![Freemium](https://img.shields.io/badge/-Freemium-d29922?style=flat-square)
+- *[Alle 4 Diagramme-Tools auf bestofai.io ansehen →](https://bestofai.io/de/categories/diagramming/)*
 
 ---
 
@@ -786,11 +924,11 @@ Das vollständige interaktive Verzeichnis mit Suche, Filtern und ausführlichen 
 
 > KI-Tools zum Lesen und Analysieren von Dokumenten und PDFs sowie zum Extrahieren wichtiger Informationen.
 
+- **[Adobe Acrobat AI](https://adobe.com/acrobat/ai-assistant.html)** — [Eintrag](https://bestofai.io/de/tools/adobe-acrobat-ai/) — KI-Assistent in Adobe Acrobat für die Arbeit mit PDFs ![Kostenpflichtig](https://img.shields.io/badge/-Kostenpflichtig-8b949e?style=flat-square)
+- **[ChatPDF](https://chatpdf.com)** — [Eintrag](https://bestofai.io/de/tools/chatpdf/) — Mit KI Fragen zu jedem PDF stellen ![Freemium](https://img.shields.io/badge/-Freemium-d29922?style=flat-square)
 - **[Gemini Notebook](https://notebooklm.google/)** — [Eintrag](https://bestofai.io/de/tools/gemini-notebook/) — Googles KI-Rechercheassistent, früher NotebookLM ![Freemium](https://img.shields.io/badge/-Freemium-d29922?style=flat-square)
 - **[Humata](https://humata.ai)** — [Eintrag](https://bestofai.io/de/tools/humata/) — KI zum Verstehen und Zusammenfassen komplexer Dokumente ![Freemium](https://img.shields.io/badge/-Freemium-d29922?style=flat-square)
-- **[NotebookLM](https://notebooklm.google.com)** — [Eintrag](https://bestofai.io/de/tools/notebooklm/) — Googles KI-Rechercheassistent, der sich auf deine Dokumente stützt ![Kostenlos](https://img.shields.io/badge/-Kostenlos-3fb950?style=flat-square)
-- **[Amazon Textract](https://aws.amazon.com/textract/)** — [Eintrag](https://bestofai.io/de/tools/amazon-textract/) — AWS-Dienst zum Erkennen von Text, Tabellen und Formularen in gescannten Dokumenten ![Kostenpflichtig](https://img.shields.io/badge/-Kostenpflichtig-8b949e?style=flat-square)
-- *[Alle 6 Dokument-KI-Tools auf bestofai.io ansehen →](https://bestofai.io/de/categories/document-ai/)*
+- *[Alle 19 Dokument-KI-Tools auf bestofai.io ansehen →](https://bestofai.io/de/categories/document-ai/)*
 
 ---
 
@@ -798,10 +936,11 @@ Das vollständige interaktive Verzeichnis mit Suche, Filtern und ausführlichen 
 
 > KI-Tools zum Schreiben, Pflegen und Erstellen technischer Dokumentation.
 
+- **[Confluence AI](https://www.atlassian.com/software/confluence)** — [Eintrag](https://bestofai.io/de/tools/confluence-ai/) — KI-gestützte Team-Wiki- und Dokumentationsplattform von Atlassian ![Kostenpflichtig](https://img.shields.io/badge/-Kostenpflichtig-8b949e?style=flat-square)
+- **[GitBook](https://www.gitbook.com)** — [Eintrag](https://bestofai.io/de/tools/gitbook/) — Moderne Dokumentationsplattform für Teams mit KI-Funktionen ![Freemium](https://img.shields.io/badge/-Freemium-d29922?style=flat-square)
 - **[Archbee](https://www.archbee.com)** — [Eintrag](https://bestofai.io/de/tools/archbee/) — Dokumentationsplattform mit KI-Schreibassistenz für Wikis und Entwicklerportale ![Freemium](https://img.shields.io/badge/-Freemium-d29922?style=flat-square)
 - **[MadCap Flare](https://www.madcapsoftware.com/products/flare/)** — [Eintrag](https://bestofai.io/de/tools/madcap-flare/) — Autorentool für technische Dokumentation und Hilfesysteme ![Kostenpflichtig](https://img.shields.io/badge/-Kostenpflichtig-8b949e?style=flat-square)
-- **[ReadMe](https://readme.com)** — [Eintrag](https://bestofai.io/de/tools/readme-io/) — API-Dokumentationsplattform mit interaktiven Referenzen ![Freemium](https://img.shields.io/badge/-Freemium-d29922?style=flat-square)
-- *[Alle 3 Dokumentation-Tools auf bestofai.io ansehen →](https://bestofai.io/de/categories/documentation/)*
+- *[Alle 5 Dokumentation-Tools auf bestofai.io ansehen →](https://bestofai.io/de/categories/documentation/)*
 
 ---
 
@@ -809,11 +948,11 @@ Das vollständige interaktive Verzeichnis mit Suche, Filtern und ausführlichen 
 
 > KI-Tools zur Optimierung von Produktangeboten, Personalisierung und Online-Shop-Verwaltung.
 
-- **[Jungle Scout](https://www.junglescout.com)** — [Eintrag](https://bestofai.io/de/tools/jungle-scout/) — Marktanalysen zu Amazon für Händler und Marken ![Kostenpflichtig](https://img.shields.io/badge/-Kostenpflichtig-8b949e?style=flat-square)
-- **[WooCommerce](https://woocommerce.com)** — [Eintrag](https://bestofai.io/de/tools/woocommerce/) — KI-erweiterbares WordPress-Plugin für E-Commerce ![Kostenlos](https://img.shields.io/badge/-Kostenlos-3fb950?style=flat-square)
-- **[Constructor](https://constructor.io)** — [Eintrag](https://bestofai.io/de/tools/constructor/) — KI-gestützte Produktsuche und -entdeckung im E-Commerce ![Kostenpflichtig](https://img.shields.io/badge/-Kostenpflichtig-8b949e?style=flat-square)
-- **[LiveAuctioneers](https://www.liveauctioneers.com)** — [Eintrag](https://bestofai.io/de/tools/liveauctioneers/) — Online-Marktplatz für Live- und zeitgesteuerte Kunst-, Antiquitäten- und Sammlerauktionen ![Kostenlos](https://img.shields.io/badge/-Kostenlos-3fb950?style=flat-square)
-- *[Alle 6 E-Commerce-Tools auf bestofai.io ansehen →](https://bestofai.io/de/categories/e-commerce/)*
+- **[Shopify](https://shopify.com)** — [Eintrag](https://bestofai.io/de/tools/shopify/) — KI-gestützte E-Commerce-Plattform mit intelligenten Funktionen ![Kostenpflichtig](https://img.shields.io/badge/-Kostenpflichtig-8b949e?style=flat-square)
+- **[eBay](https://www.ebay.com)** — [Eintrag](https://bestofai.io/de/tools/ebay/) — Online-Marktplatz für Neuware, Gebrauchtwaren, Auktionen und Sammlerstücke ![Kostenlos](https://img.shields.io/badge/-Kostenlos-3fb950?style=flat-square)
+- **[BigCommerce](https://bigcommerce.com)** — [Eintrag](https://bestofai.io/de/tools/bigcommerce/) — KI-gestützte E-Commerce-Plattform für Onlineshops ![Kostenpflichtig](https://img.shields.io/badge/-Kostenpflichtig-8b949e?style=flat-square)
+- **[Dynamic Yield](https://dynamicyield.com)** — [Eintrag](https://bestofai.io/de/tools/dynamic-yield/) — KI-Optimierung digitaler Kundenerlebnisse im Einzelhandel und E-Commerce ![Kostenpflichtig](https://img.shields.io/badge/-Kostenpflichtig-8b949e?style=flat-square)
+- *[Alle 25 E-Commerce-Tools auf bestofai.io ansehen →](https://bestofai.io/de/categories/e-commerce/)*
 
 ---
 
@@ -821,11 +960,11 @@ Das vollständige interaktive Verzeichnis mit Suche, Filtern und ausführlichen 
 
 > KI-Tools zum schnelleren Verfassen, Zusammenfassen und Verwalten von E-Mails.
 
-- **[Superhuman](https://superhuman.com)** — [Eintrag](https://bestofai.io/de/tools/superhuman/) — KI-gestützter E-Mail-Client für produktives Arbeiten ![Kostenpflichtig](https://img.shields.io/badge/-Kostenpflichtig-8b949e?style=flat-square)
-- **[Constant Contact](https://www.constantcontact.com)** — [Eintrag](https://bestofai.io/de/tools/constant-contact/) — E-Mail-Marketing für kleine Unternehmen ![Kostenpflichtig](https://img.shields.io/badge/-Kostenpflichtig-8b949e?style=flat-square)
-- **[ConvertKit](https://convertkit.com)** — [Eintrag](https://bestofai.io/de/tools/convertkit/) — ConvertKit, inzwischen Kit genannt, ist eine E-Mail-Marketingplattform für Kreative wie Autoren, Podcaster und Kursan... ![Freemium](https://img.shields.io/badge/-Freemium-d29922?style=flat-square)
-- **[Warmbox](https://warmbox.ai)** — [Eintrag](https://bestofai.io/de/tools/warmbox/) — Warmbox wärmt E-Mail-Konten auf und baut Absenderreputation auf, indem es im Hintergrund Nachrichten versendet und mi... ![Kostenpflichtig](https://img.shields.io/badge/-Kostenpflichtig-8b949e?style=flat-square)
-- *[Alle 5 E-Mail-Assistenten-Tools auf bestofai.io ansehen →](https://bestofai.io/de/categories/email-assistants/)*
+- **[ActiveCampaign AI](https://activecampaign.com)** — [Eintrag](https://bestofai.io/de/tools/activecampaign-ai/) — Marketingautomatisierung mit KI-gestützter Personalisierung ![Kostenpflichtig](https://img.shields.io/badge/-Kostenpflichtig-8b949e?style=flat-square)
+- **[Boomerang](https://boomerangmail.com)** — [Eintrag](https://bestofai.io/de/tools/boomerang/) — KI-Assistent für E-Mail-Terminierung und Antworten ![Freemium](https://img.shields.io/badge/-Freemium-d29922?style=flat-square)
+- **[Brevo AI](https://brevo.com)** — [Eintrag](https://bestofai.io/de/tools/brevo-ai/) — KI-Marketingplattform für E-Mail, SMS und CRM ![Freemium](https://img.shields.io/badge/-Freemium-d29922?style=flat-square)
+- **[Klaviyo AI](https://klaviyo.com)** — [Eintrag](https://bestofai.io/de/tools/klaviyo-ai/) — KI-gestütztes E-Mail- und SMS-Marketing für den E-Commerce ![Freemium](https://img.shields.io/badge/-Freemium-d29922?style=flat-square)
+- *[Alle 18 E-Mail-Assistenten-Tools auf bestofai.io ansehen →](https://bestofai.io/de/categories/email-assistants/)*
 
 ---
 
@@ -833,8 +972,10 @@ Das vollständige interaktive Verzeichnis mit Suche, Filtern und ausführlichen 
 
 > KI-Tools für kindliche Entwicklung, Erziehungsberatung und Familienorganisation.
 
+- **[Homer](https://www.learnwithhomer.com)** — [Eintrag](https://bestofai.io/de/tools/homer-learning/) — Personalisierte Lern-App für Kinder von 2 bis 8 Jahren ![Kostenpflichtig](https://img.shields.io/badge/-Kostenpflichtig-8b949e?style=flat-square)
 - **[Kinedu](https://www.kinedu.com)** — [Eintrag](https://bestofai.io/de/tools/kinedu/) — KI-personalisierte Entwicklungs-App mit täglichen Spielideen und Expertenrat ![Freemium](https://img.shields.io/badge/-Freemium-d29922?style=flat-square)
-- *[Alle 1 Elternschaft-Tools auf bestofai.io ansehen →](https://bestofai.io/de/categories/parenting/)*
+- **[Tinybeans](https://tinybeans.com)** — [Eintrag](https://bestofai.io/de/tools/tinybeans/) — Privates Familien-Tagebuch zum Festhalten und Teilen kindlicher Meilensteine ![Freemium](https://img.shields.io/badge/-Freemium-d29922?style=flat-square)
+- *[Alle 3 Elternschaft-Tools auf bestofai.io ansehen →](https://bestofai.io/de/categories/parenting/)*
 
 ---
 
@@ -842,8 +983,11 @@ Das vollständige interaktive Verzeichnis mit Suche, Filtern und ausführlichen 
 
 > KI-Tools für Energiemanagement, Netzoptimierung und Nachhaltigkeitsmessung.
 
-- **[Cognite](https://www.cognite.com)** — [Eintrag](https://bestofai.io/de/tools/cognite/) — Industrielle KI-Plattform für Öl-, Gas- und Energiebetriebe ![Kostenpflichtig](https://img.shields.io/badge/-Kostenpflichtig-8b949e?style=flat-square)
-- *[Alle 1 Energie-Tools auf bestofai.io ansehen →](https://bestofai.io/de/categories/energy/)*
+- **[AutoGrid](https://www.auto-grid.com)** — [Eintrag](https://bestofai.io/de/tools/autogrid/) — KI-gestützte Plattform für Energiemanagement und flexible Energiequellen ![Kostenpflichtig](https://img.shields.io/badge/-Kostenpflichtig-8b949e?style=flat-square)
+- **[Petrel](https://www.slb.com/products-and-services/delivering-digital-at-scale/software/petrel-subsurface-software)** — [Eintrag](https://bestofai.io/de/tools/slb-petrel/) — Untergrundmodellierung von SLB für Geowissenschaften und Lagerstätten ![Kostenpflichtig](https://img.shields.io/badge/-Kostenpflichtig-8b949e?style=flat-square)
+- **[Stem AI](https://www.stem.com)** — [Eintrag](https://bestofai.io/de/tools/stem-ai/) — KI-Plattform Athena von Stem zur Optimierung von Batteriespeichern und erneuerbarer Energie ![Kostenpflichtig](https://img.shields.io/badge/-Kostenpflichtig-8b949e?style=flat-square)
+- **[Uplight](https://uplight.com)** — [Eintrag](https://bestofai.io/de/tools/uplight/) — KI-gestützte Plattform für Energieversorger zur Kundenbindung und Personalisierung von Energieprogrammen … ![Kostenpflichtig](https://img.shields.io/badge/-Kostenpflichtig-8b949e?style=flat-square)
+- *[Alle 6 Energie-Tools auf bestofai.io ansehen →](https://bestofai.io/de/categories/energy/)*
 
 ---
 
@@ -851,11 +995,11 @@ Das vollständige interaktive Verzeichnis mit Suche, Filtern und ausführlichen 
 
 > KI-Entwicklertools für Code-Reviews, CI/CD, Infrastrukturverwaltung und Entwicklungsabläufe.
 
-- **[Gradio](https://www.gradio.app)** — [Eintrag](https://bestofai.io/de/tools/gradio/) — Python-Bibliothek zum Erstellen von Machine-Learning-Demooberflächen ![Kostenlos](https://img.shields.io/badge/-Kostenlos-3fb950?style=flat-square)
-- **[Perplexity Sonar](https://docs.perplexity.ai)** — [Eintrag](https://bestofai.io/de/tools/perplexity-sonar/) — Perplexity-API, um Echtzeit-Websuche in KI-Anwendungen einzubinden ![Freemium](https://img.shields.io/badge/-Freemium-d29922?style=flat-square)
-- **[Redis](https://redis.io)** — [Eintrag](https://bestofai.io/de/tools/redis/) — In-Memory-Datenbank für Caching und Vektorsuche ![Freemium](https://img.shields.io/badge/-Freemium-d29922?style=flat-square)
-- **[Terraform](https://www.terraform.io)** — [Eintrag](https://bestofai.io/de/tools/terraform/) — Werkzeug für Cloud-Bereitstellung als Code ![Freemium](https://img.shields.io/badge/-Freemium-d29922?style=flat-square)
-- *[Alle 51 Entwicklertools-Tools auf bestofai.io ansehen →](https://bestofai.io/de/categories/devtools/)*
+- **[NVIDIA CUDA](https://developer.nvidia.com/cuda-toolkit)** — [Eintrag](https://bestofai.io/de/tools/nvidia-cuda/) — NVIDIAs GPU-Computing-Plattform und Toolkit ![Kostenlos](https://img.shields.io/badge/-Kostenlos-3fb950?style=flat-square)
+- **[Visual Studio Code](https://code.visualstudio.com)** — [Eintrag](https://bestofai.io/de/tools/visual-studio-code/) — Kostenloser Code-Editor von Microsoft mit integrierten KI-Chats und Agenten ![Kostenlos](https://img.shields.io/badge/-Kostenlos-3fb950?style=flat-square)
+- **[Amazon Bedrock](https://aws.amazon.com/bedrock)** — [Eintrag](https://bestofai.io/de/tools/amazon-bedrock/) — Verwalteter AWS-Dienst für den API-Zugriff auf Basismodelle ![Freemium](https://img.shields.io/badge/-Freemium-d29922?style=flat-square)
+- **[Azure OpenAI Service](https://azure.microsoft.com/products/ai-services/openai-service)** — [Eintrag](https://bestofai.io/de/tools/azure-openai/) — Enterprise-Zugriff auf OpenAI-Modelle über Microsoft Azure ![Freemium](https://img.shields.io/badge/-Freemium-d29922?style=flat-square)
+- *[Alle 145 Entwicklertools-Tools auf bestofai.io ansehen →](https://bestofai.io/de/categories/devtools/)*
 
 ---
 
@@ -863,8 +1007,11 @@ Das vollständige interaktive Verzeichnis mit Suche, Filtern und ausführlichen 
 
 > KI-Tools für Essensplanung, Ernährungstracking und Nährwertanalyse.
 
+- **[Cronometer](https://cronometer.com)** — [Eintrag](https://bestofai.io/de/tools/cronometer/) — Präzise Ernährungs-App zur detaillierten Erfassung von Mikronährstoffen und Makros ![Freemium](https://img.shields.io/badge/-Freemium-d29922?style=flat-square)
+- **[MyFitnessPal](https://www.myfitnesspal.com)** — [Eintrag](https://bestofai.io/de/tools/myfitnesspal/) — Beliebte App zum Kalorienzählen und Erfassen der Ernährung mit großer Lebensmitteldatenbank ![Freemium](https://img.shields.io/badge/-Freemium-d29922?style=flat-square)
+- **[Noom](https://www.noom.com)** — [Eintrag](https://bestofai.io/de/tools/noom/) — Psychologiebasierte App zur Gewichtskontrolle mit KI-Coaching und individuellen Essensplänen ![Kostenpflichtig](https://img.shields.io/badge/-Kostenpflichtig-8b949e?style=flat-square)
 - **[ESHA Genesis R&D](https://www.esha.com)** — [Eintrag](https://bestofai.io/de/tools/esha-genesis/) — Ernährungsanalyse und Kennzeichnung für die Entwicklung von Lebensmitteln ![Kostenpflichtig](https://img.shields.io/badge/-Kostenpflichtig-8b949e?style=flat-square)
-- *[Alle 1 Ernährung-Tools auf bestofai.io ansehen →](https://bestofai.io/de/categories/nutrition/)*
+- *[Alle 4 Ernährung-Tools auf bestofai.io ansehen →](https://bestofai.io/de/categories/nutrition/)*
 
 ---
 
@@ -872,8 +1019,10 @@ Das vollständige interaktive Verzeichnis mit Suche, Filtern und ausführlichen 
 
 > KI-Tools zum Finden, Diagnostizieren und Beheben von Softwarefehlern.
 
+- **[Bugsnag](https://www.bugsnag.com)** — [Eintrag](https://bestofai.io/de/tools/bugsnag/) — Plattform für Anwendungsstabilität mit automatischer Fehlererkennung und Diagnose ![Freemium](https://img.shields.io/badge/-Freemium-d29922?style=flat-square)
+- **[Sentry](https://sentry.io)** — [Eintrag](https://bestofai.io/de/tools/sentry/) — Entwicklerorientierte Plattform zur Überwachung von Anwendungen in Echtzeit ![Freemium](https://img.shields.io/badge/-Freemium-d29922?style=flat-square)
 - **[Rookout](https://www.rookout.com)** — [Eintrag](https://bestofai.io/de/tools/rookout/) — Cloudnative Debugging- und Observability-Plattform für Live-Anwendungen ![Kostenpflichtig](https://img.shields.io/badge/-Kostenpflichtig-8b949e?style=flat-square)
-- *[Alle 1 Fehlersuche-Tools auf bestofai.io ansehen →](https://bestofai.io/de/categories/debugging/)*
+- *[Alle 3 Fehlersuche-Tools auf bestofai.io ansehen →](https://bestofai.io/de/categories/debugging/)*
 
 ---
 
@@ -881,11 +1030,11 @@ Das vollständige interaktive Verzeichnis mit Suche, Filtern und ausführlichen 
 
 > KI-Tools für industrielle Produktion, Qualitätskontrolle und Fabrikautomatisierung.
 
+- **[Ansys](https://www.ansys.com)** — [Eintrag](https://bestofai.io/de/tools/ansys/) — Simulationssoftware für Konstruktionen, Strömungen, Wärme und Elektromagnetik ![Kostenpflichtig](https://img.shields.io/badge/-Kostenpflichtig-8b949e?style=flat-square)
+- **[SolidWorks](https://www.solidworks.com)** — [Eintrag](https://bestofai.io/de/tools/solidworks/) — 3D-CAD-Software für mechanische Konstruktion und Produktentwicklung ![Kostenpflichtig](https://img.shields.io/badge/-Kostenpflichtig-8b949e?style=flat-square)
 - **[Altium Designer](https://www.altium.com/altium-designer)** — [Eintrag](https://bestofai.io/de/tools/altium-designer/) — Professionelle Software für Leiterplattenentwurf ![Kostenpflichtig](https://img.shields.io/badge/-Kostenpflichtig-8b949e?style=flat-square)
 - **[Augury](https://www.augury.com)** — [Eintrag](https://bestofai.io/de/tools/augury/) — KI-gestützte Zustandsüberwachung für Industriemaschinen ![Kostenpflichtig](https://img.shields.io/badge/-Kostenpflichtig-8b949e?style=flat-square)
-- **[AVEVA](https://www.aveva.com)** — [Eintrag](https://bestofai.io/de/tools/aveva/) — Software für industrielle Entwicklung, Betrieb und Datenanalyse ![Kostenpflichtig](https://img.shields.io/badge/-Kostenpflichtig-8b949e?style=flat-square)
-- **[KiCad](https://www.kicad.org)** — [Eintrag](https://bestofai.io/de/tools/kicad/) — Kostenloses Open-Source-Paket für Leiterplattenentwurf ![Kostenlos](https://img.shields.io/badge/-Kostenlos-3fb950?style=flat-square)
-- *[Alle 8 Fertigung-Tools auf bestofai.io ansehen →](https://bestofai.io/de/categories/manufacturing/)*
+- *[Alle 15 Fertigung-Tools auf bestofai.io ansehen →](https://bestofai.io/de/categories/manufacturing/)*
 
 ---
 
@@ -893,8 +1042,11 @@ Das vollständige interaktive Verzeichnis mit Suche, Filtern und ausführlichen 
 
 > KI-Tools zum Entwerfen von Figuren, Avataren und digitalen Persönlichkeiten.
 
+- **[Character Creator](https://www.reallusion.com/character-creator/)** — [Eintrag](https://bestofai.io/de/tools/character-creator/) — Professionelles 3D-Werkzeug von Reallusion für individuelle, animierbare digitale Figuren ![Kostenpflichtig](https://img.shields.io/badge/-Kostenpflichtig-8b949e?style=flat-square)
 - **[Ready Player Me](https://readyplayer.me)** — [Eintrag](https://bestofai.io/de/tools/ready-player-me/) — Plattformübergreifende Avatar-Plattform für 3D-Avatare in Hunderten Spielen ![Freemium](https://img.shields.io/badge/-Freemium-d29922?style=flat-square)
-- *[Alle 1 Figurendesign-Tools auf bestofai.io ansehen →](https://bestofai.io/de/categories/character-design/)*
+- **[MetaHuman](https://www.unrealengine.com/metahuman)** — [Eintrag](https://bestofai.io/de/tools/metahuman/) — Werkzeug von Epic Games zur Erstellung realistischer digitaler Menschen ![Kostenlos](https://img.shields.io/badge/-Kostenlos-3fb950?style=flat-square)
+- **[Adobe Character Animator](https://www.adobe.com/products/character-animator.html)** — [Eintrag](https://bestofai.io/de/tools/adobe-character-animator/) — Echtzeit-Animation von 2D-Figuren mit Webcam und Mikrofon von Adobe ![Kostenpflichtig](https://img.shields.io/badge/-Kostenpflichtig-8b949e?style=flat-square)
+- *[Alle 4 Figurendesign-Tools auf bestofai.io ansehen →](https://bestofai.io/de/categories/character-design/)*
 
 ---
 
@@ -902,11 +1054,11 @@ Das vollständige interaktive Verzeichnis mit Suche, Filtern und ausführlichen 
 
 > KI-Tools für Zahlungsverkehr, Banking, Kredite und Innovationen im Finanzdienstleistungsbereich.
 
-- **[Wise](https://wise.com)** — [Eintrag](https://bestofai.io/de/tools/wise/) — Internationale Überweisungen und Konten in mehreren Währungen ![Kostenlos](https://img.shields.io/badge/-Kostenlos-3fb950?style=flat-square)
-- **[Sardine](https://www.sardine.ai)** — [Eintrag](https://bestofai.io/de/tools/sardine/) — KI-Risikoplattform für Betrug, Compliance und Kreditprüfung ![Kostenpflichtig](https://img.shields.io/badge/-Kostenpflichtig-8b949e?style=flat-square)
-- **[Feedzai](https://www.feedzai.com)** — [Eintrag](https://bestofai.io/de/tools/feedzai/) — KI-gestützte Betrugserkennung und Risikomanagement ![Kostenpflichtig](https://img.shields.io/badge/-Kostenpflichtig-8b949e?style=flat-square)
-- **[MX](https://www.mx.com)** — [Eintrag](https://bestofai.io/de/tools/mx-technologies/) — Finanzdatenaggregation und Geldverwaltungswerkzeuge für Banken ![Kostenpflichtig](https://img.shields.io/badge/-Kostenpflichtig-8b949e?style=flat-square)
-- *[Alle 5 FinTech-Tools auf bestofai.io ansehen →](https://bestofai.io/de/categories/fintech/)*
+- **[Stripe](https://stripe.com)** — [Eintrag](https://bestofai.io/de/tools/stripe/) — Globale Zahlungs- und Finanzinfrastruktur für Unternehmen jeder Größe mit Betrugserkennung ![Freemium](https://img.shields.io/badge/-Freemium-d29922?style=flat-square)
+- **[Adyen](https://www.adyen.com)** — [Eintrag](https://bestofai.io/de/tools/adyen/) — Globale Zahlungsplattform für Online- und Ladenumsätze ![Kostenpflichtig](https://img.shields.io/badge/-Kostenpflichtig-8b949e?style=flat-square)
+- **[Brex](https://brex.com)** — [Eintrag](https://bestofai.io/de/tools/brex/) — KI-gestützte Firmenkarten und Ausgabenverwaltung für Start-ups ![Kostenpflichtig](https://img.shields.io/badge/-Kostenpflichtig-8b949e?style=flat-square)
+- **[Mercury](https://mercury.com)** — [Eintrag](https://bestofai.io/de/tools/mercury/) — Python-Notebooks in interaktive Web-Apps umwandeln ![Freemium](https://img.shields.io/badge/-Freemium-d29922?style=flat-square)
+- *[Alle 15 FinTech-Tools auf bestofai.io ansehen →](https://bestofai.io/de/categories/fintech/)*
 
 ---
 
@@ -914,11 +1066,11 @@ Das vollständige interaktive Verzeichnis mit Suche, Filtern und ausführlichen 
 
 > KI-Tools für persönliche Finanzen, Anlageanalysen, Budgetplanung und Finanzplanung.
 
-- **[TradingView](https://www.tradingview.com)** — [Eintrag](https://bestofai.io/de/tools/tradingview/) — Charting-Plattform und soziales Netzwerk für Trader ![Freemium](https://img.shields.io/badge/-Freemium-d29922?style=flat-square)
-- **[Anaplan](https://www.anaplan.com)** — [Eintrag](https://bestofai.io/de/tools/anaplan/) — Plattform für vernetzte Unternehmensplanung ![Kostenpflichtig](https://img.shields.io/badge/-Kostenpflichtig-8b949e?style=flat-square)
-- **[Kensho](https://kensho.com)** — [Eintrag](https://bestofai.io/de/tools/kensho/) — KI-Analyseplattform für Finanzmärkte ![Kostenpflichtig](https://img.shields.io/badge/-Kostenpflichtig-8b949e?style=flat-square)
-- **[SAP Concur](https://www.concur.com)** — [Eintrag](https://bestofai.io/de/tools/sap-concur/) — Reise- und Spesenverwaltung für große Unternehmen ![Kostenpflichtig](https://img.shields.io/badge/-Kostenpflichtig-8b949e?style=flat-square)
-- *[Alle 23 Finanzen-Tools auf bestofai.io ansehen →](https://bestofai.io/de/categories/finance/)*
+- **[Bloomberg Terminal](https://www.bloomberg.com/professional/products/bloomberg-terminal/)** — [Eintrag](https://bestofai.io/de/tools/bloomberg-terminal/) — Marktdaten- und Nachrichtenterminal für Finanzprofis ![Kostenpflichtig](https://img.shields.io/badge/-Kostenpflichtig-8b949e?style=flat-square)
+- **[AlphaSense](https://alpha-sense.com)** — [Eintrag](https://bestofai.io/de/tools/alphasense/) — KI-gestützte Finanzsuche und -analyse ![Kostenpflichtig](https://img.shields.io/badge/-Kostenpflichtig-8b949e?style=flat-square)
+- **[Morningstar AI](https://morningstar.com)** — [Eintrag](https://bestofai.io/de/tools/morningstar-ai/) — KI-gestützte Anlageforschung und Finanzdaten ![Kostenpflichtig](https://img.shields.io/badge/-Kostenpflichtig-8b949e?style=flat-square)
+- **[Oracle NetSuite](https://www.netsuite.com)** — [Eintrag](https://bestofai.io/de/tools/netsuite/) — Cloud-ERP und Buchhaltung für wachsende Unternehmen ![Kostenpflichtig](https://img.shields.io/badge/-Kostenpflichtig-8b949e?style=flat-square)
+- *[Alle 47 Finanzen-Tools auf bestofai.io ansehen →](https://bestofai.io/de/categories/finance/)*
 
 ---
 
@@ -926,8 +1078,11 @@ Das vollständige interaktive Verzeichnis mit Suche, Filtern und ausführlichen 
 
 > KI-Personaltrainer, Trainingsgeneratoren und Fitness-Tracking-Tools.
 
+- **[Fitbod](https://www.fitbod.me)** — [Eintrag](https://bestofai.io/de/tools/fitbod/) — KI-Krafttrainings-App mit individuellen Trainingsplänen ![Kostenpflichtig](https://img.shields.io/badge/-Kostenpflichtig-8b949e?style=flat-square)
 - **[Oura Ring](https://ouraring.com)** — [Eintrag](https://bestofai.io/de/tools/oura-ring/) — Smart Ring zur Erfassung von Schlaf, Erholung und Tagesform ![Kostenpflichtig](https://img.shields.io/badge/-Kostenpflichtig-8b949e?style=flat-square)
-- *[Alle 1 Fitness-Tools auf bestofai.io ansehen →](https://bestofai.io/de/categories/fitness/)*
+- **[Whoop](https://www.whoop.com)** — [Eintrag](https://bestofai.io/de/tools/whoop/) — Fitness-Wearable mit KI-gestütztem Leistungscoaching ![Kostenpflichtig](https://img.shields.io/badge/-Kostenpflichtig-8b949e?style=flat-square)
+- **[Freeletics](https://www.freeletics.com)** — [Eintrag](https://bestofai.io/de/tools/freeletics/) — KI-Fitness-App mit personalisierten Eigengewichtsplänen und Coaching ![Freemium](https://img.shields.io/badge/-Freemium-d29922?style=flat-square)
+- *[Alle 8 Fitness-Tools auf bestofai.io ansehen →](https://bestofai.io/de/categories/fitness/)*
 
 ---
 
@@ -935,9 +1090,11 @@ Das vollständige interaktive Verzeichnis mit Suche, Filtern und ausführlichen 
 
 > KI-Tools für Flottenverfolgung, Routenoptimierung und Logistik.
 
+- **[Fleetio](https://www.fleetio.com)** — [Eintrag](https://bestofai.io/de/tools/fleetio/) — Fuhrparkverwaltung zum Erfassen von Fahrzeugen, Planen der Wartung und Verwalten von Kraftstoffkosten ![Kostenpflichtig](https://img.shields.io/badge/-Kostenpflichtig-8b949e?style=flat-square)
+- **[Geotab](https://www.geotab.com)** — [Eintrag](https://bestofai.io/de/tools/geotab/) — Flottenmanagement und vernetzte Fahrzeuge mit Datenanalyse und KI ![Kostenpflichtig](https://img.shields.io/badge/-Kostenpflichtig-8b949e?style=flat-square)
 - **[Motive](https://gomotive.com)** — [Eintrag](https://bestofai.io/de/tools/motive/) — Flottenmanagement mit KI-Dashcams und Fahrersicherheit ![Kostenpflichtig](https://img.shields.io/badge/-Kostenpflichtig-8b949e?style=flat-square)
 - **[Samsara](https://www.samsara.com)** — [Eintrag](https://bestofai.io/de/tools/samsara/) — Plattform für vernetzte Abläufe, Flottenortung und Fahrersicherheit ![Kostenpflichtig](https://img.shields.io/badge/-Kostenpflichtig-8b949e?style=flat-square)
-- *[Alle 2 Fuhrparkverwaltung-Tools auf bestofai.io ansehen →](https://bestofai.io/de/categories/fleet-management/)*
+- *[Alle 4 Fuhrparkverwaltung-Tools auf bestofai.io ansehen →](https://bestofai.io/de/categories/fleet-management/)*
 
 ---
 
@@ -945,9 +1102,11 @@ Das vollständige interaktive Verzeichnis mit Suche, Filtern und ausführlichen 
 
 > KI-Tools für gemeinnützige Organisationen, Fundraising und gesellschaftliche Wirkung.
 
-- **[Givebutter](https://givebutter.com)** — [Eintrag](https://bestofai.io/de/tools/givebutter/) — Fundraising-Plattform mit Spender-CRM, Peer-to-Peer-Kampagnen und Ticketverkauf ![Freemium](https://img.shields.io/badge/-Freemium-d29922?style=flat-square)
-- **[Mobilize](https://www.mobilize.us)** — [Eintrag](https://bestofai.io/de/tools/mobilize/) — Plattform für Freiwillige und Veranstaltungen bei Kampagnen und Interessenverbänden ![Freemium](https://img.shields.io/badge/-Freemium-d29922?style=flat-square)
-- *[Alle 2 Gemeinnützige Organisationen-Tools auf bestofai.io ansehen →](https://bestofai.io/de/categories/nonprofit/)*
+- **[Bloomerang](https://bloomerang.co)** — [Eintrag](https://bestofai.io/de/tools/bloomerang/) — CRM für Spendenverwaltung und Fundraising in kleinen und mittleren gemeinnützigen Organisationen ![Kostenpflichtig](https://img.shields.io/badge/-Kostenpflichtig-8b949e?style=flat-square)
+- **[Bonterra](https://www.bonterratech.com)** — [Eintrag](https://bestofai.io/de/tools/bonterra/) — Technologieplattform für gemeinnützige Organisationen und soziale Wirkung ![Kostenpflichtig](https://img.shields.io/badge/-Kostenpflichtig-8b949e?style=flat-square)
+- **[Blackbaud](https://www.blackbaud.com)** — [Eintrag](https://bestofai.io/de/tools/blackbaud/) — Fundraising- und Spenderverwaltung für gemeinnützige Organisationen ![Kostenpflichtig](https://img.shields.io/badge/-Kostenpflichtig-8b949e?style=flat-square)
+- **[Virtuous](https://www.virtuoussoftware.com)** — [Eintrag](https://bestofai.io/de/tools/virtuous/) — Fundraising-Plattform mit KI für personalisierte Beziehungen zu Spender:innen ![Kostenpflichtig](https://img.shields.io/badge/-Kostenpflichtig-8b949e?style=flat-square)
+- *[Alle 11 Gemeinnützige Organisationen-Tools auf bestofai.io ansehen →](https://bestofai.io/de/categories/nonprofit/)*
 
 ---
 
@@ -955,11 +1114,11 @@ Das vollständige interaktive Verzeichnis mit Suche, Filtern und ausführlichen 
 
 > KI-Tools für GIS, Satellitenbildanalyse und standortbezogene Informationen.
 
+- **[ArcGIS](https://www.esri.com/en-us/arcgis/about-arcgis/overview)** — [Eintrag](https://bestofai.io/de/tools/arcgis/) — Umfassende GIS-Plattform von Esri für Kartierung, räumliche Analysen und Standortinformationen ![Kostenpflichtig](https://img.shields.io/badge/-Kostenpflichtig-8b949e?style=flat-square)
+- **[Mapbox](https://www.mapbox.com)** — [Eintrag](https://bestofai.io/de/tools/mapbox/) — Standortdatenplattform mit anpassbaren Karten, Navigation und Geodaten-APIs ![Freemium](https://img.shields.io/badge/-Freemium-d29922?style=flat-square)
 - **[QGIS](https://qgis.org)** — [Eintrag](https://bestofai.io/de/tools/qgis/) — Kostenloses Open-Source-Geoinformationssystem ![Kostenlos](https://img.shields.io/badge/-Kostenlos-3fb950?style=flat-square)
-- **[Agisoft Metashape](https://www.agisoft.com)** — [Eintrag](https://bestofai.io/de/tools/agisoft-metashape/) — Photogrammetrie-Software für 3D-Modelle und Karten aus Fotos ![Kostenpflichtig](https://img.shields.io/badge/-Kostenpflichtig-8b949e?style=flat-square)
-- **[Gaia GPS](https://www.gaiagps.com)** — [Eintrag](https://bestofai.io/de/tools/gaia-gps/) — Offline-Karten und Navigation für Wanderungen, Jagd und Overlanding ![Freemium](https://img.shields.io/badge/-Freemium-d29922?style=flat-square)
-- **[HEC-RAS](https://www.hec.usace.army.mil/software/hec-ras/)** — [Eintrag](https://bestofai.io/de/tools/hec-ras/) — Software des US Army Corps of Engineers zur Flusshydraulikmodellierung ![Kostenlos](https://img.shields.io/badge/-Kostenlos-3fb950?style=flat-square)
-- *[Alle 9 Geodaten-Tools auf bestofai.io ansehen →](https://bestofai.io/de/categories/geospatial/)*
+- **[Google Earth Engine](https://earthengine.google.com)** — [Eintrag](https://bestofai.io/de/tools/google-earth-engine/) — Cloud-Plattform zur Analyse von Satellitenbildern und Geodaten ![Freemium](https://img.shields.io/badge/-Freemium-d29922?style=flat-square)
+- *[Alle 18 Geodaten-Tools auf bestofai.io ansehen →](https://bestofai.io/de/categories/geospatial/)*
 
 ---
 
@@ -968,7 +1127,10 @@ Das vollständige interaktive Verzeichnis mit Suche, Filtern und ausführlichen 
 > KI-Tools für Erzähltexte, interaktive Fiktion und den Aufbau fiktiver Welten.
 
 - **[Shorthand](https://shorthand.com)** — [Eintrag](https://bestofai.io/de/tools/shorthand/) — Visuelles Storytelling für immersive Scrollgeschichten ![Kostenpflichtig](https://img.shields.io/badge/-Kostenpflichtig-8b949e?style=flat-square)
-- *[Alle 1 Geschichtenerzählen-Tools auf bestofai.io ansehen →](https://bestofai.io/de/categories/storytelling/)*
+- **[Storybird](https://storybird.com)** — [Eintrag](https://bestofai.io/de/tools/storybird/) — Kreativ-Schreibplattform mit KI-Bildern und angeleitetem Erzählen ![Freemium](https://img.shields.io/badge/-Freemium-d29922?style=flat-square)
+- **[StoryChief](https://storychief.io)** — [Eintrag](https://bestofai.io/de/tools/storychief/) — Content-Marketing-Plattform mit KI-Schreibwerkzeugen für Teamplanung und Veröffentlichung ![Freemium](https://img.shields.io/badge/-Freemium-d29922?style=flat-square)
+- **[Twine](https://twinery.org)** — [Eintrag](https://bestofai.io/de/tools/twine/) — Open-Source-Werkzeug für interaktive, nichtlineare Geschichten ![Kostenlos](https://img.shields.io/badge/-Kostenlos-3fb950?style=flat-square)
+- *[Alle 4 Geschichtenerzählen-Tools auf bestofai.io ansehen →](https://bestofai.io/de/categories/storytelling/)*
 
 ---
 
@@ -976,8 +1138,11 @@ Das vollständige interaktive Verzeichnis mit Suche, Filtern und ausführlichen 
 
 > KI-Tools für Haustierpflege, Gesundheitsüberwachung und tierärztliche Beratung.
 
+- **[Embark Veterinary](https://embarkvet.com)** — [Eintrag](https://bestofai.io/de/tools/embark/) — KI-gestützte DNA-Tests für Hunde mit Rassebestimmung und Gesundheitsanalyse ![Kostenpflichtig](https://img.shields.io/badge/-Kostenpflichtig-8b949e?style=flat-square)
+- **[Petcube](https://petcube.com)** — [Eintrag](https://bestofai.io/de/tools/petcube/) — KI-Überwachungskamera und interaktives Gerät für Haustiere ![Kostenpflichtig](https://img.shields.io/badge/-Kostenpflichtig-8b949e?style=flat-square)
+- **[Tractive](https://tractive.com)** — [Eintrag](https://bestofai.io/de/tools/tractive/) — GPS-Tracker für Hunde und Katzen ![Kostenpflichtig](https://img.shields.io/badge/-Kostenpflichtig-8b949e?style=flat-square)
 - **[Whistle](https://www.whistle.com)** — [Eintrag](https://bestofai.io/de/tools/whistle-pets/) — GPS-Tracker und Gesundheitsüberwachung für Haustiere ![Kostenpflichtig](https://img.shields.io/badge/-Kostenpflichtig-8b949e?style=flat-square)
-- *[Alle 1 Haustiere-Tools auf bestofai.io ansehen →](https://bestofai.io/de/categories/pets/)*
+- *[Alle 5 Haustiere-Tools auf bestofai.io ansehen →](https://bestofai.io/de/categories/pets/)*
 
 ---
 
@@ -985,9 +1150,11 @@ Das vollständige interaktive Verzeichnis mit Suche, Filtern und ausführlichen 
 
 > KI-Tools, die Bildhintergründe automatisch entfernen oder ersetzen.
 
+- **[ClipDrop](https://clipdrop.co)** — [Eintrag](https://bestofai.io/de/tools/clipdrop/) — Kreativsuite mit KI für Bildbearbeitung und Bilderzeugung ![Freemium](https://img.shields.io/badge/-Freemium-d29922?style=flat-square)
+- **[Erase.bg](https://erase.bg)** — [Eintrag](https://bestofai.io/de/tools/erasebg/) — Schneller KI-Hintergrundentferner für Bilder und Videos ![Freemium](https://img.shields.io/badge/-Freemium-d29922?style=flat-square)
 - **[Remove.bg](https://remove.bg)** — [Eintrag](https://bestofai.io/de/tools/removebg/) — Der ursprüngliche KI-Hintergrundentferner mit einem Klick ![Freemium](https://img.shields.io/badge/-Freemium-d29922?style=flat-square)
 - **[Cutout.Pro](https://cutout.pro)** — [Eintrag](https://bestofai.io/de/tools/cutout-pro/) — Cutout.Pro ist eine KI-Plattform zur Bildbearbeitung mit Hintergrundentfernung, Retusche und Verbesserung. Designer u... ![Freemium](https://img.shields.io/badge/-Freemium-d29922?style=flat-square)
-- *[Alle 2 Hintergrund entfernen-Tools auf bestofai.io ansehen →](https://bestofai.io/de/categories/background-remover/)*
+- *[Alle 4 Hintergrund entfernen-Tools auf bestofai.io ansehen →](https://bestofai.io/de/categories/background-remover/)*
 
 ---
 
@@ -995,11 +1162,11 @@ Das vollständige interaktive Verzeichnis mit Suche, Filtern und ausführlichen 
 
 > KI-Tools zur Identitätsprüfung, Biometrie und Authentifizierung.
 
+- **[Auth0](https://auth0.com)** — [Eintrag](https://bestofai.io/de/tools/auth0/) — Authentifizierungs- und Autorisierungsplattform für Entwickler ![Freemium](https://img.shields.io/badge/-Freemium-d29922?style=flat-square)
 - **[Jumio](https://www.jumio.com)** — [Eintrag](https://bestofai.io/de/tools/jumio/) — KI-gestützte Identitätsprüfung für Online-KYC, Dokumentenprüfung und biometrische Authentifizierung ![Kostenpflichtig](https://img.shields.io/badge/-Kostenpflichtig-8b949e?style=flat-square)
+- **[Microsoft Entra ID](https://www.microsoft.com/en-us/security/business/identity-access/microsoft-entra-id)** — [Eintrag](https://bestofai.io/de/tools/microsoft-entra-id/) — Microsofts Cloud-Dienst für Identitäts- und Zugriffsverwaltung ![Kostenpflichtig](https://img.shields.io/badge/-Kostenpflichtig-8b949e?style=flat-square)
 - **[Okta](https://www.okta.com)** — [Eintrag](https://bestofai.io/de/tools/okta/) — Unternehmensplattform für Identitäts- und Zugriffsverwaltung mit sicherem SSO, MFA und Lebenszyklusmanagement ![Kostenpflichtig](https://img.shields.io/badge/-Kostenpflichtig-8b949e?style=flat-square)
-- **[Persona](https://withpersona.com)** — [Eintrag](https://bestofai.io/de/tools/persona/) — Konfigurierbare Identitätsprüfung zur Automatisierung von KYC, KYB und Betrugsprävention mit KI ![Kostenpflichtig](https://img.shields.io/badge/-Kostenpflichtig-8b949e?style=flat-square)
-- **[Sumsub](https://sumsub.com)** — [Eintrag](https://bestofai.io/de/tools/sumsub/) — Plattform zur Identitätsprüfung und KYC ![Kostenpflichtig](https://img.shields.io/badge/-Kostenpflichtig-8b949e?style=flat-square)
-- *[Alle 4 Identität-Tools auf bestofai.io ansehen →](https://bestofai.io/de/categories/identity/)*
+- *[Alle 8 Identität-Tools auf bestofai.io ansehen →](https://bestofai.io/de/categories/identity/)*
 
 ---
 
@@ -1009,9 +1176,9 @@ Das vollständige interaktive Verzeichnis mit Suche, Filtern und ausführlichen 
 
 - **[Compass](https://compass.com)** — [Eintrag](https://bestofai.io/de/tools/compass/) — KI-Plattform für Immobilien mit Markteinblicken ![Kostenlos](https://img.shields.io/badge/-Kostenlos-3fb950?style=flat-square)
 - **[CoStar](https://www.costar.com)** — [Eintrag](https://bestofai.io/de/tools/costar/) — Datenbank für Gewerbeimmobilien, Vergleichswerte und Marktanalysen ![Kostenpflichtig](https://img.shields.io/badge/-Kostenpflichtig-8b949e?style=flat-square)
+- **[Opendoor](https://opendoor.com)** — [Eintrag](https://bestofai.io/de/tools/opendoor/) — KI-Plattform zum Kauf und Verkauf von Häusern ![Kostenlos](https://img.shields.io/badge/-Kostenlos-3fb950?style=flat-square)
 - **[Redfin](https://redfin.com)** — [Eintrag](https://bestofai.io/de/tools/redfin/) — KI-gestützte Immobiliensuche und Maklerdienst ![Kostenlos](https://img.shields.io/badge/-Kostenlos-3fb950?style=flat-square)
-- **[Yardi](https://www.yardi.com)** — [Eintrag](https://bestofai.io/de/tools/yardi/) — Immobilienverwaltungssoftware für große Portfolios ![Kostenpflichtig](https://img.shields.io/badge/-Kostenpflichtig-8b949e?style=flat-square)
-- *[Alle 10 Immobilien-Tools auf bestofai.io ansehen →](https://bestofai.io/de/categories/real-estate/)*
+- *[Alle 22 Immobilien-Tools auf bestofai.io ansehen →](https://bestofai.io/de/categories/real-estate/)*
 
 ---
 
@@ -1019,8 +1186,23 @@ Das vollständige interaktive Verzeichnis mit Suche, Filtern und ausführlichen 
 
 > KI-Tools für Datenvisualisierungen, Infografiken und teilbare visuelle Berichte.
 
-- **[Datawrapper](https://www.datawrapper.de)** — [Eintrag](https://bestofai.io/de/tools/datawrapper/) — Diagramm- und Kartenerstellung für publikationsreife Grafiken ![Freemium](https://img.shields.io/badge/-Freemium-d29922?style=flat-square)
-- *[Alle 1 Infografiken-Tools auf bestofai.io ansehen →](https://bestofai.io/de/categories/infographics/)*
+- **[Canva](https://canva.com)** — [Eintrag](https://bestofai.io/de/tools/canva-infographics/) — KI-gestützter Infografik-Builder mit Vorlagen ![Freemium](https://img.shields.io/badge/-Freemium-d29922?style=flat-square)
+- **[Infogram](https://infogram.com)** — [Eintrag](https://bestofai.io/de/tools/infogram/) — KI-Visualisierung von Daten und Erstellung von Infografiken ![Freemium](https://img.shields.io/badge/-Freemium-d29922?style=flat-square)
+- **[Piktochart](https://piktochart.com)** — [Eintrag](https://bestofai.io/de/tools/piktochart/) — KI-gestütztes Werkzeug für Infografiken und Präsentationen ![Freemium](https://img.shields.io/badge/-Freemium-d29922?style=flat-square)
+- **[Venngage](https://venngage.com)** — [Eintrag](https://bestofai.io/de/tools/venngage/) — KI-Infografik-Generator und Designplattform ![Freemium](https://img.shields.io/badge/-Freemium-d29922?style=flat-square)
+- *[Alle 6 Infografiken-Tools auf bestofai.io ansehen →](https://bestofai.io/de/categories/infographics/)*
+
+---
+
+## [Inhaltsmoderation](https://bestofai.io/de/categories/content-moderation/)
+
+> KI-Tools für Vertrauen und Sicherheit, Erkennung schädlicher Inhalte und Durchsetzung von Richtlinien.
+
+- **[Azure Content Moderator](https://azure.microsoft.com/en-us/products/ai-services/ai-content-moderator)** — [Eintrag](https://bestofai.io/de/tools/azure-content-moderator/) — Microsoft Azures älterer KI-Dienst zur Erkennung problematischer Inhalte ![Kostenpflichtig](https://img.shields.io/badge/-Kostenpflichtig-8b949e?style=flat-square)
+- **[Hive Moderation](https://hivemoderation.com)** — [Eintrag](https://bestofai.io/de/tools/hive-moderation/) — KI-API zur Moderation von Bildern, Videos, Audio und Text ![Kostenpflichtig](https://img.shields.io/badge/-Kostenpflichtig-8b949e?style=flat-square)
+- **[Perspective API](https://perspectiveapi.com)** — [Eintrag](https://bestofai.io/de/tools/perspective-api/) — Kostenlose API von Google Jigsaw zur Bewertung von Kommentar-Toxizität ![Kostenlos](https://img.shields.io/badge/-Kostenlos-3fb950?style=flat-square)
+- **[Winston AI](https://gowinston.ai)** — [Eintrag](https://bestofai.io/de/tools/winston-ai/) — KI-Detektor für Texte und Bilder mit Plagiatsprüfung ![Freemium](https://img.shields.io/badge/-Freemium-d29922?style=flat-square)
+- *[Alle 5 Inhaltsmoderation-Tools auf bestofai.io ansehen →](https://bestofai.io/de/categories/content-moderation/)*
 
 ---
 
@@ -1029,8 +1211,10 @@ Das vollständige interaktive Verzeichnis mit Suche, Filtern und ausführlichen 
 > KI-Tools für die Verwaltung von IoT-Geräten und Edge Intelligence.
 
 - **[AWS IoT Core](https://aws.amazon.com/iot-core/)** — [Eintrag](https://bestofai.io/de/tools/aws-iot/) — AWS-Dienst zum Verbinden und Verwalten von IoT-Geräten ![Kostenpflichtig](https://img.shields.io/badge/-Kostenpflichtig-8b949e?style=flat-square)
+- **[Azure IoT Hub](https://azure.microsoft.com/en-us/products/iot-hub)** — [Eintrag](https://bestofai.io/de/tools/azure-iot/) — Microsofts verwalteter IoT-Backend-Dienst für sichere Zwei-Wege-Kommunikation ![Kostenpflichtig](https://img.shields.io/badge/-Kostenpflichtig-8b949e?style=flat-square)
 - **[Particle](https://www.particle.io)** — [Eintrag](https://bestofai.io/de/tools/particle-iot/) — IoT-Komplettplattform mit Hardware, Verbindung und Geräteverwaltung ![Freemium](https://img.shields.io/badge/-Freemium-d29922?style=flat-square)
-- *[Alle 2 IoT-Tools auf bestofai.io ansehen →](https://bestofai.io/de/categories/iot/)*
+- **[Edge Impulse](https://edgeimpulse.com)** — [Eintrag](https://bestofai.io/de/tools/edge-impulse/) — KI-Plattform für ML-Entwicklung auf Edge- und IoT-Geräten ![Freemium](https://img.shields.io/badge/-Freemium-d29922?style=flat-square)
+- *[Alle 4 IoT-Tools auf bestofai.io ansehen →](https://bestofai.io/de/categories/iot/)*
 
 ---
 
@@ -1038,11 +1222,11 @@ Das vollständige interaktive Verzeichnis mit Suche, Filtern und ausführlichen 
 
 > KI-Tools für Jobsuche, Bewerbungsverwaltung und berufliche Entwicklung.
 
+- **[Glassdoor](https://glassdoor.com)** — [Eintrag](https://bestofai.io/de/tools/glassdoor/) — KI-gestützte Jobsuche mit Einblicken und Bewertungen zu Unternehmen ![Kostenlos](https://img.shields.io/badge/-Kostenlos-3fb950?style=flat-square)
 - **[Indeed](https://indeed.com)** — [Eintrag](https://bestofai.io/de/tools/indeed/) — KI-gestützte Jobsuchmaschine mit personalisierten Empfehlungen ![Kostenlos](https://img.shields.io/badge/-Kostenlos-3fb950?style=flat-square)
-- **[Final Round AI](https://www.finalroundai.com)** — [Eintrag](https://bestofai.io/de/tools/final-round-ai/) — KI-Interviewtraining und Live-Copilot für Bewerber ![Freemium](https://img.shields.io/badge/-Freemium-d29922?style=flat-square)
-- **[Poised](https://www.poised.com)** — [Eintrag](https://bestofai.io/de/tools/poised/) — KI-Kommunikationscoach für Besprechungen und Telefonate ![Freemium](https://img.shields.io/badge/-Freemium-d29922?style=flat-square)
-- **[HiringNow](https://hiringnow.ai/)** — [Eintrag](https://bestofai.io/de/tools/hiringnow/) — KI-Jobsuche-Agent, der Stellen auf Karriereseiten findet, deinen Lebenslauf anpasst und sich nach deiner Freigabe bew... ![Freemium](https://img.shields.io/badge/-Freemium-d29922?style=flat-square)
-- *[Alle 4 Jobsuche-Tools auf bestofai.io ansehen →](https://bestofai.io/de/categories/job-tools/)*
+- **[LinkedIn](https://linkedin.com)** — [Eintrag](https://bestofai.io/de/tools/linkedin/) — KI-gestütztes berufliches Netzwerken und Jobsuche ![Freemium](https://img.shields.io/badge/-Freemium-d29922?style=flat-square)
+- **[ZipRecruiter](https://ziprecruiter.com)** — [Eintrag](https://bestofai.io/de/tools/ziprecruiter/) — KI-gestützte Jobvermittlung und Recruiting-Plattform ![Freemium](https://img.shields.io/badge/-Freemium-d29922?style=flat-square)
+- *[Alle 17 Jobsuche-Tools auf bestofai.io ansehen →](https://bestofai.io/de/categories/job-tools/)*
 
 ---
 
@@ -1050,11 +1234,11 @@ Das vollständige interaktive Verzeichnis mit Suche, Filtern und ausführlichen 
 
 > Autonome KI-Agenten, die planen, schlussfolgern und mehrstufige Aufgaben mit wenig menschlicher Unterstützung erledigen.
 
-- **[Dify](https://dify.ai)** — [Eintrag](https://bestofai.io/de/tools/dify/) — Open-Source-Plattform zum Erstellen von KI-Apps und Agenten ![Freemium](https://img.shields.io/badge/-Freemium-d29922?style=flat-square)
-- **[Hermes Agent](https://hermes-agent.nousresearch.com)** — [Eintrag](https://bestofai.io/de/tools/hermes-agent/) — Open-Source-Agent von Nous Research, der sich Dinge merkt und eigene Skills schreibt ![Kostenlos](https://img.shields.io/badge/-Kostenlos-3fb950?style=flat-square)
-- **[OpenAI Dots](https://openai.com)** — [Eintrag](https://bestofai.io/de/tools/openai-dots/) — OpenAIs stets verfügbare persönliche Agenten auf eigenen Cloud-Computern ![Kostenpflichtig](https://img.shields.io/badge/-Kostenpflichtig-8b949e?style=flat-square)
-- **[OpenAI Operator](https://openai.com/operator)** — [Eintrag](https://bestofai.io/de/tools/openai-operator/) — OpenAIs autonomer KI-Agent zum Surfen und Erledigen von Aufgaben im Web ![Kostenpflichtig](https://img.shields.io/badge/-Kostenpflichtig-8b949e?style=flat-square)
-- *[Alle 32 KI-Agenten-Tools auf bestofai.io ansehen →](https://bestofai.io/de/categories/ai-agents/)*
+- **[LangChain](https://langchain.com)** — [Eintrag](https://bestofai.io/de/tools/langchain/) — Framework zum Entwickeln von KI-Agenten-Anwendungen ![Kostenlos](https://img.shields.io/badge/-Kostenlos-3fb950?style=flat-square)
+- **[Agent GPT](https://agentgpt.reworkd.ai)** — [Eintrag](https://bestofai.io/de/tools/agentgpt/) — Plattform für autonome KI-Agenten ![Freemium](https://img.shields.io/badge/-Freemium-d29922?style=flat-square)
+- **[AutoGPT](https://agpt.co)** — [Eintrag](https://bestofai.io/de/tools/autogpt/) — Autonomer KI-Agent zur Automatisierung von Aufgaben ![Kostenlos](https://img.shields.io/badge/-Kostenlos-3fb950?style=flat-square)
+- **[Azure AI Foundry](https://ai.azure.com)** — [Eintrag](https://bestofai.io/de/tools/azure-ai-foundry/) — Plattform von Microsoft zum Entwickeln und Bereitstellen von KI-Agenten ![Kostenpflichtig](https://img.shields.io/badge/-Kostenpflichtig-8b949e?style=flat-square)
+- *[Alle 76 KI-Agenten-Tools auf bestofai.io ansehen →](https://bestofai.io/de/categories/ai-agents/)*
 
 ---
 
@@ -1062,9 +1246,11 @@ Das vollständige interaktive Verzeichnis mit Suche, Filtern und ausführlichen 
 
 > KI-Chatbegleiter, virtuelle Freund:innen und persönliche KI-Figuren.
 
+- **[Character.ai](https://character.ai)** — [Eintrag](https://bestofai.io/de/tools/character-ai/) — Plattform zum Erstellen und Chatten mit KI-Figuren ![Freemium](https://img.shields.io/badge/-Freemium-d29922?style=flat-square)
+- **[Chai](https://chai.ml)** — [Eintrag](https://bestofai.io/de/tools/chai/) — KI-Chatbegleiter und soziale Unterhaltung ![Freemium](https://img.shields.io/badge/-Freemium-d29922?style=flat-square)
 - **[Kindroid](https://kindroid.ai)** — [Eintrag](https://bestofai.io/de/tools/kindroid/) — Anpassbarer KI-Begleiter mit dauerhaftem Gedächtnis ![Freemium](https://img.shields.io/badge/-Freemium-d29922?style=flat-square)
-- **[Anna](https://anna.ai)** — [Eintrag](https://bestofai.io/de/tools/anna-ai/) — Anpassungsfähiger KI-Begleiter, der sich mit der Zeit entwickelt ![Freemium](https://img.shields.io/badge/-Freemium-d29922?style=flat-square)
-- *[Alle 2 KI-Begleiter-Tools auf bestofai.io ansehen →](https://bestofai.io/de/categories/ai-companion/)*
+- **[Nomi](https://nomi.ai)** — [Eintrag](https://bestofai.io/de/tools/nomi-ai/) — KI-Begleiter mit Langzeitgedächtnis ![Freemium](https://img.shields.io/badge/-Freemium-d29922?style=flat-square)
+- *[Alle 6 KI-Begleiter-Tools auf bestofai.io ansehen →](https://bestofai.io/de/categories/ai-companion/)*
 
 ---
 
@@ -1072,10 +1258,11 @@ Das vollständige interaktive Verzeichnis mit Suche, Filtern und ausführlichen 
 
 > Empfehlenswerte KI-Newsletter zu neuen Tools, Modellveröffentlichungen und wichtigen Branchenentwicklungen.
 
+- **[The Batch](https://www.deeplearning.ai/the-batch/)** — [Eintrag](https://bestofai.io/de/tools/the-batch/) — Wöchentlicher KI-Newsletter von DeepLearning.AI ![Kostenlos](https://img.shields.io/badge/-Kostenlos-3fb950?style=flat-square)
+- **[TLDR AI](https://tldr.tech/ai)** — [Eintrag](https://bestofai.io/de/tools/tldr-ai/) — TLDR AI ist ein täglicher KI-Newsletter mit kurzen Zusammenfassungen ![Kostenlos](https://img.shields.io/badge/-Kostenlos-3fb950?style=flat-square)
+- **[Ben's Bites](https://www.bensbites.com)** — [Eintrag](https://bestofai.io/de/tools/bens-bites/) — KI-Newsletter von Ben Tossell ![Freemium](https://img.shields.io/badge/-Freemium-d29922?style=flat-square)
 - **[AI for Developers](https://aifordevelopers.substack.com/)** — [Eintrag](https://bestofai.io/de/tools/ai-for-developers/) — Praxisorientierte KI für Softwareentwickler ![Kostenlos](https://img.shields.io/badge/-Kostenlos-3fb950?style=flat-square)
-- **[Altern Newsletter](https://newsletter.altern.ai/)** — [Eintrag](https://bestofai.io/de/tools/altern-newsletter/) — Wöchentliche Auswahl neuer KI-Werkzeuge und Entdeckungen von Altern ![Kostenlos](https://img.shields.io/badge/-Kostenlos-3fb950?style=flat-square)
-- **[Superhuman AI](https://www.superhumanai.com/)** — [Eintrag](https://bestofai.io/de/tools/superhuman-ai/) — Mit KI mehr erreichen ![Kostenlos](https://img.shields.io/badge/-Kostenlos-3fb950?style=flat-square)
-- *[Alle 3 KI-Newsletter-Tools auf bestofai.io ansehen →](https://bestofai.io/de/categories/ai-newsletters/)*
+- *[Alle 8 KI-Newsletter-Tools auf bestofai.io ansehen →](https://bestofai.io/de/categories/ai-newsletters/)*
 
 ---
 
@@ -1083,10 +1270,11 @@ Das vollständige interaktive Verzeichnis mit Suche, Filtern und ausführlichen 
 
 > KI-Assistenten für Terminbuchungen, Kalenderverwaltung und bessere Zeitplanung.
 
-- **[SavvyCal](https://savvycal.com)** — [Eintrag](https://bestofai.io/de/tools/savvycal/) — Terminlinks, die den Kalender des Eingeladenen einblenden ![Kostenpflichtig](https://img.shields.io/badge/-Kostenpflichtig-8b949e?style=flat-square)
-- **[Fantastical](https://flexibits.com/fantastical)** — [Eintrag](https://bestofai.io/de/tools/fantastical/) — KI-Kalender und Aufgabenverwaltung für Apple-Geräte ![Freemium](https://img.shields.io/badge/-Freemium-d29922?style=flat-square)
-- **[Morgen](https://www.morgen.so)** — [Eintrag](https://bestofai.io/de/tools/morgen/) — Kalender- und Aufgabenplaner mit automatischer Zeitblockierung ![Freemium](https://img.shields.io/badge/-Freemium-d29922?style=flat-square)
-- *[Alle 3 Kalender und Terminplanung-Tools auf bestofai.io ansehen →](https://bestofai.io/de/categories/calendar-scheduling/)*
+- **[Acuity Scheduling](https://acuityscheduling.com)** — [Eintrag](https://bestofai.io/de/tools/acuity-scheduling/) — Online-Terminbuchung mit intelligenten Funktionen ![Kostenpflichtig](https://img.shields.io/badge/-Kostenpflichtig-8b949e?style=flat-square)
+- **[Calendly](https://calendly.com)** — [Eintrag](https://bestofai.io/de/tools/calendly/) — KI-gestützte Automatisierung der Terminplanung und Kalenderverwaltung ![Freemium](https://img.shields.io/badge/-Freemium-d29922?style=flat-square)
+- **[Motion](https://motion.ai)** — [Eintrag](https://bestofai.io/de/tools/motion/) — KI-Kalender und Aufgabenverwaltung mit intelligenter Terminplanung ![Kostenpflichtig](https://img.shields.io/badge/-Kostenpflichtig-8b949e?style=flat-square)
+- **[x.ai](https://x.ai)** — [Eintrag](https://bestofai.io/de/tools/x-ai/) — KI-Terminplanungsassistent zur Koordination von Besprechungen ![Kostenpflichtig](https://img.shields.io/badge/-Kostenpflichtig-8b949e?style=flat-square)
+- *[Alle 9 Kalender und Terminplanung-Tools auf bestofai.io ansehen →](https://bestofai.io/de/categories/calendar-scheduling/)*
 
 ---
 
@@ -1094,10 +1282,11 @@ Das vollständige interaktive Verzeichnis mit Suche, Filtern und ausführlichen 
 
 > KI-Tools zur Klimamodellierung, CO₂-Erfassung und Analyse von Umweltauswirkungen.
 
+- **[Carbon Trust](https://carbontrust.com)** — [Eintrag](https://bestofai.io/de/tools/carbon-trust/) — Messung und Verringerung des CO₂-Fußabdrucks mit KI-Unterstützung ![Kostenpflichtig](https://img.shields.io/badge/-Kostenpflichtig-8b949e?style=flat-square)
+- **[Climate TRACE](https://climatetrace.org)** — [Eintrag](https://bestofai.io/de/tools/climate-trace/) — KI-Plattform zur Erfassung von Treibhausgasemissionen ![Kostenlos](https://img.shields.io/badge/-Kostenlos-3fb950?style=flat-square)
 - **[Planet Labs](https://planet.com)** — [Eintrag](https://bestofai.io/de/tools/planet-labs/) — KI-gestützte Satellitenbilder zur Klimaüberwachung ![Kostenpflichtig](https://img.shields.io/badge/-Kostenpflichtig-8b949e?style=flat-square)
-- **[Global Fishing Watch](https://globalfishingwatch.org)** — [Eintrag](https://bestofai.io/de/tools/global-fishing-watch/) — Offene Karte kommerzieller Fischerei anhand von Schiffsverfolgung und KI ![Kostenlos](https://img.shields.io/badge/-Kostenlos-3fb950?style=flat-square)
-- **[Sylvera](https://sylvera.com)** — [Eintrag](https://bestofai.io/de/tools/sylvera/) — Sylvera bewertet und analysiert CO₂-Zertifikate, damit Organisationen die Qualität von Klimainvestitionen beurteilen.... ![Kostenpflichtig](https://img.shields.io/badge/-Kostenpflichtig-8b949e?style=flat-square)
-- *[Alle 3 Klima-Tools auf bestofai.io ansehen →](https://bestofai.io/de/categories/climate/)*
+- **[Watershed](https://watershed.com)** — [Eintrag](https://bestofai.io/de/tools/watershed/) — KI-Klimamanagement und CO₂-Bilanzierung für Unternehmen ![Kostenpflichtig](https://img.shields.io/badge/-Kostenpflichtig-8b949e?style=flat-square)
+- *[Alle 10 Klima-Tools auf bestofai.io ansehen →](https://bestofai.io/de/categories/climate/)*
 
 ---
 
@@ -1105,10 +1294,11 @@ Das vollständige interaktive Verzeichnis mit Suche, Filtern und ausführlichen 
 
 > KI-Tools für Präzisionslandwirtschaft, Ernteüberwachung, Ertragsprognosen und Betriebsführung.
 
-- **[Vintrace](https://www.vintrace.com)** — [Eintrag](https://bestofai.io/de/tools/vintrace/) — Software zur Produktions- und Bestandsverwaltung für Weingüter ![Kostenpflichtig](https://img.shields.io/badge/-Kostenpflichtig-8b949e?style=flat-square)
-- **[BeeHero](https://www.beehero.io)** — [Eintrag](https://bestofai.io/de/tools/beehero/) — Bienenstocksensoren und Analysen für Bestäubung und Volksgesundheit ![Kostenpflichtig](https://img.shields.io/badge/-Kostenpflichtig-8b949e?style=flat-square)
-- **[HiveTracks](https://www.hivetracks.com)** — [Eintrag](https://bestofai.io/de/tools/hivetracks/) — Imker-App für Stockkontrollen und Erinnerungen ![Freemium](https://img.shields.io/badge/-Freemium-d29922?style=flat-square)
-- *[Alle 3 Landwirtschaft-Tools auf bestofai.io ansehen →](https://bestofai.io/de/categories/farming/)*
+- **[Climate FieldView](https://climate.com/fieldview)** — [Eintrag](https://bestofai.io/de/tools/climate-fieldview/) — Digitale Landwirtschaftsplattform von Bayer mit KI ![Freemium](https://img.shields.io/badge/-Freemium-d29922?style=flat-square)
+- **[FarmLogs](https://farmlogs.com)** — [Eintrag](https://bestofai.io/de/tools/farmlogs/) — KI-Plattform für landwirtschaftliche Aufzeichnungen und Analysen ![Freemium](https://img.shields.io/badge/-Freemium-d29922?style=flat-square)
+- **[Granular](https://granular.ag)** — [Eintrag](https://bestofai.io/de/tools/granular/) — KI-gestützte Farmmanagement-Software ![Kostenpflichtig](https://img.shields.io/badge/-Kostenpflichtig-8b949e?style=flat-square)
+- **[John Deere Operations Center](https://johndeere.com/operationscenter)** — [Eintrag](https://bestofai.io/de/tools/john-deere-ops/) — KI-gestützte Präzisionslandwirtschaft und Betriebsführung ![Kostenpflichtig](https://img.shields.io/badge/-Kostenpflichtig-8b949e?style=flat-square)
+- *[Alle 8 Landwirtschaft-Tools auf bestofai.io ansehen →](https://bestofai.io/de/categories/farming/)*
 
 ---
 
@@ -1117,10 +1307,10 @@ Das vollständige interaktive Verzeichnis mit Suche, Filtern und ausführlichen 
 > KI-Tools, um potenzielle Kund:innen zu finden, zu qualifizieren und als Leads zu gewinnen.
 
 - **[Hunter](https://hunter.io)** — [Eintrag](https://bestofai.io/de/tools/hunter/) — KI-Werkzeug zur Suche nach E-Mail-Adressen und zur Leadgenerierung ![Freemium](https://img.shields.io/badge/-Freemium-d29922?style=flat-square)
+- **[LinkedIn Sales Navigator](https://business.linkedin.com/sales-solutions)** — [Eintrag](https://bestofai.io/de/tools/linkedin-sales-navigator/) — KI-gestützte B2B-Leadgenerierung auf LinkedIn ![Kostenpflichtig](https://img.shields.io/badge/-Kostenpflichtig-8b949e?style=flat-square)
+- **[ZoomInfo](https://zoominfo.com)** — [Eintrag](https://bestofai.io/de/tools/zoominfo/) — KI-gestützte B2B-Leadgenerierung und Vertriebsinformationen ![Kostenpflichtig](https://img.shields.io/badge/-Kostenpflichtig-8b949e?style=flat-square)
 - **[Apollo](https://apollo.io)** — [Eintrag](https://bestofai.io/de/tools/apollo-leads/) — KI-gestützte Leadgenerierung und Vertriebsinformationen ![Freemium](https://img.shields.io/badge/-Freemium-d29922?style=flat-square)
-- **[Cognism](https://cognism.com)** — [Eintrag](https://bestofai.io/de/tools/cognism/) — Cognism ist eine B2B-Vertriebsplattform mit verifizierten Kontaktdaten und Kaufsignalen. Vertriebsteams finden damit... ![Kostenpflichtig](https://img.shields.io/badge/-Kostenpflichtig-8b949e?style=flat-square)
-- **[Conversica](https://conversica.com)** — [Eintrag](https://bestofai.io/de/tools/conversica-ai/) — KI-Vertriebsassistent für Lead-Ansprache und Nachverfolgung ![Kostenpflichtig](https://img.shields.io/badge/-Kostenpflichtig-8b949e?style=flat-square)
-- *[Alle 6 Leadgenerierung-Tools auf bestofai.io ansehen →](https://bestofai.io/de/categories/lead-generation/)*
+- *[Alle 10 Leadgenerierung-Tools auf bestofai.io ansehen →](https://bestofai.io/de/categories/lead-generation/)*
 
 ---
 
@@ -1128,10 +1318,11 @@ Das vollständige interaktive Verzeichnis mit Suche, Filtern und ausführlichen 
 
 > KI-Tools, mit denen Arbeitssuchende überzeugende Lebensläufe und Bewerbungen erstellen und optimieren.
 
+- **[Kickresume](https://kickresume.com)** — [Eintrag](https://bestofai.io/de/tools/kickresume/) — KI-Lebenslauferstellung mit Optimierung für Bewerbermanagementsysteme ![Freemium](https://img.shields.io/badge/-Freemium-d29922?style=flat-square)
 - **[Resume.io](https://resume.io)** — [Eintrag](https://bestofai.io/de/tools/resume-io/) — KI-Lebenslauf-Editor mit Optimierungsvorschlägen ![Freemium](https://img.shields.io/badge/-Freemium-d29922?style=flat-square)
 - **[Rezi](https://rezi.ai)** — [Eintrag](https://bestofai.io/de/tools/rezi/) — KI-Lebenslauf-Editor, optimiert für Bewerbermanagementsysteme ![Freemium](https://img.shields.io/badge/-Freemium-d29922?style=flat-square)
-- **[Reztune](https://reztune.com)** — [Eintrag](https://bestofai.io/de/tools/reztune/) — KI passt deinen Lebenslauf an jede Stellenbeschreibung an ![Freemium](https://img.shields.io/badge/-Freemium-d29922?style=flat-square)
-- *[Alle 3 Lebensläufe-Tools auf bestofai.io ansehen →](https://bestofai.io/de/categories/resume-tools/)*
+- **[Zety](https://zety.com)** — [Eintrag](https://bestofai.io/de/tools/zety/) — KI-gestützter Lebenslauf-Generator und Karriereberatung ![Freemium](https://img.shields.io/badge/-Freemium-d29922?style=flat-square)
+- *[Alle 7 Lebensläufe-Tools auf bestofai.io ansehen →](https://bestofai.io/de/categories/resume-tools/)*
 
 ---
 
@@ -1139,11 +1330,11 @@ Das vollständige interaktive Verzeichnis mit Suche, Filtern und ausführlichen 
 
 > KI-Lernwerkzeuge für personalisiertes Lernen, Nachhilfe und Kompetenzaufbau.
 
-- **[DreamBox Learning](https://dreambox.com)** — [Eintrag](https://bestofai.io/de/tools/dreambox-learning/) — Adaptives, spielbasiertes Mathematiklernen für die Klassenstufen K–8 ![Kostenpflichtig](https://img.shields.io/badge/-Kostenpflichtig-8b949e?style=flat-square)
-- **[GPTZero](https://gptzero.me)** — [Eintrag](https://bestofai.io/de/tools/gptzero/) — KI-Inhaltsdetektor für Lehrkräfte und Verlage ![Freemium](https://img.shields.io/badge/-Freemium-d29922?style=flat-square)
-- **[Kahoot!](https://kahoot.com)** — [Eintrag](https://bestofai.io/de/tools/kahoot/) — Spielbasierte Quiz- und Lernplattform ![Freemium](https://img.shields.io/badge/-Freemium-d29922?style=flat-square)
-- **[Quizlet AI](https://quizlet.com)** — [Eintrag](https://bestofai.io/de/tools/quizlet-ai/) — KI-gestützte Lernwerkzeuge und Karteikarten ![Freemium](https://img.shields.io/badge/-Freemium-d29922?style=flat-square)
-- *[Alle 14 Lernwerkzeuge-Tools auf bestofai.io ansehen →](https://bestofai.io/de/categories/learning-tools/)*
+- **[Anki](https://apps.ankiweb.net)** — [Eintrag](https://bestofai.io/de/tools/anki/) — Lernkartenprogramm mit verteilten Wiederholungen ![Freemium](https://img.shields.io/badge/-Freemium-d29922?style=flat-square)
+- **[Brilliant](https://brilliant.org)** — [Eintrag](https://bestofai.io/de/tools/brilliant/) — Interaktives KI-Lernen in MINT-Fächern ![Freemium](https://img.shields.io/badge/-Freemium-d29922?style=flat-square)
+- **[Carnegie Learning](https://carnegielearning.com)** — [Eintrag](https://bestofai.io/de/tools/carnegie-learning/) — KI-gestützter Mathematikunterricht für Schulen und Hochschulen ![Kostenpflichtig](https://img.shields.io/badge/-Kostenpflichtig-8b949e?style=flat-square)
+- **[Chegg AI](https://chegg.com)** — [Eintrag](https://bestofai.io/de/tools/chegg-ai/) — KI-Hausaufgabenhilfe und Nachhilfe für Studierende ![Kostenpflichtig](https://img.shields.io/badge/-Kostenpflichtig-8b949e?style=flat-square)
+- *[Alle 43 Lernwerkzeuge-Tools auf bestofai.io ansehen →](https://bestofai.io/de/categories/learning-tools/)*
 
 ---
 
@@ -1152,10 +1343,10 @@ Das vollständige interaktive Verzeichnis mit Suche, Filtern und ausführlichen 
 > KI-Tools für Buchzusammenfassungen, schnelleres Lesen und Leseverständnis.
 
 - **[Audible](https://www.audible.com)** — [Eintrag](https://bestofai.io/de/tools/audible/) — Hörbuch- und Podcastdienst von Amazon ![Kostenpflichtig](https://img.shields.io/badge/-Kostenpflichtig-8b949e?style=flat-square)
+- **[Blinkist](https://www.blinkist.com)** — [Eintrag](https://bestofai.io/de/tools/blinkist/) — App mit 15-minütigen Zusammenfassungen wichtiger Sachbuchideen ![Kostenpflichtig](https://img.shields.io/badge/-Kostenpflichtig-8b949e?style=flat-square)
+- **[Readwise](https://readwise.io)** — [Eintrag](https://bestofai.io/de/tools/readwise/) — Werkzeug zur Behaltensförderung mit wiederkehrenden Markierungen aus Büchern und Artikeln ![Kostenpflichtig](https://img.shields.io/badge/-Kostenpflichtig-8b949e?style=flat-square)
 - **[Goodreads](https://www.goodreads.com)** — [Eintrag](https://bestofai.io/de/tools/goodreads/) — Buchentdeckung und Lesetracking mit Rezensionen und Listen ![Kostenlos](https://img.shields.io/badge/-Kostenlos-3fb950?style=flat-square)
-- **[Storytel](https://www.storytel.com)** — [Eintrag](https://bestofai.io/de/tools/storytel/) — Abonnementdienst für Hörbücher und E-Books ![Kostenpflichtig](https://img.shields.io/badge/-Kostenpflichtig-8b949e?style=flat-square)
-- **[Headway](https://makeheadway.com)** — [Eintrag](https://bestofai.io/de/tools/headway/) — App mit Buchzusammenfassungen und kurzen täglichen Leseeinheiten ![Freemium](https://img.shields.io/badge/-Freemium-d29922?style=flat-square)
-- *[Alle 4 Lesen-Tools auf bestofai.io ansehen →](https://bestofai.io/de/categories/reading/)*
+- *[Alle 7 Lesen-Tools auf bestofai.io ansehen →](https://bestofai.io/de/categories/reading/)*
 
 ---
 
@@ -1163,10 +1354,11 @@ Das vollständige interaktive Verzeichnis mit Suche, Filtern und ausführlichen 
 
 > KI-Tools zur Optimierung von Lieferketten, Nachfrageprognosen und Logistik.
 
+- **[Blue Yonder](https://blueyonder.com)** — [Eintrag](https://bestofai.io/de/tools/blue-yonder/) — KI-gestützte Lieferkettenplanung und -optimierung ![Kostenpflichtig](https://img.shields.io/badge/-Kostenpflichtig-8b949e?style=flat-square)
+- **[Llamasoft](https://llamasoft.com)** — [Eintrag](https://bestofai.io/de/tools/llamasoft/) — KI-Plattform zur Planung und Analyse von Lieferketten ![Kostenpflichtig](https://img.shields.io/badge/-Kostenpflichtig-8b949e?style=flat-square)
+- **[Manhattan Associates](https://www.manh.com)** — [Eintrag](https://bestofai.io/de/tools/manhattan-associates/) — Software für Lagerverwaltung und Lieferkettenhandel ![Kostenpflichtig](https://img.shields.io/badge/-Kostenpflichtig-8b949e?style=flat-square)
 - **[Oracle SCM](https://oracle.com/scm)** — [Eintrag](https://bestofai.io/de/tools/oracle-scm/) — KI-gestütztes Supply-Chain-Management und Optimierung ![Kostenpflichtig](https://img.shields.io/badge/-Kostenpflichtig-8b949e?style=flat-square)
-- **[SAP Ariba](https://ariba.com)** — [Eintrag](https://bestofai.io/de/tools/sap-ariba/) — KI-gestützte Beschaffungs- und Lieferkettenplattform ![Kostenpflichtig](https://img.shields.io/badge/-Kostenpflichtig-8b949e?style=flat-square)
-- **[Coupa](https://coupa.com)** — [Eintrag](https://bestofai.io/de/tools/coupa/) — KI-gestützte Plattform zur Verwaltung betrieblicher Ausgaben ![Kostenpflichtig](https://img.shields.io/badge/-Kostenpflichtig-8b949e?style=flat-square)
-- *[Alle 3 Lieferketten-Tools auf bestofai.io ansehen →](https://bestofai.io/de/categories/supply-chain/)*
+- *[Alle 16 Lieferketten-Tools auf bestofai.io ansehen →](https://bestofai.io/de/categories/supply-chain/)*
 
 ---
 
@@ -1174,9 +1366,11 @@ Das vollständige interaktive Verzeichnis mit Suche, Filtern und ausführlichen 
 
 > KI-Tools, mit denen sich professionelle Markenlogos und visuelle Identitäten schnell gestalten lassen.
 
+- **[Brandmark](https://brandmark.io)** — [Eintrag](https://bestofai.io/de/tools/brandmark/) — KI-Logogenerator mit Markenpaketen ![Kostenpflichtig](https://img.shields.io/badge/-Kostenpflichtig-8b949e?style=flat-square)
+- **[Hatchful](https://hatchful.shopify.com)** — [Eintrag](https://bestofai.io/de/tools/hatchful/) — Kostenloser Logogenerator von Shopify für kleine Unternehmen und Gründer:innen ![Kostenlos](https://img.shields.io/badge/-Kostenlos-3fb950?style=flat-square)
+- **[Looka](https://looka.com)** — [Eintrag](https://bestofai.io/de/tools/looka/) — KI-Logogenerator und Markenidentitäts-Tool ![Kostenpflichtig](https://img.shields.io/badge/-Kostenpflichtig-8b949e?style=flat-square)
 - **[LogoAI](https://logoai.com)** — [Eintrag](https://bestofai.io/de/tools/logoai/) — KI-gestütztes Logodesign und Markenaufbau ![Kostenpflichtig](https://img.shields.io/badge/-Kostenpflichtig-8b949e?style=flat-square)
-- **[Tailor Brands](https://tailorbrands.com)** — [Eintrag](https://bestofai.io/de/tools/tailor-brands/) — KI-Logogenerator und Plattform für Markenidentität ![Freemium](https://img.shields.io/badge/-Freemium-d29922?style=flat-square)
-- *[Alle 2 Logogeneratoren-Tools auf bestofai.io ansehen →](https://bestofai.io/de/categories/logo-generator/)*
+- *[Alle 5 Logogeneratoren-Tools auf bestofai.io ansehen →](https://bestofai.io/de/categories/logo-generator/)*
 
 ---
 
@@ -1185,8 +1379,9 @@ Das vollständige interaktive Verzeichnis mit Suche, Filtern und ausführlichen 
 > KI-Tools zur Lokalisierung von Software, Apps und Inhalten für internationale Märkte.
 
 - **[Crowdin](https://crowdin.com)** — [Eintrag](https://bestofai.io/de/tools/crowdin/) — KI-gestützte Plattform zur Verwaltung mehrsprachiger Übersetzungen ![Freemium](https://img.shields.io/badge/-Freemium-d29922?style=flat-square)
+- **[Transifex](https://transifex.com)** — [Eintrag](https://bestofai.io/de/tools/transifex/) — Transifex ist eine Cloudplattform zur Lokalisierung von Software, Websites und Apps. Sie verbindet KI-Übersetzung ![Freemium](https://img.shields.io/badge/-Freemium-d29922?style=flat-square)
 - **[Weglot](https://www.weglot.com)** — [Eintrag](https://bestofai.io/de/tools/weglot/) — Website-Übersetzung für mehr als 110 Sprachen ![Kostenpflichtig](https://img.shields.io/badge/-Kostenpflichtig-8b949e?style=flat-square)
-- *[Alle 2 Lokalisierung-Tools auf bestofai.io ansehen →](https://bestofai.io/de/categories/localization/)*
+- *[Alle 3 Lokalisierung-Tools auf bestofai.io ansehen →](https://bestofai.io/de/categories/localization/)*
 
 ---
 
@@ -1194,11 +1389,11 @@ Das vollständige interaktive Verzeichnis mit Suche, Filtern und ausführlichen 
 
 > KI-Tools für Verbraucheranalysen, Wettbewerbsbeobachtung und Markttrends.
 
+- **[Attention Insight](https://attentioninsight.com)** — [Eintrag](https://bestofai.io/de/tools/attention-insight/) — KI-gestützte Vorhersage von Aufmerksamkeits-Heatmaps ![Freemium](https://img.shields.io/badge/-Freemium-d29922?style=flat-square)
+- **[Brandwatch](https://brandwatch.com)** — [Eintrag](https://bestofai.io/de/tools/brandwatch/) — KI-gestützte Beobachtung sozialer Medien und Markteinblicke ![Kostenpflichtig](https://img.shields.io/badge/-Kostenpflichtig-8b949e?style=flat-square)
+- **[Crimson Hexagon](https://crimsonhexagon.com)** — [Eintrag](https://bestofai.io/de/tools/crimson-hexagon/) — Plattform für KI-gestützte Verbraucheranalysen und Marktforschung ![Kostenpflichtig](https://img.shields.io/badge/-Kostenpflichtig-8b949e?style=flat-square)
 - **[Hotjar AI](https://hotjar.com)** — [Eintrag](https://bestofai.io/de/tools/hotjar-ai/) — KI-gestützte Heatmaps, Sitzungsaufzeichnungen und Nutzerfeedback ![Freemium](https://img.shields.io/badge/-Freemium-d29922?style=flat-square)
-- **[Prolific](https://www.prolific.com)** — [Eintrag](https://bestofai.io/de/tools/prolific/) — Plattform zur Rekrutierung von Teilnehmenden für Studien und Umfragen ![Kostenpflichtig](https://img.shields.io/badge/-Kostenpflichtig-8b949e?style=flat-square)
-- **[Sensor Tower](https://sensortower.com)** — [Eintrag](https://bestofai.io/de/tools/sensor-tower/) — App-Marktanalyse mit Download-, Umsatz- und Keyword-Schätzungen ![Kostenpflichtig](https://img.shields.io/badge/-Kostenpflichtig-8b949e?style=flat-square)
-- **[AppFollow](https://appfollow.io)** — [Eintrag](https://bestofai.io/de/tools/appfollow/) — Verwaltung von App-Bewertungen und Store-Optimierung ![Kostenpflichtig](https://img.shields.io/badge/-Kostenpflichtig-8b949e?style=flat-square)
-- *[Alle 11 Marktforschung-Tools auf bestofai.io ansehen →](https://bestofai.io/de/categories/market-research/)*
+- *[Alle 26 Marktforschung-Tools auf bestofai.io ansehen →](https://bestofai.io/de/categories/market-research/)*
 
 ---
 
@@ -1206,11 +1401,23 @@ Das vollständige interaktive Verzeichnis mit Suche, Filtern und ausführlichen 
 
 > KI-Tools für radiologische, pathologische und diagnostische Bildanalysen.
 
-- **[Qure.ai](https://www.qure.ai)** — [Eintrag](https://bestofai.io/de/tools/qure-ai/) — KI zur Auswertung von Thorax-Röntgenbildern und Kopf-CTs ![Kostenpflichtig](https://img.shields.io/badge/-Kostenpflichtig-8b949e?style=flat-square)
-- **[Annalise.ai](https://annalise.ai)** — [Eintrag](https://bestofai.io/de/tools/annalise-ai/) — KI zur Erkennung vieler Befunde in Thorax-Röntgenbildern und Kopf-CTs ![Kostenpflichtig](https://img.shields.io/badge/-Kostenpflichtig-8b949e?style=flat-square)
-- **[Crisalix](https://www.crisalix.com)** — [Eintrag](https://bestofai.io/de/tools/crisalix/) — 3D-Simulation möglicher Ergebnisse für Beratungsgespräche zur Schönheitschirurgie ![Kostenpflichtig](https://img.shields.io/badge/-Kostenpflichtig-8b949e?style=flat-square)
-- **[Dental Monitoring](https://dental-monitoring.com)** — [Eintrag](https://bestofai.io/de/tools/dental-monitoring/) — KI-Fernüberwachung kieferorthopädischer Behandlungen ![Kostenpflichtig](https://img.shields.io/badge/-Kostenpflichtig-8b949e?style=flat-square)
-- *[Alle 11 Medizinische Bildgebung-Tools auf bestofai.io ansehen →](https://bestofai.io/de/categories/medical-imaging/)*
+- **[Arterys](https://arterys.com)** — [Eintrag](https://bestofai.io/de/tools/arterys/) — Cloudbasierte KI für medizinische Bildgebung und Analyse von Herz, Lunge und Leber ![Kostenpflichtig](https://img.shields.io/badge/-Kostenpflichtig-8b949e?style=flat-square)
+- **[Viz.ai](https://viz.ai)** — [Eintrag](https://bestofai.io/de/tools/viz-ai/) — KI-gestützte Plattform für klinische Kommunikation und Schlaganfallversorgung ![Kostenpflichtig](https://img.shields.io/badge/-Kostenpflichtig-8b949e?style=flat-square)
+- **[Zebra Medical Vision](https://www.zebra-med.com)** — [Eintrag](https://bestofai.io/de/tools/zebra-medical/) — KI-Plattform für Radiologie, die medizinische Bilder auf zahlreiche Erkrankungen untersucht ![Kostenpflichtig](https://img.shields.io/badge/-Kostenpflichtig-8b949e?style=flat-square)
+- **[3Shape](https://www.3shape.com)** — [Eintrag](https://bestofai.io/de/tools/3shape/) — Digitale Dentalscanner und Software für Kieferorthopädie und Zahnersatz ![Kostenpflichtig](https://img.shields.io/badge/-Kostenpflichtig-8b949e?style=flat-square)
+- *[Alle 22 Medizinische Bildgebung-Tools auf bestofai.io ansehen →](https://bestofai.io/de/categories/medical-imaging/)*
+
+---
+
+## [Meme-Generatoren](https://bestofai.io/de/categories/meme-generator/)
+
+> KI-Tools zum Erstellen und Bearbeiten von Memes für soziale Medien und Content-Marketing.
+
+- **[Kapwing](https://kapwing.com)** — [Eintrag](https://bestofai.io/de/tools/kapwing/) — KI-Meme-Generator und Videobearbeitungsplattform ![Freemium](https://img.shields.io/badge/-Freemium-d29922?style=flat-square)
+- **[Imgflip](https://imgflip.com)** — [Eintrag](https://bestofai.io/de/tools/imgflip/) — KI-Meme-Generator mit beliebten Vorlagen ![Kostenlos](https://img.shields.io/badge/-Kostenlos-3fb950?style=flat-square)
+- **[Mematic](https://mematic.net)** — [Eintrag](https://bestofai.io/de/tools/mematic/) — KI-gestützte Meme-Erstellungs-App ![Freemium](https://img.shields.io/badge/-Freemium-d29922?style=flat-square)
+- **[Meme Generator](https://memegenerator.net)** — [Eintrag](https://bestofai.io/de/tools/memegenerator/) — KI-gestütztes Werkzeug zur Meme-Erstellung ![Kostenlos](https://img.shields.io/badge/-Kostenlos-3fb950?style=flat-square)
+- *[Alle 4 Meme-Generatoren-Tools auf bestofai.io ansehen →](https://bestofai.io/de/categories/meme-generator/)*
 
 ---
 
@@ -1218,8 +1425,11 @@ Das vollständige interaktive Verzeichnis mit Suche, Filtern und ausführlichen 
 
 > KI-Tools für Brainstorming, Ideenlandkarten und visuelles Denken.
 
+- **[MindMeister](https://www.mindmeister.com)** — [Eintrag](https://bestofai.io/de/tools/mindmeister/) — Online-Mindmapping für Brainstorming, Projektplanung und visuelles Wissensmanagement ![Freemium](https://img.shields.io/badge/-Freemium-d29922?style=flat-square)
+- **[XMind](https://xmind.app)** — [Eintrag](https://bestofai.io/de/tools/xmind/) — Beliebte plattformübergreifende Mindmapping- und Brainstorming-App ![Freemium](https://img.shields.io/badge/-Freemium-d29922?style=flat-square)
 - **[Coggle](https://coggle.it)** — [Eintrag](https://bestofai.io/de/tools/coggle/) — Einfaches gemeinsames Mindmapping- und Flussdiagramm-Tool ![Freemium](https://img.shields.io/badge/-Freemium-d29922?style=flat-square)
-- *[Alle 1 Mindmaps-Tools auf bestofai.io ansehen →](https://bestofai.io/de/categories/mind-mapping/)*
+- **[Ideamap](https://ideamap.ai)** — [Eintrag](https://bestofai.io/de/tools/ideamap-ai/) — KI-zentriertes Mindmapping-Werkzeug für Brainstorming ![Freemium](https://img.shields.io/badge/-Freemium-d29922?style=flat-square)
+- *[Alle 4 Mindmaps-Tools auf bestofai.io ansehen →](https://bestofai.io/de/categories/mind-mapping/)*
 
 ---
 
@@ -1227,9 +1437,11 @@ Das vollständige interaktive Verzeichnis mit Suche, Filtern und ausführlichen 
 
 > KI-Tools für Modedesign, Trendprognosen und virtuelle Anproben.
 
-- **[Heuritech](https://www.heuritech.com)** — [Eintrag](https://bestofai.io/de/tools/heuritech/) — KI-Prognosen von Modetrends anhand von Social-Media-Bildern ![Kostenpflichtig](https://img.shields.io/badge/-Kostenpflichtig-8b949e?style=flat-square)
-- **[Stitch Fix](https://stitchfix.com)** — [Eintrag](https://bestofai.io/de/tools/stitchfix/) — KI-gestützter persönlicher Stylingservice ![Kostenpflichtig](https://img.shields.io/badge/-Kostenpflichtig-8b949e?style=flat-square)
-- *[Alle 2 Mode-Tools auf bestofai.io ansehen →](https://bestofai.io/de/categories/fashion/)*
+- **[Fashwell](https://fashwell.com)** — [Eintrag](https://bestofai.io/de/tools/fashwell/) — Visuelle Suche und KI-Produktkennzeichnung für Modehandel ![Kostenpflichtig](https://img.shields.io/badge/-Kostenpflichtig-8b949e?style=flat-square)
+- **[Stitch Fix](https://www.stitchfix.com)** — [Eintrag](https://bestofai.io/de/tools/stitch-fix/) — KI-gestützte persönliche Stilberatung und Kleidungsauswahl ![Kostenpflichtig](https://img.shields.io/badge/-Kostenpflichtig-8b949e?style=flat-square)
+- **[Vue.ai](https://vue.ai)** — [Eintrag](https://bestofai.io/de/tools/vue-ai/) — KI-Plattform für Modehandel und Einzelhandelsautomatisierung ![Kostenpflichtig](https://img.shields.io/badge/-Kostenpflichtig-8b949e?style=flat-square)
+- **[Browzwear](https://browzwear.com)** — [Eintrag](https://bestofai.io/de/tools/browzwear/) — 3D-Designsoftware für Mode ![Kostenpflichtig](https://img.shields.io/badge/-Kostenpflichtig-8b949e?style=flat-square)
+- *[Alle 9 Mode-Tools auf bestofai.io ansehen →](https://bestofai.io/de/categories/fashion/)*
 
 ---
 
@@ -1237,11 +1449,11 @@ Das vollständige interaktive Verzeichnis mit Suche, Filtern und ausführlichen 
 
 > KI-Tools zum Erstellen eigener Musik, Beats und Soundtracks.
 
-- **[Suno](https://suno.com)** — [Eintrag](https://bestofai.io/de/tools/suno/) — KI-Musikgenerator, der aus Texteingaben vollständige Songs erstellt ![Freemium](https://img.shields.io/badge/-Freemium-d29922?style=flat-square)
-- **[Musicfy](https://musicfy.lol)** — [Eintrag](https://bestofai.io/de/tools/musicfy/) — KI-Musikerstellung und Voice-to-Song-Plattform ![Freemium](https://img.shields.io/badge/-Freemium-d29922?style=flat-square)
-- **[Riffusion](https://riffusion.com)** — [Eintrag](https://bestofai.io/de/tools/riffusion/) — KI-Musikgenerierung aus Text mithilfe von Spektrogramm-Diffusion ![Kostenlos](https://img.shields.io/badge/-Kostenlos-3fb950?style=flat-square)
-- **[Stable Audio](https://stableaudio.com)** — [Eintrag](https://bestofai.io/de/tools/stable-audio/) — KI-Musik- und Audiogenerierung von Stability AI ![Freemium](https://img.shields.io/badge/-Freemium-d29922?style=flat-square)
-- *[Alle 4 Musikgenerierung-Tools auf bestofai.io ansehen →](https://bestofai.io/de/categories/music-generation/)*
+- **[AIVA](https://aiva.ai)** — [Eintrag](https://bestofai.io/de/tools/aiva/) — KI-Komponist für Filmmusik und Spielmusik ![Freemium](https://img.shields.io/badge/-Freemium-d29922?style=flat-square)
+- **[Beatoven.ai](https://beatoven.ai)** — [Eintrag](https://bestofai.io/de/tools/beatoven-ai/) — KI-Musikkomponist für Videos und Podcasts ![Freemium](https://img.shields.io/badge/-Freemium-d29922?style=flat-square)
+- **[Boomy](https://boomy.com)** — [Eintrag](https://bestofai.io/de/tools/boomy/) — KI-generierte Musik in Sekunden erstellen und veröffentlichen ![Freemium](https://img.shields.io/badge/-Freemium-d29922?style=flat-square)
+- **[Loudly](https://loudly.com)** — [Eintrag](https://bestofai.io/de/tools/loudly/) — KI-Musikplattform für Kreative und Marken ![Freemium](https://img.shields.io/badge/-Freemium-d29922?style=flat-square)
+- *[Alle 14 Musikgenerierung-Tools auf bestofai.io ansehen →](https://bestofai.io/de/categories/music-generation/)*
 
 ---
 
@@ -1250,8 +1462,10 @@ Das vollständige interaktive Verzeichnis mit Suche, Filtern und ausführlichen 
 > KI-No-Code-Plattformen für Apps, Automatisierungen und Workflows ohne Programmierung.
 
 - **[Airtable](https://airtable.com)** — [Eintrag](https://bestofai.io/de/tools/airtable/) — Datenbankähnliche Tabellenkalkulation mit Automatisierung und KI-Unterstützung ![Freemium](https://img.shields.io/badge/-Freemium-d29922?style=flat-square)
+- **[Plasmic](https://plasmic.app)** — [Eintrag](https://bestofai.io/de/tools/plasmic/) — Visuelle Design- und Entwicklungsplattform für React-Apps ![Freemium](https://img.shields.io/badge/-Freemium-d29922?style=flat-square)
 - **[Webflow](https://webflow.com)** — [Eintrag](https://bestofai.io/de/tools/webflow/) — No-Code-Website-Builder mit KI-Funktionen ![Freemium](https://img.shields.io/badge/-Freemium-d29922?style=flat-square)
-- *[Alle 2 No-Code-Tools auf bestofai.io ansehen →](https://bestofai.io/de/categories/no-code/)*
+- **[Baserow](https://baserow.io)** — [Eintrag](https://bestofai.io/de/tools/baserow/) — Open-Source-No-Code-Datenbank und Airtable-Alternative ![Freemium](https://img.shields.io/badge/-Freemium-d29922?style=flat-square)
+- *[Alle 9 No-Code-Tools auf bestofai.io ansehen →](https://bestofai.io/de/categories/no-code/)*
 
 ---
 
@@ -1259,11 +1473,11 @@ Das vollständige interaktive Verzeichnis mit Suche, Filtern und ausführlichen 
 
 > KI-Notiz-Apps, die Informationen automatisch erfassen, ordnen und wieder auffindbar machen.
 
+- **[Obsidian](https://obsidian.md)** — [Eintrag](https://bestofai.io/de/tools/obsidian/) — KI-gestützter Wissensgraph und Notiz-App ![Freemium](https://img.shields.io/badge/-Freemium-d29922?style=flat-square)
+- **[Craft Docs](https://craft.do)** — [Eintrag](https://bestofai.io/de/tools/craft-docs/) — Ästhetischer KI-Dokumenteneditor für Apple-Nutzer ![Freemium](https://img.shields.io/badge/-Freemium-d29922?style=flat-square)
 - **[Heptabase](https://heptabase.com)** — [Eintrag](https://bestofai.io/de/tools/heptabase/) — Visuelles Notiz- und Lerntool mit KI ![Kostenpflichtig](https://img.shields.io/badge/-Kostenpflichtig-8b949e?style=flat-square)
 - **[Notion](https://notion.so)** — [Eintrag](https://bestofai.io/de/tools/notion-notes/) — KI-gestützte Notizen und Wissensverwaltung ![Freemium](https://img.shields.io/badge/-Freemium-d29922?style=flat-square)
-- **[RemNote](https://remnote.com)** — [Eintrag](https://bestofai.io/de/tools/remnote/) — KI-System für verteiltes Wiederholen und Notizen ![Freemium](https://img.shields.io/badge/-Freemium-d29922?style=flat-square)
-- **[Roam Research](https://roamresearch.com)** — [Eintrag](https://bestofai.io/de/tools/roam-research/) — KI-Notizen mit bidirektionalen Verknüpfungen ![Kostenpflichtig](https://img.shields.io/badge/-Kostenpflichtig-8b949e?style=flat-square)
-- *[Alle 5 Notiz-Apps-Tools auf bestofai.io ansehen →](https://bestofai.io/de/categories/note-taking-apps/)*
+- *[Alle 8 Notiz-Apps-Tools auf bestofai.io ansehen →](https://bestofai.io/de/categories/note-taking-apps/)*
 
 ---
 
@@ -1271,9 +1485,11 @@ Das vollständige interaktive Verzeichnis mit Suche, Filtern und ausführlichen 
 
 > KI-Tools für Logs, Tracing, Überwachung und Einblicke in die Anwendungsleistung.
 
+- **[Datadog](https://www.datadoghq.com)** — [Eintrag](https://bestofai.io/de/tools/datadog/) — Cloud-Monitoring und Observability für Metriken, Traces, Logs und KI-Anomalien ![Kostenpflichtig](https://img.shields.io/badge/-Kostenpflichtig-8b949e?style=flat-square)
+- **[New Relic](https://newrelic.com)** — [Eintrag](https://bestofai.io/de/tools/new-relic/) — Observability-Plattform für Full-Stack-Monitoring, verteiltes Tracing und KI-Warnmeldungen ![Freemium](https://img.shields.io/badge/-Freemium-d29922?style=flat-square)
 - **[Dynatrace](https://www.dynatrace.com)** — [Eintrag](https://bestofai.io/de/tools/dynatrace/) — Observability-Plattform mit KI-gestützter Ursachenanalyse ![Kostenpflichtig](https://img.shields.io/badge/-Kostenpflichtig-8b949e?style=flat-square)
 - **[Grafana](https://grafana.com)** — [Eintrag](https://bestofai.io/de/tools/grafana/) — Open-Source-Dashboards und Observability-Stack ![Freemium](https://img.shields.io/badge/-Freemium-d29922?style=flat-square)
-- *[Alle 2 Observability-Tools auf bestofai.io ansehen →](https://bestofai.io/de/categories/observability/)*
+- *[Alle 9 Observability-Tools auf bestofai.io ansehen →](https://bestofai.io/de/categories/observability/)*
 
 ---
 
@@ -1289,15 +1505,26 @@ Das vollständige interaktive Verzeichnis mit Suche, Filtern und ausführlichen 
 
 ---
 
+## [Personalbeschaffung](https://bestofai.io/de/categories/recruiting/)
+
+> KI-Tools für Personalgewinnung, Vorauswahl von Kandidat:innen und Einstellungsprozesse.
+
+- **[Lever](https://lever.co)** — [Eintrag](https://bestofai.io/de/tools/lever/) — KI-gestützte Recruiting- und Bewerbermanagementplattform ![Kostenpflichtig](https://img.shields.io/badge/-Kostenpflichtig-8b949e?style=flat-square)
+- **[Workable](https://workable.com)** — [Eintrag](https://bestofai.io/de/tools/workable/) — KI-gestütztes Bewerbermanagement und Recruiting ![Kostenpflichtig](https://img.shields.io/badge/-Kostenpflichtig-8b949e?style=flat-square)
+- **[SmartRecruiters](https://smartrecruiters.com)** — [Eintrag](https://bestofai.io/de/tools/smartrecruiters/) — KI-gestützte Plattform für Talentgewinnung und Bewerbermanagement ![Kostenpflichtig](https://img.shields.io/badge/-Kostenpflichtig-8b949e?style=flat-square)
+- *[Alle 3 Personalbeschaffung-Tools auf bestofai.io ansehen →](https://bestofai.io/de/categories/recruiting/)*
+
+---
+
 ## [Personalwesen](https://bestofai.io/de/categories/hr/)
 
 > KI-Tools für Personalwesen, darunter Onboarding, Mitarbeiterengagement und Personalplanung.
 
-- **[Lattice AI](https://lattice.com)** — [Eintrag](https://bestofai.io/de/tools/lattice-ai/) — KI-gestütztes Leistungsmanagement und Personalanalysen ![Kostenpflichtig](https://img.shields.io/badge/-Kostenpflichtig-8b949e?style=flat-square)
-- **[Paychex](https://www.paychex.com)** — [Eintrag](https://bestofai.io/de/tools/paychex/) — Lohnabrechnung und HR-Dienste für kleine und mittlere Unternehmen ![Kostenpflichtig](https://img.shields.io/badge/-Kostenpflichtig-8b949e?style=flat-square)
-- **[Workday](https://workday.com)** — [Eintrag](https://bestofai.io/de/tools/workday/) — KI-gestützte HR- und Personalverwaltungsplattform ![Kostenpflichtig](https://img.shields.io/badge/-Kostenpflichtig-8b949e?style=flat-square)
-- **[Justworks](https://www.justworks.com)** — [Eintrag](https://bestofai.io/de/tools/justworks/) — Lohnabrechnung, Sozialleistungen und HR für kleine Unternehmen ![Kostenpflichtig](https://img.shields.io/badge/-Kostenpflichtig-8b949e?style=flat-square)
-- *[Alle 14 Personalwesen-Tools auf bestofai.io ansehen →](https://bestofai.io/de/categories/hr/)*
+- **[Greenhouse](https://greenhouse.io)** — [Eintrag](https://bestofai.io/de/tools/greenhouse/) — KI-Recruiting- und Bewerbermanagementsystem ![Kostenpflichtig](https://img.shields.io/badge/-Kostenpflichtig-8b949e?style=flat-square)
+- **[15Five](https://15five.com)** — [Eintrag](https://bestofai.io/de/tools/15five-ai/) — KI-gestütztes Leistungsmanagement und Mitarbeiterengagement ![Kostenpflichtig](https://img.shields.io/badge/-Kostenpflichtig-8b949e?style=flat-square)
+- **[ADP](https://adp.com)** — [Eintrag](https://bestofai.io/de/tools/adp/) — KI-gestützte Personalverwaltung und Lohnabrechnung ![Kostenpflichtig](https://img.shields.io/badge/-Kostenpflichtig-8b949e?style=flat-square)
+- **[BambooHR](https://bamboohr.com)** — [Eintrag](https://bestofai.io/de/tools/bamboohr/) — KI-gestütztes Personalverwaltungssystem ![Kostenpflichtig](https://img.shields.io/badge/-Kostenpflichtig-8b949e?style=flat-square)
+- *[Alle 34 Personalwesen-Tools auf bestofai.io ansehen →](https://bestofai.io/de/categories/hr/)*
 
 ---
 
@@ -1305,10 +1532,11 @@ Das vollständige interaktive Verzeichnis mit Suche, Filtern und ausführlichen 
 
 > KI-Tools für Podcastproduktion, Transkription, Schnitt und Episodeninhalte.
 
+- **[Cleanvoice](https://cleanvoice.ai)** — [Eintrag](https://bestofai.io/de/tools/cleanvoice/) — KI-Tool zum Entfernen von Füllwörtern und Pausen aus Podcast-Aufnahmen ![Freemium](https://img.shields.io/badge/-Freemium-d29922?style=flat-square)
+- **[Riverside](https://riverside.fm)** — [Eintrag](https://bestofai.io/de/tools/riverside/) — KI-gestützte Aufnahme und Bearbeitung von Podcasts ![Kostenpflichtig](https://img.shields.io/badge/-Kostenpflichtig-8b949e?style=flat-square)
+- **[Buzzsprout](https://buzzsprout.com)** — [Eintrag](https://bestofai.io/de/tools/buzzsprout/) — KI-gestütztes Podcast-Hosting und Analysen ![Freemium](https://img.shields.io/badge/-Freemium-d29922?style=flat-square)
 - **[Descript](https://descript.com)** — [Eintrag](https://bestofai.io/de/tools/descript-podcast/) — KI-gestützte Podcastbearbeitung über den Transkripttext ![Freemium](https://img.shields.io/badge/-Freemium-d29922?style=flat-square)
-- **[Libsyn](https://libsyn.com)** — [Eintrag](https://bestofai.io/de/tools/libsyn/) — Etablierter Podcast-Hosting- und Distributionsdienst ![Kostenpflichtig](https://img.shields.io/badge/-Kostenpflichtig-8b949e?style=flat-square)
-- **[Podcastle](https://podcastle.ai)** — [Eintrag](https://bestofai.io/de/tools/podcastle/) — KI-Plattform zur Podcast-Erstellung und Audioverbesserung ![Freemium](https://img.shields.io/badge/-Freemium-d29922?style=flat-square)
-- *[Alle 3 Podcasts-Tools auf bestofai.io ansehen →](https://bestofai.io/de/categories/podcast/)*
+- *[Alle 9 Podcasts-Tools auf bestofai.io ansehen →](https://bestofai.io/de/categories/podcast/)*
 
 ---
 
@@ -1316,11 +1544,11 @@ Das vollständige interaktive Verzeichnis mit Suche, Filtern und ausführlichen 
 
 > KI-Programmierassistenten, Codevervollständigung und Tools für Pair Programming.
 
-- **[Google Jules](https://jules.google)** — [Eintrag](https://bestofai.io/de/tools/google-jules/) — Googles asynchroner KI-Coding-Agent für GitHub-Repositories ![Freemium](https://img.shields.io/badge/-Freemium-d29922?style=flat-square)
-- **[JetBrains AI Assistant](https://jetbrains.com/ai)** — [Eintrag](https://bestofai.io/de/tools/jetbrains-ai/) — KI-Programmierassistent in IntelliJ, PyCharm und allen JetBrains-IDEs ![Kostenpflichtig](https://img.shields.io/badge/-Kostenpflichtig-8b949e?style=flat-square)
-- **[Qodo AI](https://qodo.ai)** — [Eintrag](https://bestofai.io/de/tools/qodo-ai/) — Plattform für KI-gestütztes Testen und Codequalität ![Freemium](https://img.shields.io/badge/-Freemium-d29922?style=flat-square)
-- **[CodeRabbit](https://coderabbit.ai)** — [Eintrag](https://bestofai.io/de/tools/coderabbit/) — KI-gestützte Codeprüfung für Pull Requests ![Freemium](https://img.shields.io/badge/-Freemium-d29922?style=flat-square)
-- *[Alle 25 Programmierassistenten-Tools auf bestofai.io ansehen →](https://bestofai.io/de/categories/code-assistant/)*
+- **[Cursor](https://cursor.sh)** — [Eintrag](https://bestofai.io/de/tools/cursor/) — KI-zentrierter Code-Editor mit intelligenten Funktionen ![Freemium](https://img.shields.io/badge/-Freemium-d29922?style=flat-square)
+- **[Aider](https://aider.chat)** — [Eintrag](https://bestofai.io/de/tools/aider/) — KI-Pair-Programmierer für dein Git-Repository im Terminal ![Kostenlos](https://img.shields.io/badge/-Kostenlos-3fb950?style=flat-square)
+- **[Amazon CodeWhisperer](https://aws.amazon.com/codewhisperer)** — [Eintrag](https://bestofai.io/de/tools/amazon-codewhisperer/) — KI-Coding-Assistent von AWS für Cloud-native Entwicklung ![Freemium](https://img.shields.io/badge/-Freemium-d29922?style=flat-square)
+- **[Amazon Q Developer](https://aws.amazon.com/q/developer)** — [Eintrag](https://bestofai.io/de/tools/amazon-q/) — KI-Coding-Assistent von AWS mit umfassendem Wissen über AWS-Dienste ![Freemium](https://img.shields.io/badge/-Freemium-d29922?style=flat-square)
+- *[Alle 60 Programmierassistenten-Tools auf bestofai.io ansehen →](https://bestofai.io/de/categories/code-assistant/)*
 
 ---
 
@@ -1328,11 +1556,11 @@ Das vollständige interaktive Verzeichnis mit Suche, Filtern und ausführlichen 
 
 > KI-Tools zur Planung, Nachverfolgung und Zusammenarbeit in Teams.
 
+- **[Asana](https://asana.com)** — [Eintrag](https://bestofai.io/de/tools/asana/) — Arbeitsmanagement-Plattform zum Organisieren und Verfolgen von Teamaufgaben ![Freemium](https://img.shields.io/badge/-Freemium-d29922?style=flat-square)
+- **[Linear](https://linear.app)** — [Eintrag](https://bestofai.io/de/tools/linear/) — KI-gestütztes Issue-Tracking und Projektmanagement ![Kostenpflichtig](https://img.shields.io/badge/-Kostenpflichtig-8b949e?style=flat-square)
+- **[Trello](https://trello.com)** — [Eintrag](https://bestofai.io/de/tools/trello/) — Kanban-Projektboards von Atlassian ![Freemium](https://img.shields.io/badge/-Freemium-d29922?style=flat-square)
 - **[Height](https://height.app)** — [Eintrag](https://bestofai.io/de/tools/height/) — KI-orientiertes Projektmanagement-Werkzeug ![Kostenpflichtig](https://img.shields.io/badge/-Kostenpflichtig-8b949e?style=flat-square)
-- **[Taskade](https://taskade.com)** — [Eintrag](https://bestofai.io/de/tools/taskade/) — KI-gestütztes Projektmanagement mit integrierten Agenten und Automatisierung ![Freemium](https://img.shields.io/badge/-Freemium-d29922?style=flat-square)
-- **[Wrike](https://www.wrike.com)** — [Eintrag](https://bestofai.io/de/tools/wrike/) — Arbeitsmanagement-Plattform für Teams und Agenturen ![Freemium](https://img.shields.io/badge/-Freemium-d29922?style=flat-square)
-- **[StudioBinder](https://www.studiobinder.com)** — [Eintrag](https://bestofai.io/de/tools/studiobinder/) — Produktionsmanagement für Film- und Videoteams ![Freemium](https://img.shields.io/badge/-Freemium-d29922?style=flat-square)
-- *[Alle 8 Projektmanagement-Tools auf bestofai.io ansehen →](https://bestofai.io/de/categories/project-management/)*
+- *[Alle 19 Projektmanagement-Tools auf bestofai.io ansehen →](https://bestofai.io/de/categories/project-management/)*
 
 ---
 
@@ -1340,8 +1568,11 @@ Das vollständige interaktive Verzeichnis mit Suche, Filtern und ausführlichen 
 
 > Tools für Prompt Engineering, Prompt-Verwaltung und Optimierung von KI-Ausgaben.
 
+- **[FlowGPT](https://flowgpt.com)** — [Eintrag](https://bestofai.io/de/tools/flowgpt/) — Offene Community-Plattform zum Teilen, Entdecken und Ausführen von KI-Prompts ![Kostenlos](https://img.shields.io/badge/-Kostenlos-3fb950?style=flat-square)
+- **[PromptBase](https://promptbase.com)** — [Eintrag](https://bestofai.io/de/tools/promptbase/) — Marktplatz zum Kaufen und Verkaufen hochwertiger Prompts ![Freemium](https://img.shields.io/badge/-Freemium-d29922?style=flat-square)
+- **[PromptHero](https://prompthero.com)** — [Eintrag](https://bestofai.io/de/tools/prompthero/) — Community-Plattform zum Entdecken, Teilen und Erstellen von KI-Bildprompts ![Freemium](https://img.shields.io/badge/-Freemium-d29922?style=flat-square)
 - **[Cuey](https://cuey.io/)** — [Eintrag](https://bestofai.io/de/tools/cuey/) — Browsererweiterung, die einen Prompt parallel an ChatGPT, Claude, Gemini, Grok und DeepSeek sendet ![Freemium](https://img.shields.io/badge/-Freemium-d29922?style=flat-square)
-- *[Alle 1 Prompt-Tools-Tools auf bestofai.io ansehen →](https://bestofai.io/de/categories/prompt-tools/)*
+- *[Alle 6 Prompt-Tools-Tools auf bestofai.io ansehen →](https://bestofai.io/de/categories/prompt-tools/)*
 
 ---
 
@@ -1349,11 +1580,23 @@ Das vollständige interaktive Verzeichnis mit Suche, Filtern und ausführlichen 
 
 > KI-Präsentationstools zum schnellen Erstellen von Folien, Decks und überzeugenden visuellen Präsentationen.
 
+- **[Beautiful.ai](https://beautiful.ai)** — [Eintrag](https://bestofai.io/de/tools/beautiful-ai/) — KI-Präsentationstool mit intelligenten Vorlagen ![Kostenpflichtig](https://img.shields.io/badge/-Kostenpflichtig-8b949e?style=flat-square)
+- **[Decktopus](https://decktopus.com)** — [Eintrag](https://bestofai.io/de/tools/decktopus/) — KI-Präsentationstool mit Vorlagen und Skripten ![Freemium](https://img.shields.io/badge/-Freemium-d29922?style=flat-square)
 - **[Pitch](https://pitch.com)** — [Eintrag](https://bestofai.io/de/tools/pitch/) — KI-gestützte kollaborative Präsentationssoftware ![Freemium](https://img.shields.io/badge/-Freemium-d29922?style=flat-square)
 - **[Plus AI](https://plusdocs.com)** — [Eintrag](https://bestofai.io/de/tools/plus-ai/) — KI-Präsentationsassistent für Google Slides und PowerPoint ![Freemium](https://img.shields.io/badge/-Freemium-d29922?style=flat-square)
-- **[Tome](https://tome.app)** — [Eintrag](https://bestofai.io/de/tools/tome/) — KI-Plattform für Storytelling und Präsentationen ![Freemium](https://img.shields.io/badge/-Freemium-d29922?style=flat-square)
-- **[MagicSlides](https://magicslides.app)** — [Eintrag](https://bestofai.io/de/tools/magicslides/) — KI-PPT-Ersteller, der Texte und Themen in ausgearbeitete Präsentationen verwandelt ![Freemium](https://img.shields.io/badge/-Freemium-d29922?style=flat-square)
-- *[Alle 4 Präsentationen-Tools auf bestofai.io ansehen →](https://bestofai.io/de/categories/presentation/)*
+- *[Alle 13 Präsentationen-Tools auf bestofai.io ansehen →](https://bestofai.io/de/categories/presentation/)*
+
+---
+
+## [Psychische Gesundheit](https://bestofai.io/de/categories/mental-health/)
+
+> KI-Tools für psychisches Wohlbefinden, Therapieunterstützung, Stimmungserfassung und emotionale Gesundheit.
+
+- **[BetterHelp](https://www.betterhelp.com)** — [Eintrag](https://bestofai.io/de/tools/betterhelp/) — Große Online-Therapieplattform mit lizenzierten Therapeuten per Nachricht, Video und Telefon ![Kostenpflichtig](https://img.shields.io/badge/-Kostenpflichtig-8b949e?style=flat-square)
+- **[Woebot](https://woebothealth.com)** — [Eintrag](https://bestofai.io/de/tools/woebot/) — KI-Chatbot für psychische Gesundheit mit evidenzbasierten CBT-Techniken ![Freemium](https://img.shields.io/badge/-Freemium-d29922?style=flat-square)
+- **[Wysa](https://www.wysa.com)** — [Eintrag](https://bestofai.io/de/tools/wysa/) — Emotional intelligenter KI-Chatbot für mentale Gesundheit ![Freemium](https://img.shields.io/badge/-Freemium-d29922?style=flat-square)
+- **[Talkspace](https://www.talkspace.com)** — [Eintrag](https://bestofai.io/de/tools/talkspace/) — Online-Therapie per Nachricht, Video und Telefon ![Kostenpflichtig](https://img.shields.io/badge/-Kostenpflichtig-8b949e?style=flat-square)
+- *[Alle 6 Psychische Gesundheit-Tools auf bestofai.io ansehen →](https://bestofai.io/de/categories/mental-health/)*
 
 ---
 
@@ -1361,8 +1604,10 @@ Das vollständige interaktive Verzeichnis mit Suche, Filtern und ausführlichen 
 
 > KI-Tools für Luft- und Raumfahrttechnik, Satellitenbetrieb und Weltraumforschung.
 
+- **[Maxar Technologies](https://www.maxar.com)** — [Eintrag](https://bestofai.io/de/tools/maxar/) — Raumfahrt- und Nachrichtendienstunternehmen für Satellitenbilder und Geodaten ![Kostenpflichtig](https://img.shields.io/badge/-Kostenpflichtig-8b949e?style=flat-square)
+- **[Spire Global](https://spire.com)** — [Eintrag](https://bestofai.io/de/tools/spire-global/) — Daten- und Analyseunternehmen mit Nanosatelliten vom Weltraum in die Cloud ![Kostenpflichtig](https://img.shields.io/badge/-Kostenpflichtig-8b949e?style=flat-square)
 - **[Satellogic](https://satellogic.com)** — [Eintrag](https://bestofai.io/de/tools/satellogic/) — Erdbeobachtung mit häufigen Satellitenbildern unter einem Meter Auflösung ![Kostenpflichtig](https://img.shields.io/badge/-Kostenpflichtig-8b949e?style=flat-square)
-- *[Alle 1 Raumfahrttechnik-Tools auf bestofai.io ansehen →](https://bestofai.io/de/categories/space-tech/)*
+- *[Alle 3 Raumfahrttechnik-Tools auf bestofai.io ansehen →](https://bestofai.io/de/categories/space-tech/)*
 
 ---
 
@@ -1371,10 +1616,10 @@ Das vollständige interaktive Verzeichnis mit Suche, Filtern und ausführlichen 
 > KI-Tools für Reiseplanung, Recherche und Unterstützung bei Buchungen.
 
 - **[Hopper](https://www.hopper.com)** — [Eintrag](https://bestofai.io/de/tools/hopper/) — KI-Reise-App, die Preisentwicklungen bei Flügen und Hotels vorhersagt und den besten Buchungszeitpunkt empfiehlt ![Kostenlos](https://img.shields.io/badge/-Kostenlos-3fb950?style=flat-square)
+- **[KAYAK](https://www.kayak.com)** — [Eintrag](https://bestofai.io/de/tools/kayak/) — Reisesuchmaschine für Flüge, Hotels und Mietwagen ![Kostenlos](https://img.shields.io/badge/-Kostenlos-3fb950?style=flat-square)
 - **[Tripadvisor](https://www.tripadvisor.com)** — [Eintrag](https://bestofai.io/de/tools/tripadvisor/) — Weltweit größte Reiseplattform mit KI-gestützten Empfehlungen für Hotels, Restaurants und mehr ![Kostenlos](https://img.shields.io/badge/-Kostenlos-3fb950?style=flat-square)
-- **[AllTrails](https://www.alltrails.com)** — [Eintrag](https://bestofai.io/de/tools/alltrails/) — Wanderkarten, Routen und Bewertungen für Outdoor-Aktivitäten ![Freemium](https://img.shields.io/badge/-Freemium-d29922?style=flat-square)
-- **[MOVA Guide](https://mova.guide)** — [Eintrag](https://bestofai.io/de/tools/mova-guide/) — KI-Stadtführer empfiehlt Aktivitäten passend zu Stimmung und Vorlieben ![Kostenlos](https://img.shields.io/badge/-Kostenlos-3fb950?style=flat-square)
-- *[Alle 5 Reisen-Tools auf bestofai.io ansehen →](https://bestofai.io/de/categories/travel/)*
+- **[Wanderlog](https://wanderlog.com)** — [Eintrag](https://bestofai.io/de/tools/wanderlog/) — KI-gestützte Reiseplanungs-App für gemeinsame Routen und Entdeckungen ![Freemium](https://img.shields.io/badge/-Freemium-d29922?style=flat-square)
+- *[Alle 13 Reisen-Tools auf bestofai.io ansehen →](https://bestofai.io/de/categories/travel/)*
 
 ---
 
@@ -1382,10 +1627,11 @@ Das vollständige interaktive Verzeichnis mit Suche, Filtern und ausführlichen 
 
 > KI-Tools für Robotikdesign, Simulation und autonome Systeme.
 
+- **[Covariant](https://covariant.ai)** — [Eintrag](https://bestofai.io/de/tools/covariant/) — KI-Robotikunternehmen mit universeller Steuerungsintelligenz für Greif- und Handhabungsaufgaben ![Kostenpflichtig](https://img.shields.io/badge/-Kostenpflichtig-8b949e?style=flat-square)
 - **[Intrinsic](https://intrinsic.ai)** — [Eintrag](https://bestofai.io/de/tools/intrinsic/) — Die Plattform von Alphabet für Industrieroboter-Software mit KI-Werkzeugen zur einfacheren Bedienung ![Kostenpflichtig](https://img.shields.io/badge/-Kostenpflichtig-8b949e?style=flat-square)
-- **[Foxglove](https://foxglove.dev)** — [Eintrag](https://bestofai.io/de/tools/foxglove/) — Visualisierungs- und Observability-Plattform für Roboter ![Freemium](https://img.shields.io/badge/-Freemium-d29922?style=flat-square)
-- **[Kalanos Grader](https://kalanos.ai/grader)** — [Eintrag](https://bestofai.io/de/tools/kalanos-grader/) — Open-Source-Qualitätsprüfung für Trainingsaufnahmen von Robotern ![Kostenlos](https://img.shields.io/badge/-Kostenlos-3fb950?style=flat-square)
-- *[Alle 3 Robotik-Tools auf bestofai.io ansehen →](https://bestofai.io/de/categories/robotics/)*
+- **[ROS](https://www.ros.org)** — [Eintrag](https://bestofai.io/de/tools/ros/) — Open-Source-Middleware und Werkzeuge für Robotik ![Kostenlos](https://img.shields.io/badge/-Kostenlos-3fb950?style=flat-square)
+- **[Formant](https://formant.io)** — [Eintrag](https://bestofai.io/de/tools/formant/) — Plattform für den Betrieb von Roboterflotten mit Observability und Fernsteuerung ![Kostenpflichtig](https://img.shields.io/badge/-Kostenpflichtig-8b949e?style=flat-square)
+- *[Alle 9 Robotik-Tools auf bestofai.io ansehen →](https://bestofai.io/de/categories/robotics/)*
 
 ---
 
@@ -1393,11 +1639,11 @@ Das vollständige interaktive Verzeichnis mit Suche, Filtern und ausführlichen 
 
 > KI-Tools für automatisierte Tests, Testgenerierung und Qualitätssicherungsabläufe.
 
+- **[Applitools](https://applitools.com)** — [Eintrag](https://bestofai.io/de/tools/applitools/) — Plattform für visuelle KI-Tests zur automatisierten Oberflächenprüfung über Browser hinweg ![Freemium](https://img.shields.io/badge/-Freemium-d29922?style=flat-square)
+- **[Mabl](https://www.mabl.com)** — [Eintrag](https://bestofai.io/de/tools/mabl/) — KI-gestützte Low-Code-Plattform zur Testautomatisierung für Web- und Mobilanwendungen ![Kostenpflichtig](https://img.shields.io/badge/-Kostenpflichtig-8b949e?style=flat-square)
 - **[Testim](https://www.testim.io)** — [Eintrag](https://bestofai.io/de/tools/testim/) — KI-gestützte Testautomatisierungsplattform mit stabilen End-to-End-Tests, die sich bei Änderungen der Benutzeroberflä... ![Kostenpflichtig](https://img.shields.io/badge/-Kostenpflichtig-8b949e?style=flat-square)
-- **[Mo](https://momentic.ai/)** — [Eintrag](https://bestofai.io/de/tools/momentic-mo/) — KI-QA-Agent testet Web-Apps durch Interaktion wie ein echter Nutzer ![Kostenpflichtig](https://img.shields.io/badge/-Kostenpflichtig-8b949e?style=flat-square)
-- **[TestSprite](https://testsprite.com/)** — [Eintrag](https://bestofai.io/de/tools/testsprite/) — KI-Testagent, der Frontend- und Backend-Tests schreibt, ausführt und pflegt ![Freemium](https://img.shields.io/badge/-Freemium-d29922?style=flat-square)
-- **[Testifly](https://testifly.dev)** — [Eintrag](https://bestofai.io/de/tools/testifly/) — Autonome KI-Qualitätssicherung, die Apps ohne Prompts oder Wartung testet ![Kostenpflichtig](https://img.shields.io/badge/-Kostenpflichtig-8b949e?style=flat-square)
-- *[Alle 5 Softwaretests-Tools auf bestofai.io ansehen →](https://bestofai.io/de/categories/software-testing/)*
+- **[Percy](https://percy.io)** — [Eintrag](https://bestofai.io/de/tools/percy/) — Plattform für visuelle Tests und Reviews von BrowserStack ![Freemium](https://img.shields.io/badge/-Freemium-d29922?style=flat-square)
+- *[Alle 10 Softwaretests-Tools auf bestofai.io ansehen →](https://bestofai.io/de/categories/software-testing/)*
 
 ---
 
@@ -1405,11 +1651,11 @@ Das vollständige interaktive Verzeichnis mit Suche, Filtern und ausführlichen 
 
 > KI-Tools für Social-Media-Inhalte, Planung und Leistungsanalysen.
 
+- **[Buffer](https://buffer.com)** — [Eintrag](https://bestofai.io/de/tools/buffer/) — KI-gestützte Planung und Analyse sozialer Medien ![Freemium](https://img.shields.io/badge/-Freemium-d29922?style=flat-square)
+- **[Sprout Social](https://sproutsocial.com)** — [Eintrag](https://bestofai.io/de/tools/sprout-social/) — KI-gestützte Verwaltung und Beobachtung sozialer Medien ![Kostenpflichtig](https://img.shields.io/badge/-Kostenpflichtig-8b949e?style=flat-square)
 - **[Discord](https://discord.com)** — [Eintrag](https://bestofai.io/de/tools/discord/) — Chat-Plattform für Communities mit Servern, Kanälen und Sprachchat ![Freemium](https://img.shields.io/badge/-Freemium-d29922?style=flat-square)
-- **[Later](https://later.com)** — [Eintrag](https://bestofai.io/de/tools/later/) — KI-gestützte visuelle Planung und Veröffentlichung sozialer Medien ![Freemium](https://img.shields.io/badge/-Freemium-d29922?style=flat-square)
-- **[Skool](https://www.skool.com)** — [Eintrag](https://bestofai.io/de/tools/skool/) — Community- und Kursplattform für Kreative ![Kostenpflichtig](https://img.shields.io/badge/-Kostenpflichtig-8b949e?style=flat-square)
-- **[ContentStudio](https://contentstudio.io)** — [Eintrag](https://bestofai.io/de/tools/contentstudio-ai/) — KI-Plattform für Content-Marketing und soziale Medien ![Kostenpflichtig](https://img.shields.io/badge/-Kostenpflichtig-8b949e?style=flat-square)
-- *[Alle 8 Soziale Medien-Tools auf bestofai.io ansehen →](https://bestofai.io/de/categories/social-media-tools/)*
+- **[Flick AI](https://flick.social)** — [Eintrag](https://bestofai.io/de/tools/flick-ai/) — KI-Plattform für Social-Media-Marketing, Hashtags und Inhalte ![Kostenpflichtig](https://img.shields.io/badge/-Kostenpflichtig-8b949e?style=flat-square)
+- *[Alle 27 Soziale Medien-Tools auf bestofai.io ansehen →](https://bestofai.io/de/categories/social-media-tools/)*
 
 ---
 
@@ -1417,10 +1663,11 @@ Das vollständige interaktive Verzeichnis mit Suche, Filtern und ausführlichen 
 
 > KI-Tools für Sportleistungsanalyse, Coaching-Erkenntnisse und Spielerverfolgung.
 
+- **[Catapult Sports](https://www.catapult.com)** — [Eintrag](https://bestofai.io/de/tools/catapult-sports/) — Plattform zur Überwachung und Analyse von Leistungssportlern mit tragbaren Sensoren ![Kostenpflichtig](https://img.shields.io/badge/-Kostenpflichtig-8b949e?style=flat-square)
 - **[Hudl](https://www.hudl.com)** — [Eintrag](https://bestofai.io/de/tools/hudl/) — Videoanalyse- und Leistungsanalyseplattform für Trainer und Sportler aller Leistungsstufen ![Freemium](https://img.shields.io/badge/-Freemium-d29922?style=flat-square)
 - **[Stats Perform](https://www.statsperform.com)** — [Eintrag](https://bestofai.io/de/tools/stats-perform/) — Sport-KI- und Datenunternehmen für Prognoseanalysen, Echtzeitdaten und Coaching-Informationen ![Kostenpflichtig](https://img.shields.io/badge/-Kostenpflichtig-8b949e?style=flat-square)
 - **[StatsBomb](https://statsbomb.com)** — [Eintrag](https://bestofai.io/de/tools/statsbomb/) — Fußballdaten und Analysewerkzeuge von Hudl ![Kostenpflichtig](https://img.shields.io/badge/-Kostenpflichtig-8b949e?style=flat-square)
-- *[Alle 3 Sportanalyse-Tools auf bestofai.io ansehen →](https://bestofai.io/de/categories/sports-analytics/)*
+- *[Alle 5 Sportanalyse-Tools auf bestofai.io ansehen →](https://bestofai.io/de/categories/sports-analytics/)*
 
 ---
 
@@ -1428,10 +1675,11 @@ Das vollständige interaktive Verzeichnis mit Suche, Filtern und ausführlichen 
 
 > KI-Sprachlehrkräfte und Apps zum interaktiven Lernen von Sprachen.
 
+- **[Babbel](https://babbel.com)** — [Eintrag](https://bestofai.io/de/tools/babbel/) — KI-gestütztes Sprachenlernen mit Schwerpunkt auf Gesprächen ![Kostenpflichtig](https://img.shields.io/badge/-Kostenpflichtig-8b949e?style=flat-square)
+- **[Busuu](https://busuu.com)** — [Eintrag](https://bestofai.io/de/tools/busuu/) — KI-Sprachenlernen mit Rückmeldung von Muttersprachlern ![Freemium](https://img.shields.io/badge/-Freemium-d29922?style=flat-square)
 - **[Duolingo](https://duolingo.com)** — [Eintrag](https://bestofai.io/de/tools/duolingo/) — KI-gestütztes Sprachenlernen mit personalisierten Lektionen ![Freemium](https://img.shields.io/badge/-Freemium-d29922?style=flat-square)
-- **[Pimsleur](https://pimsleur.com)** — [Eintrag](https://bestofai.io/de/tools/pimsleur/) — Audiobasiertes KI-Sprachlernprogramm ![Kostenpflichtig](https://img.shields.io/badge/-Kostenpflichtig-8b949e?style=flat-square)
-- **[Talkpal](https://talkpal.ai)** — [Eintrag](https://bestofai.io/de/tools/talkpal/) — KI-Gesprächspartner zum Sprechtraining in vielen Sprachen ![Freemium](https://img.shields.io/badge/-Freemium-d29922?style=flat-square)
-- *[Alle 3 Sprachenlernen-Tools auf bestofai.io ansehen →](https://bestofai.io/de/categories/language-learning/)*
+- **[Rosetta Stone](https://rosettastone.com)** — [Eintrag](https://bestofai.io/de/tools/rosetta-stone/) — Immersive, KI-gestützte Plattform zum Sprachenlernen ![Kostenpflichtig](https://img.shields.io/badge/-Kostenpflichtig-8b949e?style=flat-square)
+- *[Alle 11 Sprachenlernen-Tools auf bestofai.io ansehen →](https://bestofai.io/de/categories/language-learning/)*
 
 ---
 
@@ -1439,11 +1687,11 @@ Das vollständige interaktive Verzeichnis mit Suche, Filtern und ausführlichen 
 
 > KI-Tools für realistische sprechende Avatare und digitale Videopräsentationen.
 
+- **[Colossyan](https://colossyan.com)** — [Eintrag](https://bestofai.io/de/tools/colossyan/) — KI-Videoplattform mit vielfältigen Sprecher-Avataren ![Kostenpflichtig](https://img.shields.io/badge/-Kostenpflichtig-8b949e?style=flat-square)
+- **[D-ID](https://d-id.com)** — [Eintrag](https://bestofai.io/de/tools/d-id/) — KI-Plattform zur Erstellung von Videos mit sprechenden Porträts ![Kostenpflichtig](https://img.shields.io/badge/-Kostenpflichtig-8b949e?style=flat-square)
 - **[HeyGen](https://heygen.com)** — [Eintrag](https://bestofai.io/de/tools/heygen/) — KI-Avatare und Videogenerierung mit sprechenden Personen ![Kostenpflichtig](https://img.shields.io/badge/-Kostenpflichtig-8b949e?style=flat-square)
-- **[Hedra](https://hedra.com)** — [Eintrag](https://bestofai.io/de/tools/hedra/) — KI-Videoerstellung aus Bildern und Audio ![Freemium](https://img.shields.io/badge/-Freemium-d29922?style=flat-square)
-- **[Movio](https://www.movio.la)** — [Eintrag](https://bestofai.io/de/tools/movio/) — Movio erstellt Sprecher-Videos aus Skripten mit realistischen digitalen Avataren, ohne Kamera oder Schauspieler. Mark... ![Freemium](https://img.shields.io/badge/-Freemium-d29922?style=flat-square)
-- **[Synthesia](https://synthesia.io)** — [Eintrag](https://bestofai.io/de/tools/synthesia-avatar/) — KI-Avatarvideoproduktion mit mehrsprachiger Unterstützung ![Kostenpflichtig](https://img.shields.io/badge/-Kostenpflichtig-8b949e?style=flat-square)
-- *[Alle 5 Sprechende Avatare-Tools auf bestofai.io ansehen →](https://bestofai.io/de/categories/talking-avatar-generator/)*
+- **[Elai.io](https://elai.io)** — [Eintrag](https://bestofai.io/de/tools/elai/) — KI-Avatar-Videogenerator für Schulungsinhalte ![Kostenpflichtig](https://img.shields.io/badge/-Kostenpflichtig-8b949e?style=flat-square)
+- *[Alle 10 Sprechende Avatare-Tools auf bestofai.io ansehen →](https://bestofai.io/de/categories/talking-avatar-generator/)*
 
 ---
 
@@ -1451,11 +1699,11 @@ Das vollständige interaktive Verzeichnis mit Suche, Filtern und ausführlichen 
 
 > KI-Tools für Steuererklärungen, Buchführung und Finanzverwaltung.
 
+- **[QuickBooks](https://quickbooks.intuit.com)** — [Eintrag](https://bestofai.io/de/tools/quickbooks/) — Buchhaltungssoftware von Intuit für kleine Unternehmen ![Kostenpflichtig](https://img.shields.io/badge/-Kostenpflichtig-8b949e?style=flat-square)
+- **[Avalara](https://www.avalara.com)** — [Eintrag](https://bestofai.io/de/tools/avalara/) — Cloud-Plattform zur Automatisierung der Steuerkonformität für Umsatzsteuer, Mehrwertsteuer und Zölle ![Kostenpflichtig](https://img.shields.io/badge/-Kostenpflichtig-8b949e?style=flat-square)
 - **[TaxJar](https://www.taxjar.com)** — [Eintrag](https://bestofai.io/de/tools/taxjar/) — Plattform zur Umsatzsteuerautomatisierung für Onlinehändler ![Kostenpflichtig](https://img.shields.io/badge/-Kostenpflichtig-8b949e?style=flat-square)
 - **[TurboTax](https://turbotax.intuit.com)** — [Eintrag](https://bestofai.io/de/tools/turbotax/) — Führende Steuersoftware für Verbraucher mit KI-Unterstützung bei Bundes- und Bundesstaatenerklärungen ![Kostenpflichtig](https://img.shields.io/badge/-Kostenpflichtig-8b949e?style=flat-square)
-- **[DataSnipper](https://www.datasnipper.com)** — [Eintrag](https://bestofai.io/de/tools/datasnipper/) — KI-Agenten für Audit, Steuern und Finanzen direkt in Excel ![Kostenpflichtig](https://img.shields.io/badge/-Kostenpflichtig-8b949e?style=flat-square)
-- **[Latch](https://latch.ai/)** — [Eintrag](https://bestofai.io/de/tools/latch/) — Automatisierung für Buchhalter: eine Aufgabe einmal aufnehmen, danach erledigt sie ein Assistent ![Freemium](https://img.shields.io/badge/-Freemium-d29922?style=flat-square)
-- *[Alle 4 Steuern und Buchhaltung-Tools auf bestofai.io ansehen →](https://bestofai.io/de/categories/tax-accounting/)*
+- *[Alle 13 Steuern und Buchhaltung-Tools auf bestofai.io ansehen →](https://bestofai.io/de/categories/tax-accounting/)*
 
 ---
 
@@ -1463,10 +1711,11 @@ Das vollständige interaktive Verzeichnis mit Suche, Filtern und ausführlichen 
 
 > KI-Tools zum Nachbilden und Synthetisieren individueller Stimmen.
 
+- **[Altered AI](https://altered.ai)** — [Eintrag](https://bestofai.io/de/tools/altered-ai/) — Professionelle KI-Stimmveränderung und Sprachsynthese ![Kostenpflichtig](https://img.shields.io/badge/-Kostenpflichtig-8b949e?style=flat-square)
+- **[Murf](https://murf.ai)** — [Eintrag](https://bestofai.io/de/tools/murf-voice/) — KI-Sprachklonen und Text-zu-Sprache-Plattform ![Freemium](https://img.shields.io/badge/-Freemium-d29922?style=flat-square)
 - **[Replica Studios](https://replicastudios.com)** — [Eintrag](https://bestofai.io/de/tools/replica-studios/) — KI-Sprecher für Spiele und interaktive Medien ![Kostenpflichtig](https://img.shields.io/badge/-Kostenpflichtig-8b949e?style=flat-square)
 - **[Resemble AI](https://resemble.ai)** — [Eintrag](https://bestofai.io/de/tools/resemble-ai/) — KI-Stimmklonen zur Erstellung individueller Stimmen ![Kostenpflichtig](https://img.shields.io/badge/-Kostenpflichtig-8b949e?style=flat-square)
-- **[Synthesizer V](https://dreamtonics.com/synthesizerv/)** — [Eintrag](https://bestofai.io/de/tools/synthesizer-v/) — Gesangsstimmensynthesizer für Musikproduzenten ![Kostenpflichtig](https://img.shields.io/badge/-Kostenpflichtig-8b949e?style=flat-square)
-- *[Alle 3 Stimmenklonen-Tools auf bestofai.io ansehen →](https://bestofai.io/de/categories/voice-cloning/)*
+- *[Alle 10 Stimmenklonen-Tools auf bestofai.io ansehen →](https://bestofai.io/de/categories/voice-cloning/)*
 
 ---
 
@@ -1474,9 +1723,10 @@ Das vollständige interaktive Verzeichnis mit Suche, Filtern und ausführlichen 
 
 > KI-Tools zur Analyse von Meinungen, Emotionen und Stimmungen in Text und Sprache.
 
+- **[MonkeyLearn](https://monkeylearn.com)** — [Eintrag](https://bestofai.io/de/tools/monkeylearn/) — No-Code-Plattform zur Textanalyse für Unternehmen ![Freemium](https://img.shields.io/badge/-Freemium-d29922?style=flat-square)
 - **[Lexalytics](https://www.lexalytics.com)** — [Eintrag](https://bestofai.io/de/tools/lexalytics/) — NLP- und Textanalyse-Engine für Stimmung, Absichten und Themen ![Kostenpflichtig](https://img.shields.io/badge/-Kostenpflichtig-8b949e?style=flat-square)
 - **[Repustate](https://www.repustate.com)** — [Eintrag](https://bestofai.io/de/tools/repustate/) — Mehrsprachige API zur Stimmungs- und Themenanalyse ![Kostenpflichtig](https://img.shields.io/badge/-Kostenpflichtig-8b949e?style=flat-square)
-- *[Alle 2 Stimmungsanalyse-Tools auf bestofai.io ansehen →](https://bestofai.io/de/categories/sentiment-analysis/)*
+- *[Alle 3 Stimmungsanalyse-Tools auf bestofai.io ansehen →](https://bestofai.io/de/categories/sentiment-analysis/)*
 
 ---
 
@@ -1484,10 +1734,11 @@ Das vollständige interaktive Verzeichnis mit Suche, Filtern und ausführlichen 
 
 > KI-Tools für Videosynchronisation, Lippensynchronität und mehrsprachigen Stimmenersatz.
 
+- **[Deepdub](https://deepdub.ai)** — [Eintrag](https://bestofai.io/de/tools/deepdub/) — KI-Synchronisation für Unternehmen mit Stimmenklonen und mehrsprachiger Adaption ![Kostenpflichtig](https://img.shields.io/badge/-Kostenpflichtig-8b949e?style=flat-square)
 - **[Dubverse](https://dubverse.ai)** — [Eintrag](https://bestofai.io/de/tools/dubverse/) — KI-Plattform für Video-Synchronisation in über 30 Sprachen bei passendem Timing ![Freemium](https://img.shields.io/badge/-Freemium-d29922?style=flat-square)
 - **[Papercup](https://www.papercup.com)** — [Eintrag](https://bestofai.io/de/tools/papercup/) — KI-Synchronisationsunternehmen, das Videos in mehrere Sprachen übersetzte und mit natürlichen Stimmen vertonte ![Kostenpflichtig](https://img.shields.io/badge/-Kostenpflichtig-8b949e?style=flat-square)
 - **[Rask AI](https://www.rask.ai)** — [Eintrag](https://bestofai.io/de/tools/rask-ai/) — KI-Übersetzung und Synchronisation von Videos ![Kostenpflichtig](https://img.shields.io/badge/-Kostenpflichtig-8b949e?style=flat-square)
-- *[Alle 3 Synchronisation-Tools auf bestofai.io ansehen →](https://bestofai.io/de/categories/dubbing/)*
+- *[Alle 4 Synchronisation-Tools auf bestofai.io ansehen →](https://bestofai.io/de/categories/dubbing/)*
 
 ---
 
@@ -1496,8 +1747,9 @@ Das vollständige interaktive Verzeichnis mit Suche, Filtern und ausführlichen 
 > KI-Tools zum Erzeugen synthetischer Datensätze für das Training und Testen von ML-Modellen.
 
 - **[Gretel.ai](https://gretel.ai)** — [Eintrag](https://bestofai.io/de/tools/gretel-ai/) — Entwicklerplattform zur Erzeugung synthetischer Daten mit APIs für realistische, datenschutzfreundliche Datensätze ![Freemium](https://img.shields.io/badge/-Freemium-d29922?style=flat-square)
+- **[MOSTLY AI](https://mostly.ai)** — [Eintrag](https://bestofai.io/de/tools/mostly-ai/) — Plattform für synthetische Daten mit statistischen Eigenschaften realer Datensätze ![Freemium](https://img.shields.io/badge/-Freemium-d29922?style=flat-square)
 - **[Tonic AI](https://www.tonic.ai)** — [Eintrag](https://bestofai.io/de/tools/tonic-ai/) — Plattform zur Datennachbildung, die realistische synthetische Testdaten aus Produktionsdatenbanken erzeugt ![Kostenpflichtig](https://img.shields.io/badge/-Kostenpflichtig-8b949e?style=flat-square)
-- *[Alle 2 Synthetische Daten-Tools auf bestofai.io ansehen →](https://bestofai.io/de/categories/synthetic-data/)*
+- *[Alle 3 Synthetische Daten-Tools auf bestofai.io ansehen →](https://bestofai.io/de/categories/synthetic-data/)*
 
 ---
 
@@ -1516,11 +1768,11 @@ Das vollständige interaktive Verzeichnis mit Suche, Filtern und ausführlichen 
 
 > KI-Tools, die geschriebenen Text in natürlich klingende Sprache umwandeln.
 
-- **[Hume AI](https://hume.ai)** — [Eintrag](https://bestofai.io/de/tools/hume-ai/) — Emotionale KI mit ausdrucksstarker Stimme und empathischem Dialog ![Freemium](https://img.shields.io/badge/-Freemium-d29922?style=flat-square)
-- **[Azure AI Speech](https://azure.microsoft.com/products/ai-services/ai-speech)** — [Eintrag](https://bestofai.io/de/tools/azure-ai-speech/) — Azure-Dienst für Spracherkennung, Sprachsynthese und Übersetzung ![Kostenpflichtig](https://img.shields.io/badge/-Kostenpflichtig-8b949e?style=flat-square)
-- **[Fish Audio](https://fish.audio)** — [Eintrag](https://bestofai.io/de/tools/fish-audio/) — KI-Stimmenklonen und Text-to-Speech mit realistischer Sprachsynthese ![Freemium](https://img.shields.io/badge/-Freemium-d29922?style=flat-square)
-- **[Lovo AI](https://lovo.ai)** — [Eintrag](https://bestofai.io/de/tools/lovo/) — KI-Stimmengenerator und Text-to-Speech mit über 500 Stimmen ![Freemium](https://img.shields.io/badge/-Freemium-d29922?style=flat-square)
-- *[Alle 4 Text-to-Speech-Tools auf bestofai.io ansehen →](https://bestofai.io/de/categories/text-to-speech/)*
+- **[ElevenLabs](https://elevenlabs.io)** — [Eintrag](https://bestofai.io/de/tools/elevenlabs/) — Plattform für KI-Stimmgenerierung und Stimmenklonen ![Freemium](https://img.shields.io/badge/-Freemium-d29922?style=flat-square)
+- **[Amazon Polly](https://aws.amazon.com/polly)** — [Eintrag](https://bestofai.io/de/tools/amazon-polly/) — AWS-Cloud-Dienst für Text-to-Speech mit neuronalen Stimmen ![Kostenpflichtig](https://img.shields.io/badge/-Kostenpflichtig-8b949e?style=flat-square)
+- **[PlayHT](https://play.ht)** — [Eintrag](https://bestofai.io/de/tools/playht/) — Realistische KI-Sprachgenerierung und Klonen von Stimmen ![Freemium](https://img.shields.io/badge/-Freemium-d29922?style=flat-square)
+- **[WellSaid Labs](https://wellsaidlabs.com)** — [Eintrag](https://bestofai.io/de/tools/wellsaid-labs/) — KI-Stimmen in Studiqualität für Unternehmensinhalte ![Kostenpflichtig](https://img.shields.io/badge/-Kostenpflichtig-8b949e?style=flat-square)
+- *[Alle 13 Text-to-Speech-Tools auf bestofai.io ansehen →](https://bestofai.io/de/categories/text-to-speech/)*
 
 ---
 
@@ -1528,11 +1780,23 @@ Das vollständige interaktive Verzeichnis mit Suche, Filtern und ausführlichen 
 
 > KI-Tools, die Audio und Video in Text transkribieren.
 
+- **[AssemblyAI](https://assemblyai.com)** — [Eintrag](https://bestofai.io/de/tools/assemblyai/) — Sprach-KI-API auf Enterprise-Niveau für Transkription und Audioanalyse ![Kostenpflichtig](https://img.shields.io/badge/-Kostenpflichtig-8b949e?style=flat-square)
+- **[Whisper](https://openai.com/research/whisper)** — [Eintrag](https://bestofai.io/de/tools/whisper/) — Open-Source-Modell von OpenAI zur Umwandlung von Sprache in Text ![Kostenlos](https://img.shields.io/badge/-Kostenlos-3fb950?style=flat-square)
 - **[Deepgram](https://deepgram.com)** — [Eintrag](https://bestofai.io/de/tools/deepgram/) — Spracherkennungs-API in Echtzeit für den Produktiveinsatz ![Kostenpflichtig](https://img.shields.io/badge/-Kostenpflichtig-8b949e?style=flat-square)
 - **[Notta](https://notta.ai)** — [Eintrag](https://bestofai.io/de/tools/notta/) — KI-Transkription und Meetingnotizen in 58 Sprachen ![Freemium](https://img.shields.io/badge/-Freemium-d29922?style=flat-square)
-- **[Gladia](https://gladia.io)** — [Eintrag](https://bestofai.io/de/tools/gladia/) — KI-API für Audiotranskription und Sprachanalyse ![Freemium](https://img.shields.io/badge/-Freemium-d29922?style=flat-square)
-- **[Voicetype AI](https://voicetype.ai)** — [Eintrag](https://bestofai.io/de/tools/voicetype-ai/) — Sprachdiktat als Ersatz für die Tastatur ![Freemium](https://img.shields.io/badge/-Freemium-d29922?style=flat-square)
-- *[Alle 4 Transkription-Tools auf bestofai.io ansehen →](https://bestofai.io/de/categories/transcription/)*
+- *[Alle 12 Transkription-Tools auf bestofai.io ansehen →](https://bestofai.io/de/categories/transcription/)*
+
+---
+
+## [Umwelttechnologie](https://bestofai.io/de/categories/cleantech/)
+
+> KI-Tools für saubere Energie, CO₂-Reduktion und ökologische Nachhaltigkeit.
+
+- **[Aurora Solar](https://aurorasolar.com)** — [Eintrag](https://bestofai.io/de/tools/aurora-solar/) — KI-gestützte Plattform für Solardesign und Vertrieb mit automatischer Standortbewertung und Planung ![Kostenpflichtig](https://img.shields.io/badge/-Kostenpflichtig-8b949e?style=flat-square)
+- **[OpenSolar](https://www.opensolar.com)** — [Eintrag](https://bestofai.io/de/tools/opensolar/) — Kostenlose Software für Solardesign und Angebote ![Freemium](https://img.shields.io/badge/-Freemium-d29922?style=flat-square)
+- **[Arcadia](https://www.arcadia.com)** — [Eintrag](https://bestofai.io/de/tools/arcadia/) — Technologieunternehmen für saubere Energie, das Haushalte und Unternehmen mit erneuerbarer Energie verbindet … ![Freemium](https://img.shields.io/badge/-Freemium-d29922?style=flat-square)
+- **[Palmetto](https://palmetto.com)** — [Eintrag](https://bestofai.io/de/tools/palmetto/) — Plattform für Solarenergie und KI-gestütztes Energiemanagement ![Freemium](https://img.shields.io/badge/-Freemium-d29922?style=flat-square)
+- *[Alle 4 Umwelttechnologie-Tools auf bestofai.io ansehen →](https://bestofai.io/de/categories/cleantech/)*
 
 ---
 
@@ -1540,10 +1804,11 @@ Das vollständige interaktive Verzeichnis mit Suche, Filtern und ausführlichen 
 
 > KI-Tools für Veranstaltungsplanung, Organisation und Gästebetreuung.
 
+- **[Bizzabo](https://www.bizzabo.com)** — [Eintrag](https://bestofai.io/de/tools/bizzabo/) — Plattform für Veranstaltungserlebnisse mit Anmeldung, Programmverwaltung und KI-gestützter Interaktion ![Kostenpflichtig](https://img.shields.io/badge/-Kostenpflichtig-8b949e?style=flat-square)
 - **[Grip](https://grip.events)** — [Eintrag](https://bestofai.io/de/tools/grip-events/) — KI-gestützte Event-Networking-Plattform, die Teilnehmende anhand ihrer Ziele und Interessen zusammenbringt ![Kostenpflichtig](https://img.shields.io/badge/-Kostenpflichtig-8b949e?style=flat-square)
 - **[Cvent](https://www.cvent.com)** — [Eintrag](https://bestofai.io/de/tools/cvent/) — Plattform für Veranstaltungsmanagement, Registrierung und Veranstaltungsorte ![Kostenpflichtig](https://img.shields.io/badge/-Kostenpflichtig-8b949e?style=flat-square)
-- **[Aisle Planner](https://www.aisleplanner.com)** — [Eintrag](https://bestofai.io/de/tools/aisle-planner/) — Hochzeitsplanungssoftware mit Kundenportalen und Zeitachsen ![Kostenpflichtig](https://img.shields.io/badge/-Kostenpflichtig-8b949e?style=flat-square)
-- *[Alle 3 Veranstaltungen-Tools auf bestofai.io ansehen →](https://bestofai.io/de/categories/events/)*
+- **[Eventbrite](https://www.eventbrite.com)** — [Eintrag](https://bestofai.io/de/tools/eventbrite/) — Plattform für Eventtickets und Anmeldungen ![Freemium](https://img.shields.io/badge/-Freemium-d29922?style=flat-square)
+- *[Alle 8 Veranstaltungen-Tools auf bestofai.io ansehen →](https://bestofai.io/de/categories/events/)*
 
 ---
 
@@ -1551,10 +1816,23 @@ Das vollständige interaktive Verzeichnis mit Suche, Filtern und ausführlichen 
 
 > KI-Tools für Risikoprüfung, Schadenbearbeitung und Versicherungsrisiken.
 
+- **[Lemonade](https://www.lemonade.com)** — [Eintrag](https://bestofai.io/de/tools/lemonade/) — KI-orientierte Versicherung für Hausrat, Wohneigentum, Auto und Haustiere ![Kostenpflichtig](https://img.shields.io/badge/-Kostenpflichtig-8b949e?style=flat-square)
+- **[Next Insurance](https://www.nextinsurance.com)** — [Eintrag](https://bestofai.io/de/tools/next-insurance/) — KI-gestützte Versicherungsplattform für Kleinunternehmen mit sofortigen Online-Angeboten ![Kostenpflichtig](https://img.shields.io/badge/-Kostenpflichtig-8b949e?style=flat-square)
 - **[Root Insurance](https://www.joinroot.com)** — [Eintrag](https://bestofai.io/de/tools/root-insurance/) — Nutzungsabhängige Autoversicherung mit KI und Telematik, deren Preise auf tatsächlichem Fahrverhalten beruhen ![Kostenpflichtig](https://img.shields.io/badge/-Kostenpflichtig-8b949e?style=flat-square)
 - **[Xactimate](https://www.verisk.com/insurance/products/xactimate)** — [Eintrag](https://bestofai.io/de/tools/xactimate/) — Software zur Schätzung von Gebäudeschäden für Versicherungsfälle ![Kostenpflichtig](https://img.shields.io/badge/-Kostenpflichtig-8b949e?style=flat-square)
-- **[Shift Technology](https://www.shift-technology.com)** — [Eintrag](https://bestofai.io/de/tools/shift-technology/) — KI-Plattform zur Betrugserkennung und Schadenbearbeitung für Versicherer ![Kostenpflichtig](https://img.shields.io/badge/-Kostenpflichtig-8b949e?style=flat-square)
-- *[Alle 3 Versicherungen-Tools auf bestofai.io ansehen →](https://bestofai.io/de/categories/insurance/)*
+- *[Alle 7 Versicherungen-Tools auf bestofai.io ansehen →](https://bestofai.io/de/categories/insurance/)*
+
+---
+
+## [Vertragsverwaltung](https://bestofai.io/de/categories/contract-management/)
+
+> KI-Tools zum Erstellen, Prüfen und Verwalten von Verträgen und Vereinbarungen.
+
+- **[ContractPodAi](https://contractpodai.com)** — [Eintrag](https://bestofai.io/de/tools/contractpodai/) — KI-gestütztes Vertragslebenszyklusmanagement für Rechtsteams ![Kostenpflichtig](https://img.shields.io/badge/-Kostenpflichtig-8b949e?style=flat-square)
+- **[ContractSafe](https://contractsafe.com)** — [Eintrag](https://bestofai.io/de/tools/contractsafe/) — KI-gestützte Plattform zur Verwaltung und Suche von Verträgen ![Kostenpflichtig](https://img.shields.io/badge/-Kostenpflichtig-8b949e?style=flat-square)
+- **[Agiloft](https://www.agiloft.com)** — [Eintrag](https://bestofai.io/de/tools/agiloft/) — KI-gestütztes Vertragsmanagement mit No-Code-Anpassung für Rechtsabteilungen ![Kostenpflichtig](https://img.shields.io/badge/-Kostenpflichtig-8b949e?style=flat-square)
+- **[Icertis](https://www.icertis.com)** — [Eintrag](https://bestofai.io/de/tools/icertis/) — Plattform für Vertragslebenszyklusmanagement in Großunternehmen ![Kostenpflichtig](https://img.shields.io/badge/-Kostenpflichtig-8b949e?style=flat-square)
+- *[Alle 5 Vertragsverwaltung-Tools auf bestofai.io ansehen →](https://bestofai.io/de/categories/contract-management/)*
 
 ---
 
@@ -1562,11 +1840,11 @@ Das vollständige interaktive Verzeichnis mit Suche, Filtern und ausführlichen 
 
 > KI-Vertriebstools für automatisierte Ansprache, Deal-Analysen und Umsatzprognosen.
 
-- **[Instantly](https://instantly.ai)** — [Eintrag](https://bestofai.io/de/tools/instantly/) — KI-Plattform für Kaltakquise per E-Mail für Vertriebsteams ![Kostenpflichtig](https://img.shields.io/badge/-Kostenpflichtig-8b949e?style=flat-square)
-- **[Outreach](https://outreach.io)** — [Eintrag](https://bestofai.io/de/tools/outreach/) — KI-Plattform für Vertriebsinteraktion und Automatisierung ![Kostenpflichtig](https://img.shields.io/badge/-Kostenpflichtig-8b949e?style=flat-square)
-- **[People.ai](https://people.ai)** — [Eintrag](https://bestofai.io/de/tools/people-ai/) — KI-Umsatzanalyse für Unternehmensvertrieb ![Kostenpflichtig](https://img.shields.io/badge/-Kostenpflichtig-8b949e?style=flat-square)
-- **[lemlist](https://www.lemlist.com)** — [Eintrag](https://bestofai.io/de/tools/lemlist/) — Mehrkanal-Vertriebskontakt über E-Mail, LinkedIn und Telefon ![Kostenpflichtig](https://img.shields.io/badge/-Kostenpflichtig-8b949e?style=flat-square)
-- *[Alle 7 Vertrieb-Tools auf bestofai.io ansehen →](https://bestofai.io/de/categories/sales-tools/)*
+- **[Amplemarket](https://amplemarket.com)** — [Eintrag](https://bestofai.io/de/tools/amplemarket/) — Amplemarket ist eine Plattform zur B2B-Vertriebsakquise mit Kontaktdaten, mehrkanaligen Kontaktsequenzen und ![Kostenpflichtig](https://img.shields.io/badge/-Kostenpflichtig-8b949e?style=flat-square)
+- **[Apollo](https://apollo.io)** — [Eintrag](https://bestofai.io/de/tools/apollo/) — KI-Plattform für Vertriebsinformationen und Kundenansprache ![Freemium](https://img.shields.io/badge/-Freemium-d29922?style=flat-square)
+- **[Chorus.ai](https://chorus.ai)** — [Eintrag](https://bestofai.io/de/tools/chorus-ai/) — KI-gestützte Gesprächsanalyse für Vertriebsteams ![Kostenpflichtig](https://img.shields.io/badge/-Kostenpflichtig-8b949e?style=flat-square)
+- **[Clay](https://clay.com)** — [Eintrag](https://bestofai.io/de/tools/clay/) — KI-gestützte Datenanreicherung und Personalisierung für den Vertrieb ![Kostenpflichtig](https://img.shields.io/badge/-Kostenpflichtig-8b949e?style=flat-square)
+- *[Alle 27 Vertrieb-Tools auf bestofai.io ansehen →](https://bestofai.io/de/categories/sales-tools/)*
 
 ---
 
@@ -1578,7 +1856,7 @@ Das vollständige interaktive Verzeichnis mit Suche, Filtern und ausführlichen 
 - **[Rev](https://rev.com)** — [Eintrag](https://bestofai.io/de/tools/rev/) — KI-Transkriptions- und Untertitelungsdienst ![Kostenpflichtig](https://img.shields.io/badge/-Kostenpflichtig-8b949e?style=flat-square)
 - **[SubtitleBee](https://subtitlebee.com)** — [Eintrag](https://bestofai.io/de/tools/subtitlebee/) — Automatischer KI-Untertitelgenerator für Videos ![Kostenpflichtig](https://img.shields.io/badge/-Kostenpflichtig-8b949e?style=flat-square)
 - **[Aegisub](https://aegisub.org)** — [Eintrag](https://bestofai.io/de/tools/aegisub/) — Kostenloser Untertitel-Editor für Timing und Gestaltung ![Kostenlos](https://img.shields.io/badge/-Kostenlos-3fb950?style=flat-square)
-- *[Alle 5 Video-Untertitel-Tools auf bestofai.io ansehen →](https://bestofai.io/de/categories/video-subtitling/)*
+- *[Alle 6 Video-Untertitel-Tools auf bestofai.io ansehen →](https://bestofai.io/de/categories/video-subtitling/)*
 
 ---
 
@@ -1586,11 +1864,11 @@ Das vollständige interaktive Verzeichnis mit Suche, Filtern und ausführlichen 
 
 > KI-Tools zum Erstellen neuer Videos aus Text-Prompts und Skripten.
 
-- **[Gemini Omni](https://deepmind.google/models/gemini-omni/)** — [Eintrag](https://bestofai.io/de/tools/gemini-omni/) — Googles Videomodell, das Clips aus Text, Bildern und Video erstellt und bearbeitet ![Kostenpflichtig](https://img.shields.io/badge/-Kostenpflichtig-8b949e?style=flat-square)
-- **[Moovly](https://moovly.com)** — [Eintrag](https://bestofai.io/de/tools/moovly/) — KI-gestützte Plattform zur Videoerstellung und -automatisierung ![Kostenpflichtig](https://img.shields.io/badge/-Kostenpflichtig-8b949e?style=flat-square)
-- **[Renderforest](https://renderforest.com)** — [Eintrag](https://bestofai.io/de/tools/renderforest/) — KI-gestützter Ersteller für Videos, Logos und Websites ![Freemium](https://img.shields.io/badge/-Freemium-d29922?style=flat-square)
-- **[Lumen5](https://lumen5.com)** — [Eintrag](https://bestofai.io/de/tools/lumen5/) — Videoersteller, der Artikel in kurze Videos verwandelt ![Freemium](https://img.shields.io/badge/-Freemium-d29922?style=flat-square)
-- *[Alle 20 Videogenerierung-Tools auf bestofai.io ansehen →](https://bestofai.io/de/categories/video-generator/)*
+- **[Luma Dream Machine](https://lumalabs.ai/dream-machine)** — [Eintrag](https://bestofai.io/de/tools/luma-dream-machine/) — Hochwertige KI-Videogenerierung aus Text und Bildern ![Freemium](https://img.shields.io/badge/-Freemium-d29922?style=flat-square)
+- **[Runway](https://runwayml.com)** — [Eintrag](https://bestofai.io/de/tools/runway/) — KI-Plattform zur Videobearbeitung und -generierung ![Freemium](https://img.shields.io/badge/-Freemium-d29922?style=flat-square)
+- **[Sora](https://openai.com/sora)** — [Eintrag](https://bestofai.io/de/tools/sora/) — Eingestelltes Text-zu-Video-Modell und App von OpenAI ![Kostenpflichtig](https://img.shields.io/badge/-Kostenpflichtig-8b949e?style=flat-square)
+- **[Kling AI](https://klingai.com)** — [Eintrag](https://bestofai.io/de/tools/kling-ai/) — Hochwertige KI-Videogenerierung von Kuaishou ![Freemium](https://img.shields.io/badge/-Freemium-d29922?style=flat-square)
+- *[Alle 48 Videogenerierung-Tools auf bestofai.io ansehen →](https://bestofai.io/de/categories/video-generator/)*
 
 ---
 
@@ -1598,11 +1876,11 @@ Das vollständige interaktive Verzeichnis mit Suche, Filtern und ausführlichen 
 
 > KI-Tools zum Schneiden und Bearbeiten von Videos und für den fertigen Videoschnitt.
 
-- **[InVideo](https://invideo.io)** — [Eintrag](https://bestofai.io/de/tools/invideo/) — KI-gestützte Plattform für Videoerstellung und -bearbeitung ![Freemium](https://img.shields.io/badge/-Freemium-d29922?style=flat-square)
-- **[Opus Clip](https://opus.pro)** — [Eintrag](https://bestofai.io/de/tools/opus-clip/) — KI, die lange Videos in virale Kurzclips umwandelt ![Freemium](https://img.shields.io/badge/-Freemium-d29922?style=flat-square)
-- **[Pictory](https://pictory.ai)** — [Eintrag](https://bestofai.io/de/tools/pictory/) — KI-Videobearbeitung zur Erstellung von Videos aus Text ![Kostenpflichtig](https://img.shields.io/badge/-Kostenpflichtig-8b949e?style=flat-square)
-- **[Descript](https://descript.com)** — [Eintrag](https://bestofai.io/de/tools/descript-video/) — KI-Videoeditor mit textbasierter Bearbeitung ![Freemium](https://img.shields.io/badge/-Freemium-d29922?style=flat-square)
-- *[Alle 9 Videoschnitt-Tools auf bestofai.io ansehen →](https://bestofai.io/de/categories/video-editor/)*
+- **[Adobe Premiere Pro AI](https://www.adobe.com/products/premiere.html)** — [Eintrag](https://bestofai.io/de/tools/adobe-premiere-pro-ai/) — Professioneller Videoeditor mit KI-Tools für Sprache, Schnitt und Generierung ![Kostenpflichtig](https://img.shields.io/badge/-Kostenpflichtig-8b949e?style=flat-square)
+- **[DaVinci Resolve](https://www.blackmagicdesign.com/products/davinciresolve)** — [Eintrag](https://bestofai.io/de/tools/davinci-resolve/) — Videoeditor mit branchenüblicher Farbkorrektur ![Freemium](https://img.shields.io/badge/-Freemium-d29922?style=flat-square)
+- **[Avid Media Composer](https://www.avid.com/media-composer)** — [Eintrag](https://bestofai.io/de/tools/avid-media-composer/) — Professionelle Videoschnittsoftware für Film und Fernsehen ![Kostenpflichtig](https://img.shields.io/badge/-Kostenpflichtig-8b949e?style=flat-square)
+- **[CapCut](https://capcut.com)** — [Eintrag](https://bestofai.io/de/tools/capcut/) — KI-gestützte Videobearbeitungs-App für Kreative ![Freemium](https://img.shields.io/badge/-Freemium-d29922?style=flat-square)
+- *[Alle 28 Videoschnitt-Tools auf bestofai.io ansehen →](https://bestofai.io/de/categories/video-editor/)*
 
 ---
 
@@ -1610,9 +1888,11 @@ Das vollständige interaktive Verzeichnis mit Suche, Filtern und ausführlichen 
 
 > KI-Tools, die bestehende Videos hochskalieren, entrauschen und qualitativ verbessern.
 
+- **[AIVE](https://aive.video)** — [Eintrag](https://bestofai.io/de/tools/aive/) — KI-Werkzeug zur Videoverbesserung und -hochskalierung ![Kostenpflichtig](https://img.shields.io/badge/-Kostenpflichtig-8b949e?style=flat-square)
 - **[Real-ESRGAN](https://github.com/xinntao/Real-ESRGAN)** — [Eintrag](https://bestofai.io/de/tools/real-esrgan/) — KI-Superauflösung zur Videoverbesserung ![Kostenlos](https://img.shields.io/badge/-Kostenlos-3fb950?style=flat-square)
 - **[Topaz Video AI](https://topazlabs.com/video-ai)** — [Eintrag](https://bestofai.io/de/tools/topaz-video-ai/) — KI-Software zur Video-Hochskalierung und -Verbesserung ![Kostenpflichtig](https://img.shields.io/badge/-Kostenpflichtig-8b949e?style=flat-square)
-- *[Alle 2 Videoverbesserung-Tools auf bestofai.io ansehen →](https://bestofai.io/de/categories/video-enhancer/)*
+- **[Waifu2x](https://waifu2x.udp.jp)** — [Eintrag](https://bestofai.io/de/tools/waifu2x/) — KI-Bild- und Video-Hochskalierung für Anime-Inhalte ![Kostenlos](https://img.shields.io/badge/-Kostenlos-3fb950?style=flat-square)
+- *[Alle 4 Videoverbesserung-Tools auf bestofai.io ansehen →](https://bestofai.io/de/categories/video-enhancer/)*
 
 ---
 
@@ -1620,11 +1900,11 @@ Das vollständige interaktive Verzeichnis mit Suche, Filtern und ausführlichen 
 
 > KI-Tools für Blockchain, DeFi, NFTs und dezentrale Anwendungen.
 
+- **[Alchemy](https://www.alchemy.com)** — [Eintrag](https://bestofai.io/de/tools/alchemy-web3/) — Web3-Entwicklerplattform mit Blockchain-APIs, Node-Infrastruktur und KI-Werkzeugen ![Freemium](https://img.shields.io/badge/-Freemium-d29922?style=flat-square)
+- **[Chainalysis](https://www.chainalysis.com)** — [Eintrag](https://bestofai.io/de/tools/chainalysis/) — Blockchain-Analyse für Compliance und Ermittlungen ![Kostenpflichtig](https://img.shields.io/badge/-Kostenpflichtig-8b949e?style=flat-square)
 - **[Dune Analytics](https://dune.com)** — [Eintrag](https://bestofai.io/de/tools/dune-analytics/) — Blockchain-Analyseplattform für SQL-Abfragen und On-Chain-Dashboards ![Freemium](https://img.shields.io/badge/-Freemium-d29922?style=flat-square)
-- **[Moralis](https://moralis.io)** — [Eintrag](https://bestofai.io/de/tools/moralis/) — Web3-Entwicklungsplattform mit Blockchain-APIs, Authentifizierung und Dateninfrastruktur ![Freemium](https://img.shields.io/badge/-Freemium-d29922?style=flat-square)
-- **[OpenZeppelin](https://www.openzeppelin.com)** — [Eintrag](https://bestofai.io/de/tools/openzeppelin/) — Sichere Smart-Contract-Bibliotheken, Audits und Überwachung ![Freemium](https://img.shields.io/badge/-Freemium-d29922?style=flat-square)
-- **[QuickNode](https://www.quicknode.com)** — [Eintrag](https://bestofai.io/de/tools/quicknode/) — Blockchain-RPC-Endpunkte und Daten-APIs für viele Netzwerke ![Freemium](https://img.shields.io/badge/-Freemium-d29922?style=flat-square)
-- *[Alle 4 Web3-Tools auf bestofai.io ansehen →](https://bestofai.io/de/categories/web3/)*
+- **[Infura](https://www.infura.io)** — [Eintrag](https://bestofai.io/de/tools/infura/) — Ethereum- und Web3-API-Infrastruktur von Consensys ![Freemium](https://img.shields.io/badge/-Freemium-d29922?style=flat-square)
+- *[Alle 10 Web3-Tools auf bestofai.io ansehen →](https://bestofai.io/de/categories/web3/)*
 
 ---
 
@@ -1632,10 +1912,11 @@ Das vollständige interaktive Verzeichnis mit Suche, Filtern und ausführlichen 
 
 > KI-Website-Baukästen zum Entwerfen und Veröffentlichen professioneller Websites ohne Programmierung.
 
+- **[WordPress](https://wordpress.org)** — [Eintrag](https://bestofai.io/de/tools/wordpress/) — Die weltweit meistgenutzte quelloffene Website-Plattform ![Kostenlos](https://img.shields.io/badge/-Kostenlos-3fb950?style=flat-square)
 - **[Squarespace](https://www.squarespace.com)** — [Eintrag](https://bestofai.io/de/tools/squarespace/) — Website-Builder mit Vorlagen, E-Commerce und KI-Designwerkzeugen ![Kostenpflichtig](https://img.shields.io/badge/-Kostenpflichtig-8b949e?style=flat-square)
+- **[10Web](https://10web.io)** — [Eintrag](https://bestofai.io/de/tools/10web/) — KI-Website-Builder und WordPress-Plattform ![Kostenpflichtig](https://img.shields.io/badge/-Kostenpflichtig-8b949e?style=flat-square)
 - **[Durable](https://durable.co)** — [Eintrag](https://bestofai.io/de/tools/durable/) — KI-Website-Builder, der Websites in 30 Sekunden erstellt ![Kostenpflichtig](https://img.shields.io/badge/-Kostenpflichtig-8b949e?style=flat-square)
-- **[Wix ADI](https://wix.com/adi)** — [Eintrag](https://bestofai.io/de/tools/wix-adi/) — KI-Website-Builder mit intelligentem Design ![Freemium](https://img.shields.io/badge/-Freemium-d29922?style=flat-square)
-- *[Alle 3 Website-Baukästen-Tools auf bestofai.io ansehen →](https://bestofai.io/de/categories/website-builders/)*
+- *[Alle 8 Website-Baukästen-Tools auf bestofai.io ansehen →](https://bestofai.io/de/categories/website-builders/)*
 
 ---
 
@@ -1644,10 +1925,10 @@ Das vollständige interaktive Verzeichnis mit Suche, Filtern und ausführlichen 
 > KI-Tools für überzeugende Marketingtexte, Anzeigen, Landingpages und Produktbeschreibungen.
 
 - **[Anyword](https://anyword.com)** — [Eintrag](https://bestofai.io/de/tools/anyword/) — KI-Textplattform mit Prognosen zur Werbewirkung ![Kostenpflichtig](https://img.shields.io/badge/-Kostenpflichtig-8b949e?style=flat-square)
+- **[Hypotenuse AI](https://hypotenuse.ai)** — [Eintrag](https://bestofai.io/de/tools/hypotenuse-ai/) — KI-Content-Plattform für E-Commerce und Marketing ![Kostenpflichtig](https://img.shields.io/badge/-Kostenpflichtig-8b949e?style=flat-square)
 - **[Jasper](https://jasper.ai)** — [Eintrag](https://bestofai.io/de/tools/jasper-copy/) — KI-Textplattform für Marketinginhalte ![Kostenpflichtig](https://img.shields.io/badge/-Kostenpflichtig-8b949e?style=flat-square)
 - **[Peppertype.ai](https://peppertype.ai)** — [Eintrag](https://bestofai.io/de/tools/peppertype-ai/) — KI-Content-Assistent für Marketingteams ![Kostenpflichtig](https://img.shields.io/badge/-Kostenpflichtig-8b949e?style=flat-square)
-- **[Writesonic](https://writesonic.com)** — [Eintrag](https://bestofai.io/de/tools/writesonic-copy/) — KI-Schreibwerkzeug für Werbetexte und Content-Erstellung ![Freemium](https://img.shields.io/badge/-Freemium-d29922?style=flat-square)
-- *[Alle 6 Werbetexte-Tools auf bestofai.io ansehen →](https://bestofai.io/de/categories/copywriting/)*
+- *[Alle 8 Werbetexte-Tools auf bestofai.io ansehen →](https://bestofai.io/de/categories/copywriting/)*
 
 ---
 
@@ -1655,11 +1936,11 @@ Das vollständige interaktive Verzeichnis mit Suche, Filtern und ausführlichen 
 
 > KI-Tools zum Organisieren, Verknüpfen und Abrufen des Wissens von Einzelpersonen und Teams.
 
-- **[Obsidian AI](https://obsidian.md)** — [Eintrag](https://bestofai.io/de/tools/obsidian-ai/) — KI-gestützte Wissensverwaltung im lokalen Vault ![Freemium](https://img.shields.io/badge/-Freemium-d29922?style=flat-square)
-- **[Readwise Reader](https://readwise.io/reader)** — [Eintrag](https://bestofai.io/de/tools/readwise-reader/) — KI-App zum Späterlesen mit Markierungen und Chat ![Kostenpflichtig](https://img.shields.io/badge/-Kostenpflichtig-8b949e?style=flat-square)
-- **[Reflect](https://reflect.app)** — [Eintrag](https://bestofai.io/de/tools/reflect/) — KI-gestützte vernetzte Notizen für klares Denken ![Kostenpflichtig](https://img.shields.io/badge/-Kostenpflichtig-8b949e?style=flat-square)
-- **[Almanac](https://usealmanac.com/)** — [Eintrag](https://bestofai.io/de/tools/almanac-ai/) — KI-Agent, der ein laufendes Firmenwiki erstellt und Fragen daraus beantwortet ![Kostenpflichtig](https://img.shields.io/badge/-Kostenpflichtig-8b949e?style=flat-square)
-- *[Alle 8 Wissensmanagement-Tools auf bestofai.io ansehen →](https://bestofai.io/de/categories/knowledge-management/)*
+- **[Notion AI](https://notion.so/product/ai)** — [Eintrag](https://bestofai.io/de/tools/notion-ai/) — KI-Schreib- und Wissensassistent in Notion ![Freemium](https://img.shields.io/badge/-Freemium-d29922?style=flat-square)
+- **[Capacities](https://capacities.io)** — [Eintrag](https://bestofai.io/de/tools/capacities/) — Persönliches Wissensstudio mit KI-Funktionen ![Freemium](https://img.shields.io/badge/-Freemium-d29922?style=flat-square)
+- **[Glean](https://glean.com)** — [Eintrag](https://bestofai.io/de/tools/glean/) — KI-Suche und Assistent für alle Unternehmenswerkzeuge ![Kostenpflichtig](https://img.shields.io/badge/-Kostenpflichtig-8b949e?style=flat-square)
+- **[Logseq](https://logseq.com)** — [Eintrag](https://bestofai.io/de/tools/logseq/) — Quelloffener Wissensgraph mit KI-gestützter Verknüpfung ![Kostenlos](https://img.shields.io/badge/-Kostenlos-3fb950?style=flat-square)
+- *[Alle 21 Wissensmanagement-Tools auf bestofai.io ansehen →](https://bestofai.io/de/categories/knowledge-management/)*
 
 ---
 
@@ -1667,9 +1948,11 @@ Das vollständige interaktive Verzeichnis mit Suche, Filtern und ausführlichen 
 
 > KI-Tools für Achtsamkeit, Schlaftracking, Meditation und ganzheitliches Wohlbefinden.
 
+- **[BetterUp](https://www.betterup.com)** — [Eintrag](https://bestofai.io/de/tools/betterup/) — KI-gestützte Plattform für professionelles Coaching und mentale Fitness mit persönlicher Begleitung ![Kostenpflichtig](https://img.shields.io/badge/-Kostenpflichtig-8b949e?style=flat-square)
+- **[Calm](https://www.calm.com)** — [Eintrag](https://bestofai.io/de/tools/calm/) — Führende App für mentales Wohlbefinden mit Meditationen, Schlafgeschichten und Atemübungen ![Kostenpflichtig](https://img.shields.io/badge/-Kostenpflichtig-8b949e?style=flat-square)
 - **[Headspace](https://www.headspace.com)** — [Eintrag](https://bestofai.io/de/tools/headspace/) — Achtsamkeits- und Meditations-App mit geführten Sitzungen, Schlafinhalten und personalisierten KI-Angeboten ![Kostenpflichtig](https://img.shields.io/badge/-Kostenpflichtig-8b949e?style=flat-square)
 - **[Insight Timer](https://insighttimer.com)** — [Eintrag](https://bestofai.io/de/tools/insight-timer/) — Kostenlose Meditations-App mit großer Bibliothek geführter Sitzungen ![Freemium](https://img.shields.io/badge/-Freemium-d29922?style=flat-square)
-- *[Alle 2 Wohlbefinden-Tools auf bestofai.io ansehen →](https://bestofai.io/de/categories/wellness/)*
+- *[Alle 6 Wohlbefinden-Tools auf bestofai.io ansehen →](https://bestofai.io/de/categories/wellness/)*
 
 ---
 
@@ -1677,11 +1960,11 @@ Das vollständige interaktive Verzeichnis mit Suche, Filtern und ausführlichen 
 
 > KI-Tools für Innenarchitektur, Raumplanung und Visualisierung von Renovierungen.
 
+- **[Homestyler](https://homestyler.com)** — [Eintrag](https://bestofai.io/de/tools/homestyler/) — KI-Innenarchitektur und 3D-Raumplanung ![Kostenlos](https://img.shields.io/badge/-Kostenlos-3fb950?style=flat-square)
+- **[Houzz](https://houzz.com)** — [Eintrag](https://bestofai.io/de/tools/houzz/) — KI-Plattform für Wohndesign und Renovierungen ![Kostenlos](https://img.shields.io/badge/-Kostenlos-3fb950?style=flat-square)
 - **[SketchUp](https://sketchup.com)** — [Eintrag](https://bestofai.io/de/tools/sketchup/) — KI-gestützte 3D-Planung und Modellierung für Gebäude und Räume ![Freemium](https://img.shields.io/badge/-Freemium-d29922?style=flat-square)
 - **[Collov AI](https://collov.ai)** — [Eintrag](https://bestofai.io/de/tools/collov-ai/) — KI-Innendesign für Raumumgestaltungen und Visualisierungen ![Freemium](https://img.shields.io/badge/-Freemium-d29922?style=flat-square)
-- **[Planner 5D](https://planner5d.com)** — [Eintrag](https://bestofai.io/de/tools/planner5d/) — KI-Werkzeug zur Hausplanung und Inneneinrichtung ![Freemium](https://img.shields.io/badge/-Freemium-d29922?style=flat-square)
-- **[RoomGPT](https://roomgpt.io)** — [Eintrag](https://bestofai.io/de/tools/roomgpt/) — KI-Innendesign zur Neugestaltung von Räumen ![Freemium](https://img.shields.io/badge/-Freemium-d29922?style=flat-square)
-- *[Alle 4 Wohnen und Einrichtung-Tools auf bestofai.io ansehen →](https://bestofai.io/de/categories/home-design/)*
+- *[Alle 6 Wohnen und Einrichtung-Tools auf bestofai.io ansehen →](https://bestofai.io/de/categories/home-design/)*
 
 ---
 
@@ -1690,7 +1973,10 @@ Das vollständige interaktive Verzeichnis mit Suche, Filtern und ausführlichen 
 > KI-Plattformen, die Apps verbinden und wiederkehrende Geschäftsabläufe automatisieren.
 
 - **[Nintex](https://nintex.com)** — [Eintrag](https://bestofai.io/de/tools/nintex/) — KI-gestützte Prozess- und Workflowautomatisierung ![Kostenpflichtig](https://img.shields.io/badge/-Kostenpflichtig-8b949e?style=flat-square)
-- *[Alle 1 Workflow-Automatisierung-Tools auf bestofai.io ansehen →](https://bestofai.io/de/categories/workflow-automation/)*
+- **[Tray.io](https://tray.io)** — [Eintrag](https://bestofai.io/de/tools/tray-io/) — KI-gestützte Automatisierungs- und Integrationsplattform für Unternehmen ![Kostenpflichtig](https://img.shields.io/badge/-Kostenpflichtig-8b949e?style=flat-square)
+- **[UiPath](https://uipath.com)** — [Eintrag](https://bestofai.io/de/tools/uipath/) — KI-gestützte robotergestützte Prozessautomatisierung ![Kostenpflichtig](https://img.shields.io/badge/-Kostenpflichtig-8b949e?style=flat-square)
+- **[Boomi](https://boomi.com)** — [Eintrag](https://bestofai.io/de/tools/boomi/) — Integrations- und Automatisierungsplattform mit KI-Agenten ![Kostenpflichtig](https://img.shields.io/badge/-Kostenpflichtig-8b949e?style=flat-square)
+- *[Alle 9 Workflow-Automatisierung-Tools auf bestofai.io ansehen →](https://bestofai.io/de/categories/workflow-automation/)*
 
 ---
 
@@ -1701,7 +1987,8 @@ Das vollständige interaktive Verzeichnis mit Suche, Filtern und ausführlichen 
 - **[AWS GovCloud](https://aws.amazon.com/govcloud-us)** — [Eintrag](https://bestofai.io/de/tools/aws-govcloud/) — Isolierte AWS-Cloud für US-Behörden und regulierte Daten ![Kostenpflichtig](https://img.shields.io/badge/-Kostenpflichtig-8b949e?style=flat-square)
 - **[Palantir Gotham](https://palantir.com/gotham)** — [Eintrag](https://bestofai.io/de/tools/palantir-gotham/) — KI-Datenanalyseplattform für Behörden ![Kostenpflichtig](https://img.shields.io/badge/-Kostenpflichtig-8b949e?style=flat-square)
 - **[FiscalNote](https://fiscalnote.com)** — [Eintrag](https://bestofai.io/de/tools/fiscalnote/) — KI-Plattform zur Gesetzesverfolgung und politischen Analyse ![Kostenpflichtig](https://img.shields.io/badge/-Kostenpflichtig-8b949e?style=flat-square)
-- *[Alle 3 Öffentlicher Sektor-Tools auf bestofai.io ansehen →](https://bestofai.io/de/categories/government/)*
+- **[IBM Watson Government](https://ibm.com/watson/government)** — [Eintrag](https://bestofai.io/de/tools/ibm-watson-gov/) — KI-Lösungen für Behörden ![Kostenpflichtig](https://img.shields.io/badge/-Kostenpflichtig-8b949e?style=flat-square)
+- *[Alle 7 Öffentlicher Sektor-Tools auf bestofai.io ansehen →](https://bestofai.io/de/categories/government/)*
 
 ---
 
@@ -1709,11 +1996,11 @@ Das vollständige interaktive Verzeichnis mit Suche, Filtern und ausführlichen 
 
 > KI-Übersetzungstools für präzise Text- und Dokumentübersetzungen in Echtzeit.
 
+- **[Google Translate](https://translate.google.com)** — [Eintrag](https://bestofai.io/de/tools/google-translate/) — KI-Übersetzungsdienst für mehr als 100 Sprachen ![Kostenlos](https://img.shields.io/badge/-Kostenlos-3fb950?style=flat-square)
 - **[DeepL](https://deepl.com)** — [Eintrag](https://bestofai.io/de/tools/deepl/) — KI-Übersetzungsdienst mit natürlich klingenden Ergebnissen ![Freemium](https://img.shields.io/badge/-Freemium-d29922?style=flat-square)
-- **[Reverso](https://reverso.net)** — [Eintrag](https://bestofai.io/de/tools/reverso/) — KI-Übersetzung mit Kontext und Beispielen ![Freemium](https://img.shields.io/badge/-Freemium-d29922?style=flat-square)
-- **[Phrase](https://phrase.com)** — [Eintrag](https://bestofai.io/de/tools/phrase-ai/) — KI-Übersetzungs- und Lokalisierungsplattform ![Kostenpflichtig](https://img.shields.io/badge/-Kostenpflichtig-8b949e?style=flat-square)
-- **[SYSTRAN](https://systrangroup.com)** — [Eintrag](https://bestofai.io/de/tools/systran/) — SYSTRAN ist eine Plattform für neuronale maschinelle Übersetzung für Unternehmen, die Übersetzung lokal oder in der C... ![Kostenpflichtig](https://img.shields.io/badge/-Kostenpflichtig-8b949e?style=flat-square)
-- *[Alle 4 Übersetzung-Tools auf bestofai.io ansehen →](https://bestofai.io/de/categories/translator/)*
+- **[Lokalise AI](https://lokalise.com)** — [Eintrag](https://bestofai.io/de/tools/lokalise-ai/) — KI-gestütztes Übersetzungs- und Lokalisierungsmanagement ![Kostenpflichtig](https://img.shields.io/badge/-Kostenpflichtig-8b949e?style=flat-square)
+- **[Microsoft Translator](https://translator.microsoft.com)** — [Eintrag](https://bestofai.io/de/tools/microsoft-translator/) — KI-Übersetzungsdienst mit Echtzeitfunktionen ![Kostenlos](https://img.shields.io/badge/-Kostenlos-3fb950?style=flat-square)
+- *[Alle 11 Übersetzung-Tools auf bestofai.io ansehen →](https://bestofai.io/de/categories/translator/)*
 
 ---
 

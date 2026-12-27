@@ -12,12 +12,12 @@ install: 'Install with npx skills add hugohe3/ppt-master, through the Claude Cod
 price: 'Free'
 open_source: true
 license: 'MIT'
-stars: 85298
-stars_this_week: 1659
-stars_updated: '2026-12-17'
+stars: 87072
+stars_this_week: 1440
+stars_updated: '2026-12-26'
 rank: 9
 date: '2026-11-04'
 tags: [document-automation, presentations]
-i18n_source: '3878d7a36847'
+i18n_source: 'cd1700d044dd'
 ---
 

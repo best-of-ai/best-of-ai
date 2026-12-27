@@ -32,7 +32,7 @@ tags:
 - journaling
 - tasks
 - sync
-i18n_source: 91f5796ff161
+i18n_source: '91f5796ff161'
 ---
 
 RemNote foi criado para estudantes que querem aprender o conteúdo que registram. Em um aplicativo de notas típico, as notas ficam guardadas em pastas e raramente são revisadas. No RemNote, você marca termos e definições dentro das anotações, e o aplicativo os transforma automaticamente em cartões de estudo; depois, agenda revisões com um algoritmo de repetição espaçada para transferir fatos à memória de longo prazo. As notas são organizadas em tópicos, e cada linha pode se vincular a outras, formando uma base de conhecimento conectada.

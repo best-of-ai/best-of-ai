@@ -12,13 +12,13 @@ install: 'See the repository README for setup instructions.'
 price: 'Free'
 open_source: true
 license: 'MIT'
-stars: 2365
-stars_this_week: 62
-stars_updated: '2026-12-17'
+stars: 2430
+stars_this_week: 51
+stars_updated: '2026-12-26'
 rank: 5
 date: '2026-11-08'
 tags: [screenwriting, writing, film, drama]
-i18n_source: '9a756ecf2111'
+i18n_source: 'b7aface6aa06'
 ---
 Ce dépôt regroupe les skills suivants :
 

@@ -19,6 +19,7 @@ alternatives:
   - copy-ai
   - writesonic
   - phrasee
+  - dfirst
 date: '2025-09-21'
 tags: [marketing, business, campaigns, growth, promotion, demand_generation, brand, digital_marketing, roi, collaboration, enterprise, voice_enabled]
 ---

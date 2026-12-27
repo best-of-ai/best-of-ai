@@ -31,7 +31,7 @@ tags:
 - scheduling
 - follow_up
 - free_tier
-i18n_source: badc7f7caf9e
+i18n_source: 'badc7f7caf9e'
 ---
 
 MailerLite oferece as principais ferramentas de marketing por e-mail sem excesso de recursos. Os usuários criam uma lista, montam e-mails com um editor de arrastar e soltar, configuram automações que respondem ao comportamento dos assinantes e publicam páginas de destino e formulários de inscrição. Também é possível criar sites e lojas simples na plataforma.

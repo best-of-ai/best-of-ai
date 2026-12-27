@@ -29,7 +29,7 @@ tags:
 - tool
 - service
 - solution
-i18n_source: 93f405d26ce6
+i18n_source: '93f405d26ce6'
 ---
 
 Snorkel começou como um projeto acadêmico que perguntava se seria possível rotular dados programaticamente. Em vez de marcar milhares de exemplos um a um, um especialista escreve funções de rotulagem: regras, padrões ou chamadas a modelos que votam em um rótulo. Snorkel combina as saídas ruidosas para gerar rótulos de treinamento; essa técnica é chamada de supervisão fraca.

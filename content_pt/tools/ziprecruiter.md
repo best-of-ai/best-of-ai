@@ -36,7 +36,7 @@ tags:
 - hiring
 - machine_learning
 - fast
-i18n_source: 86fed47e87b1
+i18n_source: '86fed47e87b1'
 ---
 ZipRecruiter atende aos dois lados do recrutamento. O empregador redige uma vaga uma vez, e ZipRecruiter a publica em uma rede de sites de emprego e a envia a candidatos em potencial por e-mail e notificações. Candidatos criam um perfil ou enviam um currículo, consultam anúncios, configuram alertas e se candidatam com um clique; a plataforma recomenda vagas com base em seus interesses e atividade.
 

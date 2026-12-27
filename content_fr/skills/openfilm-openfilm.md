@@ -12,11 +12,11 @@ install: 'Run npx skills add openfilm/openfilm.'
 price: 'Free'
 open_source: true
 license: 'MIT'
-stars: 10869
-stars_this_week: 491
-stars_updated: '2026-12-17'
+stars: 11387
+stars_this_week: 403
+stars_updated: '2026-12-26'
 rank: 7
 date: '2026-11-24'
 tags: [video, editor, agent, timeline]
-i18n_source: '214fc55abca5'
+i18n_source: 'b372bbfa47ef'
 ---

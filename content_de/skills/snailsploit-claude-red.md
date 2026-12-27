@@ -12,13 +12,13 @@ install: 'See the repository README for setup instructions.'
 price: 'Free'
 open_source: true
 license: 'MIT'
-stars: 12219
-stars_this_week: 225
-stars_updated: '2026-12-17'
+stars: 13599
+stars_this_week: 872
+stars_updated: '2026-12-26'
 rank: 7
 date: '2026-11-08'
 tags: [security, red-team, pentesting, offensive-security]
-i18n_source: '2e7bf158aaa8'
+i18n_source: 'a3bb26a78d77'
 ---
 Dieses Repository bündelt folgende Skills:
 

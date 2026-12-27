@@ -27,7 +27,7 @@ tags:
 - sound_design
 - mixing
 - production
-i18n_source: bd203a6da872
+i18n_source: 'bd203a6da872'
 ---
 
 A ferramenta analisa faixas para detectar batidas e tonalidades e permite definir pontos de cue e playlists. Bibliotecas preparadas podem ser transferidas para players da Pioneer DJ por USB. Versões recentes acrescentam separação de stems e sincronização na nuvem.

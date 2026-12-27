@@ -37,7 +37,7 @@ tags:
 - open_source
 - collaboration
 - integrations
-i18n_source: 34135bff5e75
+i18n_source: '34135bff5e75'
 ---
 
 Refact.ai oferece aos desenvolvedores um assistente que podem controlar. Inclui preenchimento automático, chat que compreende a base de código e um agente capaz de executar tarefas como corrigir erros, rodar testes e refatorar. Integra-se a editores populares.

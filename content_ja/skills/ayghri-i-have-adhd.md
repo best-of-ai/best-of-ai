@@ -12,11 +12,11 @@ install: 'Install as a plugin following the steps in the repo''s INSTALL.md; the
 price: 'Free'
 open_source: true
 license: 'MIT'
-stars: 66872
-stars_this_week: 1444
-stars_updated: '2026-12-17'
+stars: 67885
+stars_this_week: 788
+stars_updated: '2026-12-26'
 rank: 9
 date: '2026-11-04'
 tags: [productivity, output-style]
-i18n_source: '74ebc9165f9c'
+i18n_source: '0998925294d7'
 ---

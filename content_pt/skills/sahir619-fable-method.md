@@ -18,8 +18,8 @@ price: Free
 open_source: true
 license: MIT
 stars: 2333
-stars_this_week: 2
-stars_updated: '2026-12-17'
+stars_this_week: 0
+stars_updated: '2026-12-26'
 rank: 5
 date: '2026-11-08'
 tags:
@@ -27,5 +27,5 @@ tags:
 - evals
 - reasoning
 - method
-i18n_source: '523b1fdb79c5'
+i18n_source: 'bf241150d512'
 ---

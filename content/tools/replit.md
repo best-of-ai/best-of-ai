@@ -22,6 +22,8 @@ alternatives:
   - claude-code
   - codeium
   - pwr
+  - createos-sandbox
+  - paradev
 date: '2025-09-21'
 tags: [developer_tools, code_generation, infrastructure, deployment, development, devops, ci_cd, cloud, api, collaboration, cloud_based, fast]
 ---

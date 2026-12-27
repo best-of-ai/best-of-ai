@@ -12,9 +12,9 @@ install: 'See the repository README for setup instructions.'
 price: 'Free'
 open_source: true
 license: 'MIT'
-stars: 506
+stars: 493
 stars_this_week: 0
-stars_updated: '2026-12-17'
+stars_updated: '2026-12-26'
 rank: 4
 date: '2026-11-08'
 tags: [reports, plain-language, workflow]

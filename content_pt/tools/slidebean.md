@@ -33,7 +33,7 @@ tags:
 - storytelling
 - visual
 - templates
-i18n_source: df8b462f39ae
+i18n_source: 'df8b462f39ae'
 ---
 
 Slidebean separa redação e design. Você insere o texto de cada slide em um editor organizado como tópicos, escolhe um tipo — como problema, solução, mercado ou equipe — e o software monta o layout, selecionando fontes, espaçamentos e elementos gráficos para criar um resultado profissional. Assim, fundadores podem se concentrar na mensagem sem passar horas ajustando o layout. Recursos de IA ajudam a redigir o conteúdo dos slides e aprimorar o texto.

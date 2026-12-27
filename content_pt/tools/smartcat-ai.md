@@ -34,7 +34,7 @@ tags:
 - enterprise
 - fast
 - powerful
-i18n_source: 460d2913e74b
+i18n_source: '460d2913e74b'
 ---
 
 Smartcat reúne tradução automática e humana. Uma empresa envia documentos ou conecta fontes de conteúdo, recebe uma tradução de IA imediatamente e pode solicitar revisão humana de linguistas freelancers ou agências do marketplace. Tudo ocorre com memória de tradução e glossários.

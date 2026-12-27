@@ -20,9 +20,9 @@ install: See the repository README for setup instructions.
 price: Free
 open_source: true
 license: MIT
-stars: 6781
-stars_this_week: 8
-stars_updated: '2026-12-17'
+stars: 6794
+stars_this_week: 10
+stars_updated: '2026-12-26'
 rank: 6
 date: '2026-11-08'
 tags:
@@ -30,7 +30,7 @@ tags:
 - automation
 - puppeteer
 - testing
-i18n_source: '7d9602954057'
+i18n_source: '9de8ccf27086'
 ---
 Este repositório reúne as seguintes skills:
 

@@ -24,6 +24,7 @@ alternatives:
 - notion
 - jira
 - linear
+- layerpx
 date: '2025-09-21'
 tags:
 - productivity
@@ -35,7 +36,7 @@ tags:
 - focus
 - time_management
 - collaboration
-i18n_source: '60e11b643328'
+i18n_source: 'bdc0bc1d6a06'
 ---
 Asana organiza o trabalho em tarefas dentro de projetos. Cada tarefa tem um responsável, prazo e lugar em um plano maior; o projeto pode ser visualizado como lista, quadro kanban, cronograma ou calendário. Equipes usam a plataforma para planejar campanhas e lançamentos de produtos, trabalhar com clientes e gerenciar solicitações operacionais, sempre que várias pessoas precisam saber quem faz o quê e até quando. Portfólios e Metas agrupam projetos em uma visão que gestores podem consultar sem abrir cada um.
 

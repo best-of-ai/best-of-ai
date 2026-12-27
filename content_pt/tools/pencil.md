@@ -21,9 +21,10 @@ alternatives:
   - aiter-io
   - creatify
   - adside
+  - dfirst
 date: '2025-09-21'
 tags: [advertising, marketing, creative, ads, campaigns, ad_copy, digital_ads, performance, targeting, training]
-i18n_source: '3a044ceadd80'
+i18n_source: 'ad744a60dac0'
 ---
 
 Pencil ajuda equipes de marketing a produzir anúncios continuamente. Você conecta os materiais da marca e as informações dos produtos, e Pencil gera anúncios em vídeo e imagem com textos e narrações em diferentes formatos para plataformas como Meta, TikTok e YouTube. Equipes podem criar muitas variações, facilitando os testes em comparação com projetar cada anúncio manualmente.

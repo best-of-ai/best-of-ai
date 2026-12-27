@@ -34,7 +34,7 @@ tags:
 - reading
 - api_available
 - voice_enabled
-i18n_source: 0cc3a14864d4
+i18n_source: '0cc3a14864d4'
 ---
 
 Neets AI oferece síntese de fala por meio de uma API simples. Desenvolvedores enviam o texto e escolhem uma voz, e o serviço retorna o áudio. A ferramenta destaca a variedade de vozes, a velocidade e o baixo custo, características úteis para projetos que geram grandes volumes de áudio, como leitura de artigos em voz alta.

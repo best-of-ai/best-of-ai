@@ -18,9 +18,10 @@ alternatives:
   - llamaindex
   - smolagents
   - mastra
+  - zots
 date: '2026-11-05'
 tags: [ai_agent, automation, autonomous, ai_assistants, agents, multi_agent, task_automation, orchestration, agentic, collaboration, model_based]
-i18n_source: '50181c5f4cd8'
+i18n_source: '560cc2a3af25'
 ---
 
 LangGraph representa um agente como um grafo. Cada nó é uma etapa, como chamar um modelo, executar uma ferramenta ou verificar uma condição, e as arestas definem o fluxo entre etapas, incluindo ciclos e ramificações. Um objeto de estado compartilhado transporta informações. Essa estrutura explícita dá aos desenvolvedores controle sobre o que o agente faz e quando, facilitando entender agentes complexos em comparação com ciclos sem controle.

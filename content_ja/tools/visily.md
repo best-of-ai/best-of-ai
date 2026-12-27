@@ -18,9 +18,10 @@ alternatives:
   - google-stitch
   - figma
   - canva
+  - 21st
 date: '2025-09-21'
 tags: [design, image_editing, creative, visual, branding, typography, layouts, ui_design, illustration, collaboration, templates]
-i18n_source: '6cbadc46f2d9'
+i18n_source: '22a5fc7a1bbc'
 ---
 
 Visily は、本格的なデザインツールを覚えずに、インターフェースのモックアップをすばやく作りたい人向けに作られています。アプリのスクリーンショット、手描きのスケッチ、画面の説明をアップロードすると、AIが実際のコンポーネントでできた編集可能なワイヤーフレームを作ります。テンプレート、UIキット、スマートコンポーネントのライブラリがあり、ウェブやモバイル製品の画面を組み立てやすくなっています。

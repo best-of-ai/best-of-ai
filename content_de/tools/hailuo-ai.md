@@ -26,6 +26,8 @@ alternatives:
 - fetra-ai
 - seedance-io
 - magi2-ai
+- kling-45
+- wandvideo
 date: '2025-01-01'
 tags:
 - video_generation
@@ -39,7 +41,7 @@ tags:
 - clips
 - image_based
 - model_based
-i18n_source: 'd531b2148d12'
+i18n_source: '85e83c6c1f2e'
 ---
 
 Hailuo AI ist das Verbraucherangebot für Videomodelle des chinesischen KI-Unternehmens MiniMax. Du gibst einen Prompt ein oder lädst ein Bild hoch und erhältst einen kurzen Videoclip. Viele Nutzer:innen schätzen die natürlichen Bewegungen, darunter komplexe Szenen wie Tanz, Sport und Kamerafahrten. Creator wurden durch die Qualität der Bild-zu-Video-Ergebnisse und die genaue Umsetzung ausführlicher Prompts aufmerksam.

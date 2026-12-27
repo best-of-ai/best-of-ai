@@ -31,7 +31,7 @@ tags:
 - generative
 - short_form
 - clips
-i18n_source: 1901ecf5ce61
+i18n_source: '1901ecf5ce61'
 ---
 
 Renderforest reúne várias ferramentas criativas para pequenas empresas. Seu criador de vídeos oferece milhares de modelos para aberturas, explicações, promoções e vídeos para redes sociais, com editor de arrastar e soltar, vídeos de banco e música. Um criador de logotipos, um construtor de sites e ferramentas de prototipagem completam a suíte, permitindo que um negócio novo produza materiais básicos de marca em um só lugar.

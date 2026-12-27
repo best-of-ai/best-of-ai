@@ -12,11 +12,11 @@ install: 'Run npx skills add shadcn/improve.'
 price: 'Free'
 open_source: true
 license: 'MIT'
-stars: 12329
-stars_this_week: 49
-stars_updated: '2026-12-17'
+stars: 12346
+stars_this_week: 13
+stars_updated: '2026-12-26'
 rank: 7
 date: '2026-11-24'
 tags: [audit, planning, code-review, refactoring]
-i18n_source: 'd112ec873d89'
+i18n_source: '3283919ea6e2'
 ---

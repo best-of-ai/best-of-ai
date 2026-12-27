@@ -19,6 +19,7 @@ alternatives:
   - anna-ai
   - chai
   - pi-ai
+  - nico-ai
 date: '2025-09-21'
 tags: [ai_assistant, productivity, chatbot, support, helpful, personal, tasks, reminders, smart, customizable]
 ---

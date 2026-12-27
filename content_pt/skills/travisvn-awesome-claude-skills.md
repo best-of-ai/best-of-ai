@@ -19,15 +19,15 @@ install: Browse the linked list and enable or install individual skills via Clau
   Claude Code's /plugin command, or the Claude API.
 price: Free
 open_source: true
-stars: 16126
-stars_this_week: 61
-stars_updated: '2026-12-17'
+stars: 16211
+stars_this_week: 66
+stars_updated: '2026-12-26'
 rank: 7
 date: '2026-11-04'
 tags:
 - directory
 - curated
-i18n_source: '1aa5f5199b7d'
+i18n_source: 'f6621a1f3b68'
 ---
 Este repositório reúne as seguintes skills:
 

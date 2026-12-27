@@ -21,9 +21,10 @@ alternatives:
   - dora-ai
   - plasmic
   - letter-dev
+  - openpencil
 date: '2025-09-21'
 tags: [website_builder, no_code, design, web, creation, cms, hosting, templates, publishing, image_based]
-i18n_source: 'd8db335aebdb'
+i18n_source: '1212c7114329'
 ---
 
 Framerはプロトタイピングのツールとして始まり、サイト全体を作れるツールになりました。デザイナーはFigmaと同じようにキャンバス上でページを組み、レスポンシブの挙動を設定し、アニメーションとインタラクションを足し、独自ドメイン付きの速いホスティングサイトへ公開します。見た目と動きを細かく制御できるため、ポートフォリオ、ランディングページ、マーケティングサイトでよく使われます。

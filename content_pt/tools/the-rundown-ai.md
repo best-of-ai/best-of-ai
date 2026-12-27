@@ -30,7 +30,7 @@ tags:
 - service
 - solution
 - saas
-i18n_source: 0e93ab67c3fa
+i18n_source: '0e93ab67c3fa'
 ---
 
 The Rundown AI é uma das newsletters de IA mais lidas. Cada edição cobre grandes notícias, novas ferramentas e pesquisas em poucos minutos de leitura, em um formato consistente e fácil de percorrer. As seções destacam as principais notícias, notas rápidas e ferramentas.

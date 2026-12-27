@@ -37,7 +37,7 @@ tags:
 - open_source
 - collaboration
 - image_based
-i18n_source: 04d7ddfd9ca1
+i18n_source: '04d7ddfd9ca1'
 ---
 
 MagiCrew reúne recursos de agentes em um único sistema de código aberto. Um agente geral pode planejar e concluir tarefas usando ferramentas; um editor visual de fluxos permite criar processos reutilizáveis; e os recursos de mensagens e colaboração permitem que equipes trabalhem com agentes em espaços compartilhados.

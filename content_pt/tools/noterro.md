@@ -30,7 +30,7 @@ tags:
 - contracts
 - proposals
 - workflow
-i18n_source: f578b04c62ff
+i18n_source: 'f578b04c62ff'
 ---
 
 Noterro foi criada para pequenos consultórios de terapias corporais e reabilitação. Clientes agendam on-line e preenchem formulários de admissão antes da consulta; terapeutas registram as sessões em notas. Um recurso de IA transforma algumas instruções em uma nota SOAP estruturada, economizando tempo ao final de cada atendimento.

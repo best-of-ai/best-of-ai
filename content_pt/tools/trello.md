@@ -20,9 +20,10 @@ alternatives:
   - jira
   - notion
   - taskade
+  - layerpx
 date: '2026-11-05'
 tags: [project_management, productivity, team, collaboration, planning, tasks, milestones, tracking, agile, easy_to_use]
-i18n_source: '3f0dae2c33e7'
+i18n_source: 'd007b48d06ea'
 ---
 
 O Trello organiza o trabalho em um quadro. Listas representam etapas como A fazer, Em andamento e Concluído; cada tarefa é um cartão arrastado de uma lista para outra. Cartões podem conter descrições, listas de verificação, prazos, anexos, comentários e pessoas responsáveis. A simplicidade é o objetivo: a maioria aprende a usá-lo em minutos, tornando-o popular entre equipes pequenas, projetos pessoais, calendários de conteúdo e fluxos simples, como recrutamento ou planejamento de eventos.

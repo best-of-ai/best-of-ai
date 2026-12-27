@@ -12,9 +12,9 @@ install: 'Clone the repo, run python3 scripts/claude-obsidian.py init to create 
 price: 'Free'
 open_source: true
 license: 'MIT'
-stars: 17190
-stars_this_week: 138
-stars_updated: '2026-12-17'
+stars: 17347
+stars_this_week: 122
+stars_updated: '2026-12-26'
 rank: 7
 date: '2026-11-04'
 tags: [obsidian, knowledge-management]

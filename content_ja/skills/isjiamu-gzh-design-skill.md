@@ -11,12 +11,12 @@ compatible_with: ['Claude Code', 'Codex', 'Cursor', 'Gemini CLI', 'GitHub Copilo
 install: 'Run npx skills add https://github.com/isjiamu/gzh-design-skill, or clone it into ~/.claude/skills/gzh-design.'
 price: 'Free'
 open_source: true
-stars: 4634
-stars_this_week: 54
-stars_updated: '2026-12-17'
+stars: 4701
+stars_this_week: 52
+stars_updated: '2026-12-26'
 rank: 5
 date: '2026-11-08'
 tags: [wechat, markdown, html, publishing]
-i18n_source: '92fd52ee282e'
+i18n_source: '6f8482914484'
 ---
 

@@ -12,9 +12,9 @@ install: 'Run npx skills add jakubkrehel/make-interfaces-feel-better.'
 price: 'Free'
 open_source: true
 license: 'MIT'
-stars: 4639
-stars_this_week: 0
-stars_updated: '2026-12-17'
+stars: 4724
+stars_this_week: 66
+stars_updated: '2026-12-26'
 rank: 5
 date: '2026-03-13'
 tags: [ui-polish, animation, typography]

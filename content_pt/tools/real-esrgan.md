@@ -35,7 +35,7 @@ tags:
 - open_source
 - image_based
 - model_based
-i18n_source: b979a5e2e850
+i18n_source: 'b979a5e2e850'
 ---
 
 Real-ESRGAN recebe uma imagem pequena, borrada ou comprimida e produz uma versão maior e mais nítida. Foi treinado com degradações sintéticas que imitam problemas do mundo real, como desfoque, ruído e artefatos de compressão, por isso lida melhor com fontes de baixa qualidade que ampliadores antigos, que presumiam imagens limpas. Os resultados costumam parecer naturais, com bordas e texturas mais nítidas, embora o modelo acrescente detalhes plausíveis em vez de recuperar o que realmente existia.

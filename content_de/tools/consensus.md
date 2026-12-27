@@ -22,6 +22,7 @@ alternatives:
 - semantic-scholar
 - research-rabbit
 - litmaps
+- lenz
 date: '2025-09-21'
 tags:
 - research
@@ -34,7 +35,7 @@ tags:
 - peer_review
 - university
 - powerful
-i18n_source: '1660c1f19f4b'
+i18n_source: '035dfa21d5cf'
 ---
 
 Consensus durchsucht eine große Datenbank wissenschaftlicher Arbeiten statt des offenen Webs. Du stellst eine Frage in Alltagssprache, zum Beispiel, ob ein Nahrungsergänzungsmittel den Schlaf verbessert. Consensus erstellt eine Antwort anhand der gefundenen Studien und verlinkt jede Aussage mit ihrer Quelle. Bei Ja-Nein-Fragen zeigt das Consensus Meter, wie viele Arbeiten mit Ja oder Nein antworten oder zu gemischten Ergebnissen kommen. So erkennst du schneller, was die Forschung sagt, ohne Dutzende Abstracts lesen zu müssen.

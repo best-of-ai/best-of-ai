@@ -12,11 +12,11 @@ install: 'See the repository README for per-agent install steps.'
 price: 'Free'
 open_source: true
 license: 'Apache-2.0'
-stars: 11522
-stars_this_week: 39
-stars_updated: '2026-12-17'
+stars: 11571
+stars_this_week: 38
+stars_updated: '2026-12-26'
 rank: 7
 date: '2026-11-04'
 tags: [huggingface, machine-learning, models]
-i18n_source: 'cc52982fd6c7'
+i18n_source: '6731cf4cde96'
 ---

@@ -29,7 +29,7 @@ tags:
 - cloud
 - api
 - cloud_based
-i18n_source: 99b1b3ca600f
+i18n_source: '99b1b3ca600f'
 ---
 
 Equipes escrevem arquivos declarativos para servidores, redes e serviços gerenciados em muitos provedores de nuvem. Planos mostram as alterações antes da execução, e o estado acompanha os recursos existentes. Um registro oferece módulos compartilhados.

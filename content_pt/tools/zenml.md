@@ -35,7 +35,7 @@ tags:
 - open_source
 - collaboration
 - integrations
-i18n_source: cfc126bf99c9
+i18n_source: 'cfc126bf99c9'
 ---
 ZenML ajuda equipes a levar o trabalho de aprendizado de máquina dos notebooks à produção. Desenvolvedores escrevem pipelines como funções Python, e ZenML os executa no orquestrador escolhido, como Kubeflow, Airflow ou um serviço de nuvem, acompanhando artefatos e metadados durante o processo.
 

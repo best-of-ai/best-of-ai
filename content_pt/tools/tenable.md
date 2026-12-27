@@ -27,7 +27,7 @@ tags:
 - tool
 - service
 - solution
-i18n_source: 72f378937f3d
+i18n_source: '72f378937f3d'
 ---
 
 Scanners identificam atualizações ausentes, configurações incorretas e serviços expostos em servidores, contas na nuvem e aplicativos web. Pontuações de risco combinam gravidade com atividade de exploração e importância dos ativos; recursos de IA generativa resumem caminhos de ataque para analistas.

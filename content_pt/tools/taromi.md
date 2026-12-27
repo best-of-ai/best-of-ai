@@ -31,7 +31,7 @@ tags:
 - personal_growth
 - chatbot
 - mobile_app
-i18n_source: 63e6be07f342
+i18n_source: '63e6be07f342'
 ---
 
 Taromi combina a prática do tarô com interpretação por IA. A pessoa faz uma pergunta, tira cartas de um baralho virtual e recebe uma leitura escrita que explica as cartas no contexto. Muitos usuários a tratam mais como um estímulo à reflexão que como previsão.

@@ -20,6 +20,7 @@ alternatives:
 - sunsama
 - morgen
 - calendly
+- bond-ai
 date: '2025-09-21'
 tags:
 - scheduling
@@ -32,7 +33,7 @@ tags:
 - availability
 - planning
 - powerful
-i18n_source: '46d27cae6061'
+i18n_source: '97f9d7a9688b'
 ---
 
 Motion nimmt dir einen Teil der Planung ab. Du fügst Aufgaben mit Fristen, Dauer und Priorität hinzu, verbindest deinen Kalender und Motion plant jede Aufgabe in freie Zeitfenster ein. Kommt eine Besprechung hinzu oder dauert eine Aufgabe länger, erstellt das Tool automatisch einen neuen Zeitplan. So siehst du einen realistischen Tagesplan und kannst Fokuszeit schützen und Fristen einhalten, ohne ständig alles manuell umzuplanen.

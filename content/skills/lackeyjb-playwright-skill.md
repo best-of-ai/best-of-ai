@@ -12,9 +12,9 @@ install: 'Run npx skills add lackeyjb/playwright-skill (recommended), or install
 price: 'Free'
 open_source: true
 license: 'MIT'
-stars: 3370
-stars_this_week: 16
-stars_updated: '2026-12-17'
+stars: 3384
+stars_this_week: 11
+stars_updated: '2026-12-26'
 rank: 5
 date: '2026-11-08'
 tags: [playwright, browser, e2e-testing, automation]

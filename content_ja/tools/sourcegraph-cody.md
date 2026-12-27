@@ -21,9 +21,10 @@ alternatives:
   - continue-dev
   - jetbrains-ai
   - codeium
+  - openqodex
 date: '2025-09-21'
 tags: [code_generation, developer_tools, productivity, coding, programming, autocomplete, debugging, refactoring, ide, enterprise, integrations, model_based]
-i18n_source: '0b4f39e13af1'
+i18n_source: '86e469bf5910'
 ---
 
 Codyは、リポジトリ全体を索引化して、開発者が多数のプロジェクトにまたがるコードを探して理解できるようにするSourcegraphのコード検索から生まれました。そのコンテキストが主な強みでした。開いているファイルから推測するのではなく、より広いコードベースを参照して質問に答え、既存のパターンに合ったコードを書き、システムの各部分がどう組み合わさっているかを説明できました。VS Code、JetBrains IDE、ウェブで動き、チャット、オートコンプリート、コードを編集してテストするコマンドを備えていました。

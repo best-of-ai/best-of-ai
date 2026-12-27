@@ -21,9 +21,11 @@ alternatives:
   - hedra
   - fliki-ai
   - pictory
+  - wandeo
+  - clueso
 date: '2025-09-21'
 tags: [video, creative, media, content, production, recording, streaming, publishing, video_creation, mobile_app, collaboration, enterprise]
-i18n_source: '4bfa8892ab5d'
+i18n_source: 'ac809253c448'
 ---
 
 Synthesia permet aux entreprises de produire des vidéos sans caméras, studios ni acteurs. On écrit ou on colle un script, on choisit un avatar d'IA dans une bibliothèque de présentateurs ou on en crée un sur mesure, et la plateforme génère une vidéo avec une parole naturelle et un mouvement des lèvres. On peut combiner scènes, diapositives, enregistrements d'écran et médias, et modifier le script puis régénérer remplace un nouveau tournage.

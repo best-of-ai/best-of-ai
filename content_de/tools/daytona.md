@@ -16,9 +16,10 @@ alternatives:
   - modal-ai
   - browserbase
   - glasshand
+  - createos-sandbox
 date: '2026-11-05'
 tags: [developer_tools, code_generation, infrastructure, deployment, development, devops, ci_cd, cloud, api, open_source, community_driven]
-i18n_source: 'f82b9fcd833a'
+i18n_source: 'd18d87554e7f'
 ---
 
 Daytona bietet sichere Sandboxes zur Codeausführung. KI-Agenten benötigen beim Schreiben und Ausführen von Code eine Umgebung, in der Fehler oder bösartige Anweisungen keine realen Systeme gefährden. Daytona startet dafür eine isolierte Umgebung, führt Code aus, liefert Ergebnisse zurück und verwirft die Sandbox. Der schnelle Start hält Agentenabläufe reaktionsfähig.

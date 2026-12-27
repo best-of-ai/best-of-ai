@@ -22,6 +22,7 @@ alternatives:
 - jira
 - notion
 - taskade
+- layerpx
 date: '2026-11-05'
 tags:
 - project_management
@@ -34,7 +35,7 @@ tags:
 - tracking
 - agile
 - easy_to_use
-i18n_source: '3f0dae2c33e7'
+i18n_source: 'd007b48d06ea'
 ---
 
 Trello organisiert Arbeit auf einem Board. Listen stehen für Phasen wie „Zu erledigen“, „In Arbeit“ und „Erledigt“. Jede Aufgabe ist eine Karte, die du von einer Liste in die nächste ziehst. Karten können Beschreibungen, Checklisten, Fälligkeitstermine, Anhänge, Kommentare und zugewiesene Personen enthalten. Die Einfachheit ist der Kern des Produkts: Die meisten lernen es in wenigen Minuten. Daher ist es bei kleinen Teams, persönlichen Projekten, Redaktionskalendern und einfachen Abläufen wie Einstellungen oder Veranstaltungsplanung beliebt.

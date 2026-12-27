@@ -27,7 +27,7 @@ tags:
 - citations
 - peer_review
 - university
-i18n_source: 04e6bea1eb47
+i18n_source: '04e6bea1eb47'
 ---
 
 Estudantes pesquisam faculdades, montam listas e solicitam históricos escolares e cartas de recomendação. Orientadores acompanham prazos e consultam os resultados anteriores de candidatos da escola. Avaliações de carreira ajudam os estudantes a explorar possibilidades profissionais.

@@ -32,7 +32,7 @@ tags:
 - solution
 - saas
 - online
-i18n_source: e62b6a5e3ce6
+i18n_source: 'e62b6a5e3ce6'
 ---
 Wysa é um aplicativo de conversa para lidar com estresse, desânimo e ansiedade. Os usuários conversam com um simpático personagem de pinguim, que pergunta como estão se sentindo e oferece exercícios, como reformular pensamentos negativos, técnicas de respiração, recursos para o sono e meditações guiadas. As respostas vêm de conteúdo terapêutico estruturado, escrito e revisado por profissionais clínicos, em vez de geração de texto sem restrições, com o objetivo de torná-lo mais seguro e previsível que um chatbot geral.
 

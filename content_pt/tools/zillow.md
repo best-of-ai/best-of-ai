@@ -31,7 +31,7 @@ tags:
 - market_data
 - model_based
 - fast
-i18n_source: d632a62157b1
+i18n_source: 'd632a62157b1'
 ---
 Muitas pessoas começam a procurar uma casa no Zillow. Anúncios de imóveis à venda e para alugar aparecem em mapas e listas com fotos, histórico de preços, impostos e informações sobre escolas. Os usuários podem filtrar por preço, tamanho e características, salvar pesquisas e receber alertas quando surgem imóveis correspondentes. Corretores e proprietários pagam para anunciar ou gerenciar listagens.
 

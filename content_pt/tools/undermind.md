@@ -34,7 +34,7 @@ tags:
 - citations
 - discovery
 - synthesis
-i18n_source: 556a43638c8b
+i18n_source: '556a43638c8b'
 ---
 Undermind foi criado para situações em que uma busca simples deixa a dúvida sobre o que pode ter ficado de fora. Você descreve sua pergunta de pesquisa em linguagem simples, incluindo restrições e nuances, e o agente faz uma busca aprofundada: consulta várias fontes, lê resumos e textos, segue citações e refina a pesquisa com base no que encontra. Depois de alguns minutos, entrega uma lista ordenada de artigos relevantes, explicando por que cada um corresponde à busca.
 

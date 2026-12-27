@@ -30,7 +30,7 @@ tags:
 - digital_art
 - sculpting
 - model_based
-i18n_source: ba7d6a9046d4
+i18n_source: 'ba7d6a9046d4'
 ---
 ZBrush trabalha com milhões de polígonos ao mesmo tempo, permitindo que artistas levem um modelo de um esboço inicial a detalhes minuciosos da superfície sem trocar de programa. Seu sistema de pincéis cobre desde grandes alterações de forma até pequenas rugas e escamas. DynaMesh e ZRemesher ajudam a manter a geometria organizada durante a escultura.
 

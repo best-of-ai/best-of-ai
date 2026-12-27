@@ -18,6 +18,7 @@ alternatives:
 - openai-realtime-api
 - bland-ai
 - cartesia
+- agentcall
 date: '2026-11-05'
 tags:
 - developer_tools
@@ -32,7 +33,7 @@ tags:
 - open_source
 - mobile_app
 - real_time
-i18n_source: '505c1a864efe'
+i18n_source: 'ddf9bf6920f6'
 ---
 
 LiveKit begann als Open-Source-WebRTC-Plattform zur Lösung schwieriger Aufgaben der Echtzeitkommunikation: Audio und Video zwischen vielen Teilnehmenden weiterleiten, große Räume skalieren und Web- und Mobilgeräte unterstützen. Entwickler:innen bauen damit Videokonferenzen, Livestreams, Telemedizin und interaktive Übertragungen. Sie können LiveKit auf eigenen Servern betreiben oder die gehostete LiveKit Cloud nutzen.

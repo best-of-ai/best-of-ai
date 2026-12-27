@@ -26,7 +26,7 @@ tags:
 - solution
 - saas
 - online
-i18n_source: 9ff1fd5a1a98
+i18n_source: '9ff1fd5a1a98'
 ---
 
 MasterControl atende fabricantes de setores regulamentados, como empresas farmacêuticas, de biotecnologia e de dispositivos médicos. Seu sistema de gestão da qualidade cuida de documentos, treinamento, controle de mudanças, desvios e ações corretivas de acordo com as normas da FDA e regras internacionais. Registros e assinaturas eletrônicos fornecem a trilha de auditoria esperada pelos órgãos reguladores.

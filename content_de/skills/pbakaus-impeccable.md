@@ -12,11 +12,11 @@ install: 'Run npx impeccable install from your project root, reload your tool, t
 price: 'Free'
 open_source: true
 license: 'Apache-2.0'
-stars: 127645
-stars_this_week: 3517
-stars_updated: '2026-12-17'
+stars: 131368
+stars_this_week: 2870
+stars_updated: '2026-12-26'
 rank: 10
 date: '2026-11-04'
 tags: [design, ui, frontend, review]
-i18n_source: 'b29235928b94'
+i18n_source: 'e65d09f6522f'
 ---

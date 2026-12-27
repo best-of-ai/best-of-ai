@@ -33,7 +33,7 @@ tags:
 - prompting
 - training
 - model_based
-i18n_source: 4236ad953582
+i18n_source: '4236ad953582'
 ---
 
 PixAI foi criada em torno da geração de imagens no estilo anime. Usuários escrevem prompts, escolhem modelos treinados para estilos específicos e geram imagens. Um feed de criações da comunidade oferece inspiração, e o compartilhamento de prompts permite que outras pessoas aprendam técnicas.

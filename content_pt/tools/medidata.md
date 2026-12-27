@@ -30,7 +30,7 @@ tags:
 - ehr
 - telemedicine
 - model_based
-i18n_source: 222a90cc203c
+i18n_source: '222a90cc203c'
 ---
 
 Medidata é uma importante fornecedora de tecnologia para ensaios clínicos. Rave Electronic Data Capture coleta dados de pacientes nos centros de pesquisa; outros produtos cuidam de randomização, imagens, resultados relatados por pacientes e planejamento de ensaios. Empresas farmacêuticas e organizações de pesquisa usam a plataforma para conduzir estudos do início ao fim.

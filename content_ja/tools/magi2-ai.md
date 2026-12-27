@@ -20,6 +20,9 @@ alternatives:
 - vidu
 - moonvalley
 - genmo
+- kling-45
+- wandvideo
+- seedance-film
 date: '2026-12-17'
 tags:
 - video_generation
@@ -32,7 +35,7 @@ tags:
 - short_form
 - clips
 - model_based
-i18n_source: '9ac929c84b97'
+i18n_source: '901536e625eb'
 ---
 
 1回のリクエストで、参照として画像10枚、動画5本、音声5本まで組み合わせられます。プロンプトのタイムスタンプでカット割りを指定したり、既存のクリップの一要素を入れ替えたりスタイルを変えたりして普通の言葉で編集したり、短いビート表を渡してフレーミングやアングルをモデルに任せたりできます。あとからつなぎ合わせないため、顔、光、セットはクリップ全体で一貫します。

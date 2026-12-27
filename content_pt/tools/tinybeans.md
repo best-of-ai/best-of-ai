@@ -28,7 +28,7 @@ tags:
 - tool
 - service
 - solution
-i18n_source: c3643063ab8c
+i18n_source: 'c3643063ab8c'
 ---
 
 Tinybeans é um lugar para guardar registros do crescimento de uma criança. Pais enviam fotos, vídeos e notas curtas, que aparecem em uma linha do tempo privada organizada por data e criança. Familiares escolhidos, como avós, podem ser convidados para visualizar e comentar, compartilhando momentos com pessoas próximas sem publicá-los em redes sociais abertas.

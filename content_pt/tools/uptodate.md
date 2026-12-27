@@ -27,7 +27,7 @@ tags:
 - patient
 - ehr
 - telemedicine
-i18n_source: 33de45b3b597
+i18n_source: '33de45b3b597'
 ---
 Os tópicos são escritos e revisados por médicos autores e resumem recomendações com níveis de evidência. Informações sobre medicamentos e calculadoras também estão disponíveis. As assinaturas são vendidas a pessoas e instituições, e recursos de busca com IA ajudam a encontrar respostas.
 

@@ -12,13 +12,13 @@ install: 'Install through the Claude Code plugin marketplace: /plugin marketplac
 price: 'Free'
 open_source: true
 license: 'MIT'
-stars: 12733
-stars_this_week: 69
-stars_updated: '2026-12-17'
+stars: 12810
+stars_this_week: 60
+stars_updated: '2026-12-26'
 rank: 7
 date: '2026-11-04'
 tags: [full-stack, development]
-i18n_source: '9e17c1aa9d59'
+i18n_source: 'ada818d7f3fe'
 ---
 Este repositorio agrupa los siguientes skills:
 

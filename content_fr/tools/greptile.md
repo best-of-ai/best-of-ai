@@ -17,9 +17,10 @@ alternatives:
   - qodo-ai
   - github-copilot
   - bito-ai
+  - openqodex
 date: '2026-11-05'
 tags: [code_generation, developer_tools, productivity, coding, programming, autocomplete, debugging, refactoring, ide, community_driven]
-i18n_source: '9476168f6b19'
+i18n_source: 'cb586edd4e70'
 ---
 Greptile est un relecteur de code par IA centré sur le contexte du code source. Au lieu de lire seulement le diff, il construit une compréhension de tout le dépôt, y compris comment les fonctions et les modules se relient, pour que les commentaires puissent pointer des impacts dans des fichiers que la pull request n'a pas touchés.
 

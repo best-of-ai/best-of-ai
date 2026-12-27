@@ -20,9 +20,10 @@ alternatives:
   - n8n
   - stack-ai
   - manus
+  - switch-ai
 date: '2026-06-15'
 tags: [ai_agent, automation, autonomous, ai_assistants, agents, multi_agent, task_automation, orchestration, agentic, collaboration, integrations]
-i18n_source: '9edd93045517'
+i18n_source: '220df3d5d290'
 ---
 
 Lindyでは、コードを書かずにエージェントを作れます。ユーザーはタスクを説明するかテンプレートを選び、Gmail、Slack、CRMなどのアプリをつないで、トリガーと手順を決めます。するとLindyが自力で動き、受信トレイの整理、返信の下書き、会議の予約、記録の更新などを行います。

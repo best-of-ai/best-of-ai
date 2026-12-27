@@ -11,11 +11,11 @@ compatible_with: ['Claude Code', 'Codex']
 install: 'Run claude plugin marketplace add brycewang-stanford/Auto-Empirical-Research-Skills, then claude plugin install aer-skills@auto-empirical-research-skills. Or ask your agent to follow INSTALL.md.'
 price: 'Free'
 open_source: true
-stars: 5626
-stars_this_week: 153
-stars_updated: '2026-12-17'
+stars: 5701
+stars_this_week: 58
+stars_updated: '2026-12-26'
 rank: 6
 date: '2026-11-08'
 tags: [research, economics, stata, academic]
-i18n_source: '45e40e5f6b46'
+i18n_source: '62beb171e50f'
 ---

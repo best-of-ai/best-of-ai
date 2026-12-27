@@ -22,6 +22,7 @@ alternatives:
 - research-rabbit
 - litmaps
 - semantic-scholar
+- lenz
 date: '2025-09-21'
 tags:
 - research
@@ -33,7 +34,7 @@ tags:
 - citations
 - peer_review
 - university
-i18n_source: 'b73eb2594c8b'
+i18n_source: 'ea2740611e21'
 ---
 
 O Elicit foi criado para pessoas que precisam analisar um grande conjunto de pesquisas. Você faz uma pergunta de pesquisa, e a ferramenta encontra artigos relevantes e mostra uma tabela com detalhes importantes, como desenho do estudo, tamanho da amostra e resultados. É possível adicionar colunas sobre os aspectos de interesse, e o Elicit extrai respostas de cada artigo; assim, uma revisão que poderia exigir dias de leitura pode começar em uma tarde. Cada informação extraída tem um link para a passagem correspondente no artigo.

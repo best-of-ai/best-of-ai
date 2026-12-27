@@ -17,9 +17,9 @@ install: Run npx skills@latest add daveebbelaar/bama.
 price: Free
 open_source: true
 license: MIT
-stars: 2289
-stars_this_week: 99
-stars_updated: '2026-12-17'
+stars: 2373
+stars_this_week: 65
+stars_updated: '2026-12-26'
 rank: 5
 date: '2026-11-08'
 tags:
@@ -27,5 +27,5 @@ tags:
 - swift
 - swiftui
 - app-clone
-i18n_source: 'fd4fcd4e96b6'
+i18n_source: '797460b38d6c'
 ---

@@ -22,6 +22,7 @@ alternatives:
 - creatopy
 - creatify
 - adside
+- dfirst
 date: '2025-09-21'
 tags:
 - advertising
@@ -34,7 +35,7 @@ tags:
 - performance
 - targeting
 - image_based
-i18n_source: '7bd4fc223b36'
+i18n_source: '023e95cdd696'
 ---
 
 AdCreative.ai richtet sich an Marketingfachleute, die schnell viele Anzeigenvarianten benötigen. Du gibst Markenfarben, Logo und Produktdetails ein. Anschließend erstellt das Tool Sets aus Bannern und Social-Media-Anzeigen in verschiedenen Größen sowie Überschriften und Fließtext. Statt mit einer leeren Fläche anzufangen, wählst du aus Entwürfen aus und passt sie an. Diese Vielfalt ist beim Testen hilfreich, denn die Anzeigenleistung hängt oft davon ab, viele Varianten auszuprobieren.

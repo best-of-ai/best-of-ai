@@ -29,7 +29,7 @@ tags:
 - filters
 - enhancement
 - manipulation
-i18n_source: 9e74688c4607
+i18n_source: '9e74688c4607'
 ---
 
 Perfect365 começou como um aplicativo de transformação visual. A pessoa tira ou envia uma selfie, e a detecção facial aplica maquiagem virtual, como batom, sombra e base, ou altera a cor do cabelo. Ferramentas de retoque suavizam a pele e ajustam traços.

@@ -12,11 +12,11 @@ install: 'Run npm install -g agent-browser, then agent-browser install to downlo
 price: 'Free'
 open_source: true
 license: 'Apache-2.0'
-stars: 56445
-stars_this_week: 821
-stars_updated: '2026-12-17'
+stars: 56886
+stars_this_week: 343
+stars_updated: '2026-12-26'
 rank: 9
 date: '2026-11-24'
 tags: [browser, automation, cli, rust]
-i18n_source: '19fed5a8c45f'
+i18n_source: '01f33ca31a64'
 ---

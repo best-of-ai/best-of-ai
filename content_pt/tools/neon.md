@@ -33,7 +33,7 @@ tags:
 - api
 - model_based
 - fast
-i18n_source: e83725081b39
+i18n_source: 'e83725081b39'
 ---
 
 Neon executa PostgreSQL na nuvem com uma arquitetura que permite reduzir bancos de dados a zero quando estão ociosos e iniciá-los rapidamente quando necessário. Como armazenamento e capacidade de processamento são separados, a plataforma cria ramificações instantâneas do banco de dados usando cópia na gravação, recurso útil em testes, pré-visualizações e fluxos de desenvolvimento.

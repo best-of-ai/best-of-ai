@@ -12,11 +12,11 @@ install: 'Run npx safe-anything . or cargo install safe-anything. In Claude Code
 price: 'Free'
 open_source: true
 license: 'MIT'
-stars: 1220
-stars_this_week: 342
-stars_updated: '2026-12-17'
+stars: 1377
+stars_this_week: 122
+stars_updated: '2026-12-26'
 rank: 4
 date: '2026-11-22'
 tags: [security, code-audit, secrets-scanning]
-i18n_source: '5fcf5cc3aecd'
+i18n_source: 'b837a7b6eccf'
 ---

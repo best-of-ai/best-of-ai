@@ -12,13 +12,13 @@ install: 'Install a skill directly from its GitHub folder URL, or download the S
 price: 'Free'
 open_source: true
 license: 'MIT'
-stars: 24088
-stars_this_week: 479
-stars_updated: '2026-12-17'
+stars: 24753
+stars_this_week: 517
+stars_updated: '2026-12-26'
 rank: 8
 date: '2026-11-04'
 tags: [personal, productivity]
-i18n_source: '0261094a5bff'
+i18n_source: 'c59ac505edac'
 ---
 Ce dépôt regroupe les skills suivants :
 

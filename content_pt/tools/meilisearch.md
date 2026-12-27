@@ -32,7 +32,7 @@ tags:
 - open_source
 - easy_to_use
 - community_driven
-i18n_source: 24ad9cd48030
+i18n_source: '24ad9cd48030'
 ---
 
 Meilisearch se concentra em entregar rapidamente resultados relevantes com pouca configuração. Desenvolvedores enviam documentos por uma API simples, e a ferramenta retorna resultados ordenados enquanto a pessoa digita, com tolerância a erros de digitação, sinônimos, filtros e ordenação já disponíveis. Por isso, é popular para adicionar busca a lojas e bases de conhecimento.

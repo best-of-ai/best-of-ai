@@ -21,9 +21,10 @@ alternatives:
   - veo-3
   - youart
   - fetra-ai
+  - lumier
 date: '2026-06-15'
 tags: [video_generation, creative, text_to_video, animation, production, ai_video, generative, short_form, clips]
-i18n_source: 'b7f42574c148'
+i18n_source: '2a188aa6dbab'
 ---
 
 Higgsfieldは演出に重点を置いています。テキストでシーンを説明するほかに、dolly、orbit、crash zoomなどのカメラの動きを選び、見た目と動きを整えるプリセットを適用します。自社のモデルと他社のモデルをまとめ、ショットをまたいでキャラクターを一貫させるツールもあります。

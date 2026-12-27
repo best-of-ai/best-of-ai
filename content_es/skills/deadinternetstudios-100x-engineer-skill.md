@@ -12,11 +12,11 @@ install: 'Run npx skills add DeadInternetStudios/100x-engineer-skill --skill ''*
 price: 'Free'
 open_source: true
 license: 'MIT'
-stars: 7634
-stars_this_week: 2227
-stars_updated: '2026-12-17'
-rank: 6
+stars: 10249
+stars_this_week: 2145
+stars_updated: '2026-12-26'
+rank: 7
 date: '2026-11-23'
 tags: [formal-verification, testing, coding-agents]
-i18n_source: '12fe644ca34e'
+i18n_source: 'cc94f35d3462'
 ---

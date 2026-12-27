@@ -20,6 +20,9 @@ alternatives:
   - pika-labs
   - vidu
   - pixverse
+  - kling-45
+  - wandvideo
+  - seedance-film
 date: '2026-12-17'
 tags: [video_generation, creative, text_to_video, animation, production, ai_video, generative, short_form, clips, image_based, model_based]
 ---

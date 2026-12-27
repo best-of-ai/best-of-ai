@@ -18,6 +18,7 @@ alternatives:
 - heap
 - hotjar-ai
 - glassbox
+- altertable
 date: '2026-11-05'
 tags:
 - data_analysis
@@ -29,7 +30,7 @@ tags:
 - reporting
 - dashboards
 - sql
-i18n_source: '2fdbd7404612'
+i18n_source: '743797f7df49'
 ---
 
 Mixpanel hilft Produktteams, das Verhalten ihrer Nutzer:innen zu verstehen. Du sendest Ereignisse aus deinem Produkt, etwa Registrierungen, Suchen und Käufe, zusammen mit Eigenschaften der Nutzer:innen an Mixpanel. Daraus entstehen Berichte: Trichter zeigen, an welchen Stellen Personen abspringen, Kundenbindungskurven zeigen, wer zurückkehrt, Flussdiagramme bilden Nutzungspfade ab und Kohorten gruppieren Personen nach Verhalten. Mit Self-Service-Berichten können Produktmanager:innen und Marketingteams Fragen beantworten, ohne SQL zu schreiben.

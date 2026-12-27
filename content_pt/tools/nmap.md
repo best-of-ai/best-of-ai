@@ -26,7 +26,7 @@ tags:
 - tool
 - service
 - solution
-i18n_source: 8a1ffbf29405
+i18n_source: '8a1ffbf29405'
 ---
 
 Usuários executam varreduras pela linha de comando ou por uma interface gráfica, como Zenmap. O mecanismo de scripts acrescenta verificações de vulnerabilidades e detalhes sobre serviços. Os resultados podem ser exportados em vários formatos.

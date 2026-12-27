@@ -19,9 +19,10 @@ alternatives:
   - exa-ai
   - andi-search
   - devv-ai
+  - ateve
 date: '2025-09-21'
 tags: [search, ai_assistant, discovery, information, query, web_search, answers, knowledge, retrieval, free_tier, secure]
-i18n_source: 'd97bc791c8a4'
+i18n_source: 'c0cd21370991'
 ---
 
 You.com est un moteur de recherche qui mêle des résultats web et des réponses générées par IA. On pose une question et on reçoit une réponse conversationnelle avec des liens vers les sources, à côté de résultats classiques et d'apps pour des tâches comme le code ou la création d'images. Un accent sur la confidentialité fait partie de son positionnement, avec un mode privé et l'engagement de ne pas vendre les données personnelles.

@@ -18,6 +18,7 @@ alternatives:
   - eden-ai
   - together-ai
   - vercel-ai-platform
+  - otari
 date: '2025-09-21'
 tags: [developer_tools, code_generation, infrastructure, deployment, development, devops, ci_cd, cloud, api, api_available, model_based]
 ---

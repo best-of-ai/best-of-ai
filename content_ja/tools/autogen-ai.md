@@ -19,9 +19,10 @@ alternatives:
   - smolagents
   - langchain
   - llamaindex
+  - zots
 date: '2025-09-21'
 tags: [ai_agent, automation, autonomous, ai_assistants, agents, multi_agent, task_automation, orchestration, agentic, open_source, enterprise, community_driven]
-i18n_source: '3c52a6abcdc0'
+i18n_source: '69457de02093'
 ---
 
 AutoGenは、マルチエージェントのアプリケーションを手が届きやすくしました。開発者はコーダー、レビュアー、ユーザープロキシのような役割でエージェントを定義し、会話させて問題を解きます。エージェントはコードを書いて実行し、ツールを呼び出し、人に入力を求められます。フレームワークがエージェント間のメッセージの受け渡しを管理します。

@@ -20,6 +20,9 @@ alternatives:
 - pika-labs
 - vidu
 - pixverse
+- kling-45
+- wandvideo
+- seedance-film
 date: '2026-12-17'
 tags:
 - video_generation
@@ -33,7 +36,7 @@ tags:
 - clips
 - image_based
 - model_based
-i18n_source: '73a7bf6d3609'
+i18n_source: '0ca77e0b7a23'
 ---
 
 Du schreibst einen Prompt oder fügst Referenzmaterial hinzu und erhältst Clips von bis zu 30 Sekunden mit erzeugtem Ton und lippensynchronem Dialog. Die Seite nennt bis zu 30 Bilder, 10 Videos und 10 Audiodateien als Referenzen, eine schnellere 720p-Stufe mit weniger Credits und Bildbearbeitung mit transparenter PNG-Ausgabe. Mit kostenlosen Credits kannst du ohne Login testen, und die Ergebnisse kommen ohne Wasserzeichen.

@@ -35,7 +35,7 @@ tags:
 - collaboration
 - enterprise
 - customizable
-i18n_source: 2a75b6d8714b
+i18n_source: '2a75b6d8714b'
 ---
 Vectara oferece RAG como serviço. Desenvolvedores enviam documentos ou conectam fontes, e a plataforma cuida da divisão em blocos, dos embeddings, da recuperação e da geração, retornando respostas com citações. Assim, as equipes não precisam montar esses componentes por conta própria.
 

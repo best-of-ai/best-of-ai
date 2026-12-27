@@ -12,11 +12,11 @@ install: 'Run npx skills add Moh4696/cinematic-skill.'
 price: 'Free'
 open_source: true
 license: 'MIT'
-stars: 2017
-stars_this_week: 322
-stars_updated: '2026-12-17'
+stars: 2327
+stars_this_week: 241
+stars_updated: '2026-12-26'
 rank: 5
 date: '2026-11-24'
 tags: [video, documentary, narration, python]
-i18n_source: '1ba53cbe79dc'
+i18n_source: '15aa627c880d'
 ---

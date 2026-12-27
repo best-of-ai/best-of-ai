@@ -12,9 +12,9 @@ install: 'Point your agent at https://gooseworks.ai/install.md. It asks before i
 price: 'Free'
 open_source: true
 license: 'MIT'
-stars: 1418
-stars_this_week: 24
-stars_updated: '2026-12-17'
+stars: 1431
+stars_this_week: 10
+stars_updated: '2026-12-26'
 rank: 4
 date: '2026-11-08'
 tags: [growth, gtm, lead-gen, seo]

@@ -12,9 +12,9 @@ install: 'Run /plugin marketplace add alirezarezvani/claude-skills then /plugin 
 price: 'Free'
 open_source: true
 license: 'MIT'
-stars: 31372
-stars_this_week: 291
-stars_updated: '2026-12-17'
+stars: 31671
+stars_this_week: 233
+stars_updated: '2026-12-26'
 rank: 8
 date: '2026-11-04'
 tags: [marketplace, development, personas]

@@ -27,7 +27,7 @@ tags:
 - solution
 - saas
 - online
-i18n_source: a15c37eec8b7
+i18n_source: 'a15c37eec8b7'
 ---
 
 Redatores usam tópicos, trechos reutilizáveis e texto condicional para gerar várias saídas de um projeto, como ajuda na web e PDF. A ferramenta oferece suporte a fluxos de tradução e controle de versão. Recursos de IA podem ajudar na redação e edição.

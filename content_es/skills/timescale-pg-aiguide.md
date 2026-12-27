@@ -12,11 +12,11 @@ install: 'Run npx skills add timescale/pg-aiguide --skill postgres.'
 price: 'Free'
 open_source: true
 license: 'Apache-2.0'
-stars: 1897
+stars: 1901
 stars_this_week: 3
-stars_updated: '2026-12-17'
+stars_updated: '2026-12-26'
 rank: 4
 date: '2026-11-08'
 tags: [postgres, database, mcp, sql]
-i18n_source: 'ee51dbd526a8'
+i18n_source: '04968fc88af1'
 ---

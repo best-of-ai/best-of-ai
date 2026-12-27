@@ -12,9 +12,9 @@ install: 'See the repository README for setup instructions.'
 price: 'Free'
 open_source: true
 license: 'MIT'
-stars: 5905
-stars_this_week: 297
-stars_updated: '2026-12-17'
+stars: 6318
+stars_this_week: 321
+stars_updated: '2026-12-26'
 rank: 6
 date: '2026-11-08'
 tags: [short-drama, storyboard, video, chinese]

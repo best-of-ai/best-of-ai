@@ -17,9 +17,10 @@ alternatives:
   - qodo-ai
   - github-copilot
   - bito-ai
+  - openqodex
 date: '2026-11-05'
 tags: [code_generation, developer_tools, productivity, coding, programming, autocomplete, debugging, refactoring, ide, community_driven]
-i18n_source: '9476168f6b19'
+i18n_source: 'cb586edd4e70'
 ---
 
 Greptileは、コードベースの文脈に重点を置いたAIコードレビュアーです。差分だけを読むのではなく、関数やモジュールの関係を含め、リポジトリ全体の理解を組み立てます。そのため、pull requestが触れていないファイルへの影響も、コメントで指摘できます。

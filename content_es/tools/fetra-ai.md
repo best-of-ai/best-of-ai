@@ -19,6 +19,9 @@ alternatives:
 - kling-ai
 - hailuo-ai
 - runway
+- kling-45
+- wandvideo
+- seedance-film
 date: '2026-12-17'
 tags:
 - video_generation
@@ -33,7 +36,7 @@ tags:
 - image_based
 - voice_enabled
 - model_based
-i18n_source: 'b24152700b15'
+i18n_source: 'b2330f8bf013'
 ---
 
 El generador de vídeo toma un prompt o imágenes de referencia y produce clips de hasta 30 segundos con resoluciones de hasta 4K. Puedes subir imágenes o vídeos y referirte a ellos en el prompt. AI Director lleva una idea por un guion gráfico hasta un vídeo terminado en un chat, y Viral Remix usa un clip existente como referencia para una versión nueva.

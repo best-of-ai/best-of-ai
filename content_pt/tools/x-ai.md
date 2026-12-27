@@ -37,7 +37,7 @@ tags:
 - availability
 - planning
 - autonomous
-i18n_source: 448908c031c7
+i18n_source: '448908c031c7'
 ---
 x.ai adotou uma abordagem diferente para o agendamento. Em vez de um aplicativo ou link de reserva, você copiava a assistente Amy ou Andrew em uma conversa por e-mail, e ela coordenava com as outras pessoas para encontrar um horário. Lia seu calendário, sugeria horários em linguagem natural, respondia aos convidados e enviava convites. Como tudo acontecia por e-mail, a outra pessoa não precisava instalar nada nem fazer login.
 

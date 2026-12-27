@@ -29,7 +29,7 @@ tags:
 - contracts
 - proposals
 - workflow
-i18n_source: 4c9240ad0e88
+i18n_source: '4c9240ad0e88'
 ---
 
 Teachable é uma plataforma para quem quer vender o que sabe. Um criador envia aulas em vídeo, textos e questionários, organiza o conteúdo em um curso, define um preço e o publica em um site escolar com sua marca. Alunos se inscrevem, pagam e acompanham o progresso, e o criador recebe dados de vendas e engajamento.

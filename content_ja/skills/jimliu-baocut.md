@@ -11,12 +11,12 @@ compatible_with: ['Claude Code']
 install: 'Download the latest release from baocut.com or GitHub Releases.'
 price: 'Free'
 open_source: true
-stars: 1995
-stars_this_week: 58
-stars_updated: '2026-12-17'
-rank: 4
+stars: 2024
+stars_this_week: 23
+stars_updated: '2026-12-26'
+rank: 5
 date: '2026-11-08'
 tags: [video-editing, subtitles, dubbing, timeline]
-i18n_source: 'b9161fc5b8dd'
+i18n_source: '6254c27241d8'
 ---
 

@@ -1,0 +1,3 @@
+---
+title: 'Switch AI Alternatives'
+---

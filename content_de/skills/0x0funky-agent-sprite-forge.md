@@ -12,11 +12,11 @@ install: 'See the repository README for setup instructions.'
 price: 'Free'
 open_source: true
 license: 'MIT'
-stars: 6867
-stars_this_week: 274
-stars_updated: '2026-12-17'
+stars: 8204
+stars_this_week: 1311
+stars_updated: '2026-12-26'
 rank: 6
 date: '2026-11-08'
 tags: [pixel-art, sprites, gamedev, gif]
-i18n_source: '62eb0c5dc976'
+i18n_source: 'bcbea6c39c31'
 ---

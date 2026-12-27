@@ -20,14 +20,14 @@ install: Run npx skills add tw93/Waza -a claude-code codex cursor -g -y.
 price: Free
 open_source: true
 license: MIT
-stars: 7741
-stars_this_week: 29
-stars_updated: '2026-12-17'
+stars: 7769
+stars_this_week: 22
+stars_updated: '2026-12-26'
 rank: 6
 date: '2026-11-08'
 tags:
 - engineering
 - habits
 - workflow
-i18n_source: '72f1b0ee8cca'
+i18n_source: '103fe0d6a06c'
 ---

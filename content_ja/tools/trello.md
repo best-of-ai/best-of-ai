@@ -20,9 +20,10 @@ alternatives:
   - jira
   - notion
   - taskade
+  - layerpx
 date: '2026-11-05'
 tags: [project_management, productivity, team, collaboration, planning, tasks, milestones, tracking, agile, easy_to_use]
-i18n_source: '3f0dae2c33e7'
+i18n_source: 'd007b48d06ea'
 ---
 
 Trelloはボードの上で作業を整理します。リストは「To Do」「Doing」「Done」のような段階を表し、各タスクはカードで、リストからリストへドラッグして動かします。カードには、説明、チェックリスト、期限、添付ファイル、コメント、担当メンバーを持たせられます。シンプルさが最大の特徴で、ほとんどの人が数分で使い方を覚えるため、小さなチーム、個人のプロジェクト、コンテンツカレンダー、採用やイベント計画のような単純なワークフローで人気があります。

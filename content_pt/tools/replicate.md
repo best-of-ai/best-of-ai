@@ -37,7 +37,7 @@ tags:
 - open_source
 - api_available
 - image_based
-i18n_source: 01efb5641ef8
+i18n_source: '01efb5641ef8'
 ---
 
 Replicate facilita o uso de modelos de aprendizado de máquina sem gerenciar servidores. Um desenvolvedor escolhe um modelo de uma grande biblioteca pública, como um gerador de imagens, ferramenta de fala, modelo de vídeo ou de linguagem, e o chama com poucas linhas de código. A plataforma gerencia GPUs, escala e versões e cobra pelo tempo de computação, fazendo com que os custos acompanhem o uso real. Muitos aplicativos de entusiastas e startups dependem dela.

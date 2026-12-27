@@ -36,7 +36,7 @@ tags:
 - orchestration
 - model_based
 - easy_to_use
-i18n_source: c19994a58a64
+i18n_source: 'c19994a58a64'
 ---
 Zapier faz a conexão entre aplicativos empresariais. Um fluxo de trabalho monitora um evento em uma ferramenta e executa uma ação em outra, com filtros, caminhos e atrasos para representar processos reais. Os modelos abrangem necessidades comuns de vendas, marketing e operações.
 

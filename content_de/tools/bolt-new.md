@@ -22,6 +22,7 @@ alternatives:
 - cursor-composer
 - figma-make
 - pwr
+- 21st
 date: '2025-01-01'
 tags:
 - code_generation
@@ -34,7 +35,7 @@ tags:
 - refactoring
 - ide
 - collaboration
-i18n_source: '8e0a34c625f9'
+i18n_source: '42676b084ad1'
 ---
 
 Bolt.new verwandelt ein Gespräch in eine funktionierende Anwendung. Du beschreibst, was du bauen möchtest, etwa eine Buchungsseite, ein Dashboard oder einen kleinen SaaS-Prototyp. Bolt schreibt den Code, installiert Abhängigkeiten und zeigt das Ergebnis in einer Live-Vorschau im Browser. Du kannst weitere Änderungen anfragen, die Bolt direkt im Projekt umsetzt. Da die Entwicklungsumgebung von StackBlitz im Browser läuft, musst du nichts auf deinem Rechner installieren.

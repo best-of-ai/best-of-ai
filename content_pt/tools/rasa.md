@@ -28,7 +28,7 @@ tags:
 - platform
 - tool
 - service
-i18n_source: 9de91e8a57d6
+i18n_source: '9de91e8a57d6'
 ---
 
 Rasa é um conjunto de ferramentas para desenvolvedores que criam assistentes conversacionais. Começou com componentes de aprendizado de máquina para compreender mensagens e gerenciar diálogos e evoluiu para combinar modelos de linguagem com lógica empresarial estruturada. As equipes definem fluxos para tarefas como atualizar um endereço ou marcar um horário, enquanto o modelo interpreta a linguagem.

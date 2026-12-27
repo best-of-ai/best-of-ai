@@ -12,9 +12,9 @@ install: 'See the repository README for setup instructions.'
 price: 'Free'
 open_source: true
 license: 'MIT'
-stars: 6781
-stars_this_week: 8
-stars_updated: '2026-12-17'
+stars: 6794
+stars_this_week: 10
+stars_updated: '2026-12-26'
 rank: 6
 date: '2026-11-08'
 tags: [browser, automation, puppeteer, testing]

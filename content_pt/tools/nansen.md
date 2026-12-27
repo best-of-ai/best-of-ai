@@ -28,7 +28,7 @@ tags:
 - solution
 - saas
 - online
-i18n_source: 1d5b792ca50b
+i18n_source: '1d5b792ca50b'
 ---
 
 Nansen transforma dados brutos de blockchain em informações legíveis. Cada carteira em uma rede pública é uma sequência anônima de caracteres; por isso, Nansen mantém um banco de dados de identificações, marcando carteiras que pertencem a corretoras, fundos, protocolos e operadores com histórico conhecido. Saber que um fundo identificado comprou um token oferece mais contexto do que ver apenas um endereço desconhecido.

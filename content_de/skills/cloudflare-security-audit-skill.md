@@ -12,11 +12,11 @@ install: 'See the repository README for setup instructions.'
 price: 'Free'
 open_source: true
 license: 'MIT'
-stars: 88491
-stars_this_week: 3251
-stars_updated: '2026-12-17'
+stars: 90435
+stars_this_week: 1423
+stars_updated: '2026-12-26'
 rank: 9
 date: '2026-11-24'
 tags: [security, audit, vulnerabilities, code-review]
-i18n_source: 'adb01755711b'
+i18n_source: '98ba588d2efe'
 ---

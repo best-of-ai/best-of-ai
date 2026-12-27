@@ -12,9 +12,9 @@ install: 'Clone the repository and follow the README to configure a backend and 
 price: 'Free'
 open_source: true
 license: 'MIT'
-stars: 20041
-stars_this_week: 255
-stars_updated: '2026-12-17'
+stars: 20332
+stars_this_week: 226
+stars_updated: '2026-12-26'
 rank: 8
 date: '2026-11-08'
 tags: [skill-optimization, research, self-evolving]

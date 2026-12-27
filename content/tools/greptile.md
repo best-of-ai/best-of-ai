@@ -17,6 +17,7 @@ alternatives:
   - qodo-ai
   - github-copilot
   - bito-ai
+  - openqodex
 date: '2026-11-05'
 tags: [code_generation, developer_tools, productivity, coding, programming, autocomplete, debugging, refactoring, ide, community_driven]
 ---

@@ -28,7 +28,7 @@ tags:
 - analytics
 - audience
 - platform
-i18n_source: 47e7cabda67b
+i18n_source: '47e7cabda67b'
 ---
 
 Skool é uma plataforma simples para administrar uma comunidade. Membros publicam em um feed, fazem cursos na área de sala de aula, participam de eventos em um calendário compartilhado e ganham pontos por participar, desbloqueando níveis no placar. A gamificação busca manter o engajamento sem exigir muita configuração.

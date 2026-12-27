@@ -27,7 +27,7 @@ tags:
 - service
 - solution
 - saas
-i18n_source: 0f7dce96de32
+i18n_source: '0f7dce96de32'
 ---
 
 Natural busca resolver uma lacuna na infraestrutura de agentes: como um agente de IA paga por algo. Pela API, desenvolvedores criam uma conta para o agente, adicionam fundos, definem regras de gastos e permitem que ele pague fornecedores, receba dinheiro ou emita cartões virtuais para compras.

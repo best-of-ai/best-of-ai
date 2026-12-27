@@ -18,9 +18,12 @@ alternatives:
   - v0
   - lovable
   - claude-design
+  - openpencil
+  - 21st
+  - taste-labs
 date: '2026-06-15'
 tags: [design, image_editing, creative, visual, branding, typography, layouts, ui_design, illustration, fast]
-i18n_source: 'f47ca4cd4d07'
+i18n_source: '553820f2aaf6'
 ---
 
 Magic Patterns transforme une idée en interface qui fonctionne. Tu décris un écran ou un composant, ou tu envoies une capture ou un design, et l'outil génère un prototype React que tu peux prévisualiser et modifier par le chat ou directement. Il peut suivre le design system d'une équipe pour que le résultat ressemble au vrai produit.

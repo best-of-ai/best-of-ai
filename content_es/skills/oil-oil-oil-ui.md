@@ -12,11 +12,11 @@ install: 'Run npx skills add oil-oil/oil-ui, or ask your agent to install it for
 price: 'Free'
 open_source: true
 license: 'MIT'
-stars: 4692
-stars_this_week: 224
-stars_updated: '2026-12-17'
+stars: 4890
+stars_this_week: 154
+stars_updated: '2026-12-26'
 rank: 5
 date: '2026-11-08'
 tags: [ui-design, ux, frontend]
-i18n_source: '0c55c1f7c76d'
+i18n_source: '0b62e2c1b6f4'
 ---

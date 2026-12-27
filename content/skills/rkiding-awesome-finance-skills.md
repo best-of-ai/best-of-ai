@@ -12,9 +12,9 @@ install: 'Run npx skills add RKiding/Awesome-finance-skills@alphaear-news for on
 price: 'Free'
 open_source: true
 license: 'Apache-2.0'
-stars: 3166
-stars_this_week: 8
-stars_updated: '2026-12-17'
+stars: 3171
+stars_this_week: 4
+stars_updated: '2026-12-26'
 rank: 5
 date: '2026-11-08'
 tags: [finance, fintech, analysis]

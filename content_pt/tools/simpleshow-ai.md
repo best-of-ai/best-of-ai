@@ -34,7 +34,7 @@ tags:
 - collaboration
 - enterprise
 - training
-i18n_source: 65c5fc80340e
+i18n_source: '65c5fc80340e'
 ---
 
 simpleshow é conhecida por seu estilo de ilustração desenhada à mão, semelhante a recortes de papel. A pessoa cola um roteiro ou tema, e o mecanismo sugere imagens e estrutura, gera um vídeo com narração e permite editar as cenas. O objetivo é esclarecer temas complexos para treinamentos e comunicações.

@@ -20,9 +20,10 @@ alternatives:
   - monday
   - trello
   - notion
+  - layerpx
 date: '2025-09-21'
 tags: [project_management, productivity, team, collaboration, planning, tasks, milestones, tracking, agile, fast]
-i18n_source: '855f139214f0'
+i18n_source: '7e0f8972fecc'
 ---
 
 Linearは、プロダクトチームとエンジニアリングチーム向けのプロジェクト管理ツールです。売りは、ツールが作業の邪魔をしないことです。ページは一瞬で開き、ほとんどの操作をキーボードで行えます。データモデルも、ソフトウェアの作り方に沿った考え方で組まれています。作業はイシューとして管理し、サイクル（期間を区切ったスプリント）、プロジェクト、イニシアチブにまとめます。その上にロードマップがあり、長い目で見た計画を確認できます。設定して維持する項目がJiraよりずっと少ないため、Jiraから乗り換えるチームも多いです。

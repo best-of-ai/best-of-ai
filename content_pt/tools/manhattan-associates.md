@@ -28,7 +28,7 @@ tags:
 - forecasting
 - operations
 - model_based
-i18n_source: 3635cd8ab332
+i18n_source: '3635cd8ab332'
 ---
 
 O sistema de gestão de armazéns orienta a separação, embalagem e distribuição do estoque. A gestão de pedidos coordena lojas, armazéns e encomendas on-line. Agentes de IA e recursos de otimização ajudam no planejamento da mão de obra e na organização dos produtos.

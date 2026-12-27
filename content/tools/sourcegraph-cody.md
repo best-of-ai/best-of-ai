@@ -21,6 +21,7 @@ alternatives:
   - continue-dev
   - jetbrains-ai
   - codeium
+  - openqodex
 date: '2025-09-21'
 tags: [code_generation, developer_tools, productivity, coding, programming, autocomplete, debugging, refactoring, ide, enterprise, integrations, model_based]
 ---

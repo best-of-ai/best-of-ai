@@ -12,13 +12,13 @@ install: 'See the repository README for setup instructions.'
 price: 'Free'
 open_source: true
 license: 'MIT'
-stars: 2430
-stars_this_week: 29
-stars_updated: '2026-12-17'
+stars: 2462
+stars_this_week: 25
+stars_updated: '2026-12-26'
 rank: 5
 date: '2026-11-08'
 tags: [aso, app-store, mobile, marketing]
-i18n_source: '28289761623f'
+i18n_source: 'b916282158ee'
 ---
 このリポジトリには次のスキルが含まれます。
 

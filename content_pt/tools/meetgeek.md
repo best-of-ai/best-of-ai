@@ -35,7 +35,7 @@ tags:
 - video_calls
 - recap
 - integrations
-i18n_source: a9d0992e5ef2
+i18n_source: 'a9d0992e5ef2'
 ---
 
 MeetGeek participa das reuniões on-line da agenda, grava-as e gera uma transcrição e um resumo ao final. O resumo lista decisões, tarefas e pontos principais, e os destaques marcam momentos importantes. As anotações são enviadas automaticamente aos participantes ou para ferramentas como Slack, Notion, HubSpot e Google Docs, reduzindo o trabalho manual de documentação.

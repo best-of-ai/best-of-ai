@@ -35,7 +35,7 @@ tags:
 - parsing
 - api_available
 - collaboration
-i18n_source: 17bf972f7975
+i18n_source: '17bf972f7975'
 ---
 
 Reducto transforma documentos desorganizados em dados limpos. Um desenvolvedor envia um PDF ou imagem, e a API retorna dados estruturados que preservam layout, tabelas e figuras, prontos para alimentar modelos de linguagem ou bancos de dados. Combina modelos de visão e técnicas tradicionais para lidar com páginas difíceis.

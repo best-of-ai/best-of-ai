@@ -29,7 +29,7 @@ tags:
 - focus
 - time_management
 - collaboration
-i18n_source: 86a8eecf5539
+i18n_source: '86a8eecf5539'
 ---
 
 Slashspace transforma o chat com IA em um espaço de trabalho, em vez de uma única conversa longa e contínua. As conversas ficam em uma tela na qual usuários ramificam ideias, mantêm vários tópicos abertos e combinam fontes, evitando que a pesquisa se perca em um histórico extenso.

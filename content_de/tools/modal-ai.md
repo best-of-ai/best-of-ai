@@ -21,9 +21,10 @@ alternatives:
   - vast-ai
   - anyscale
   - e2b-ai
+  - createos-sandbox
 date: '2025-09-21'
 tags: [llm, foundation_model, ai_model, machine_learning, neural, inference, fine_tuning, api, open_source, cloud_based, model_based]
-i18n_source: '4b5ecc0e9607'
+i18n_source: 'da4ac8677d9e'
 ---
 
 Modal vereinfacht die Einrichtung von Rechenaufgaben. Entwickler schreiben Python und ergänzen Dekoratoren für benötigte Hardware und Pakete. Modal baut den Container, startet ihn bei Bedarf, skaliert auf viele Maschinen und beendet ihn nach Abschluss. Der schnelle Start eignet sich für unregelmäßige Arbeitslasten.

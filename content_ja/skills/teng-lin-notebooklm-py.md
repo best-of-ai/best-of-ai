@@ -12,12 +12,12 @@ install: 'Install the CLI with uv tool install "notebooklm-py[browser]", then in
 price: 'Free'
 open_source: true
 license: 'MIT'
-stars: 20610
-stars_this_week: 75
-stars_updated: '2026-12-17'
+stars: 20667
+stars_this_week: 44
+stars_updated: '2026-12-26'
 rank: 8
 date: '2026-11-04'
 tags: [notebooklm, google, development]
-i18n_source: '5829e4922a0a'
+i18n_source: 'c4f0c81534b6'
 ---
 

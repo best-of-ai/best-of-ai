@@ -31,7 +31,7 @@ tags:
 - conversions
 - customizable
 - model_based
-i18n_source: 503c2d36cb3b
+i18n_source: '503c2d36cb3b'
 ---
 
 Recharge permite que lojas on-line ofereçam modelos de assinatura e economia em compras recorrentes. Lojistas que usam Shopify e outras plataformas configuram produtos por assinatura, permitem que clientes gerenciem entregas e pagamentos em um portal e cobram conforme a agenda. A solução é comum em produtos de consumo, como alimentos, suplementos e itens de beleza.

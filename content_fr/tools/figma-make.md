@@ -20,9 +20,11 @@ alternatives:
   - claude-design
   - builder-io
   - base44
+  - 21st
+  - taste-labs
 date: '2026-07-17'
 tags: [code_generation, developer_tools, productivity, coding, programming, autocomplete, debugging, refactoring, ide, collaboration, image_based]
-i18n_source: '5612be7c50f6'
+i18n_source: '9e87e0bb6d87'
 ---
 Figma Make permet aux designers et aux équipes produit de passer d'une idée à une forme qui fonctionne. On décrit une app, ou on part d'un design Figma, et l'IA construit une version interactive en code. On peut ensuite la modifier en discutant, en ajustant sur le canevas, ou en changeant le code directement.
 

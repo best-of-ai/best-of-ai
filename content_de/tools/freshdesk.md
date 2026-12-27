@@ -21,6 +21,7 @@ alternatives:
 - gorgias
 - kustomer-ai
 - tidio
+- gleap
 date: '2025-09-21'
 tags:
 - customer_support
@@ -35,7 +36,7 @@ tags:
 - collaboration
 - customizable
 - cloud_based
-i18n_source: 'db65f7be6bd7'
+i18n_source: 'ae3963c177c4'
 ---
 
 Freshdesk bietet Supportteams einen gemeinsamen Ort, um Kundenanfragen zu bearbeiten. Nachrichten aus E-Mail, Webformularen, Live-Chat, Telefon und Kanälen wie WhatsApp, Messenger und Instagram landen als Tickets in einer gemeinsamen Inbox. Dort können sie zugewiesen, markiert, priorisiert und anhand von Service-Level-Zielen verfolgt werden. Eine Wissensdatenbank hilft Kund:innen, selbst Antworten zu finden. Ein Kundenportal zeigt den Status ihrer Anfragen. Freshdesk wird von kleinen Start-ups bis zu großen Supportorganisationen genutzt.

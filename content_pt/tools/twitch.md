@@ -27,7 +27,7 @@ tags:
 - streaming
 - publishing
 - video_creation
-i18n_source: 884c8adfd3f6
+i18n_source: '884c8adfd3f6'
 ---
 Quem transmite pode entrar ao vivo, moderar o chat e ganhar dinheiro com assinaturas, anúncios e Bits. O AutoMod e as ferramentas de moderação filtram as mensagens. Os clipes registram os melhores momentos para compartilhar.
 

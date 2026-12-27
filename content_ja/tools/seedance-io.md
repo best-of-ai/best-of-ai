@@ -20,6 +20,9 @@ alternatives:
 - pika-labs
 - vidu
 - pixverse
+- kling-45
+- wandvideo
+- seedance-film
 date: '2026-12-17'
 tags:
 - video_generation
@@ -33,7 +36,7 @@ tags:
 - clips
 - image_based
 - model_based
-i18n_source: '73a7bf6d3609'
+i18n_source: '0ca77e0b7a23'
 ---
 
 プロンプトを書くか参照素材を加えると、生成された音声とリップシンクのセリフ付きで最長30秒のクリップが得られます。サイトによると、参照として画像30枚、動画10本、音声10ファイルまで使え、クレジットの消費が少ない高速な720pティアや、透過PNG出力の画像編集もあります。無料クレジットでログインなしに試せ、結果には透かしが入りません。

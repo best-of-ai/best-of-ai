@@ -21,6 +21,7 @@ alternatives:
   - writer
   - rytr
   - getsolved-ai-humanizer
+  - inflow-ai
 date: '2025-01-01'
 tags: [writing, text_generation, productivity, content, editing, grammar, paraphrasing, ai_writing, drafting, voice_enabled]
 ---

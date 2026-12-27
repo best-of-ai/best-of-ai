@@ -12,11 +12,11 @@ install: 'See the repository README for setup instructions.'
 price: 'Free'
 open_source: true
 license: 'MIT'
-stars: 1076
-stars_this_week: 3
-stars_updated: '2026-12-17'
+stars: 1081
+stars_this_week: 4
+stars_updated: '2026-12-26'
 rank: 4
 date: '2026-11-08'
 tags: [skill-manager, desktop, sync]
-i18n_source: '7edbd5fac657'
+i18n_source: '3eceae26f667'
 ---

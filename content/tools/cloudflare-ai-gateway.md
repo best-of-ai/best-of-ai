@@ -20,6 +20,7 @@ alternatives:
   - openrouter
   - vercel-ai-platform
   - eden-ai
+  - otari
 date: '2026-07-17'
 tags: [developer_tools, code_generation, infrastructure, deployment, development, devops, ci_cd, cloud, api, cloud_based, analytics, model_based]
 ---

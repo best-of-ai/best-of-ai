@@ -21,6 +21,8 @@ alternatives:
   - pixlr
   - fotor
   - adobe-firefly
+  - dfirst
+  - playyy
 date: '2025-09-21'
 tags: [design, image_editing, creative, visual, branding, typography, layouts, ui_design, illustration, image_based, powerful]
 ---

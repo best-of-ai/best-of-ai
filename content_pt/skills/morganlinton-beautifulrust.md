@@ -12,12 +12,12 @@ install: 'See the repository README for setup instructions.'
 price: 'Free'
 open_source: true
 license: 'MIT'
-stars: 2346
-stars_this_week: 66
-stars_updated: '2026-12-17'
+stars: 2387
+stars_this_week: 32
+stars_updated: '2026-12-26'
 rank: 5
 date: '2026-11-08'
 tags: [rust, clippy, code-review]
-i18n_source: '07825525fb22'
+i18n_source: '2eb90e4033c6'
 ---
 

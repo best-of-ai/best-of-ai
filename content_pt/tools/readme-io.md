@@ -30,7 +30,7 @@ tags:
 - service
 - solution
 - saas
-i18n_source: 064df0c3e4e5
+i18n_source: '064df0c3e4e5'
 ---
 
 ReadMe ajuda empresas a documentar suas APIs. As equipes enviam uma especificação OpenAPI, e a plataforma gera uma referência interativa com exemplos de código em várias linguagens e um console de teste que faz solicitações reais usando a chave do leitor. Guias e registros de alterações ficam ao lado, formando um único hub para desenvolvedores.

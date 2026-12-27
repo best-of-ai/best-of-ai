@@ -18,9 +18,10 @@ alternatives:
   - new-relic
   - better-stack
   - honeycomb
+  - gleap
 date: '2025-10-01'
 tags: [mobile_app, real_time, collaboration, ai_powered, intelligent, platform, tool, service]
-i18n_source: 'ce18359ba046'
+i18n_source: 'f918722b4734'
 ---
 
 Sentry informa desenvolvedores quando o código falha e por quê. Ao adicionar um SDK a um aplicativo, os erros são relatados com rastreamentos de pilha, ambiente, ações do usuário que levaram ao problema e lançamento em que ele surgiu. Sentry agrupa erros duplicados em problemas únicos, envia alertas e cria links para o commit relevante, permitindo que equipes corrijam bugs rapidamente em vez de descobri-los por reclamações de usuários.

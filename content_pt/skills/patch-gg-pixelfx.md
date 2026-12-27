@@ -18,9 +18,9 @@ install: See the repository README for setup instructions.
 price: Free
 open_source: true
 license: MIT
-stars: 13133
-stars_this_week: 1257
-stars_updated: '2026-12-17'
+stars: 14247
+stars_this_week: 909
+stars_updated: '2026-12-26'
 rank: 7
 date: '2026-11-08'
 tags:
@@ -28,5 +28,5 @@ tags:
 - canvas
 - animation
 - gamedev
-i18n_source: '9d0217e6b110'
+i18n_source: '18466f6ff055'
 ---

@@ -30,7 +30,7 @@ tags:
 - tool
 - service
 - solution
-i18n_source: 0ec65b47c198
+i18n_source: '0ec65b47c198'
 ---
 
 SmartRecruiters é um sistema de rastreamento de candidatos criado para grandes empresas. Recrutadores publicam vagas em vários sites, recebem e gerenciam candidaturas, colaboram com gestores nas avaliações, agendam entrevistas e enviam propostas, tudo em um único fluxo. Um marketplace de integrações conecta verificações de antecedentes, avaliações, entrevistas em vídeo e sistemas de RH, atendendo empresas globais com processos complexos de contratação.

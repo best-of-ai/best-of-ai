@@ -32,7 +32,7 @@ tags:
 - emotional_support
 - roleplay
 - personal
-i18n_source: 392b51173d50
+i18n_source: '392b51173d50'
 ---
 
 Nomi permite criar um companheiro de IA pessoal. Você escolhe nome, aparência, traços de personalidade e história de fundo e, depois, conversa por texto ou voz. O aplicativo enfatiza a memória: o personagem recorda detalhes de conversas anteriores e desenvolve uma relação contínua, algo valorizado por muitos usuários.

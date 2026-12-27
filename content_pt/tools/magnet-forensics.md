@@ -27,7 +27,7 @@ tags:
 - service
 - solution
 - saas
-i18n_source: 0bf41c050676
+i18n_source: '0bf41c050676'
 ---
 
 A Magnet Forensics atende polícias, órgãos governamentais e investigadores corporativos. Seu principal produto, Magnet AXIOM, coleta dados de dispositivos e contas on-line e os organiza para que peritos pesquisem mensagens, fotos, histórico de navegação e dados de aplicativos. Linhas do tempo e vestígios digitais ajudam a reconstruir os acontecimentos e produzir relatórios para uso jurídico.

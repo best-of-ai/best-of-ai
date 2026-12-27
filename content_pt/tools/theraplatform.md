@@ -27,7 +27,7 @@ tags:
 - patient
 - ehr
 - telemedicine
-i18n_source: c63449bd64a7
+i18n_source: 'c63449bd64a7'
 ---
 
 Terapeutas da fala, ocupacionais e de saúde mental usam modelos para notas e acompanham planos de tratamento. Clientes agendam on-line e pagam. Uma sala de vídeo integrada dá suporte a sessões de teleatendimento.

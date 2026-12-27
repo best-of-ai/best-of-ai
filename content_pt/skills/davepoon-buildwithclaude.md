@@ -16,9 +16,9 @@ install: See the repository README for setup instructions.
 price: Free
 open_source: true
 license: MIT
-stars: 3872
-stars_this_week: 24
-stars_updated: '2026-12-17'
+stars: 3907
+stars_this_week: 27
+stars_updated: '2026-12-26'
 rank: 5
 date: '2026-11-08'
 tags:
@@ -26,5 +26,5 @@ tags:
 - plugins
 - hooks
 - marketplace
-i18n_source: '1a235af8618a'
+i18n_source: '23c40da38e14'
 ---

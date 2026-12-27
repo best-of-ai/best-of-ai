@@ -29,7 +29,7 @@ tags:
 - tool
 - service
 - solution
-i18n_source: 1234ea665fd7
+i18n_source: '1234ea665fd7'
 ---
 
 TestFit agiliza a etapa de viabilidade de empreendimentos imobiliários. A pessoa desenha os limites do terreno e define regras, como composição das unidades, proporção de vagas, recuos e tipos de edifícios; TestFit gera layouts compatíveis e os atualiza em tempo real quando as restrições mudam. A ferramenta informa métricas como quantidade de unidades, vagas, área locável e eficiência, permitindo avaliar se um terreno é viável antes de investir muito.

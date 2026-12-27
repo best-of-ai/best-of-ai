@@ -7,7 +7,7 @@
 > 手で選んだAIツール。水増しも、中身のないアプリもない。品質と、実際に役立つことだけで選んでいます。
 
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
-[![Tools](https://img.shields.io/badge/tools-2214-f97316?style=flat-square)](https://github.com/best-of-ai/best-of-ai)
+[![Tools](https://img.shields.io/badge/tools-2248-f97316?style=flat-square)](https://github.com/best-of-ai/best-of-ai)
 [![Categories](https://img.shields.io/badge/categories-143-f97316?style=flat-square)](https://github.com/best-of-ai/best-of-ai)
 [![License](https://img.shields.io/badge/license-MIT-green?style=flat-square)](LICENSE)
 
@@ -19,7 +19,7 @@
 
 ## これは何？
 
-**Best of AI** は、コミュニティで運営するAIツールのディレクトリです。143のカテゴリにわたって2214件以上を追い、時間を使う価値のあるものだけを手で選んでいます。
+**Best of AI** は、コミュニティで運営するAIツールのディレクトリです。143のカテゴリにわたって2248件以上を追い、時間を使う価値のあるものだけを手で選んでいます。
 
 このリストがほかと違うところ：
 
@@ -37,25 +37,25 @@
 
 - [🏆 ランキング](#ランキング)
 - **カテゴリ**
-  - [生産性](#生産性) (22)
+  - [生産性](#生産性) (25)
   - [チャットボット](#チャットボット) (23)
-  - [SEO](#seo) (22)
+  - [SEO](#seo) (23)
   - [オーディオ](#オーディオ) (28)
-  - [カスタマーサポート](#カスタマーサポート) (40)
-  - [グラフィックデザイン](#グラフィックデザイン) (31)
+  - [カスタマーサポート](#カスタマーサポート) (41)
+  - [グラフィックデザイン](#グラフィックデザイン) (35)
   - [ゲーム](#ゲーム) (21)
-  - [データ](#データ) (44)
-  - [マーケティング](#マーケティング) (41)
-  - [リサーチ](#リサーチ) (49)
+  - [データ](#データ) (45)
+  - [マーケティング](#マーケティング) (43)
+  - [リサーチ](#リサーチ) (50)
   - [会議アシスタント](#会議アシスタント) (24)
-  - [個人アシスタント](#個人アシスタント) (15)
+  - [個人アシスタント](#個人アシスタント) (16)
   - [動画](#動画) (11)
   - [医療](#医療) (65)
   - [地域検索](#地域検索) (5)
   - [執筆アシスタント](#執筆アシスタント) (54)
   - [天気](#天気) (7)
   - [学術](#学術) (9)
-  - [検索エンジン](#検索エンジン) (17)
+  - [検索エンジン](#検索エンジン) (18)
   - [法律アシスタント](#法律アシスタント) (28)
   - [自動化](#自動化) (14)
   - [表計算](#表計算) (4)
@@ -65,7 +65,7 @@
   - [その他](#その他) (2)
   - [3D](#3d) (27)
   - [3Dプリント](#3dプリント) (4)
-  - [AIエージェント](#aiエージェント) (72)
+  - [AIエージェント](#aiエージェント) (76)
   - [AIコンパニオン](#aiコンパニオン) (6)
   - [AIニュースレター](#aiニュースレター) (8)
   - [API](#api) (4)
@@ -79,7 +79,7 @@
   - [Web3](#web3) (10)
   - [アクセシビリティ](#アクセシビリティ) (10)
   - [アニメーション](#アニメーション) (13)
-  - [アプリ作成](#アプリ作成) (15)
+  - [アプリ作成](#アプリ作成) (16)
   - [イベント](#イベント) (8)
   - [インフォグラフィック](#インフォグラフィック) (6)
   - [ウェルネス](#ウェルネス) (6)
@@ -91,7 +91,7 @@
   - [コンテンツモデレーション](#コンテンツモデレーション) (5)
   - [コンピュータビジョン](#コンピュータビジョン) (15)
   - [コンプライアンス](#コンプライアンス) (12)
-  - [コードアシスタント](#コードアシスタント) (57)
+  - [コードアシスタント](#コードアシスタント) (60)
   - [サイト作成](#サイト作成) (8)
   - [サイバーセキュリティ](#サイバーセキュリティ) (19)
   - [サプライチェーン](#サプライチェーン) (16)
@@ -112,7 +112,7 @@
   - [フリート管理](#フリート管理) (4)
   - [プライバシー](#プライバシー) (7)
   - [プレゼン](#プレゼン) (13)
-  - [プロジェクト管理](#プロジェクト管理) (18)
+  - [プロジェクト管理](#プロジェクト管理) (19)
   - [プロンプト](#プロンプト) (6)
   - [ペット](#ペット) (5)
   - [ポッドキャスト](#ポッドキャスト) (9)
@@ -129,14 +129,14 @@
   - [不動産](#不動産) (22)
   - [予定調整](#予定調整) (9)
   - [人事](#人事) (34)
-  - [仕事探し](#仕事探し) (16)
+  - [仕事探し](#仕事探し) (17)
   - [住宅デザイン](#住宅デザイン) (6)
   - [保険](#保険) (7)
   - [出会い](#出会い) (5)
   - [創薬](#創薬) (5)
   - [動画字幕](#動画字幕) (6)
-  - [動画生成](#動画生成) (43)
-  - [動画編集](#動画編集) (27)
+  - [動画生成](#動画生成) (48)
+  - [動画編集](#動画編集) (28)
   - [動画補正](#動画補正) (4)
   - [医用画像](#医用画像) (22)
   - [合成データ](#合成データ) (3)
@@ -175,7 +175,7 @@
   - [読書](#読書) (7)
   - [農業](#農業) (8)
   - [遠隔医療](#遠隔医療) (3)
-  - [開発者向け](#開発者向け) (142)
+  - [開発者向け](#開発者向け) (145)
   - [非営利](#非営利) (11)
   - [音声クローン](#音声クローン) (10)
   - [音声合成](#音声合成) (13)
@@ -306,7 +306,7 @@
 - **[Microsoft 365 Copilot](https://www.microsoft.com/en-us/microsoft-365/copilot)** — [レビュー](https://bestofai.io/ja/tools/microsoft-365-copilot/) — Word、Excel、PowerPoint、Outlook、Teamsの中で使えるAIアシスタント ![有料](https://img.shields.io/badge/-有料-8b949e?style=flat-square)
 - **[Todoist](https://todoist.com)** — [レビュー](https://bestofai.io/ja/tools/todoist/) — AI機能を備えたスマートなタスク管理・ToDoリストアプリ ![フリーミアム](https://img.shields.io/badge/-フリーミアム-d29922?style=flat-square)
 - **[Akiflow](https://akiflow.com)** — [レビュー](https://bestofai.io/ja/tools/akiflow/) — タスク管理と一日の計画を一つにまとめるツール ![有料](https://img.shields.io/badge/-有料-8b949e?style=flat-square)
-- *[生産性のツール22件を bestofai.io で見る →](https://bestofai.io/ja/categories/productivity/)*
+- *[生産性のツール25件を bestofai.io で見る →](https://bestofai.io/ja/categories/productivity/)*
 
 ---
 
@@ -330,7 +330,7 @@
 - **[Clearscope](https://clearscope.io)** — [レビュー](https://bestofai.io/ja/tools/clearscope/) — SEOライター向けのAIコンテンツ最適化グレーダー ![有料](https://img.shields.io/badge/-有料-8b949e?style=flat-square)
 - **[SEMrush](https://semrush.com)** — [レビュー](https://bestofai.io/ja/tools/semrush/) — AIの洞察を備えた総合的なSEOツールキット ![有料](https://img.shields.io/badge/-有料-8b949e?style=flat-square)
 - **[Surfer SEO](https://surferseo.com)** — [レビュー](https://bestofai.io/ja/tools/surfer-seo/) — AIによるSEOコンテンツの最適化と分析 ![有料](https://img.shields.io/badge/-有料-8b949e?style=flat-square)
-- *[SEOのツール22件を bestofai.io で見る →](https://bestofai.io/ja/categories/seo/)*
+- *[SEOのツール23件を bestofai.io で見る →](https://bestofai.io/ja/categories/seo/)*
 
 ---
 
@@ -354,7 +354,7 @@
 - **[Freshdesk](https://freshdesk.com)** — [レビュー](https://bestofai.io/ja/tools/freshdesk/) — 自動化を備えた、AIで動くカスタマーサポートソフト ![フリーミアム](https://img.shields.io/badge/-フリーミアム-d29922?style=flat-square)
 - **[Intercom](https://intercom.com)** — [レビュー](https://bestofai.io/ja/tools/intercom/) — AIを使った顧客メッセージとサポートのプラットフォーム ![有料](https://img.shields.io/badge/-有料-8b949e?style=flat-square)
 - **[Zendesk](https://zendesk.com)** — [レビュー](https://bestofai.io/ja/tools/zendesk/) — AIで強化されたカスタマーサービス・サポートプラットフォーム ![有料](https://img.shields.io/badge/-有料-8b949e?style=flat-square)
-- *[カスタマーサポートのツール40件を bestofai.io で見る →](https://bestofai.io/ja/categories/customer-support/)*
+- *[カスタマーサポートのツール41件を bestofai.io で見る →](https://bestofai.io/ja/categories/customer-support/)*
 
 ---
 
@@ -366,7 +366,7 @@
 - **[Figma](https://figma.com)** — [レビュー](https://bestofai.io/ja/tools/figma/) — AIを加えた機能のある、共同作業のデザインプラットフォーム ![フリーミアム](https://img.shields.io/badge/-フリーミアム-d29922?style=flat-square)
 - **[Adobe Express](https://express.adobe.com)** — [レビュー](https://bestofai.io/ja/tools/adobe-express/) — SNSとマーケティング向けの、手早いAIコンテンツ作成 ![フリーミアム](https://img.shields.io/badge/-フリーミアム-d29922?style=flat-square)
 - **[Adobe Illustrator](https://www.adobe.com/products/illustrator.html)** — [レビュー](https://bestofai.io/ja/tools/adobe-illustrator/) — 業界標準のベクターグラフィックエディタ ![有料](https://img.shields.io/badge/-有料-8b949e?style=flat-square)
-- *[グラフィックデザインのツール31件を bestofai.io で見る →](https://bestofai.io/ja/categories/graphic-design/)*
+- *[グラフィックデザインのツール35件を bestofai.io で見る →](https://bestofai.io/ja/categories/graphic-design/)*
 
 ---
 
@@ -390,7 +390,7 @@
 - **[Google Analytics](https://marketingplatform.google.com/about/analytics/)** — [レビュー](https://bestofai.io/ja/tools/google-analytics/) — GoogleのWebとアプリの分析 ![フリーミアム](https://img.shields.io/badge/-フリーミアム-d29922?style=flat-square)
 - **[Power BI](https://powerbi.microsoft.com)** — [レビュー](https://bestofai.io/ja/tools/power-bi/) — MicrosoftのAI対応ビジネスインテリジェンスツール ![有料](https://img.shields.io/badge/-有料-8b949e?style=flat-square)
 - **[Scale AI](https://scale.com)** — [レビュー](https://bestofai.io/ja/tools/scale-ai/) — 基盤モデルの学習向けのデータラベル付けとAI評価のプラットフォーム ![有料](https://img.shields.io/badge/-有料-8b949e?style=flat-square)
-- *[データのツール44件を bestofai.io で見る →](https://bestofai.io/ja/categories/data/)*
+- *[データのツール45件を bestofai.io で見る →](https://bestofai.io/ja/categories/data/)*
 
 ---
 
@@ -402,7 +402,7 @@
 - **[Typeform](https://typeform.com)** — [レビュー](https://bestofai.io/ja/tools/typeform/) — Typeformは、質問を1つずつ会話のような形で表示するフォーム・アンケート作成ツールです。条件分岐、決済、連携機能に加え、フォーム作成や回答の要約を手伝うAIも備えています。 ![フリーミアム](https://img.shields.io/badge/-フリーミアム-d29922?style=flat-square)
 - **[6sense](https://6sense.com)** — [レビュー](https://bestofai.io/ja/tools/6sense-ai/) — B2BのアカウントエンゲージメントとインテントデータのAIプラットフォーム ![有料](https://img.shields.io/badge/-有料-8b949e?style=flat-square)
 - **[Crayon](https://crayon.co)** — [レビュー](https://bestofai.io/ja/tools/crayon/) — AIの競合インテリジェンスのプラットフォーム ![有料](https://img.shields.io/badge/-有料-8b949e?style=flat-square)
-- *[マーケティングのツール41件を bestofai.io で見る →](https://bestofai.io/ja/categories/marketing/)*
+- *[マーケティングのツール43件を bestofai.io で見る →](https://bestofai.io/ja/categories/marketing/)*
 
 ---
 
@@ -414,7 +414,7 @@
 - **[Perplexity](https://perplexity.ai)** — [レビュー](https://bestofai.io/ja/tools/perplexity-research/) — AIリサーチアシスタント兼検索エンジン ![フリーミアム](https://img.shields.io/badge/-フリーミアム-d29922?style=flat-square)
 - **[SciSpace](https://scispace.com)** — [レビュー](https://bestofai.io/ja/tools/scispace/) — AIによる研究論文の分析と解説 ![フリーミアム](https://img.shields.io/badge/-フリーミアム-d29922?style=flat-square)
 - **[Semantic Scholar](https://semanticscholar.org)** — [レビュー](https://bestofai.io/ja/tools/semantic-scholar/) — AIによる学術検索エンジン ![無料](https://img.shields.io/badge/-無料-3fb950?style=flat-square)
-- *[リサーチのツール49件を bestofai.io で見る →](https://bestofai.io/ja/categories/research-tools/)*
+- *[リサーチのツール50件を bestofai.io で見る →](https://bestofai.io/ja/categories/research-tools/)*
 
 ---
 
@@ -438,7 +438,7 @@
 - **[Siri](https://apple.com/siri)** — [レビュー](https://bestofai.io/ja/tools/siri/) — iOSとmacOSで使えるAppleのAI音声アシスタント ![無料](https://img.shields.io/badge/-無料-3fb950?style=flat-square)
 - **[Meta AI](https://ai.meta.com)** — [レビュー](https://bestofai.io/ja/tools/meta-ai/) — Facebook、Instagram、WhatsAppに組み込まれたMetaのAIアシスタント ![無料](https://img.shields.io/badge/-無料-3fb950?style=flat-square)
 - **[Replika](https://replika.ai)** — [レビュー](https://bestofai.io/ja/tools/replika/) — AIコンパニオン兼パーソナルチャットボット ![フリーミアム](https://img.shields.io/badge/-フリーミアム-d29922?style=flat-square)
-- *[個人アシスタントのツール15件を bestofai.io で見る →](https://bestofai.io/ja/categories/personal-assistants/)*
+- *[個人アシスタントのツール16件を bestofai.io で見る →](https://bestofai.io/ja/categories/personal-assistants/)*
 
 ---
 
@@ -522,7 +522,7 @@
 - **[Arc Browser](https://arc.net)** — [レビュー](https://bestofai.io/ja/tools/arc-browser/) — 閲覧と検索に組み込みAIを備えた次世代ブラウザ ![無料](https://img.shields.io/badge/-無料-3fb950?style=flat-square)
 - **[Devv.ai](https://devv.ai)** — [レビュー](https://bestofai.io/ja/tools/devv-ai/) — 開発者向けのAI検索エンジン ![フリーミアム](https://img.shields.io/badge/-フリーミアム-d29922?style=flat-square)
 - **[Exa AI](https://exa.ai)** — [レビュー](https://bestofai.io/ja/tools/exa-ai/) — AIアプリケーション向けのセマンティック検索API ![フリーミアム](https://img.shields.io/badge/-フリーミアム-d29922?style=flat-square)
-- *[検索エンジンのツール17件を bestofai.io で見る →](https://bestofai.io/ja/categories/search-engines/)*
+- *[検索エンジンのツール18件を bestofai.io で見る →](https://bestofai.io/ja/categories/search-engines/)*
 
 ---
 
@@ -640,7 +640,7 @@
 - **[Agent GPT](https://agentgpt.reworkd.ai)** — [レビュー](https://bestofai.io/ja/tools/agentgpt/) — 自律型AIエージェントのプラットフォーム ![フリーミアム](https://img.shields.io/badge/-フリーミアム-d29922?style=flat-square)
 - **[AutoGPT](https://agpt.co)** — [レビュー](https://bestofai.io/ja/tools/autogpt/) — タスク自動化のための自律型AIエージェント ![無料](https://img.shields.io/badge/-無料-3fb950?style=flat-square)
 - **[Azure AI Foundry](https://ai.azure.com)** — [レビュー](https://bestofai.io/ja/tools/azure-ai-foundry/) — AIエージェントを構築し、デプロイするMicrosoftのプラットフォーム ![有料](https://img.shields.io/badge/-有料-8b949e?style=flat-square)
-- *[AIエージェントのツール72件を bestofai.io で見る →](https://bestofai.io/ja/categories/ai-agents/)*
+- *[AIエージェントのツール76件を bestofai.io で見る →](https://bestofai.io/ja/categories/ai-agents/)*
 
 ---
 
@@ -808,7 +808,7 @@
 - **[Bubble](https://bubble.io)** — [レビュー](https://bestofai.io/ja/tools/bubble/) — AI機能を加えたノーコードのアプリ作成ツール ![フリーミアム](https://img.shields.io/badge/-フリーミアム-d29922?style=flat-square)
 - **[Lovable](https://lovable.dev)** — [レビュー](https://bestofai.io/ja/tools/lovable/) — 自然言語で作るAIフルスタックアプリビルダー ![フリーミアム](https://img.shields.io/badge/-フリーミアム-d29922?style=flat-square)
 - **[Microsoft Power Apps](https://powerapps.microsoft.com)** — [レビュー](https://bestofai.io/ja/tools/power-apps/) — Microsoft Power Platformのローコードアプリビルダー ![有料](https://img.shields.io/badge/-有料-8b949e?style=flat-square)
-- *[アプリ作成のツール15件を bestofai.io で見る →](https://bestofai.io/ja/categories/app-builders/)*
+- *[アプリ作成のツール16件を bestofai.io で見る →](https://bestofai.io/ja/categories/app-builders/)*
 
 ---
 
@@ -952,7 +952,7 @@
 - **[Aider](https://aider.chat)** — [レビュー](https://bestofai.io/ja/tools/aider/) — 手元のgitリポジトリ向けの、ターミナルで動くAIペアプログラマー ![無料](https://img.shields.io/badge/-無料-3fb950?style=flat-square)
 - **[Amazon CodeWhisperer](https://aws.amazon.com/codewhisperer)** — [レビュー](https://bestofai.io/ja/tools/amazon-codewhisperer/) — クラウドネイティブな開発向けの、AWSのAIコード補助 ![フリーミアム](https://img.shields.io/badge/-フリーミアム-d29922?style=flat-square)
 - **[Amazon Q Developer](https://aws.amazon.com/q/developer)** — [レビュー](https://bestofai.io/ja/tools/amazon-q/) — AWSのサービス知識が厚い、AWSのAIコーディングアシスタント ![フリーミアム](https://img.shields.io/badge/-フリーミアム-d29922?style=flat-square)
-- *[コードアシスタントのツール57件を bestofai.io で見る →](https://bestofai.io/ja/categories/code-assistant/)*
+- *[コードアシスタントのツール60件を bestofai.io で見る →](https://bestofai.io/ja/categories/code-assistant/)*
 
 ---
 
@@ -1203,7 +1203,7 @@
 - **[Linear](https://linear.app)** — [レビュー](https://bestofai.io/ja/tools/linear/) — AI搭載のイシュー管理とプロジェクト管理 ![有料](https://img.shields.io/badge/-有料-8b949e?style=flat-square)
 - **[Trello](https://trello.com)** — [レビュー](https://bestofai.io/ja/tools/trello/) — Atlassianのカンバン式プロジェクトボード ![フリーミアム](https://img.shields.io/badge/-フリーミアム-d29922?style=flat-square)
 - **[Height](https://height.app)** — [レビュー](https://bestofai.io/ja/tools/height/) — AIを先に置いたプロジェクト管理ツール ![有料](https://img.shields.io/badge/-有料-8b949e?style=flat-square)
-- *[プロジェクト管理のツール18件を bestofai.io で見る →](https://bestofai.io/ja/categories/project-management/)*
+- *[プロジェクト管理のツール19件を bestofai.io で見る →](https://bestofai.io/ja/categories/project-management/)*
 
 ---
 
@@ -1406,7 +1406,7 @@
 - **[Indeed](https://indeed.com)** — [レビュー](https://bestofai.io/ja/tools/indeed/) — 個別のおすすめ付きのAI求人検索エンジン ![無料](https://img.shields.io/badge/-無料-3fb950?style=flat-square)
 - **[LinkedIn](https://linkedin.com)** — [レビュー](https://bestofai.io/ja/tools/linkedin/) — AI機能を備えた、ビジネス向けネットワークと求人検索 ![フリーミアム](https://img.shields.io/badge/-フリーミアム-d29922?style=flat-square)
 - **[ZipRecruiter](https://ziprecruiter.com)** — [レビュー](https://bestofai.io/ja/tools/ziprecruiter/) — AIで仕事と人をマッチングする採用プラットフォーム ![フリーミアム](https://img.shields.io/badge/-フリーミアム-d29922?style=flat-square)
-- *[仕事探しのツール16件を bestofai.io で見る →](https://bestofai.io/ja/categories/job-tools/)*
+- *[仕事探しのツール17件を bestofai.io で見る →](https://bestofai.io/ja/categories/job-tools/)*
 
 ---
 
@@ -1478,7 +1478,7 @@
 - **[Runway](https://runwayml.com)** — [レビュー](https://bestofai.io/ja/tools/runway/) — AI搭載の動画編集・生成プラットフォーム ![フリーミアム](https://img.shields.io/badge/-フリーミアム-d29922?style=flat-square)
 - **[Sora](https://openai.com/sora)** — [レビュー](https://bestofai.io/ja/tools/sora/) — OpenAIの提供終了したテキストから動画への生成モデルとアプリ ![有料](https://img.shields.io/badge/-有料-8b949e?style=flat-square)
 - **[Kling AI](https://klingai.com)** — [レビュー](https://bestofai.io/ja/tools/kling-ai/) — Kuaishouによる高品質なAI動画生成 ![フリーミアム](https://img.shields.io/badge/-フリーミアム-d29922?style=flat-square)
-- *[動画生成のツール43件を bestofai.io で見る →](https://bestofai.io/ja/categories/video-generator/)*
+- *[動画生成のツール48件を bestofai.io で見る →](https://bestofai.io/ja/categories/video-generator/)*
 
 ---
 
@@ -1490,7 +1490,7 @@
 - **[DaVinci Resolve](https://www.blackmagicdesign.com/products/davinciresolve)** — [レビュー](https://bestofai.io/ja/tools/davinci-resolve/) — 業界標準のカラーグレーディングを備えた動画編集ソフト ![フリーミアム](https://img.shields.io/badge/-フリーミアム-d29922?style=flat-square)
 - **[Avid Media Composer](https://www.avid.com/media-composer)** — [レビュー](https://bestofai.io/ja/tools/avid-media-composer/) — 映画とテレビで長く使われてきた、プロ向けの動画編集ソフト ![有料](https://img.shields.io/badge/-有料-8b949e?style=flat-square)
 - **[CapCut](https://capcut.com)** — [レビュー](https://bestofai.io/ja/tools/capcut/) — 制作者向けの、AIを備えた動画編集アプリ ![フリーミアム](https://img.shields.io/badge/-フリーミアム-d29922?style=flat-square)
-- *[動画編集のツール27件を bestofai.io で見る →](https://bestofai.io/ja/categories/video-editor/)*
+- *[動画編集のツール28件を bestofai.io で見る →](https://bestofai.io/ja/categories/video-editor/)*
 
 ---
 
@@ -1952,7 +1952,7 @@
 - **[Visual Studio Code](https://code.visualstudio.com)** — [レビュー](https://bestofai.io/ja/tools/visual-studio-code/) — MicrosoftのAIチャットとエージェントを内蔵した無料のコードエディタ ![無料](https://img.shields.io/badge/-無料-3fb950?style=flat-square)
 - **[Amazon Bedrock](https://aws.amazon.com/bedrock)** — [レビュー](https://bestofai.io/ja/tools/amazon-bedrock/) — API経由で基盤モデルを使う、AWSのマネージドサービス ![フリーミアム](https://img.shields.io/badge/-フリーミアム-d29922?style=flat-square)
 - **[Azure OpenAI Service](https://azure.microsoft.com/products/ai-services/openai-service)** — [レビュー](https://bestofai.io/ja/tools/azure-openai/) — Microsoft Azure経由でOpenAIのモデルを使う、企業向けのアクセス ![フリーミアム](https://img.shields.io/badge/-フリーミアム-d29922?style=flat-square)
-- *[開発者向けのツール142件を bestofai.io で見る →](https://bestofai.io/ja/categories/devtools/)*
+- *[開発者向けのツール145件を bestofai.io で見る →](https://bestofai.io/ja/categories/devtools/)*
 
 ---
 

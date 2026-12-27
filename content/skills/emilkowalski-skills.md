@@ -12,9 +12,9 @@ install: 'Run npx skills@latest add emilkowalski/skills, or in Claude Code run /
 price: 'Free'
 open_source: true
 license: 'MIT'
-stars: 66285
-stars_this_week: 0
-stars_updated: '2026-12-17'
+stars: 68486
+stars_this_week: 1677
+stars_updated: '2026-12-26'
 rank: 9
 date: '2026-03-16'
 tags: [ui-design, animation, design-engineering]

@@ -37,7 +37,7 @@ tags:
 - image_based
 - model_based
 - fast
-i18n_source: 31ed57e5e9b4
+i18n_source: '31ed57e5e9b4'
 ---
 
 Pika facilita a criação de vídeos curtos. A pessoa digita um prompt, envia uma imagem ou fornece um clipe, e Pika gera ou modifica as imagens em movimento. É conhecida por efeitos divertidos, como derreter ou inflar objetos, além de movimento realista e controle de câmera.

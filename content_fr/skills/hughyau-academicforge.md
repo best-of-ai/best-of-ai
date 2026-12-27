@@ -12,13 +12,13 @@ install: 'See the repository README for setup instructions.'
 price: 'Free'
 open_source: true
 license: 'MIT'
-stars: 2698
-stars_this_week: 9
-stars_updated: '2026-12-17'
+stars: 2704
+stars_this_week: 5
+stars_updated: '2026-12-26'
 rank: 5
 date: '2026-11-08'
 tags: [academic, research, bioinformatics, science]
-i18n_source: 'afd784e138f6'
+i18n_source: '171bcf19444f'
 ---
 Ce dépôt regroupe les skills suivants :
 

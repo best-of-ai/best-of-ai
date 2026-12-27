@@ -28,7 +28,7 @@ tags:
 - ehr
 - telemedicine
 - cloud_based
-i18n_source: fe4a8243af37
+i18n_source: 'fe4a8243af37'
 ---
 Veeva é o principal fornecedor de software para empresas farmacêuticas. Seu CRM atende equipes de vendas e médicas que se relacionam com profissionais de saúde; Vault é uma plataforma em nuvem para gerenciar documentos e processos em áreas como operações clínicas, submissões regulatórias, qualidade e segurança; e seus produtos de dados fornecem informações sobre profissionais de saúde e mercados. As empresas usam essas ferramentas para executar processos regulados e intensivos em documentação.
 

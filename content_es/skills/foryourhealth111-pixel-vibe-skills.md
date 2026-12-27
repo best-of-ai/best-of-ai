@@ -12,11 +12,11 @@ install: 'See the repository README for setup instructions.'
 price: 'Free'
 open_source: true
 license: 'Apache-2.0'
-stars: 3883
-stars_this_week: 12
-stars_updated: '2026-12-17'
+stars: 3893
+stars_this_week: 8
+stars_updated: '2026-12-26'
 rank: 5
 date: '2026-11-08'
 tags: [routing, orchestration, workflow, benchmark]
-i18n_source: '0e227e60d9aa'
+i18n_source: '6957ab7b8320'
 ---

@@ -18,9 +18,10 @@ alternatives:
   - winston-ai
   - ai-aware
   - scribbr-ai
+  - lenz
 date: '2025-09-21'
 tags: [education, learning, teaching, courses, training, tutoring, study, assessment, e_learning, integrations]
-i18n_source: 'c7398f2cd260'
+i18n_source: '3bdc583edffd'
 ---
 
 Copyleaks verifica a originalidade de textos. Compara documentos com páginas da web, publicações e seus próprios bancos de dados para encontrar trechos copiados e também estima se um texto foi escrito por um modelo de IA. Escolas, editoras e empresas usam a ferramenta para verificar trabalhos de estudantes, textos enviados e conteúdo.

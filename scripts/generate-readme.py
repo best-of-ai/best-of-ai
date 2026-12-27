@@ -41,6 +41,15 @@ def parse_frontmatter(text):
         if kv2:
             v = kv2.group(2)
             result[kv2.group(1)] = True if v == 'true' else (False if v == 'false' else int(v))
+            continue
+        # Translated files are written by a YAML dumper, so values may be bare or double-quoted.
+        kv3 = re.match(r'^(\w+):\s*"(.*)"$', line)
+        if kv3:
+            result[kv3.group(1)] = kv3.group(2).replace('\\"', '"')
+            continue
+        kv4 = re.match(r'^(\w+):\s*([^\s\'"\[\-].*)$', line)
+        if kv4:
+            result[kv4.group(1)] = kv4.group(2).strip()
     return result
 
 

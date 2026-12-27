@@ -12,9 +12,9 @@ install: 'Tell your agent: setup https://github.com/blotato/contentskills. In Cl
 price: 'Free'
 open_source: true
 license: 'MIT'
-stars: 870
-stars_this_week: 234
-stars_updated: '2026-12-17'
+stars: 1204
+stars_this_week: 260
+stars_updated: '2026-12-26'
 rank: 4
 date: '2026-11-21'
 tags: [short-video, content-creation, social-media]

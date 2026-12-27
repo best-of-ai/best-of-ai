@@ -31,7 +31,7 @@ tags:
 - audience
 - platform
 - free_tier
-i18n_source: 2d6c07f9ba32
+i18n_source: '2d6c07f9ba32'
 ---
 O Typefully surgiu como uma maneira melhor de escrever sequências no X. O editor é limpo e focado, divide automaticamente as sequências, mostra uma prévia da publicação e permite que outra pessoa revise os rascunhos. É possível agendar, colocar publicações em fila e publicar em várias redes, levando um mesmo texto a públicos de plataformas diferentes.
 

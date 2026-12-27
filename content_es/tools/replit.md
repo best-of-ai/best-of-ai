@@ -22,9 +22,11 @@ alternatives:
   - claude-code
   - codeium
   - pwr
+  - createos-sandbox
+  - paradev
 date: '2025-09-21'
 tags: [developer_tools, code_generation, infrastructure, deployment, development, devops, ci_cd, cloud, api, collaboration, cloud_based, fast]
-i18n_source: 'ef521fc19168'
+i18n_source: 'de766445e87c'
 ---
 
 Replit empezó como un editor de código y entorno de ejecución en línea que admitía decenas de lenguajes sin instalar nada. Abres una pestaña del navegador, empiezas un proyecto y tu código se ejecuta al instante en los servidores de Replit. Eso lo hizo popular en escuelas, bootcamps de programación y entre principiantes, y su edición multijugador permite que varias personas trabajen a la vez en el mismo proyecto. Los proyectos están alojados, así que compartir o desplegar una app lleva un clic.

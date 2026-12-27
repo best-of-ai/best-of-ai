@@ -12,9 +12,9 @@ install: 'Run git clone https://github.com/kubai087/kubai-icons.git ~/.claude/sk
 price: 'Free'
 open_source: true
 license: 'MIT'
-stars: 2153
-stars_this_week: 291
-stars_updated: '2026-12-17'
+stars: 2380
+stars_this_week: 177
+stars_updated: '2026-12-26'
 rank: 5
 date: '2026-11-24'
 tags: [icons, svg, react, design-system]

@@ -18,9 +18,10 @@ alternatives:
   - winston-ai
   - ai-aware
   - scribbr-ai
+  - lenz
 date: '2025-09-21'
 tags: [education, learning, teaching, courses, training, tutoring, study, assessment, e_learning, integrations]
-i18n_source: 'c7398f2cd260'
+i18n_source: '3bdc583edffd'
 ---
 
 Copyleaksは、文章の独自性を調べます。文書をWebページ、出版物、自社のデータベースと照合してコピーされた箇所を見つけ、文章がAIモデルによって書かれたかどうかも推定します。学校、出版社、企業は、学生の課題、投稿、コンテンツの確認に使います。

@@ -17,9 +17,11 @@ alternatives:
   - slashspace
   - warp
   - wispr-flow
+  - inflow-ai
+  - nico-ai
 date: '2025-09-21'
 tags: [productivity, ai_assistant, efficiency, workflow, organization, tasks, focus, time_management, collaboration, customizable, model_based, extensible]
-i18n_source: '13352abf00f1'
+i18n_source: 'fd532230c5b7'
 ---
 
 Raycastは、キーボードの上にコマンドバーを置くツールです。ホットキーを押して数文字入力すれば、アプリの起動、ファイル検索、計算、ウィンドウ管理、スニペットの貼り付け、音楽の操作ができ、GitHub、Linear、Notion、Slackなどにつながる数百の拡張機能も使えます。マウス操作やコンテキストの切り替えを大きく減らせる点が、使い込む人に評価されています。

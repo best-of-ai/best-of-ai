@@ -22,9 +22,11 @@ alternatives:
   - gemini-omni
   - seedance-io
   - magi2-ai
+  - wandvideo
+  - seedance-film
 date: '2025-01-01'
 tags: [video_generation, creative, text_to_video, animation, production, ai_video, generative, short_form, clips, image_based, model_based]
-i18n_source: 'a9dbde9004de'
+i18n_source: '3d8b3545a761'
 ---
 
 Wan gera vídeos a partir de descrições. Usuários fornecem uma instrução ou imagem, e o modelo produz um clipe com movimento e detalhes. A Alibaba lançou várias versões, incluindo modelos de pesos abertos que funcionam em hardware local e atraíram uma grande comunidade de ferramentas e ajustes finos.

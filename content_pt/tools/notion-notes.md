@@ -36,7 +36,7 @@ tags:
 - collaboration
 - powerful
 - versatile
-i18n_source: e013f156e2e2
+i18n_source: 'e013f156e2e2'
 ---
 
 Notion permite que as pessoas montem seus próprios espaços de trabalho com peças simples. Uma página pode conter texto, títulos, listas de verificação, imagens, arquivos incorporados e bancos de dados; estes podem ser exibidos como tabelas, quadros, calendários ou galerias. Equipes usam a ferramenta para wikis, atas de reuniões, acompanhamento de projetos, roteiros de produtos e organização pessoal, e modelos ajudam a começar. Colaboração em tempo real, comentários e permissões atendem tanto equipes quanto indivíduos.

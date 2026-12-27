@@ -11,11 +11,11 @@ compatible_with: ['Claude Code', 'OpenClaw']
 install: 'Run npx skills add https://github.com/binance/binance-skills-hub. Needs Node.js 22 or later.'
 price: 'Free'
 open_source: true
-stars: 1252
-stars_this_week: 6
-stars_updated: '2026-12-17'
+stars: 1259
+stars_this_week: 5
+stars_updated: '2026-12-26'
 rank: 4
 date: '2026-11-24'
 tags: [crypto, trading, binance, wallet]
-i18n_source: '893f9ee26852'
+i18n_source: 'c07bed9cbb2a'
 ---

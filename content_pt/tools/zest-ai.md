@@ -29,7 +29,7 @@ tags:
 - platform
 - tool
 - service
-i18n_source: 604583a31026
+i18n_source: '604583a31026'
 ---
 Zest AI ajuda credores a aprovar mais pessoas com segurança. Seus modelos usam muitas variáveis para estimar o risco de crédito e buscam incluir pessoas que seriam excluídas por terem pouco histórico de crédito, sem deixar de controlar as perdas. Os credores implantam os modelos em seus próprios fluxos de decisão.
 

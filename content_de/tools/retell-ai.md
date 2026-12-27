@@ -17,6 +17,7 @@ alternatives:
 - synthflow
 - openai-realtime-api
 - call-e
+- agentcall
 date: '2026-11-05'
 tags:
 - customer_support
@@ -28,7 +29,7 @@ tags:
 - live_chat
 - service
 - resolution
-i18n_source: '55a57adae067'
+i18n_source: 'b254250bce4b'
 ---
 
 Retell stellt die Infrastruktur für Sprachagenten bereit. Entwickler:innen definieren Prompt und Werkzeuge eines Agenten, verbinden eine Telefonnummer und überlassen der Plattform Spracherkennung, Sprachmodell, Sprachsynthese und Anrufsteuerung – einschließlich natürlicher Gesprächswechsel und Unterbrechungen.

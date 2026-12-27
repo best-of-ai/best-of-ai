@@ -19,9 +19,10 @@ alternatives:
   - stack-ai
   - lindy-ai
   - cohere-north
+  - switch-ai
 date: '2025-06-15'
 tags: [ai_agent, automation, autonomous, ai_assistants, agents, multi_agent, task_automation, orchestration, agentic, collaboration, customizable]
-i18n_source: '049cb6bbe919'
+i18n_source: '38c467501c70'
 ---
 
 Dustは、企業が自社の情報の上にAIアシスタントを配備するのを助けます。管理者はNotion、Slack、Google Drive、GitHub、Confluenceなどのソースをつなぎ、サポート、営業、エンジニアリングといった役割向けのアシスタントを作ります。各アシスタントには指示と、選んだデータへのアクセスがあり、回答は会社の内容に根拠を置きます。

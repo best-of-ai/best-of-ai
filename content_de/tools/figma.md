@@ -21,6 +21,8 @@ alternatives:
 - framer
 - uizard
 - adobe-express
+- playyy
+- openpencil
 date: '2025-09-21'
 tags:
 - design
@@ -34,7 +36,7 @@ tags:
 - illustration
 - collaboration
 - extensible
-i18n_source: '5cb56b6f86bb'
+i18n_source: '7e42ae7cd02b'
 ---
 
 Viele Softwareprodukte werden zuerst in Figma entworfen, bevor jemand Code schreibt. Da Figma im Browser läuft, können Designer:innen, Produktmanager:innen, Entwickler:innen und Autor:innen gleichzeitig dieselbe Datei öffnen, kommentieren und Änderungen live verfolgen. Damit entfiel das frühere Hin- und Herschicken von Designdateien per E-Mail. Zu den Kernfunktionen gehören Vektorbearbeitung, Auto Layout für korrekt skalierende Komponenten und gemeinsame Bibliotheken, die Farben, Schriftarten und Schaltflächen im ganzen Produkt einheitlich halten.

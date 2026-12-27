@@ -21,6 +21,7 @@ alternatives:
 - dify
 - coze
 - microsoft-copilot-studio
+- switch-ai
 date: '2025-06-15'
 tags:
 - ai_agent
@@ -33,7 +34,7 @@ tags:
 - orchestration
 - agentic
 - collaboration
-i18n_source: '09925a5bc149'
+i18n_source: '638a51e555d1'
 ---
 
 Mit Relevance AI können Teams Agenten ohne Programmierung erstellen. Du legst fest, was ein Agent tun soll, gibst ihm Anweisungen und Werkzeuge wie Websuche, E-Mail oder CRM-Zugriff und verbindest Wissensquellen. Mehrere Agenten lassen sich zu einem Team zusammenstellen, in dem sie Aufgaben weitergeben.

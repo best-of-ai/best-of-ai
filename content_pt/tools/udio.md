@@ -35,7 +35,7 @@ tags:
 - melody
 - soundtrack
 - voice_enabled
-i18n_source: 3d9f2012b42a
+i18n_source: '3d9f2012b42a'
 ---
 O Udio produz música com foco na qualidade do áudio e no tratamento das letras. Você descreve uma canção ou fornece a letra, e o Udio gera trechos que podem ser ampliados até virar faixas completas, remixados e editados seção por seção. Os usuários gostavam dos vocais realistas e do controle sobre a estrutura; a ferramenta tem sido usada para ideias de composição, demos e entretenimento.
 

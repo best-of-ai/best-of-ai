@@ -12,9 +12,9 @@ install: 'Run claude plugin marketplace add ./ then claude plugin install stop-t
 price: 'Free'
 open_source: true
 license: 'MIT'
-stars: 4264
-stars_this_week: 54
-stars_updated: '2026-12-17'
+stars: 4280
+stars_this_week: 12
+stars_updated: '2026-12-26'
 rank: 5
 date: '2026-11-08'
 tags: [hooks, guardrails, scope, codex]

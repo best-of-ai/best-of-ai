@@ -12,11 +12,11 @@ install: 'See the repository README for install steps.'
 price: 'Free'
 open_source: true
 license: 'MIT'
-stars: 215214
-stars_this_week: 5267
-stars_updated: '2026-12-17'
+stars: 220157
+stars_this_week: 3562
+stars_updated: '2026-12-26'
 rank: 10
 date: '2026-11-04'
 tags: [development, simplicity, code-quality]
-i18n_source: 'dac91bd78051'
+i18n_source: '73fafd22e5e4'
 ---

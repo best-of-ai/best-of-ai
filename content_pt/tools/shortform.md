@@ -28,7 +28,7 @@ tags:
 - solution
 - saas
 - online
-i18n_source: 5a199d81e2a8
+i18n_source: '5a199d81e2a8'
 ---
 
 Shortform fica entre um resumo curto e o livro completo. Cada guia apresenta as ideias de um livro em profundidade, acrescenta análises que o comparam com outras obras e inclui exercícios para ajudar leitores a aplicar as lições. Os leitores podem usá-los para decidir o que ler por inteiro ou revisar um livro já concluído.

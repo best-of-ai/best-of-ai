@@ -19,9 +19,10 @@ alternatives:
   - sunsama
   - morgen
   - calendly
+  - bond-ai
 date: '2025-09-21'
 tags: [scheduling, productivity, calendar, time_management, meetings, appointments, booking, availability, planning, powerful]
-i18n_source: '46d27cae6061'
+i18n_source: '97f9d7a9688b'
 ---
 
 Motion essaie de t'enlever la planification des mains. Tu ajoutes des tâches avec échéances, durées et priorités, tu connectes ton agenda, et Motion place chaque tâche dans un créneau libre. Si une réunion s'ajoute ou si une tâche déborde, il reconstruit le planning automatiquement pour que tu voies toujours un plan réaliste de la journée. Le but est de protéger le temps de concentration et de tenir les échéances sans réarranger sans cesse à la main.

@@ -12,11 +12,11 @@ install: 'Ask your agent to install LCU from the latest release, following docs/
 price: 'Free'
 open_source: true
 license: 'MIT'
-stars: 2646
-stars_this_week: 55
-stars_updated: '2026-12-17'
+stars: 2659
+stars_this_week: 10
+stars_updated: '2026-12-26'
 rank: 5
 date: '2026-11-08'
 tags: [computer-use, accessibility, automation, desktop]
-i18n_source: '923ea1d8c023'
+i18n_source: 'eb6492064700'
 ---

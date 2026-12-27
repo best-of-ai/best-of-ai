@@ -21,9 +21,10 @@ alternatives:
   - deepinfra
   - fal-ai
   - baseten
+  - createos-sandbox
 date: '2025-06-15'
 tags: [developer_tools, code_generation, infrastructure, deployment, development, devops, ci_cd, cloud, api, open_source, cloud_based, image_based]
-i18n_source: '5b214030e133'
+i18n_source: '09891d0e94fa'
 ---
 
 Workers AI acerca la inferencia de modelos a los usuarios. Un desarrollador escribe un Cloudflare Worker, llama a un modelo mediante un binding o la API REST, y Cloudflare lo ejecuta en GPU de sus centros de datos de todo el mundo. No hay servidores que gestionar y la plataforma escala automáticamente.

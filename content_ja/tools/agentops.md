@@ -17,9 +17,10 @@ alternatives:
   - helicone
   - braintrust
   - wandb-weave
+  - switch-ai
 date: '2026-06-15'
 tags: [developer_tools, code_generation, infrastructure, deployment, development, devops, ci_cd, cloud, api, integrations, easy_to_use]
-i18n_source: '9ef6ba960ae3'
+i18n_source: 'aaea080e2437'
 ---
 
 AgentOpsが扱うのは、AIエージェントに特有の問題です。エージェントは判断を何度も行い、ツールを呼び出し、モデルへのリクエストをつなぐため、失敗の理由が分かりにくくなります。数行のコードを足すと、開発者は各セッションを記録でき、基盤はプロンプト、モデルの応答、ツール呼び出し、エラーの時系列を示します。再現画面では、エージェントが何をしたかをそのままたどれるので、ループした理由、事実と違う内容を返した理由、最後まで終わらなかった理由を見つけやすくなります。

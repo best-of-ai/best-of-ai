@@ -19,9 +19,10 @@ alternatives:
   - openclaw
   - chatgpt-work
   - hermes-agent
+  - mira-ai
 date: '2026-09-29'
 tags: [ai_agent, automation, autonomous, ai_assistants, agents, task_automation, agentic, productivity, plugins, background_agent]
-i18n_source: 'd058e9a88f2b'
+i18n_source: '7312f42b8a42'
 ---
 Dots erweitern ChatGPT von einem Werkzeug, das du öffnest, zu einem Assistenten, der kontinuierlich arbeitet. Jeder Dot verfügt über einen eigenen Cloud-Computer mit Browser und kann Aufgaben auf Websites und in Apps ausführen, ohne dein Gerät zu beanspruchen. Du gibst Ziele vor – etwa den Posteingang im Blick zu behalten, Meetings vorzubereiten oder ein Projekt zu überwachen. Der Agent arbeitet im Hintergrund und meldet sich, wenn er Eingaben benötigt. Mit der Zeit lernt er aus deinem Feedback.
 

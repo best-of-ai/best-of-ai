@@ -33,7 +33,7 @@ tags:
 - navigation
 - geo
 - customizable
-i18n_source: 1f71deff2828
+i18n_source: '1f71deff2828'
 ---
 Yelp construiu seu negócio com base em avaliações. Usuários relatam experiências em restaurantes, serviços residenciais, consultórios médicos e outros negócios locais, dão notas e enviam fotos. Os resultados de busca combinam avaliações, distância, preço e filtros, como aberto agora ou para viagem, ajudando as pessoas a escolher. Nos Estados Unidos, é uma das principais fontes de recomendações de restaurantes e serviços.
 

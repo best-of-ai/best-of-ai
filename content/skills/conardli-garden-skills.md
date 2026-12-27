@@ -12,9 +12,9 @@ install: 'Install with the skills CLI through npx, or add the Claude Code plugin
 price: 'Free'
 open_source: true
 license: 'MIT'
-stars: 16878
-stars_this_week: 346
-stars_updated: '2026-12-17'
+stars: 17187
+stars_this_week: 240
+stars_updated: '2026-12-26'
 rank: 7
 date: '2026-11-08'
 tags: [design, video, frontend, image-generation]

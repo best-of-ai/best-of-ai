@@ -34,7 +34,7 @@ tags:
 - citations
 - discovery
 - synthesis
-i18n_source: d8c674f2293d
+i18n_source: 'd8c674f2293d'
 ---
 
 Perplexity é útil para pesquisa porque mostra as fontes. Cada resposta inclui citações numeradas para as páginas usadas, permitindo abrir os links e conferir afirmações antes de confiar nelas. Você pode limitar buscas a determinados tipos de fonte, como artigos acadêmicos, e continuar com perguntas que se baseiam nas anteriores. Isso oferece um ponto de partida mais rápido que uma lista de resultados para questões que exigem várias fontes.

@@ -27,7 +27,7 @@ tags:
 - solution
 - saas
 - online
-i18n_source: 7f7c1df0e88a
+i18n_source: '7f7c1df0e88a'
 ---
 
 Seu simulador reproduz uma transação com parâmetros ou código alterados sem gastar gas. O depurador rastreia a execução etapa por etapa. Virtual TestNets cria bifurcações do estado da rede principal para testes, e alertas monitoram eventos de contratos.

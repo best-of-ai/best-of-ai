@@ -35,7 +35,7 @@ tags:
 - real_time
 - templates
 - fast
-i18n_source: 0cd73ac2f34c
+i18n_source: '0cd73ac2f34c'
 ---
 Zety orienta candidatos na criação de currículos. Você escolhe um modelo, responde a perguntas sobre experiência e formação e vê uma prévia que é atualizada enquanto digita. O criador sugere descrições de responsabilidades e habilidades, o que ajuda quando é difícil encontrar as palavras certas, e formata tudo para baixar em PDF ou Word. Também cria cartas de apresentação e oferece uma biblioteca de guias e exemplos para diferentes setores.
 

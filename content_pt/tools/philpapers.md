@@ -27,7 +27,7 @@ tags:
 - citations
 - peer_review
 - university
-i18n_source: f90fb4295e3c
+i18n_source: 'f90fb4295e3c'
 ---
 
 Usuários navegam por categorias, pesquisam artigos e configuram alertas. Muitas entradas incluem links para versões de acesso aberto. Editores voluntários organizam as categorias.

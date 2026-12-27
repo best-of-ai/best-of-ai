@@ -35,7 +35,7 @@ tags:
 - open_source
 - collaboration
 - cloud_based
-i18n_source: 0ed16fdae07e
+i18n_source: '0ed16fdae07e'
 ---
 Zilliz Cloud oferece Milvus como serviço. As equipes não precisam operar os próprios clusters e recebem um banco de dados gerenciado para embeddings, com recursos como escalabilidade automática, backups e controles de segurança. A solução oferece suporte a buscas para recomendações, recuperação em aplicações de IA e similaridade de imagens ou áudio.
 

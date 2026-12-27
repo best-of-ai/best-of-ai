@@ -28,7 +28,7 @@ tags:
 - tool
 - service
 - solution
-i18n_source: 482fa71e821f
+i18n_source: '482fa71e821f'
 ---
 
 Pix4D é um software de fotogrametria. Fotos tiradas por drone ou câmera são processadas para criar ortomosaicos, modelos digitais de superfície e malhas 3D com coordenadas precisas, permitindo medir distâncias, áreas e volumes nos resultados.

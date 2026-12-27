@@ -27,7 +27,7 @@ tags:
 - service
 - solution
 - saas
-i18n_source: 35356015b369
+i18n_source: '35356015b369'
 ---
 
 Usuários criam modelos com conexões, armaduras e parafusos e, depois, produzem desenhos e dados de fabricação. O software exporta dados para máquinas CNC. A colaboração funciona por meio de IFC e ferramentas na nuvem.

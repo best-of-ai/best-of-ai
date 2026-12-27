@@ -12,11 +12,11 @@ install: 'See the repository README for setup instructions.'
 price: 'Free'
 open_source: true
 license: 'MIT'
-stars: 1174
-stars_this_week: 0
-stars_updated: '2026-12-17'
+stars: 1176
+stars_this_week: 2
+stars_updated: '2026-12-26'
 rank: 4
 date: '2026-11-08'
 tags: [aws, cloud, infrastructure]
-i18n_source: 'cce1321cccd6'
+i18n_source: '1788a197a92d'
 ---

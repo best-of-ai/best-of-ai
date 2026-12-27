@@ -18,6 +18,7 @@ alternatives:
   - cloudflare-kitesurf
   - glasshand
   - volcano-kong
+  - createos-sandbox
 date: '2025-09-21'
 tags: [ai_agent, automation, autonomous, ai_assistants, agents, multi_agent, task_automation, orchestration, agentic, cloud_based, secure]
 ---

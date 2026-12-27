@@ -12,9 +12,9 @@ install: 'In Claude Code run /plugin marketplace add nicobailon/visual-explainer
 price: 'Free'
 open_source: true
 license: 'MIT'
-stars: 11798
-stars_this_week: 0
-stars_updated: '2026-12-17'
+stars: 11947
+stars_this_week: 116
+stars_updated: '2026-12-26'
 rank: 7
 date: '2026-02-16'
 tags: [diagrams, html, code-review]

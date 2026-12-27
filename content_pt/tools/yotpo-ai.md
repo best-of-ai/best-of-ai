@@ -33,7 +33,7 @@ tags:
 - conversions
 - customizable
 - analytics
-i18n_source: 84388194f7be
+i18n_source: '84388194f7be'
 ---
 Yotpo ajuda lojas online a conquistar confiança e incentivar novas compras. A plataforma coleta avaliações com fotos, exibe-as nas páginas de produtos e nos resultados de busca e administra programas de fidelidade e ofertas de indicação. Ferramentas de SMS e e-mail ampliam as ações de marketing.
 

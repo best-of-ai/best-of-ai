@@ -20,9 +20,10 @@ alternatives:
   - openrouter
   - vercel-ai-platform
   - eden-ai
+  - otari
 date: '2026-07-17'
 tags: [developer_tools, code_generation, infrastructure, deployment, development, devops, ci_cd, cloud, api, cloud_based, analytics, model_based]
-i18n_source: '76831d31774b'
+i18n_source: '9f4dfce9973b'
 ---
 
 AI Gatewayは、言語モデルへの呼び出しのプロキシです。開発者はアプリのリクエストをプロバイダではなくCloudflareのURLへ向け、ゲートウェイは内容を記録しながら転送します。これでOpenAI、Anthropic、Googleなどのプロバイダをまたいだリクエスト、トークン、費用、エラーのダッシュボードが得られます。

@@ -24,6 +24,7 @@ alternatives:
 - gemini-omni
 - seedance-io
 - magi2-ai
+- wandvideo
 date: '2026-07-17'
 tags:
 - video_generation
@@ -37,7 +38,7 @@ tags:
 - clips
 - voice_enabled
 - model_based
-i18n_source: '562152ba8636'
+i18n_source: '0961e1561600'
 ---
 
 Veo 3 erzeugt kurze Videoclips mit Ton aus Text- oder Bildprompts. Frühere Videomodelle waren stumm und erforderten eine separate Audiobearbeitung. Veo 3 erzeugt Sprache, Effekte und Musik passend zur Handlung, wodurch Clips vollständiger wirken.

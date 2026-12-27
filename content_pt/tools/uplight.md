@@ -30,7 +30,7 @@ tags:
 - service
 - solution
 - saas
-i18n_source: bf3bd7c79eed
+i18n_source: 'bf3bd7c79eed'
 ---
 Uplight ajuda concessionárias a se comunicar com clientes e gerenciar a demanda. A plataforma combina dados sobre o consumo de residências e empresas com ferramentas para mensagens personalizadas, relatórios de energia residencial, programas de termostatos inteligentes e ofertas de aparelhos eficientes. O objetivo é reduzir a demanda nos horários de pico e ajudar os clientes a diminuir as contas, reduzindo a necessidade de construir capacidade nova e cara.
 

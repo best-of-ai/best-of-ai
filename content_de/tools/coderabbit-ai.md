@@ -19,9 +19,10 @@ alternatives:
   - github-copilot
   - bito-ai
   - codiga
+  - openqodex
 date: '2025-09-21'
 tags: [code_generation, developer_tools, productivity, coding, programming, autocomplete, debugging, refactoring, ide, collaboration, integrations, secure]
-i18n_source: '9600597ac0f1'
+i18n_source: '4b5cd1981276'
 ---
 
 CodeRabbit übernimmt eine erste Prüfung. Öffnet ein Entwickler einen Pull Request, liest das Tool den Diff samt umgebendem Code, fasst die Änderung zusammen und kommentiert mögliche Fehler, fehlende Tests, Sicherheitsprobleme und Stilfragen. Entwickler können auf Kommentare antworten und Erklärungen oder Korrekturen anfordern – so wird die Prüfung zum Dialog.

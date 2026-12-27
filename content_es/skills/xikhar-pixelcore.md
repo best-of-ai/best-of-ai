@@ -12,11 +12,11 @@ install: 'Run npx skills add xikhar/pixelcore, add -g for every project, or -a c
 price: 'Free'
 open_source: true
 license: 'MIT'
-stars: 3136
-stars_this_week: 1689
-stars_updated: '2026-12-17'
+stars: 3720
+stars_this_week: 454
+stars_updated: '2026-12-26'
 rank: 5
 date: '2026-12-04'
 tags: [pixel-art, game-art, animation]
-i18n_source: 'a895d26eb523'
+i18n_source: 'd524b73af3ca'
 ---

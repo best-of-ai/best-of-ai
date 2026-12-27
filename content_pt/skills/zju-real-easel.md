@@ -12,11 +12,11 @@ install: 'Clone the repo and run bash setup.sh (or setup.ps1 on Windows).'
 price: 'Free'
 open_source: true
 license: 'Apache-2.0'
-stars: 5446
-stars_this_week: 168
-stars_updated: '2026-12-17'
+stars: 5636
+stars_this_week: 148
+stars_updated: '2026-12-26'
 rank: 6
 date: '2026-11-08'
 tags: [social-media, content, publishing, trends]
-i18n_source: '2b8c82bdd564'
+i18n_source: 'e6b2a2fd744b'
 ---

@@ -20,9 +20,11 @@ alternatives:
   - front
   - boomerang
   - glassmail
+  - bond-ai
+  - inflow-ai
 date: '2025-09-21'
 tags: [email, productivity, writing, communication, inbox, email_management, drafting, scheduling, follow_up, fast]
-i18n_source: '807f18857145'
+i18n_source: 'c28cbc7884ff'
 ---
 
 Superhuman se hizo conocido como el cliente de correo más rápido. Está diseñado para procesar la bandeja de entrada con el teclado, con comandos para archivar, responder, posponer y crear recordatorios, y todo carga al instante. La interfaz es mínima, con secciones de Split Inbox que separan el correo importante de los boletines y las notificaciones. Funciones como enviar más tarde, recordatorios de seguimiento, estados de lectura y una paleta de comandos forman parte del flujo de trabajo.

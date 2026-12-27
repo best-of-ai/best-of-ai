@@ -12,11 +12,11 @@ install: 'Run npx modern-web-guidance@latest install in your project. The same C
 price: 'Free'
 open_source: true
 license: 'Apache-2.0'
-stars: 31032
-stars_this_week: 0
-stars_updated: '2026-12-17'
+stars: 31844
+stars_this_week: 632
+stars_updated: '2026-12-26'
 rank: 8
 date: '2026-03-23'
 tags: [web-platform, frontend, browser-compatibility]
-i18n_source: 'f78e6fe2d903'
+i18n_source: '21e2e51e3219'
 ---

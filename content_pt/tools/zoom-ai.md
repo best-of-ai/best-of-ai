@@ -34,7 +34,7 @@ tags:
 - video_calls
 - recap
 - real_time
-i18n_source: 6a3008da06a1
+i18n_source: '6a3008da06a1'
 ---
 AI Companion é a assistente integrada às ferramentas de reunião, chat, telefone e documentos do Zoom. Seu recurso mais usado é o resumo de reunião: ela acompanha a chamada, produz uma transcrição e registra os principais pontos e itens de ação, que podem ser compartilhados com os participantes assim que a reunião termina. Se você entrar atrasado, ela pode resumir o que já foi discutido. Também responde a perguntas sobre uma reunião em andamento, como o que foi decidido sobre determinado assunto alguns minutos antes.
 

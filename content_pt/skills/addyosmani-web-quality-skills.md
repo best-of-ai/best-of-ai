@@ -18,9 +18,9 @@ install: See the repository README for setup instructions.
 price: Free
 open_source: true
 license: MIT
-stars: 3321
-stars_this_week: 59
-stars_updated: '2026-12-17'
+stars: 3374
+stars_this_week: 41
+stars_updated: '2026-12-26'
 rank: 5
 date: '2026-11-08'
 tags:
@@ -28,5 +28,5 @@ tags:
 - accessibility
 - lighthouse
 - core-web-vitals
-i18n_source: '420d71be1ba6'
+i18n_source: 'ce44bb615f6e'
 ---

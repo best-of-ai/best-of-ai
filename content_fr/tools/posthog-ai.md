@@ -18,9 +18,10 @@ alternatives:
   - plausible
   - fullstory
   - hotjar-ai
+  - altertable
 date: '2025-09-21'
 tags: [data_analysis, analytics, business, insights, visualization, data_science, reporting, dashboards, sql, open_source, community_driven]
-i18n_source: 'a890c2fa15fb'
+i18n_source: '7eb6bd2842b9'
 ---
 
 PostHog regroupe les outils dont les équipes produit se servent pour comprendre et améliorer leur logiciel. Après avoir ajouté son SDK, on peut suivre des événements, construire des tunnels et des graphiques de rétention, regarder des enregistrements de session, lancer des expériences, publier des fonctions progressivement avec des flags, recueillir des retours via des enquêtes et analyser les données en SQL. Avoir tout cela dans un seul produit, avec un jeu de données partagé, évite le coût et la complexité d'assembler plusieurs outils.

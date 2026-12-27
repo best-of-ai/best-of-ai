@@ -12,9 +12,9 @@ install: 'Copy skill/motion-design into ~/.claude/skills/.'
 price: 'Free'
 open_source: true
 license: 'MIT'
-stars: 966
-stars_this_week: 22
-stars_updated: '2026-12-17'
+stars: 986
+stars_this_week: 16
+stars_updated: '2026-12-26'
 rank: 4
 date: '2026-11-08'
 tags: [motion-design, video, ffmpeg, playwright]

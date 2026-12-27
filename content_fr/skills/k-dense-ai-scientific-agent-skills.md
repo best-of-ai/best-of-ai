@@ -12,13 +12,13 @@ install: 'Install with npx skills add K-Dense-AI/scientific-agent-skills, or by 
 price: 'Free'
 open_source: true
 license: 'MIT'
-stars: 60837
-stars_this_week: 759
-stars_updated: '2026-12-17'
+stars: 61844
+stars_this_week: 783
+stars_updated: '2026-12-26'
 rank: 9
 date: '2026-11-04'
 tags: [science, research, bioinformatics]
-i18n_source: 'a34136b02663'
+i18n_source: 'f47e13539406'
 ---
 Ce dépôt regroupe les skills suivants :
 

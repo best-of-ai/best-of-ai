@@ -20,9 +20,12 @@ alternatives:
   - cline
   - herdr
   - windsurf
+  - paradev
+  - mira-ai
+  - zots
 date: '2025-09-21'
 tags: [developer_tools, code_generation, infrastructure, deployment, development, devops, ci_cd, cloud, api, nlp]
-i18n_source: '7afcba42448f'
+i18n_source: '4de601be083c'
 ---
 
 Warpはコマンドラインインターフェースを作り直したターミナルです。コマンドとその出力が1つのブロックとして表示され、コピー、共有、検索、折りたたみができます。入力欄はテキストエディタのように動き、カーソル移動、複数カーソル、オートコンプリートを使えます。シェル自体はそのままなので、従来のシェルをとっつきにくく感じる人にも使いやすくなります。

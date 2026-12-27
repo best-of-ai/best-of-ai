@@ -28,7 +28,7 @@ tags:
 - enhancement
 - manipulation
 - fast
-i18n_source: dd24895b29a8
+i18n_source: 'dd24895b29a8'
 ---
 
 Fotógrafos importam cartões de memória, visualizam prévias em alta velocidade e marcam as imagens escolhidas. A edição de metadados IPTC e os modelos aceleram a criação de legendas. Depois, as fotos seguem para Lightroom ou Photoshop para edição.

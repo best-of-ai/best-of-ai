@@ -29,7 +29,7 @@ tags:
 - discovery
 - synthesis
 - free_tier
-i18n_source: cb502db2d31f
+i18n_source: 'cb502db2d31f'
 ---
 
 Pesquisadores buscam por autor, objeto ou tema e exportam referências para BibTeX e outros formatos. O serviço mostra citações e métricas e fornece links para o texto completo quando disponível. Bibliotecas e observatórios também usam sua API.

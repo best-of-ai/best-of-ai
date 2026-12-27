@@ -12,13 +12,13 @@ install: 'Run npx @orchestra-research/ai-research-skills, which auto-detects sup
 price: 'Free'
 open_source: true
 license: 'MIT'
-stars: 15296
-stars_this_week: 152
-stars_updated: '2026-12-17'
+stars: 15470
+stars_this_week: 135
+stars_updated: '2026-12-26'
 rank: 7
 date: '2026-11-04'
 tags: [ai-research, machine-learning]
-i18n_source: 'ad1e99fc31ba'
+i18n_source: '7f76ca5888d7'
 ---
 Este repositório reúne as seguintes skills:
 

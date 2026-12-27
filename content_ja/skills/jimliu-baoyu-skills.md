@@ -12,13 +12,13 @@ install: 'Install via npx skills add jimliu/baoyu-skills, or copy individual ski
 price: 'Free'
 open_source: true
 license: 'MIT'
-stars: 28488
-stars_this_week: 193
-stars_updated: '2026-12-17'
+stars: 28751
+stars_this_week: 205
+stars_updated: '2026-12-26'
 rank: 8
 date: '2026-11-04'
 tags: [content-creation, design, publishing]
-i18n_source: '1ae6e1e97570'
+i18n_source: '5c10891c761b'
 ---
 このリポジトリには次のスキルが含まれています。
 

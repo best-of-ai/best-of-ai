@@ -34,7 +34,7 @@ tags:
 - open_source
 - free_tier
 - secure
-i18n_source: 496eb099a7a0
+i18n_source: '496eb099a7a0'
 ---
 Upscayl torna a ampliação de imagens com IA acessível a qualquer pessoa. Você arrasta uma imagem de baixa resolução, escolhe um modelo e o aplicativo a amplia duas, três ou quatro vezes, acrescentando detalhes e salvando o resultado no computador. Inclui modelos ajustados para fotos em geral, arte digital e nitidez, além de processamento em lote para vários arquivos. Como funciona no próprio equipamento, não há cobrança por imagem e os arquivos permanecem privados.
 

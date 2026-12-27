@@ -20,6 +20,7 @@ alternatives:
 - heap
 - hotjar-ai
 - glassbox
+- altertable
 date: '2025-09-21'
 tags:
 - data_analysis
@@ -33,7 +34,7 @@ tags:
 - sql
 - collaboration
 - fast
-i18n_source: '38ecc1dc6f66'
+i18n_source: '117f265c1aa9'
 ---
 
 Amplitude hilft Produktteams zu verstehen, was Nutzer:innen tatsächlich tun. Du richtest deine App oder Website so ein, dass sie Ereignisse meldet, etwa eine Registrierung, einen Klick oder einen abgeschlossenen Kauf. Amplitude macht daraus Trichter, Bindungskurven, Nutzungspfade und Kohorten. Damit lässt sich zum Beispiel erkennen, an welcher Stelle neue Nutzer:innen abspringen und welche Funktionen sie zurückbringen. Produktmanager:innen, Designer:innen und Datenanalyst:innen nutzen Amplitude in kleinen Start-ups ebenso wie in großen Unternehmen.

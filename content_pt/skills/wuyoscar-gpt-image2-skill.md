@@ -12,11 +12,11 @@ install: 'See the repository README for setup instructions.'
 price: 'Free'
 open_source: true
 license: 'MIT'
-stars: 6373
-stars_this_week: 54
-stars_updated: '2026-12-17'
+stars: 6414
+stars_this_week: 32
+stars_updated: '2026-12-26'
 rank: 6
 date: '2026-11-08'
 tags: [image-generation, prompts, gpt-image, cli]
-i18n_source: '6f9c6d39752f'
+i18n_source: '90a32c377723'
 ---

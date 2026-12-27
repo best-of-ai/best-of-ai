@@ -12,13 +12,13 @@ install: 'See the repository README for setup instructions.'
 price: 'Free'
 open_source: false
 license: 'CC BY-NC-SA 4.0'
-stars: 15086
-stars_this_week: 487
-stars_updated: '2026-12-17'
+stars: 15575
+stars_this_week: 380
+stars_updated: '2026-12-26'
 rank: 7
 date: '2026-11-08'
 tags: [academic, research, paper-writing, chinese]
-i18n_source: '5258b611aa23'
+i18n_source: '9d0262d9c2c5'
 ---
 このリポジトリには次のスキルが含まれます。
 

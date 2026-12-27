@@ -28,7 +28,7 @@ tags:
 - mortgage
 - valuation
 - market_data
-i18n_source: d06e8ab608e8
+i18n_source: 'd06e8ab608e8'
 ---
 
 Matterport captura espaços em 3D. Uma câmera ou celular escaneia um imóvel, e o software reúne os dados em um modelo navegável: uma visita virtual em que as pessoas podem percorrer cômodos, fazer medições e consultar plantas baixas. Corretores usam o serviço para apresentar imóveis, e outros profissionais o usam para documentar locais.

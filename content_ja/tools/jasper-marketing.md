@@ -19,9 +19,10 @@ alternatives:
   - copy-ai
   - writesonic
   - phrasee
+  - dfirst
 date: '2025-09-21'
 tags: [marketing, business, campaigns, growth, promotion, demand_generation, brand, digital_marketing, roi, collaboration, enterprise, voice_enabled]
-i18n_source: 'a929e3aadd20'
+i18n_source: 'a007aa4198f5'
 ---
 
 マーケティングプラットフォームとしてのJasperは、ブリーフから完成したキャンペーンまでの全工程を速めることを目指しています。マーケターはブランドボイス、オーディエンス、製品情報を一度定義すれば、そのガイドラインに沿ったブログ記事、SNS投稿、広告、メール、ランディングページを生成できます。キャンペーンツールは、ローンチに合わせたコンテンツの計画、チャネルごとのメッセージの調整、バージョンの整理を助けます。

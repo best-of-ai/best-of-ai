@@ -31,7 +31,7 @@ tags:
 - search
 - retrieval
 - powerful
-i18n_source: d858b6e4ff83
+i18n_source: 'd858b6e4ff83'
 ---
 
 remio reúne em um só lugar o que você lê e escreve e permite fazer perguntas sobre esse conteúdo. Indexa anotações, arquivos e páginas visitadas e responde a perguntas como de onde veio uma ideia ou o que dizia um documento, com links para a fonte.

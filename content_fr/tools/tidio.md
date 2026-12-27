@@ -19,9 +19,10 @@ alternatives:
   - chatbase
   - kommunicate
   - landbot
+  - gleap
 date: '2025-01-01'
 tags: [customer_support, chatbot, business, help_desk, support, ticketing, live_chat, service, resolution, collaboration, enterprise, customizable]
-i18n_source: 'e29360f77bbc'
+i18n_source: '6b7b55f95a55'
 ---
 
 Tidio vise les petites boutiques en ligne qui veulent répondre vite aux clients sans une grande équipe de support. Un widget de chat sur le site permet aux visiteurs de poser des questions, et l'outil rassemble les messages du chat, de l'e-mail et des réseaux dans une seule boîte. Des flux de chatbot visuels gèrent des tâches courantes, comme collecter des coordonnées, recommander des produits et relancer les paniers abandonnés.

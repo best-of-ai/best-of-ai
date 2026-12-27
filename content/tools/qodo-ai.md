@@ -20,6 +20,8 @@ alternatives:
   - bito-ai
   - sonarqube
   - codacy
+  - revolte
+  - openqodex
 date: '2025-09-21'
 tags: [code_generation, developer_tools, productivity, coding, programming, autocomplete, debugging, refactoring, ide, integrations]
 ---

@@ -12,9 +12,9 @@ install: 'See the repository README for setup instructions.'
 price: 'Free'
 open_source: true
 license: 'MIT'
-stars: 3735
-stars_this_week: 75
-stars_updated: '2026-12-17'
+stars: 3796
+stars_this_week: 47
+stars_updated: '2026-12-26'
 rank: 5
 date: '2026-11-08'
 tags: [design, ux, product-design, process]

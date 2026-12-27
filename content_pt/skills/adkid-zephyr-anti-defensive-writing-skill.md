@@ -21,9 +21,9 @@ install: In Codex, run codex plugin marketplace add Adkid-Zephyr/anti-defensive-
 price: Free
 open_source: true
 license: MIT
-stars: 8218
-stars_this_week: 315
-stars_updated: '2026-12-17'
+stars: 8494
+stars_this_week: 215
+stars_updated: '2026-12-26'
 rank: 6
 date: '2026-11-08'
 tags:
@@ -31,7 +31,7 @@ tags:
 - paper-writing
 - editing
 - codex
-i18n_source: 'd9ae4e9cc1e8'
+i18n_source: '864c98d50176'
 ---
 Este repositório reúne as seguintes skills:
 

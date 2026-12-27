@@ -28,7 +28,7 @@ tags:
 - solution
 - saas
 - online
-i18n_source: 778b1483c4a9
+i18n_source: '778b1483c4a9'
 ---
 
 Notarize levou o reconhecimento notarial para a internet. A pessoa envia um documento, confirma a identidade digitalizando um documento oficial e respondendo a perguntas, participa de uma videochamada com um tabelião comissionado e assina digitalmente. O tabelião aplica um selo digital, e o documento é armazenado com segurança, permitindo realizar de casa um processo que antes exigia atendimento presencial.

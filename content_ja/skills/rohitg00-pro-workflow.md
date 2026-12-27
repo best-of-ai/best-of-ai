@@ -12,11 +12,11 @@ install: 'See the repository README for setup instructions.'
 price: 'Free'
 open_source: true
 stars: 2994
-stars_this_week: 7
-stars_updated: '2026-12-17'
+stars_this_week: 0
+stars_updated: '2026-12-26'
 rank: 5
 date: '2026-11-08'
 tags: [memory, worktrees, agent-teams, workflow]
-i18n_source: 'e9101d5feeab'
+i18n_source: 'e2f47e380c9d'
 ---
 

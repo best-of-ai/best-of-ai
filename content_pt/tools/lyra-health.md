@@ -31,7 +31,7 @@ tags:
 - patient
 - ehr
 - telemedicine
-i18n_source: 7805318bf354
+i18n_source: '7805318bf354'
 ---
 
 A Lyra oferece atendimento de saúde mental patrocinado por empregadores. Os funcionários fazem uma avaliação e são encaminhados a um profissional da rede de especialistas da Lyra, com opções de terapia, orientação, gestão de medicamentos e programas digitais. O empregador paga o benefício, então o funcionário pode ter pouco ou nenhum custo direto para um número determinado de sessões.

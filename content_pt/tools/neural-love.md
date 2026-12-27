@@ -34,7 +34,7 @@ tags:
 - manipulation
 - machine_learning
 - image_based
-i18n_source: 02a84030332f
+i18n_source: '02a84030332f'
 ---
 
 Neural.love combina ferramentas de criação e restauração em um aplicativo web. O gerador cria imagens a partir de prompts de texto com diferentes modelos e estilos, enquanto as ferramentas de aprimoramento melhoram imagens existentes. A ampliação aumenta a resolução, a redução de ruído limpa fotos granuladas e a restauração repara arranhões e cores desbotadas em fotografias antigas de família. O aprimoramento facial pode deixar retratos mais nítidos, e a colorização adiciona cor a imagens em preto e branco.

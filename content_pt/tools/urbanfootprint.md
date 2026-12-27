@@ -31,7 +31,7 @@ tags:
 - security
 - mobile_app
 - image_based
-i18n_source: da7738bc45e8
+i18n_source: 'da7738bc45e8'
 ---
 Planejadores testam como mudanças no zoneamento ou novos empreendimentos afetam moradia, empregos e transporte. Os conjuntos de dados integrados abrangem lotes, demografia e mobilidade. Os resultados podem ser compartilhados como mapas e relatórios.
 

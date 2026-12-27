@@ -35,7 +35,7 @@ tags:
 - collaboration
 - enterprise
 - training
-i18n_source: 36fdc18f8fb3
+i18n_source: '36fdc18f8fb3'
 ---
 Writer atende grandes organizações que precisam manter os resultados da IA alinhados à marca e em conformidade. As equipes definem guias de estilo, terminologia e regras, aplicados pelo sistema enquanto as pessoas redigem, com verificações de afirmações e tom. Um grafo de conhecimento permite que a IA responda com base nos dados da empresa.
 

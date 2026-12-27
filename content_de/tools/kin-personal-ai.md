@@ -17,6 +17,7 @@ alternatives:
 - pi-ai
 - meta-ai
 - chatgpt
+- nico-ai
 date: '2025-01-01'
 tags:
 - ai_assistant
@@ -31,7 +32,7 @@ tags:
 - customizable
 - cloud_based
 - secure
-i18n_source: '2e2222a10ea6'
+i18n_source: '5ab96ecce655'
 ---
 
 Kin versteht sich als private persönliche KI. Nutzer:innen sprechen mit einem Assistenten, der sich an ihre Situation erinnert und in verschiedenen Lebensbereichen Orientierung bietet. Spezialisierte Berater:innen konzentrieren sich auf einzelne Themen. Im Laufe der Gespräche entsteht ein Profil, sodass sich die Hinweise auf bereits geteilte Informationen beziehen.

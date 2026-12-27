@@ -12,11 +12,11 @@ install: 'Clone the repo and follow the README.'
 price: 'Free'
 open_source: true
 license: 'MIT'
-stars: 4218
-stars_this_week: 13
-stars_updated: '2026-12-17'
+stars: 4226
+stars_this_week: 6
+stars_updated: '2026-12-26'
 rank: 5
 date: '2026-11-08'
 tags: [stocks, investing, research, supply-chain]
-i18n_source: '792acd8842e6'
+i18n_source: '526a6a42b536'
 ---

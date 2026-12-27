@@ -20,6 +20,7 @@ alternatives:
 - visme-ai
 - adobe-firefly
 - picsart-ai
+- playyy
 date: '2025-09-21'
 tags:
 - design
@@ -34,7 +35,7 @@ tags:
 - collaboration
 - free_tier
 - customizable
-i18n_source: 'b56e4033eea6'
+i18n_source: '7c9154f5a8d7'
 ---
 
 Mit Microsoft Designer erstellen Menschen schnell Grafiken. Du beschreibst dein Vorhaben – etwa eine Geburtstagseinladung oder ein Verkaufsbanner – und Designer schlägt mehrere Layouts mit Text, Bildern und Gestaltung vor, die du bearbeiten kannst. Vorlagen decken gängige Formate ab. Hintergrundentfernung und Größenänderung passen Entwürfe an verschiedene Plattformen an.

@@ -12,13 +12,13 @@ install: 'Add via the Claude Code marketplace with /plugin marketplace add trail
 price: 'Free'
 open_source: true
 license: 'CC-BY-SA-4.0'
-stars: 9001
-stars_this_week: 185
-stars_updated: '2026-12-17'
+stars: 9173
+stars_this_week: 134
+stars_updated: '2026-12-26'
 rank: 6
 date: '2026-11-04'
 tags: [security, code-review, audit]
-i18n_source: '8f42fa75676c'
+i18n_source: 'a06ce91c556f'
 ---
 このリポジトリには次のスキルが含まれます。
 

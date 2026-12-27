@@ -36,7 +36,7 @@ tags:
 - university
 - image_based
 - fast
-i18n_source: 2e4d937a3f27
+i18n_source: '2e4d937a3f27'
 ---
 
 ResearchRabbit ajuda pesquisadores a encontrar artigos que talvez não descobrissem por meio de buscas por palavras-chave. Você adiciona alguns trabalhos a uma coleção, e a ferramenta sugere estudos anteriores relacionados, trabalhos posteriores que os citam e artigos de autores conectados, mostrando as relações em grafos visuais. Quanto mais artigos você adiciona, mais específicas ficam as recomendações, como em um mecanismo de recomendação de pesquisa.

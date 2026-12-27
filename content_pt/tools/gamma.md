@@ -21,9 +21,10 @@ alternatives:
   - canva
   - slidesai
   - claude-slides
+  - playyy
 date: '2025-09-21'
 tags: [presentation, productivity, design, slides, communication, pitch_deck, storytelling, visual, templates, image_based, fast]
-i18n_source: 'd2a1f5bc9b28'
+i18n_source: '87f6a6d39aba'
 ---
 
 Gamma reinventou o formato das apresentações. Em vez de criar slides a partir de um modelo em branco, você descreve o que precisa, como uma apresentação de um produto novo ou uma aula sobre fotossíntese, e Gamma gera um conjunto completo de slides com texto, layout e imagens. O formato usa cartões flexíveis que se expandem e recolhem, tornando a apresentação mais parecida com um documento interativo; a ferramenta também cria documentos e sites de uma página.

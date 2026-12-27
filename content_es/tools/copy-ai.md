@@ -20,9 +20,10 @@ alternatives:
   - narrato
   - peppertype-ai
   - ai-writer
+  - dfirst
 date: '2025-09-21'
 tags: [writing, text_generation, productivity, content, editing, grammar, paraphrasing, ai_writing, drafting, collaboration, templates, fast]
-i18n_source: '862a303095fc'
+i18n_source: '53e8a48e00dc'
 ---
 
 Copy.ai surgió en la primera oleada de herramientas de escritura con IA. Elegías una plantilla, como una descripción de producto, un correo o un pie de foto para redes, respondías a unas cuantas preguntas y recibías varios borradores para editar. Gustó mucho a profesionales del marketing y a pequeñas empresas que necesitaban mucho texto en poco tiempo. Con el tiempo dejó de centrarse en generar textos sueltos y pasó a automatizar procesos de ventas y marketing.

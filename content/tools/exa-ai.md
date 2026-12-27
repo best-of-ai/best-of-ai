@@ -20,6 +20,8 @@ alternatives:
   - kagi
   - you-search
   - tabstack
+  - ateve
+  - taste-labs
 date: '2025-09-21'
 tags: [search, ai_assistant, discovery, information, query, web_search, answers, knowledge, retrieval, api_available]
 ---

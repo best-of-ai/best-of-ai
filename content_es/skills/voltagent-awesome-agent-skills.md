@@ -12,13 +12,13 @@ install: 'Browse skills through the officialskills.sh companion site, which link
 price: 'Free'
 open_source: true
 license: 'MIT'
-stars: 38178
-stars_this_week: 204
-stars_updated: '2026-12-17'
+stars: 38623
+stars_this_week: 346
+stars_updated: '2026-12-26'
 rank: 8
 date: '2026-11-04'
 tags: [directory, development, curated]
-i18n_source: 'c39c64083e04'
+i18n_source: '6e304d7111d0'
 ---
 Este repositorio agrupa los siguientes skills:
 

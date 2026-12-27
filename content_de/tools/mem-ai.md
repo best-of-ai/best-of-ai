@@ -20,6 +20,8 @@ alternatives:
 - obsidian-ai
 - logseq
 - readwise-reader
+- layerpx
+- inflow-ai
 date: '2025-01-01'
 tags:
 - knowledge_base
@@ -31,7 +33,7 @@ tags:
 - wiki
 - search
 - retrieval
-i18n_source: 'a7fa1322ce77'
+i18n_source: '3716a552dc34'
 ---
 
 Mem basiert auf der Idee, dass Notizen sich selbst organisieren sollten. Nutzer:innen speichern Gedanken, Besprechungsnotizen und Links ohne Ordnerwahl; das System verknüpft verwandte Inhalte und zeigt sie bei Bedarf an. Die Suche versteht Bedeutungen, sodass du nicht die genauen Wörter einer alten Idee kennen musst.

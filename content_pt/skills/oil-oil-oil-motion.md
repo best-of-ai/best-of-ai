@@ -12,12 +12,12 @@ install: 'Run npx skills add oil-oil/oil-motion, or ask your agent to install th
 price: 'Free'
 open_source: true
 license: 'MIT'
-stars: 3362
-stars_this_week: 114
-stars_updated: '2026-12-17'
+stars: 3429
+stars_this_week: 52
+stars_updated: '2026-12-26'
 rank: 5
 date: '2026-11-08'
 tags: [animation, web, scroll]
-i18n_source: 'cd794025b941'
+i18n_source: 'f54b68f3b979'
 ---
 

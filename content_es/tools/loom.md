@@ -17,9 +17,11 @@ alternatives:
   - supademo
   - descript-video
   - kapwing
+  - wandeo
+  - clueso
 date: '2025-09-21'
 tags: [video, creative, media, content, production, recording, streaming, publishing, video_creation, collaboration, fast]
-i18n_source: 'a984ea543eb9'
+i18n_source: '19d036646e8c'
 ---
 
 Loom sustituye muchas reuniones y correos largos por un vídeo corto. Pulsas grabar, muestras tu pantalla mientras hablas, y Loom sube el vídeo al instante y te da un enlace para compartir. Quienes lo ven pueden hacerlo a su ritmo, reaccionar con emojis, comentar en momentos concretos y obtener una transcripción automática. Se usa mucho para demostraciones de producto, informes de errores, incorporación de personal, comentarios y novedades para equipos distribuidos.

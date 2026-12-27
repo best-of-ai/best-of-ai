@@ -18,9 +18,10 @@ alternatives:
   - eden-ai
   - together-ai
   - vercel-ai-platform
+  - otari
 date: '2025-09-21'
 tags: [developer_tools, code_generation, infrastructure, deployment, development, devops, ci_cd, cloud, api, api_available, model_based]
-i18n_source: '0fc99a7fd800'
+i18n_source: 'e1e9fe5e877e'
 ---
 OpenRouter löst das Problem, Konten bei vielen KI-Anbietern verwalten zu müssen. Entwickler verwenden einen API-Schlüssel und einen Endpunkt und können jedes unterstützte Modell aufrufen, indem sie dessen Namen ändern. Das Anfrageformat entspricht der OpenAI-API. Eine gemeinsame Abrechnung mit Guthaben über mehrere Anbieter erleichtert das Ausprobieren neuer Modelle, auch solcher verschiedener Anbieter, die offene Modelle hosten.
 

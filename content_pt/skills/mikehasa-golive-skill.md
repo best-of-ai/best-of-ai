@@ -12,12 +12,12 @@ install: 'Run npx skills add https://github.com/mikehasa/golive-skill --skill go
 price: 'Free'
 open_source: true
 license: 'MIT'
-stars: 1711
-stars_this_week: 29
-stars_updated: '2026-12-17'
+stars: 1727
+stars_this_week: 12
+stars_updated: '2026-12-26'
 rank: 4
 date: '2026-11-08'
 tags: [deployment, hosting, launch, cloudflare]
-i18n_source: '86c84fd486bf'
+i18n_source: '03562255e1ef'
 ---
 

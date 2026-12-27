@@ -6,7 +6,7 @@ Content inventory, data models, and indexes for the bestofai.io directory.
 
 | Path | Count | Purpose |
 |---|---|---|
-| `content/tools/*.md` | ~2220 | One file per AI tool |
+| `content/tools/*.md` | ~2251 | One file per AI tool |
 | `content/professionals/*.md` | ~538 | Profession pages aggregating tools |
 | `content/categories/*.md` | ~142 | Auto-generated from `data/categories.yaml` |
 | `data/categories.yaml` | 142 entries | Source of truth for category slugs/names/order |

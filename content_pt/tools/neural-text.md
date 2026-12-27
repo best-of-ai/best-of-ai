@@ -33,7 +33,7 @@ tags:
 - serp
 - machine_learning
 - nlp
-i18n_source: 2f5cfec509db
+i18n_source: '2f5cfec509db'
 ---
 
 NeuralText é uma suíte de conteúdo para SEO. Usuários encontram palavras-chave, agrupam-nas por intenção, analisam os resultados para cada termo e criam briefings com temas e perguntas a abordar. Em seguida, o redator com IA produz artigos ou seções seguindo essas orientações.

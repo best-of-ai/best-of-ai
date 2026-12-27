@@ -29,7 +29,7 @@ tags:
 - solution
 - saas
 - online
-i18n_source: 0631d0b4fe51
+i18n_source: '0631d0b4fe51'
 ---
 
 The Batch é uma newsletter semanal gratuita para quem acompanha IA. Cada edição começa com uma carta de Andrew Ng, importante pesquisador e educador de IA, compartilhando sua perspectiva sobre um tema atual, como desenvolver com IA ou quais tendências importam. Depois, vêm notícias concisas sobre pesquisa, produtos, políticas e desenvolvimentos do setor, cada uma com explicação clara e links para fontes.

@@ -34,7 +34,7 @@ tags:
 - drafting
 - scheduling
 - follow_up
-i18n_source: 9a37d47ffbe8
+i18n_source: '9a37d47ffbe8'
 ---
 
 Mailchimp é um dos serviços de marketing por e-mail mais conhecidos. Você cria uma lista de contatos, monta e-mails com um editor de arrastar e soltar ou modelos e envia campanhas com relatórios de aberturas e cliques. Automações enviam séries de boas-vindas, lembretes de carrinho abandonado e mensagens de aniversário; formulários de inscrição e páginas de destino ajudam a aumentar a lista. O serviço também oferece recursos básicos de CRM, publicações em redes sociais e sites simples.

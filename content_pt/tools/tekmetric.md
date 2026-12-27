@@ -29,7 +29,7 @@ tags:
 - proposals
 - workflow
 - customizable
-i18n_source: cd79d25e87a9
+i18n_source: 'cd79d25e87a9'
 ---
 
 Consultores de serviço elaboram orçamentos, enviam inspeções digitais com fotos e coletam aprovações e pagamentos por mensagem ou e-mail. Relatórios mostram o número de veículos atendidos, o valor médio das ordens de serviço e a produtividade dos técnicos. Integrações conectam a ferramenta a fornecedores de peças e softwares contábeis.

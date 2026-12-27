@@ -18,6 +18,7 @@ alternatives:
   - openai-dots
   - gemini-spark
   - meta-muse
+  - mira-ai
 date: '2026-11-26'
 tags: [ai_agent, automation, autonomous, ai_assistants, agents, multi_agent, task_automation, orchestration, agentic, open_source, free_tier, community_driven]
 ---

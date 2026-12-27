@@ -18,9 +18,9 @@ install: Browse aitmpl.com, pick components, and run the install command it gene
 price: Free
 open_source: true
 license: MIT
-stars: 35090
-stars_this_week: 279
-stars_updated: '2026-12-17'
+stars: 35253
+stars_this_week: 127
+stars_updated: '2026-12-26'
 rank: 8
 date: '2026-11-08'
 tags:
@@ -28,5 +28,5 @@ tags:
 - cli
 - templates
 - hooks
-i18n_source: '9338526a17c7'
+i18n_source: 'bb434f31631f'
 ---

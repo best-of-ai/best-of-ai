@@ -33,7 +33,7 @@ tags:
 - multimodal
 - collaboration
 - image_based
-i18n_source: 6259ffd5573d
+i18n_source: '6259ffd5573d'
 ---
 ZOOOP reúne ferramentas generativas em uma única tela. O usuário cria imagens, vídeos e áudio, organiza tudo como um projeto e colabora com colegas. Agentes de IA podem operar a tela por meio de uma interface, o que é útil em fluxos automatizados.
 

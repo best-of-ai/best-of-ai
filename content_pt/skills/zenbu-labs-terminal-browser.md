@@ -12,11 +12,11 @@ install: 'Run curl -fsSL https://terminal-browser.sh/install | bash.'
 price: 'Free'
 open_source: true
 license: 'MIT'
-stars: 5425
-stars_this_week: 197
-stars_updated: '2026-12-17'
+stars: 5509
+stars_this_week: 65
+stars_updated: '2026-12-26'
 rank: 6
 date: '2026-11-08'
 tags: [browser, terminal, cli, plugin]
-i18n_source: '0d8bef3b3e21'
+i18n_source: '19cdb6e76bab'
 ---

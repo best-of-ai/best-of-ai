@@ -30,7 +30,7 @@ tags:
 - renewable_energy
 - esg
 - net_zero
-i18n_source: e0e1ec573c0a
+i18n_source: 'e0e1ec573c0a'
 ---
 
 Persefoni ajuda empresas a calcular e divulgar suas emissões de gases de efeito estufa. Reúne dados de contas de energia, viagens, compras e fornecedores, aplica fatores de emissão e calcula totais de emissões diretas, energia adquirida e cadeia de valor. O sistema mantém uma trilha de auditoria para que os números possam ser verificados.

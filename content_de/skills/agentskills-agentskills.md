@@ -12,11 +12,11 @@ install: 'Not installed directly; developers author their own SKILL.md files fol
 price: 'Free'
 open_source: true
 license: 'Apache-2.0 (code); CC-BY-4.0 (documentation)'
-stars: 28220
-stars_this_week: 191
-stars_updated: '2026-12-17'
+stars: 28449
+stars_this_week: 178
+stars_updated: '2026-12-26'
 rank: 8
 date: '2026-11-04'
 tags: [specification, open-standard]
-i18n_source: '7555ef4e455d'
+i18n_source: '30df3ddbcfbd'
 ---

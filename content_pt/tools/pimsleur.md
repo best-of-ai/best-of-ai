@@ -32,7 +32,7 @@ tags:
 - speaking
 - immersion
 - voice_enabled
-i18n_source: e0815c2f03b5
+i18n_source: 'e0815c2f03b5'
 ---
 
 Pimsleur é um método centrado em áudio desenvolvido pelo linguista Paul Pimsleur. Em cada lição curta, o aluno ouve uma conversa, repete frases em voz alta e responde a perguntas; o vocabulário reaparece em intervalos crescentes para ser fixado na memória. As lições foram pensadas para serem usadas durante deslocamentos ou tarefas domésticas.

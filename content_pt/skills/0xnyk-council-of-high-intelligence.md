@@ -23,14 +23,14 @@ install: In Claude Code run /plugin marketplace add 0xNyk/council-of-high-intell
 price: Free
 open_source: true
 license: MIT
-stars: 5048
-stars_this_week: 51
-stars_updated: '2026-12-17'
+stars: 5111
+stars_this_week: 49
+stars_updated: '2026-12-26'
 rank: 6
 date: '2026-11-08'
 tags:
 - decision-making
 - deliberation
 - debate
-i18n_source: '77f5d41b076c'
+i18n_source: 'e1f71a7fa14a'
 ---

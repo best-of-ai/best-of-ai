@@ -16,9 +16,10 @@ alternatives:
   - greptile
   - qodo-ai
   - github-copilot
+  - openqodex
 date: '2026-11-05'
 tags: [code_generation, developer_tools, productivity, coding, programming, autocomplete, debugging, refactoring, ide]
-i18n_source: '23814c0853a8'
+i18n_source: '22b81d367189'
 ---
 Graphite est construit autour d'un flux où les gros changements sont découpés en petites pull requests dépendantes. Cette approche empilée, courante dans les grandes entreprises tech, permet aux ingénieurs de continuer sur le morceau suivant sans attendre que le précédent soit relu et mergé. Graphite fournit un outil en ligne de commande et une interface web qui rendent la gestion des piles simple, ce que GitHub seul gère maladroitement.
 

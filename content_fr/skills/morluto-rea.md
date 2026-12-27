@@ -12,11 +12,11 @@ install: 'Ask your agent to set up REA, which registers it as an MCP server, or 
 price: 'Free'
 open_source: true
 license: 'MIT'
-stars: 502627
-stars_this_week: 7895
-stars_updated: '2026-12-17'
+stars: 511910
+stars_this_week: 7293
+stars_updated: '2026-12-26'
 rank: 10
 date: '2026-11-08'
 tags: [reverse-engineering, binaries, android, analysis]
-i18n_source: '899465971a94'
+i18n_source: '65757cedd587'
 ---

@@ -20,9 +20,10 @@ alternatives:
   - n8n
   - stack-ai
   - manus
+  - switch-ai
 date: '2026-06-15'
 tags: [ai_agent, automation, autonomous, ai_assistants, agents, multi_agent, task_automation, orchestration, agentic, collaboration, integrations]
-i18n_source: '9edd93045517'
+i18n_source: '220df3d5d290'
 ---
 Lindy permet de créer des agents sans code. On décrit une tâche ou on choisit un modèle, on connecte des apps comme Gmail, Slack et un CRM, et on définit des déclencheurs et des étapes. Le Lindy tourne ensuite tout seul : trier une boîte mail, rédiger des réponses, réserver des réunions ou mettre à jour des fiches.
 

@@ -35,7 +35,7 @@ tags:
 - api_available
 - real_time
 - training
-i18n_source: 37f5aef9b3e4
+i18n_source: '37f5aef9b3e4'
 ---
 
 Sonar permite que desenvolvedores criem aplicativos que respondem a perguntas com informações atuais da web. Em vez de depender apenas dos dados de treinamento de um modelo, uma solicitação à Sonar pesquisa a web, lê páginas relevantes e retorna uma resposta com citações. Essa fundamentação é útil para assistentes, ferramentas de pesquisa, resumos de notícias e qualquer produto em que atualidade e fontes sejam importantes.

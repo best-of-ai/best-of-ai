@@ -32,7 +32,7 @@ tags:
 - production
 - free_tier
 - voice_enabled
-i18n_source: 45f4fb6f81ce
+i18n_source: '45f4fb6f81ce'
 ---
 
 The Audio Stuff cobre equipamentos de áudio pessoal com ênfase em independência. Avaliações de fones, monitores intra-auriculares, caixas de som, conversores digital-analógico e amplificadores combinam impressões de audição e medições objetivas; o site afirma não publicar avaliações patrocinadas. Comparações e guias de compra ajudam leitores a navegar categorias concorridas.

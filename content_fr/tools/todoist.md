@@ -20,9 +20,10 @@ alternatives:
   - notion
   - trello
   - reclaim-ai
+  - bond-ai
 date: '2025-09-21'
 tags: [productivity, ai_assistant, efficiency, workflow, organization, tasks, focus, time_management, collaboration, integrations, powerful]
-i18n_source: '42ce4b330839'
+i18n_source: '091758441f34'
 ---
 
 Todoist est un gestionnaire de tâches clair et rapide. On ajoute des tâches en langage courant, par exemple « envoyer le rapport tous les vendredis à 15 h », et il en fait une échéance récurrente. Les tâches se rangent en projets et en sections, reçoivent des priorités et des étiquettes, et se voient en liste, en tableau ou en calendrier. Des filtres permettent de construire des vues, comme tout ce qui est dû aujourd'hui, tous projets confondus. Ça se synchronise entre téléphones, ordinateurs, navigateurs et clients e-mail.

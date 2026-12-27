@@ -18,9 +18,10 @@ alternatives:
   - heap
   - hotjar-ai
   - glassbox
+  - altertable
 date: '2025-09-21'
 tags: [data_analysis, analytics, business, insights, visualization, data_science, reporting, dashboards, sql, collaboration, fast]
-i18n_source: '38ecc1dc6f66'
+i18n_source: '117f265c1aa9'
 ---
 
 Amplitudeは、プロダクトチームがユーザーの実際の行動を見るのを助けます。アプリやウェブサイトに計測を仕込み、登録、ボタンのクリック、購入の完了といったイベントを送ると、Amplitudeはそれをファネル、リテンション曲線、ユーザーの経路、コホートに変えます。これらの画面は、新規ユーザーがどこで離脱するか、どの機能が人を戻すか、といった問いに答えます。スタートアップから大企業まで、プロダクトマネージャー、デザイナー、データアナリストが使っています。

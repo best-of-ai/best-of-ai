@@ -19,9 +19,10 @@ alternatives:
   - grok
   - google-assistant
   - siri
+  - nico-ai
 date: '2025-09-21'
 tags: [ai_assistant, productivity, chatbot, support, helpful, personal, tasks, reminders, smart, image_based, model_based]
-i18n_source: '1df620935923'
+i18n_source: '39f1ddbd1745'
 ---
 
 Meta AI es el asistente que Meta ha puesto donde ya están sus usuarios. En WhatsApp, Instagram, Messenger y Facebook puedes mencionarlo en un chat o abrirlo desde la barra de búsqueda para hacer una pregunta, pedir recomendaciones o generar una imagen. También hay una app y un sitio web independientes con más funciones, entre ellas conversaciones de voz naturales, creación y edición de imágenes y un feed donde la gente comparte lo que ha hecho.

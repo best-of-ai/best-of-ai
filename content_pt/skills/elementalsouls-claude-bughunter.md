@@ -17,9 +17,9 @@ install: See the repository README for setup instructions.
 price: Free
 open_source: true
 license: MIT
-stars: 39155
-stars_this_week: 5535
-stars_updated: '2026-12-17'
+stars: 41107
+stars_this_week: 1409
+stars_updated: '2026-12-26'
 rank: 8
 date: '2026-11-08'
 tags:
@@ -27,7 +27,7 @@ tags:
 - bug-bounty
 - red-team
 - pentesting
-i18n_source: '3df950c39ffa'
+i18n_source: '635cd57d72fc'
 ---
 Este repositório reúne as seguintes skills:
 

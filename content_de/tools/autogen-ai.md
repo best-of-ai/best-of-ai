@@ -21,6 +21,7 @@ alternatives:
 - smolagents
 - langchain
 - llamaindex
+- zots
 date: '2025-09-21'
 tags:
 - ai_agent
@@ -35,7 +36,7 @@ tags:
 - open_source
 - enterprise
 - community_driven
-i18n_source: '3c52a6abcdc0'
+i18n_source: '69457de02093'
 ---
 
 AutoGen machte Anwendungen mit mehreren Agenten zugänglich. Entwickler:innen definieren Agentenrollen, etwa Programmierer:in, Prüfer:in und Nutzervertretung, und lassen die Agenten gemeinsam ein Problem lösen. Sie können Code schreiben und ausführen, Werkzeuge aufrufen und Menschen um Eingaben bitten. Das Framework verwaltet den Nachrichtenaustausch.

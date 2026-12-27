@@ -32,7 +32,7 @@ tags:
 - api
 - cloud_based
 - secure
-i18n_source: 7a6799d348be
+i18n_source: '7a6799d348be'
 ---
 Vectra se concentra no comportamento de invasores dentro de uma rede. Sua plataforma monitora tráfego, identidades e registros de nuvem, usa aprendizado de máquina para identificar padrões como movimentação lateral ou abuso de privilégios e prioriza as poucas detecções relevantes entre milhares de alertas.
 

@@ -34,7 +34,7 @@ tags:
 - assessment
 - e_learning
 - image_based
-i18n_source: ce55ee58e19a
+i18n_source: 'ce55ee58e19a'
 ---
 
 Socratic começou como uma startup e foi adquirida pelo Google, que a relançou como aplicativo gratuito para estudantes. O aluno fotografava um problema da lição, e o aplicativo identificava o conceito e indicava vídeos, explicações e orientações passo a passo disponíveis na web, em vez de apenas fornecer a resposta.

@@ -22,6 +22,7 @@ alternatives:
 - notion
 - jira
 - linear
+- layerpx
 date: '2025-09-21'
 tags:
 - productivity
@@ -33,7 +34,7 @@ tags:
 - focus
 - time_management
 - collaboration
-i18n_source: '60e11b643328'
+i18n_source: 'bdc0bc1d6a06'
 ---
 
 Asana organisiert Arbeit als Aufgaben innerhalb von Projekten. Jede Aufgabe hat eine verantwortliche Person, eine Frist und einen Platz im Gesamtplan. Dasselbe Projekt lässt sich als Liste, Kanban-Board, Timeline oder Kalender anzeigen. Teams nutzen Asana für Kampagnenplanung, Produkteinführungen, Kundenarbeit und Betriebsanfragen – überall dort, wo mehrere Personen sehen müssen, wer was bis wann erledigt. Portfolios und Ziele fassen einzelne Projekte zu einer Übersicht zusammen, die sich auch ohne jedes Projekt einzeln zu öffnen lesen lässt.

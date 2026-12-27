@@ -12,9 +12,9 @@ install: 'See the repository README for setup instructions.'
 price: 'Free'
 open_source: true
 license: 'MIT'
-stars: 6506
-stars_this_week: 334
-stars_updated: '2026-12-17'
+stars: 6747
+stars_this_week: 187
+stars_updated: '2026-12-26'
 rank: 6
 date: '2026-11-08'
 tags: [scrollytelling, web-design, creative-coding]

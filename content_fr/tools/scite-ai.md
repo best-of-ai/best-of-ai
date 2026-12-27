@@ -19,9 +19,10 @@ alternatives:
   - semantic-scholar
   - connected-papers
   - undermind
+  - lenz
 date: '2025-01-01'
 tags: [research, analytics, academic, studies, investigation, literature_review, citations, discovery, synthesis, fast]
-i18n_source: 'ed1b6cb2e82b'
+i18n_source: '03dec28977d9'
 ---
 Scite change la façon de lire les comptes de citations. Un article très cité peut être bien soutenu ou fortement contesté, et un compte brut ne dit pas lequel. Scite analyse le texte autour de chaque citation et l'étiquette comme soutien, contraste ou mention, avec un extrait de la phrase citante, pour voir comment d'autres ont vraiment utilisé un résultat. Ça aide les chercheurs à juger la fiabilité et à repérer des affirmations controversées.
 

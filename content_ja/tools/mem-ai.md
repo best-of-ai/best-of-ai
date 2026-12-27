@@ -19,9 +19,11 @@ alternatives:
   - obsidian-ai
   - logseq
   - readwise-reader
+  - layerpx
+  - inflow-ai
 date: '2025-01-01'
 tags: [knowledge_base, productivity, note_taking, organization, information, second_brain, wiki, search, retrieval]
-i18n_source: 'a7fa1322ce77'
+i18n_source: '3716a552dc34'
 ---
 
 Memは、ノートは自分で整理されるべきだという考えで作られています。思いつき、会議メモ、リンクをフォルダを選ばずに記録すると、関連する項目が結び付けられ、必要なときに表示されます。検索は意味を理解するので、昔のアイデアを探すのに正確な言葉を思い出す必要はありません。

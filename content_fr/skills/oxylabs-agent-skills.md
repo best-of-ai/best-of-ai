@@ -12,11 +12,11 @@ install: 'Add it as a Claude Code plugin marketplace, or run npx skills add http
 price: 'Free'
 open_source: true
 license: 'MIT'
-stars: 866
-stars_this_week: 0
-stars_updated: '2026-12-17'
+stars: 867
+stars_this_week: 1
+stars_updated: '2026-12-26'
 rank: 4
 date: '2026-11-08'
 tags: [oxylabs, scraping, web-data, browser]
-i18n_source: '330fc7b886f6'
+i18n_source: '1a8cb609f506'
 ---

@@ -12,9 +12,9 @@ install: 'Run npx skills add backnotprop/pstack, then pick skills and agents fro
 price: 'Free'
 open_source: true
 license: 'MIT'
-stars: 8062
-stars_this_week: 943
-stars_updated: '2026-12-17'
+stars: 9432
+stars_this_week: 999
+stars_updated: '2026-12-26'
 rank: 6
 date: '2026-11-08'
 tags: [engineering, principles, workflow]

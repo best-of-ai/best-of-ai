@@ -18,9 +18,10 @@ alternatives:
   - outreach
   - salesloft
   - alsona
+  - hicreator
 date: '2026-11-05'
 tags: [sales, business, crm, revenue, conversion, pipeline, prospecting, closing, forecasting, customizable, machine_learning, image_based]
-i18n_source: '9561532582d3'
+i18n_source: 'f25b1ee749f7'
 ---
 lemlist aide les équipes de vente et les agences à joindre des prospects à grande échelle. On construit des séquences qui combinent e-mail, étapes LinkedIn et tâches téléphoniques, et on personnalise les messages avec des variables comme le nom et l'entreprise. La marque s'est fait un nom avec des images et des vidéos personnalisées qui changent pour chaque destinataire, une façon de se démarquer dans des boîtes mail saturées.
 

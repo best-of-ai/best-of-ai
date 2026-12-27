@@ -12,9 +12,9 @@ install: 'In Claude Code run /plugin marketplace add conorluddy/ios-simulator-sk
 price: 'Free'
 open_source: true
 license: 'MIT'
-stars: 1364
-stars_this_week: 8
-stars_updated: '2026-12-17'
+stars: 1379
+stars_this_week: 12
+stars_updated: '2026-12-26'
 rank: 4
 date: '2026-11-08'
 tags: [ios, xcode, simulator, mobile]

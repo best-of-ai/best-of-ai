@@ -29,7 +29,7 @@ tags:
 - solution
 - saas
 - online
-i18n_source: bdb8b815365c
+i18n_source: 'bdb8b815365c'
 ---
 Upheal ajuda terapeutas a reduzir o trabalho com documentação. Com o consentimento do cliente, a ferramenta grava ou transcreve uma sessão e prepara uma nota no formato preferido pelo profissional, que a revisa e assina. Também pode resumir a evolução ao longo do tempo e sugerir atualizações para o plano de tratamento.
 

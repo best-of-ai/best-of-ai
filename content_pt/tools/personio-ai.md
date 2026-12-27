@@ -31,7 +31,7 @@ tags:
 - performance
 - payroll
 - talent
-i18n_source: 2106295385c8
+i18n_source: '2106295385c8'
 ---
 
 Personio centraliza o trabalho de RH. Empresas mantêm dados de funcionários, gerenciam férias e presença, cuidam do recrutamento — da publicação da vaga à oferta —, preparam a folha de pagamento e realizam avaliações em um sistema projetado conforme as regras trabalhistas europeias. Recursos de autoatendimento permitem que funcionários atualizem seus dados e solicitem folgas.

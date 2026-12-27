@@ -11,9 +11,9 @@ compatible_with: ['Codex']
 install: 'Install skills from the catalog with the Codex skill installer.'
 price: 'Free'
 open_source: true
-stars: 30417
-stars_this_week: 404
-stars_updated: '2026-12-17'
+stars: 30834
+stars_this_week: 324
+stars_updated: '2026-12-26'
 rank: 8
 date: '2026-11-04'
 tags: [openai, codex, catalog]

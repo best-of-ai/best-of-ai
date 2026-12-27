@@ -12,11 +12,11 @@ install: 'Run npx skills add ibelick/skills.'
 price: 'Free'
 open_source: true
 license: 'MIT'
-stars: 3464
-stars_this_week: 1426
-stars_updated: '2026-12-17'
+stars: 3838
+stars_this_week: 291
+stars_updated: '2026-12-26'
 rank: 5
 date: '2026-11-30'
 tags: [ui-design, design-md, product-video]
-i18n_source: 'd8d8d73b5322'
+i18n_source: 'c1c3b7c73646'
 ---

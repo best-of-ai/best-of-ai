@@ -12,13 +12,13 @@ install: 'See the repository README for setup instructions.'
 price: 'Free'
 open_source: true
 license: 'MIT'
-stars: 36103
-stars_this_week: 1217
-stars_updated: '2026-12-17'
+stars: 37003
+stars_this_week: 700
+stars_updated: '2026-12-26'
 rank: 8
 date: '2026-11-08'
 tags: [seo, marketing, audit, content]
-i18n_source: '86c3d40c42b7'
+i18n_source: '1d52b199b8aa'
 ---
 Este repositorio reúne los siguientes skills:
 

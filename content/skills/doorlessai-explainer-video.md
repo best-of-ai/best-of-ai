@@ -12,10 +12,10 @@ install: 'Run npx skills add doorlessai/explainer-video, or git clone https://gi
 price: 'Free'
 open_source: true
 license: 'MIT'
-stars: 3064
-stars_this_week: 1950
-stars_updated: '2026-12-17'
-rank: 5
+stars: 6814
+stars_this_week: 2789
+stars_updated: '2026-12-26'
+rank: 6
 date: '2026-12-06'
 tags: [video, explainer, threejs]
 ---

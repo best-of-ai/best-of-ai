@@ -21,6 +21,7 @@ alternatives:
   - floot
   - fabricate-ai
   - pwr
+  - 21st
 date: '2025-01-01'
 tags: [code_generation, developer_tools, productivity, coding, programming, autocomplete, debugging, refactoring, ide, fast]
 ---

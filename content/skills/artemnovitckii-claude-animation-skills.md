@@ -11,9 +11,9 @@ compatible_with: ['Claude Code']
 install: 'Run git clone https://github.com/artemnovitckii/claude-animation-skills.git ~/claude-animation-skills, or add the plugin marketplace artemnovitckii/claude-animation-skills.'
 price: 'Free'
 open_source: true
-stars: 3066
-stars_this_week: 570
-stars_updated: '2026-12-17'
+stars: 4070
+stars_this_week: 781
+stars_updated: '2026-12-26'
 rank: 5
 date: '2026-11-24'
 tags: [animation, reels, three-js, video]

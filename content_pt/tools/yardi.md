@@ -29,7 +29,7 @@ tags:
 - valuation
 - market_data
 - affordable
-i18n_source: e47d9c092260
+i18n_source: 'e47d9c092260'
 ---
 Yardi é uma das maiores fornecedoras de software para o setor imobiliário. Gestores de propriedades usam seus produtos para anunciar unidades, avaliar candidatos, assinar contratos, cobrar aluguéis, acompanhar manutenção e fazer a contabilidade. Há produtos para diferentes segmentos: Voyager atende portfólios maiores, Breeze é voltado a operadores menores, e outras ferramentas cobrem imóveis comerciais, residências para idosos e gestão de investimentos.
 

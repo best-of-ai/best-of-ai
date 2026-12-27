@@ -16,8 +16,8 @@ price: Free
 open_source: true
 license: MIT
 stars: 745
-stars_this_week: 1
-stars_updated: '2026-12-17'
+stars_this_week: 0
+stars_updated: '2026-12-26'
 rank: 4
 date: '2026-11-08'
 tags:
@@ -25,5 +25,5 @@ tags:
 - product
 - decks
 - audits
-i18n_source: '5684b93186f3'
+i18n_source: '21114ee24145'
 ---

@@ -18,9 +18,10 @@ alternatives:
   - llamaindex
   - smolagents
   - mastra
+  - zots
 date: '2026-11-05'
 tags: [ai_agent, automation, autonomous, ai_assistants, agents, multi_agent, task_automation, orchestration, agentic, collaboration, model_based]
-i18n_source: '50181c5f4cd8'
+i18n_source: '560cc2a3af25'
 ---
 LangGraph modélise un agent comme un graphe. Chaque nœud est une étape, comme appeler un modèle, lancer un outil ou vérifier une condition, et les arêtes définissent le flux entre les étapes, y compris les boucles et les bifurcations. Un objet d'état partagé fait passer l'information. Cette structure explicite donne aux développeurs le contrôle de ce que l'agent fait et quand, ce qui rend les agents complexes plus lisibles qu'une boucle libre.
 

@@ -30,7 +30,7 @@ tags:
 - workflow
 - voice_enabled
 - fast
-i18n_source: f1ecde8dd54b
+i18n_source: 'f1ecde8dd54b'
 ---
 
 MarketMan é um software de gestão de bastidores para serviços de alimentação. Os operadores registram o que compram e usam, montam receitas com custos dos ingredientes e consultam o custo de cada prato. Quando os preços mudam ou o consumo varia, o sistema sinaliza a situação e ajuda os gestores a proteger as margens.

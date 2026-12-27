@@ -29,7 +29,7 @@ tags:
 - diet
 - culinary
 - powerful
-i18n_source: 48cc98022d21
+i18n_source: '48cc98022d21'
 ---
 
 Cozinheiros abrem receitas em um tablet ou celular e seguem as etapas com fotos. Os custos são atualizados conforme os preços dos ingredientes, e as receitas podem ser ajustadas ao rendimento desejado. As equipes compartilham uma versão para que todas as unidades sigam o mesmo método.

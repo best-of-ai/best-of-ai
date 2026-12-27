@@ -12,9 +12,9 @@ install: 'See the repository README for setup instructions.'
 price: 'Free'
 open_source: true
 license: 'MIT'
-stars: 1821
-stars_this_week: 17
-stars_updated: '2026-12-17'
+stars: 1837
+stars_this_week: 12
+stars_updated: '2026-12-26'
 rank: 4
 date: '2026-11-08'
 tags: [thinking, mental-models, reasoning, evals]

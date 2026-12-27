@@ -16,9 +16,10 @@ alternatives:
   - greptile
   - qodo-ai
   - github-copilot
+  - openqodex
 date: '2026-11-05'
 tags: [code_generation, developer_tools, productivity, coding, programming, autocomplete, debugging, refactoring, ide]
-i18n_source: '23814c0853a8'
+i18n_source: '22b81d367189'
 ---
 
 Graphiteは、大きな変更を小さく依存したpull requestに分けるワークフローを中心に作られています。この積み重ねるやり方は大手のテック企業でよく使われ、前の変更がレビューされマージされるのを待たずに、次の部分の作業を続けられます。Graphiteはスタックの管理を簡単にするコマンドラインツールとウェブ画面を持ち、素のGitHubではその管理がぎこちないところを補います。

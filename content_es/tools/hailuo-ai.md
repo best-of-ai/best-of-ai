@@ -24,9 +24,11 @@ alternatives:
   - fetra-ai
   - seedance-io
   - magi2-ai
+  - kling-45
+  - wandvideo
 date: '2025-01-01'
 tags: [video_generation, creative, text_to_video, animation, production, ai_video, generative, short_form, clips, image_based, model_based]
-i18n_source: 'd531b2148d12'
+i18n_source: '85e83c6c1f2e'
 ---
 
 Hailuo AI es la cara para el público de los modelos de vídeo de MiniMax, una empresa china de IA. Escribes un prompt o subes una imagen y genera un clip de vídeo corto, con un movimiento que a muchos usuarios les parece natural, incluso en acciones complejas como el baile, el deporte o los movimientos de cámara. Se ganó un público entre los creadores por la calidad de sus resultados de imagen a vídeo y por seguir bien los prompts detallados.

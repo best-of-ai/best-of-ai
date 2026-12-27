@@ -20,9 +20,10 @@ alternatives:
   - research-rabbit
   - litmaps
   - semantic-scholar
+  - lenz
 date: '2025-09-21'
 tags: [research, education, academic, papers, scholars, literature, citations, peer_review, university]
-i18n_source: 'b73eb2594c8b'
+i18n_source: 'ea2740611e21'
 ---
 
 Elicit está pensado para quienes tienen que trabajar con un gran volumen de investigación. Planteas una pregunta de investigación, encuentra artículos relevantes y muestra una tabla con detalles clave, como el diseño del estudio, el tamaño de la muestra y los resultados. Puedes añadir columnas con lo que te interesa, y Elicit extrae las respuestas de cada artículo, de modo que una revisión que podría llevar días de lectura se puede empezar en una tarde. Cada dato extraído enlaza con el pasaje del artículo de donde sale.

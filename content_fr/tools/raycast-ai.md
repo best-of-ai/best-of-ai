@@ -17,9 +17,11 @@ alternatives:
   - slashspace
   - warp
   - wispr-flow
+  - inflow-ai
+  - nico-ai
 date: '2025-09-21'
 tags: [productivity, ai_assistant, efficiency, workflow, organization, tasks, focus, time_management, collaboration, customizable, model_based, extensible]
-i18n_source: '13352abf00f1'
+i18n_source: 'fd532230c5b7'
 ---
 
 Raycast met une barre de commandes sur le clavier. On appuie sur un raccourci, on tape quelques lettres, et on peut lancer des apps, chercher des fichiers, faire des calculs, gérer les fenêtres, coller des snippets, contrôler la musique et utiliser des centaines d'extensions reliées à des outils comme GitHub, Linear, Notion et Slack. Les utilisateurs avancés apprécient à quel point cela réduit la souris et les changements de contexte.

@@ -31,7 +31,7 @@ tags:
 - clips
 - image_based
 - voice_enabled
-i18n_source: 39841fe0f00e
+i18n_source: '39841fe0f00e'
 ---
 
 Noodle Tomato atende criadores de canais sem apresentador. A pessoa informa um tema, e a ferramenta escreve um roteiro, gera ou seleciona imagens, adiciona uma narração e monta um vídeo para enviar ao YouTube. A ideia é permitir publicações regulares com pouco esforço de produção.

@@ -20,9 +20,10 @@ alternatives:
   - openrouter
   - vercel-ai-platform
   - eden-ai
+  - otari
 date: '2026-07-17'
 tags: [developer_tools, code_generation, infrastructure, deployment, development, devops, ci_cd, cloud, api, cloud_based, analytics, model_based]
-i18n_source: '76831d31774b'
+i18n_source: '9f4dfce9973b'
 ---
 
 AI Gateway est un proxy pour les appels aux modèles de langage. Un développeur pointe les requêtes de son app vers une URL Cloudflare au lieu de celle du fournisseur, et la passerelle les transmet tout en enregistrant ce qui se passe. Ça donne un tableau de bord des requêtes, des tokens, des coûts et des erreurs à travers des fournisseurs comme OpenAI, Anthropic et Google.

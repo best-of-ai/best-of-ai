@@ -36,7 +36,7 @@ tags:
 - api_available
 - image_based
 - fast
-i18n_source: 1eefb14fd45f
+i18n_source: '1eefb14fd45f'
 ---
 
 Photoroom evoluiu de uma ferramenta para remover fundos para um conjunto completo de fotografia de produtos. Fotografe um produto sobre uma mesa, e o aplicativo o recorta com precisão e o coloca sobre um fundo branco, colorido ou cenário gerado por IA com sombras e iluminação realistas. Para pequenos vendedores de marketplaces como Etsy, eBay e Shopify, isso permite criar anúncios com aparência profissional sem precisar de estúdio.

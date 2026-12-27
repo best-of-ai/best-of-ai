@@ -12,12 +12,12 @@ install: 'Run npx skills add MrGeDiao/shuorenhua, or /plugin marketplace add MrG
 price: 'Free'
 open_source: true
 license: 'MIT'
-stars: 3113
-stars_this_week: 104
-stars_updated: '2026-12-17'
+stars: 3183
+stars_this_week: 54
+stars_updated: '2026-12-26'
 rank: 5
 date: '2026-11-08'
 tags: [chinese, rewriting, anti-slop, humanizer]
-i18n_source: 'c89d8a7503b4'
+i18n_source: '721885e53bc6'
 ---
 

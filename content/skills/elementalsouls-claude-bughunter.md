@@ -12,9 +12,9 @@ install: 'See the repository README for setup instructions.'
 price: 'Free'
 open_source: true
 license: 'MIT'
-stars: 39155
-stars_this_week: 5535
-stars_updated: '2026-12-17'
+stars: 41107
+stars_this_week: 1409
+stars_updated: '2026-12-26'
 rank: 8
 date: '2026-11-08'
 tags: [security, bug-bounty, red-team, pentesting]

@@ -29,7 +29,7 @@ tags:
 - service
 - solution
 - saas
-i18n_source: c9236eea5ad3
+i18n_source: 'c9236eea5ad3'
 ---
 
 Percy automatiza testes visuais. Desenvolvedores a adicionam ao conjunto de testes, e a cada mudança no código ela captura telas de páginas e componentes em diferentes navegadores e tamanhos de tela. Compara as imagens com uma referência aprovada e destaca os pixels diferentes, para que a pessoa responsável pela revisão aceite mudanças intencionais ou detecte alterações acidentais antes que cheguem aos usuários.

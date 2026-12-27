@@ -16,9 +16,10 @@ alternatives:
   - pi-ai
   - meta-ai
   - chatgpt
+  - nico-ai
 date: '2025-01-01'
 tags: [ai_assistant, productivity, chatbot, support, helpful, personal, tasks, reminders, smart, customizable, cloud_based, secure]
-i18n_source: '2e2222a10ea6'
+i18n_source: '5ab96ecce655'
 ---
 
 Kinは、自らを非公開のパーソナルAIと位置付けています。ユーザーはアシスタントと話し、アシスタントはユーザーの状況を覚えて、生活のさまざまな分野で助言をします。トピックごとに専門のアドバイザーがいます。会話を重ねるとプロファイルができていくため、助言にはユーザーが話した内容が反映されます。

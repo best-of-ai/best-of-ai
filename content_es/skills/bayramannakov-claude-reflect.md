@@ -12,11 +12,11 @@ install: 'See the repository README for setup instructions.'
 price: 'Free'
 open_source: true
 license: 'MIT'
-stars: 2038
-stars_this_week: 17
-stars_updated: '2026-12-17'
+stars: 2050
+stars_this_week: 9
+stars_updated: '2026-12-26'
 rank: 5
 date: '2026-11-08'
 tags: [memory, claude-md, learning, preferences]
-i18n_source: '9613f6061dcf'
+i18n_source: 'a25a9398a27c'
 ---

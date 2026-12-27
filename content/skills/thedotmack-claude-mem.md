@@ -12,9 +12,9 @@ install: 'Run npx claude-mem install, or use /plugin marketplace add thedotmack/
 price: 'Free'
 open_source: true
 license: 'Apache-2.0'
-stars: 123216
-stars_this_week: 1139
-stars_updated: '2026-12-17'
+stars: 124257
+stars_this_week: 867
+stars_updated: '2026-12-26'
 rank: 10
 date: '2026-11-08'
 tags: [memory, context, sessions, plugin]

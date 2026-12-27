@@ -21,6 +21,7 @@ alternatives:
 - character-ai
 - nomi-ai
 - meta-ai
+- nico-ai
 date: '2025-09-21'
 tags:
 - ai_assistant
@@ -33,7 +34,7 @@ tags:
 - reminders
 - smart
 - mobile_app
-i18n_source: '5d60f9789cae'
+i18n_source: 'a72518d35e12'
 ---
 
 Pi wurde als freundlicher und neugieriger Gesprächspartner statt als Produktivitätswerkzeug entwickelt. Die Antworten sind kurz, warm und dialogorientiert; häufig stellt Pi Rückfragen. So wurde es bei Menschen beliebt, die ungezwungen über Ideen, Pläne oder Gefühle sprechen wollten. Mehrere Stimmen unterstützen Gespräche per Sprache und eignen sich für den lockeren Gebrauch.

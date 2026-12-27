@@ -27,7 +27,7 @@ tags:
 - service
 - solution
 - saas
-i18n_source: 0f025c9ba7b8
+i18n_source: '0f025c9ba7b8'
 ---
 
 Usuários criam esboços e recursos, constroem peças 3D, montam componentes e geram desenhos. Complementos abrangem simulação, chapas metálicas, estruturas soldadas e gestão de dados de produtos. Versões recentes acrescentam recursos assistidos por IA para tarefas como criação de desenhos.

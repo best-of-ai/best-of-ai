@@ -12,9 +12,9 @@ install: 'In Claude Code run /plugin marketplace add papapitufo/atlas and /plugi
 price: 'Free'
 open_source: true
 license: 'MIT'
-stars: 896
-stars_this_week: 627
-stars_updated: '2026-12-17'
+stars: 1003
+stars_this_week: 83
+stars_updated: '2026-12-26'
 rank: 4
 date: '2026-12-07'
 tags: [codebase-visualization, architecture, git-history]

@@ -27,7 +27,7 @@ tags:
 - distribution
 - forecasting
 - operations
-i18n_source: 3a287cdda0e7
+i18n_source: '3a287cdda0e7'
 ---
 
 Usuários adicionam itens com fotos, associam códigos de barras ou QR codes e os escaneiam para atualizar contagens. Alertas de estoque baixo avisam quando é hora de reabastecer. Relatórios mostram o estoque e seu valor por pasta.

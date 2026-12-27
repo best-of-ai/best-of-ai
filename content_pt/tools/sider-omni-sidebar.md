@@ -33,7 +33,7 @@ tags:
 - agentic
 - browser_extension
 - extensible
-i18n_source: d30efe699a38
+i18n_source: 'd30efe699a38'
 ---
 
 Sider começou como uma barra lateral no navegador para conversar com IA sobre páginas da web. Omni Sidebar amplia a ideia para todo o Mac: um painel que vê o conteúdo do aplicativo ativo e permite fazer perguntas, resumir, redigir respostas ou executar ações sem copiar e colar.

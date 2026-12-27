@@ -17,9 +17,10 @@ alternatives:
   - synthflow
   - openai-realtime-api
   - call-e
+  - agentcall
 date: '2026-11-05'
 tags: [customer_support, chatbot, business, help_desk, support, ticketing, live_chat, service, resolution]
-i18n_source: '55a57adae067'
+i18n_source: 'b254250bce4b'
 ---
 
 Retell fournit l'infrastructure des agents vocaux. Un développeur définit le prompt et les outils d'un agent, connecte un numéro de téléphone, et la plateforme gère la reconnaissance vocale, le modèle de langage, la synthèse vocale et le contrôle d'appel, avec une prise de tour naturelle et la gestion des interruptions.

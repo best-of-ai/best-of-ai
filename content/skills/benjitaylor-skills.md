@@ -11,9 +11,9 @@ compatible_with: ['Claude Code', 'Codex']
 install: 'Run npx skills add benjitaylor/skills --skill stageshow.'
 price: 'Free'
 open_source: true
-stars: 4743
-stars_this_week: 193
-stars_updated: '2026-12-17'
+stars: 4821
+stars_this_week: 61
+stars_updated: '2026-12-26'
 rank: 5
 date: '2026-11-24'
 tags: [design, motion, react, product-ui]

@@ -12,13 +12,13 @@ install: 'In Claude Code, add the marketplace with /plugin marketplace add anthr
 price: 'Free'
 open_source: true
 license: 'Apache-2.0 (most skills); source-available for the document skills'
-stars: 208976
-stars_this_week: 2799
-stars_updated: '2026-12-17'
+stars: 212594
+stars_this_week: 2754
+stars_updated: '2026-12-26'
 rank: 10
 date: '2026-11-04'
 tags: [anthropic, official, document-automation]
-i18n_source: '9af734cc752f'
+i18n_source: 'b55fc6ea713c'
 ---
 Este repositório reúne as seguintes skills:
 

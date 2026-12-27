@@ -12,9 +12,9 @@ install: 'Run npx skills add nutlope/hallmark, or copy the files manually into t
 price: 'Free'
 open_source: true
 license: 'MIT'
-stars: 71033
-stars_this_week: 3230
-stars_updated: '2026-12-17'
+stars: 72981
+stars_this_week: 1519
+stars_updated: '2026-12-26'
 rank: 9
 date: '2026-11-04'
 tags: [design, web-design]

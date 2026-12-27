@@ -32,7 +32,7 @@ tags:
 - outfit
 - trend
 - wardrobe
-i18n_source: 60e25bafaceb
+i18n_source: '60e25bafaceb'
 ---
 
 The Yes usava uma integração baseada em deslizes para aprender os gostos de moda de cada comprador e, depois, organizava um feed de produtos de várias marcas. Seu algoritmo buscava agir como um estilista pessoal, adaptando-se ao que a pessoa gostava e evitando itens que ignorava.

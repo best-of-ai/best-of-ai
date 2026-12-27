@@ -17,9 +17,10 @@ alternatives:
   - qodo-ai
   - github-copilot
   - bito-ai
+  - openqodex
 date: '2026-11-05'
 tags: [code_generation, developer_tools, productivity, coding, programming, autocomplete, debugging, refactoring, ide, community_driven]
-i18n_source: '9476168f6b19'
+i18n_source: 'cb586edd4e70'
 ---
 
 Greptile ist ein KI-Codeprüfer mit Schwerpunkt auf dem Kontext der Codebasis. Statt nur den Diff zu lesen, erfasst es das gesamte Repository einschließlich der Beziehungen zwischen Funktionen und Modulen. Kommentare können dadurch auch Auswirkungen in Dateien ansprechen, die der Pull Request nicht verändert.

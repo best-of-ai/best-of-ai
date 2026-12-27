@@ -18,9 +18,10 @@ alternatives:
   - openai-dots
   - gemini-spark
   - meta-muse
+  - mira-ai
 date: '2026-11-26'
 tags: [ai_agent, automation, autonomous, ai_assistants, agents, multi_agent, task_automation, orchestration, agentic, open_source, free_tier, community_driven]
-i18n_source: '313f17c0630e'
+i18n_source: '942e93ecb73f'
 ---
 
 Hermes Agent ist für Arbeit gedacht, die sich über Tage zieht. Er behält ein Gedächtnis über Sitzungen hinweg, durchsucht frühere Gespräche und schreibt nach einer komplexen Aufgabe einen Skill, den er im Gebrauch weiter verbessert. Ein eingebauter Planer führt wiederkehrende Jobs aus, die du in normaler Sprache beschreibst, und schickt die Ergebnisse an deine Chat-Apps. Subagenten übernehmen parallele Arbeit, und MCP-Server ergänzen externe Tools.

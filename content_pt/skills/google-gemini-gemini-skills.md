@@ -19,9 +19,9 @@ install: See the repository README for setup instructions.
 price: Free
 open_source: true
 license: Apache-2.0
-stars: 5786
-stars_this_week: 332
-stars_updated: '2026-12-17'
+stars: 8339
+stars_this_week: 1097
+stars_updated: '2026-12-26'
 rank: 6
 date: '2026-11-08'
 tags:
@@ -29,7 +29,7 @@ tags:
 - google
 - api
 - sdk
-i18n_source: '9c3a7f8893ba'
+i18n_source: 'b6a76bbbcc69'
 ---
 Este repositório reúne as seguintes skills:
 

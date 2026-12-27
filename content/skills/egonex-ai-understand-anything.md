@@ -12,9 +12,9 @@ install: 'Install it as a Claude Code plugin; the README lists routes for Codex,
 price: 'Free'
 open_source: true
 license: 'MIT'
-stars: 96777
-stars_this_week: 835
-stars_updated: '2026-12-17'
+stars: 97824
+stars_this_week: 814
+stars_updated: '2026-12-26'
 rank: 9
 date: '2026-11-08'
 tags: [codebase-analysis, knowledge-graph, onboarding, visualization]

@@ -33,7 +33,7 @@ tags:
 - search
 - retrieval
 - collaboration
-i18n_source: 22cfd2c7327b
+i18n_source: '22cfd2c7327b'
 ---
 
 Tettra ajuda equipes a manter respostas em um só lugar. Elas criam páginas sobre políticas, processos e perguntas frequentes, organizam-nas em categorias e designam responsáveis para verificar o conteúdo periodicamente e mantê-lo correto. Integrações com Slack disponibilizam respostas onde as pessoas fazem perguntas.

@@ -18,6 +18,7 @@ alternatives:
   - new-relic
   - better-stack
   - honeycomb
+  - gleap
 date: '2025-10-01'
 tags: [mobile_app, real_time, collaboration, ai_powered, intelligent, platform, tool, service]
 ---

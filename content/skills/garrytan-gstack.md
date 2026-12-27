@@ -12,9 +12,9 @@ install: 'Clone the repository into ~/.claude/skills/gstack, then run its ./setu
 price: 'Free'
 open_source: true
 license: 'MIT'
-stars: 144583
-stars_this_week: 621
-stars_updated: '2026-12-17'
+stars: 145959
+stars_this_week: 1029
+stars_updated: '2026-12-26'
 rank: 10
 date: '2026-11-04'
 tags: [workflow, engineering-team, productivity]

@@ -16,9 +16,10 @@ alternatives:
   - bigquery
   - motherduck
   - dbt-cloud
+  - altertable
 date: '2026-06-15'
 tags: [data_analysis, analytics, business, insights, visualization, data_science, reporting, dashboards, sql, collaboration, cloud_based, machine_learning]
-i18n_source: '46b5b0110825'
+i18n_source: 'ede12351c734'
 ---
 
 Snowflakeは、この分離を土台にしたクラウドデータウェアハウスの先駆けです。企業はデータを読み込み、伸縮するコンピュートでSQLクエリを実行し、パートナーとデータセットを安全に共有します。主要なクラウド上で動き、アナリストやエンジニアのチームがデータの中心基盤として使っています。

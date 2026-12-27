@@ -35,7 +35,7 @@ tags:
 - open_source
 - collaboration
 - easy_to_use
-i18n_source: d1451c9ad2d8
+i18n_source: 'd1451c9ad2d8'
 ---
 
 Phidata começou como um framework Python para transformar modelos de linguagem em agentes. Desenvolvedores definem um agente com instruções, ferramentas, memória e uma base de conhecimento; o framework cuida da execução, do armazenamento do histórico e da recuperação de documentos. Também oferece suporte a equipes de agentes que trabalham em conjunto.

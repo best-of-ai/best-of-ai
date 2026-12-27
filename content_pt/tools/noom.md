@@ -30,7 +30,7 @@ tags:
 - solution
 - saas
 - online
-i18n_source: d6a7d12b63ba
+i18n_source: 'd6a7d12b63ba'
 ---
 
 Noom trata a perda de peso como uma questão de mudança de comportamento. Após um questionário sobre hábitos e objetivos, o aplicativo cria um plano e oferece lições diárias curtas baseadas na terapia cognitivo-comportamental, abordando temas como alimentação emocional, hábitos e gatilhos. O registro de alimentos usa um sistema de cores baseado na densidade dos alimentos, em vez de proibir calorias, e o aplicativo acompanha peso, passos e ingestão de água.

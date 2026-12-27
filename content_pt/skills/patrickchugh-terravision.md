@@ -16,9 +16,9 @@ install: Install Graphviz, Git and uv, with Terraform optional for drawing from 
 price: Free
 open_source: true
 license: AGPL-3.0
-stars: 1712
-stars_this_week: 3
-stars_updated: '2026-12-17'
+stars: 1721
+stars_this_week: 7
+stars_updated: '2026-12-26'
 rank: 4
 date: '2026-11-08'
 tags:
@@ -26,5 +26,5 @@ tags:
 - diagrams
 - aws
 - azure
-i18n_source: 'bbe2cf8816c1'
+i18n_source: 'dcb8f190d155'
 ---

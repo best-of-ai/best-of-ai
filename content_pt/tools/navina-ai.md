@@ -29,7 +29,7 @@ tags:
 - patient
 - ehr
 - telemedicine
-i18n_source: aec75178c1f6
+i18n_source: 'aec75178c1f6'
 ---
 
 Navina ajuda na revisão de prontuários. Antes de uma consulta, o profissional ou a equipe de atendimento normalmente precisaria buscar dados em várias fontes. Navina reúne informações do prontuário eletrônico, de outros prestadores e de solicitações de pagamento, resume os dados e destaca o que importa, como condições possivelmente não registradas ou exames preventivos atrasados.

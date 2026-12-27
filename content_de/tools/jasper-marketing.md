@@ -19,9 +19,10 @@ alternatives:
   - copy-ai
   - writesonic
   - phrasee
+  - dfirst
 date: '2025-09-21'
 tags: [marketing, business, campaigns, growth, promotion, demand_generation, brand, digital_marketing, roi, collaboration, enterprise, voice_enabled]
-i18n_source: 'a929e3aadd20'
+i18n_source: 'a007aa4198f5'
 ---
 Als Marketingplattform will Jasper den gesamten Weg vom Briefing zur fertigen Kampagne beschleunigen. Marketingfachleute hinterlegen Markenstimme, Zielgruppe und Produktinformationen und erstellen dann Blogbeiträge, Social-Media-Posts, Anzeigen, E-Mails und Landingpages nach diesen Vorgaben. Kampagnenwerkzeuge planen Inhalte für einen Start, passen Botschaften an verschiedene Kanäle an und verwalten Versionen.
 

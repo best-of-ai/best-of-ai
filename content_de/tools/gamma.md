@@ -23,6 +23,7 @@ alternatives:
 - canva
 - slidesai
 - claude-slides
+- playyy
 date: '2025-09-21'
 tags:
 - presentation
@@ -36,7 +37,7 @@ tags:
 - templates
 - image_based
 - fast
-i18n_source: 'd2a1f5bc9b28'
+i18n_source: '87f6a6d39aba'
 ---
 
 Gamma hat Präsentationen neu gedacht. Statt Folien aus einer leeren Vorlage zu erstellen, beschreibst du dein Vorhaben, etwa einen Pitch für ein neues Produkt oder eine Lektion über Photosynthese. Gamma erzeugt ein vollständiges Deck mit Text, Layouts und Bildern. Das Format verwendet flexible Karten, die sich erweitern und einklappen lassen. Präsentationen können dadurch wie interaktive Dokumente wirken. Gamma erstellt auch Dokumente und einseitige Websites.

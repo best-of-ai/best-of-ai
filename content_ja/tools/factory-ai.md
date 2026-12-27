@@ -19,9 +19,11 @@ alternatives:
   - cosine
   - github-agent-hq
   - google-jules
+  - revolte
+  - obvious
 date: '2025-06-15'
 tags: [code_generation, developer_tools, productivity, coding, programming, autocomplete, debugging, refactoring, ide, collaboration, integrations, autonomous]
-i18n_source: 'c3c0821de819'
+i18n_source: '86345d956a14'
 ---
 
 Factoryは、エンジニアリングチーム向けのAIエージェントを販売しています。Droidsはチケットやチャットから作業を受け取り、コードベースを調べ、変更を加え、テストを実行し、レビュー用のpull requestを開きます。専用のDroidは、コードレビュー、インシデント対応、移行など、別々の仕事を担当します。

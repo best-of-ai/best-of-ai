@@ -12,9 +12,9 @@ install: 'Run claude plugin marketplace add lemomo-ai/lemo-opuscar, then claude 
 price: 'Free'
 open_source: true
 license: 'MIT'
-stars: 30528
-stars_this_week: 3029
-stars_updated: '2026-12-17'
+stars: 33654
+stars_this_week: 2507
+stars_updated: '2026-12-26'
 rank: 8
 date: '2026-11-08'
 tags: [video, animation, styles, film]
