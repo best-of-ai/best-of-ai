@@ -501,6 +501,7 @@ Visit **[bestofai.io](https://bestofai.io)** for the full interactive directory 
 - *[View all 49 Research Tools tools on bestofai.io →](https://bestofai.io/categories/research-tools/)*
 
 ---
+- [IPtorch](https://iptorch.com) - Pay-per-run US and EP mechanical patent prior-art search and element-by-element claim charts, with a free MCP connector.
 
 ## [SEO](https://bestofai.io/categories/seo/)
 
