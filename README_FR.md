@@ -7,7 +7,7 @@
 > Outils d'IA choisis à la main, sans remplissage ni applications médiocres. Chacun est retenu pour sa qualité, son innovation et son impact concret.
 
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
-[![Tools](https://img.shields.io/badge/tools-2248-f97316?style=flat-square)](https://github.com/best-of-ai/best-of-ai)
+[![Tools](https://img.shields.io/badge/tools-2251-f97316?style=flat-square)](https://github.com/best-of-ai/best-of-ai)
 [![Categories](https://img.shields.io/badge/categories-143-f97316?style=flat-square)](https://github.com/best-of-ai/best-of-ai)
 [![License](https://img.shields.io/badge/license-MIT-green?style=flat-square)](LICENSE)
 
@@ -19,7 +19,7 @@
 
 ## Qu'est-ce que c'est ?
 
-**Best of AI** est un annuaire tenu par la communauté, avec les meilleurs outils d'IA dans 143 catégories. On suit plus de 2248 outils et on retient à la main ceux qui valent ton temps, pour que tu trouves ceux qui servent vraiment.
+**Best of AI** est un annuaire tenu par la communauté, avec les meilleurs outils d'IA dans 143 catégories. On suit plus de 2251 outils et on retient à la main ceux qui valent ton temps, pour que tu trouves ceux qui servent vraiment.
 
 Ce qui distingue cette liste :
 
@@ -119,7 +119,7 @@ Va sur **[bestofai.io](https://bestofai.io/fr/)** pour l'annuaire interactif com
   - [Générateurs d'annonces](#générateurs-dannonces) (9)
   - [Générateurs de logos](#générateurs-de-logos) (5)
   - [Générateurs de mèmes](#générateurs-de-mèmes) (4)
-  - [Générateurs vidéo](#générateurs-vidéo) (48)
+  - [Générateurs vidéo](#générateurs-vidéo) (51)
   - [Génération d'images](#génération-dimages) (38)
   - [Génération de leads](#génération-de-leads) (10)
   - [Génération de musique](#génération-de-musique) (14)
@@ -1285,7 +1285,7 @@ Va sur **[bestofai.io](https://bestofai.io/fr/)** pour l'annuaire interactif com
 - **[Runway](https://runwayml.com)** — [fiche](https://bestofai.io/fr/tools/runway/) — Plateforme de montage et de génération vidéo par IA ![Freemium](https://img.shields.io/badge/-Freemium-d29922?style=flat-square)
 - **[Sora](https://openai.com/sora)** — [fiche](https://bestofai.io/fr/tools/sora/) — Modèle et app texte-vers-vidéo d'OpenAI, arrêtés ![Payant](https://img.shields.io/badge/-Payant-8b949e?style=flat-square)
 - **[Kling AI](https://klingai.com)** — [fiche](https://bestofai.io/fr/tools/kling-ai/) — Génération vidéo de haute qualité par IA, par Kuaishou ![Freemium](https://img.shields.io/badge/-Freemium-d29922?style=flat-square)
-- *[Voir les 48 outils de Générateurs vidéo sur bestofai.io →](https://bestofai.io/fr/categories/video-generator/)*
+- *[Voir les 51 outils de Générateurs vidéo sur bestofai.io →](https://bestofai.io/fr/categories/video-generator/)*
 
 ---
 

@@ -7,7 +7,7 @@
 > 手で選んだAIツール。水増しも、中身のないアプリもない。品質と、実際に役立つことだけで選んでいます。
 
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
-[![Tools](https://img.shields.io/badge/tools-2248-f97316?style=flat-square)](https://github.com/best-of-ai/best-of-ai)
+[![Tools](https://img.shields.io/badge/tools-2251-f97316?style=flat-square)](https://github.com/best-of-ai/best-of-ai)
 [![Categories](https://img.shields.io/badge/categories-143-f97316?style=flat-square)](https://github.com/best-of-ai/best-of-ai)
 [![License](https://img.shields.io/badge/license-MIT-green?style=flat-square)](LICENSE)
 
@@ -19,7 +19,7 @@
 
 ## これは何？
 
-**Best of AI** は、コミュニティで運営するAIツールのディレクトリです。143のカテゴリにわたって2248件以上を追い、時間を使う価値のあるものだけを手で選んでいます。
+**Best of AI** は、コミュニティで運営するAIツールのディレクトリです。143のカテゴリにわたって2251件以上を追い、時間を使う価値のあるものだけを手で選んでいます。
 
 このリストがほかと違うところ：
 
@@ -135,7 +135,7 @@
   - [出会い](#出会い) (5)
   - [創薬](#創薬) (5)
   - [動画字幕](#動画字幕) (6)
-  - [動画生成](#動画生成) (48)
+  - [動画生成](#動画生成) (51)
   - [動画編集](#動画編集) (28)
   - [動画補正](#動画補正) (4)
   - [医用画像](#医用画像) (22)
@@ -1478,7 +1478,7 @@
 - **[Runway](https://runwayml.com)** — [レビュー](https://bestofai.io/ja/tools/runway/) — AI搭載の動画編集・生成プラットフォーム ![フリーミアム](https://img.shields.io/badge/-フリーミアム-d29922?style=flat-square)
 - **[Sora](https://openai.com/sora)** — [レビュー](https://bestofai.io/ja/tools/sora/) — OpenAIの提供終了したテキストから動画への生成モデルとアプリ ![有料](https://img.shields.io/badge/-有料-8b949e?style=flat-square)
 - **[Kling AI](https://klingai.com)** — [レビュー](https://bestofai.io/ja/tools/kling-ai/) — Kuaishouによる高品質なAI動画生成 ![フリーミアム](https://img.shields.io/badge/-フリーミアム-d29922?style=flat-square)
-- *[動画生成のツール48件を bestofai.io で見る →](https://bestofai.io/ja/categories/video-generator/)*
+- *[動画生成のツール51件を bestofai.io で見る →](https://bestofai.io/ja/categories/video-generator/)*
 
 ---
 

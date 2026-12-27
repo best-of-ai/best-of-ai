@@ -7,7 +7,7 @@
 > Handverlesene KI-Tools, ohne Füllmaterial und mittelmäßige Apps. Jedes Tool wird nach Qualität, Innovation und praktischem Nutzen ausgewählt.
 
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
-[![Tools](https://img.shields.io/badge/tools-2248-f97316?style=flat-square)](https://github.com/best-of-ai/best-of-ai)
+[![Tools](https://img.shields.io/badge/tools-2251-f97316?style=flat-square)](https://github.com/best-of-ai/best-of-ai)
 [![Categories](https://img.shields.io/badge/categories-143-f97316?style=flat-square)](https://github.com/best-of-ai/best-of-ai)
 [![License](https://img.shields.io/badge/license-MIT-green?style=flat-square)](LICENSE)
 
@@ -19,7 +19,7 @@
 
 ## Was ist das?
 
-**Best of AI** ist ein kuratiertes, gemeinschaftlich gepflegtes Verzeichnis der besten KI-Tools aus 143 Kategorien. Wir beobachten mehr als 2248 Tools und wählen diejenigen aus, die deine Zeit wert sind.
+**Best of AI** ist ein kuratiertes, gemeinschaftlich gepflegtes Verzeichnis der besten KI-Tools aus 143 Kategorien. Wir beobachten mehr als 2251 Tools und wählen diejenigen aus, die deine Zeit wert sind.
 
 Was diese Liste auszeichnet:
 
@@ -168,7 +168,7 @@ Das vollständige interaktive Verzeichnis mit Suche, Filtern und ausführlichen 
   - [Vertragsverwaltung](#vertragsverwaltung) (5)
   - [Vertrieb](#vertrieb) (27)
   - [Video-Untertitel](#video-untertitel) (6)
-  - [Videogenerierung](#videogenerierung) (48)
+  - [Videogenerierung](#videogenerierung) (51)
   - [Videoschnitt](#videoschnitt) (28)
   - [Videoverbesserung](#videoverbesserung) (4)
   - [Web3](#web3) (10)
@@ -1868,7 +1868,7 @@ Das vollständige interaktive Verzeichnis mit Suche, Filtern und ausführlichen 
 - **[Runway](https://runwayml.com)** — [Eintrag](https://bestofai.io/de/tools/runway/) — KI-Plattform zur Videobearbeitung und -generierung ![Freemium](https://img.shields.io/badge/-Freemium-d29922?style=flat-square)
 - **[Sora](https://openai.com/sora)** — [Eintrag](https://bestofai.io/de/tools/sora/) — Eingestelltes Text-zu-Video-Modell und App von OpenAI ![Kostenpflichtig](https://img.shields.io/badge/-Kostenpflichtig-8b949e?style=flat-square)
 - **[Kling AI](https://klingai.com)** — [Eintrag](https://bestofai.io/de/tools/kling-ai/) — Hochwertige KI-Videogenerierung von Kuaishou ![Freemium](https://img.shields.io/badge/-Freemium-d29922?style=flat-square)
-- *[Alle 48 Videogenerierung-Tools auf bestofai.io ansehen →](https://bestofai.io/de/categories/video-generator/)*
+- *[Alle 51 Videogenerierung-Tools auf bestofai.io ansehen →](https://bestofai.io/de/categories/video-generator/)*
 
 ---
 
