@@ -4,6 +4,7 @@ name: 'Firecrawl'
 slug: 'firecrawl'
 description: 'Firecrawlは、サイト全体をクロールし、内容をAIアプリケーション向けのきれいなMarkdownか構造化データに変換するウェブスクレイピングAPIです。開発者は、ウェブの内容を検索パイプラインやエージェントへ渡すために使います。'
 website: 'https://firecrawl.dev'
+company: 'firecrawl'
 logo_url: ''
 category: 'devtools'
 category_name: '開発者向け'
@@ -22,7 +23,7 @@ alternatives:
   - ateve
 date: '2026-06-15'
 tags: [developer_tools, code_generation, infrastructure, deployment, development, devops, ci_cd, cloud, api, api_available, model_based]
-i18n_source: 'aeedfa0cd36f'
+i18n_source: 'e7f2bf0a7275'
 ---
 
 Firecrawlが解くのは、AIプロジェクトでよくある段階です。ウェブの内容を、言語モデルが使える形にすることです。開発者がURLを渡すと、ページを取得し、JavaScriptの描画に対応し、定型部分を除いて、きれいなMarkdownを返します。サイト全体のクロール、リンクの一覧化、スキーマを使ったページからの構造化フィールドの抽出もできます。

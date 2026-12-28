@@ -7,6 +7,7 @@ description: LM Studio ist eine Desktop-App für Mac, Windows und Linux. Damit l
   herunterladen und lokal ausführen. Die App bietet einen Chat, einen lokalen OpenAI-kompatiblen API-Server und MCP-Unterstützung
   für Werkzeuge.
 website: https://lmstudio.ai
+company: lm-studio
 logo_url: ''
 category: devtools
 category_name: Entwicklertools
@@ -33,7 +34,7 @@ tags:
 - open_source
 - api_available
 - customizable
-i18n_source: '3e453353fb85'
+i18n_source: '6d3f8bebb2ea'
 ---
 
 LM Studio macht es einfach, Modelle auf dem eigenen Computer auszuführen. Du öffnest die App, durchsuchst einen Modellkatalog von Hugging Face, lädst ein Modell herunter, das zu deiner Hardware passt, und chattest damit – ganz ohne Kommandozeile. Alles läuft lokal: Unterhaltungen bleiben auf deinem Gerät, du kannst offline arbeiten und zahlst keine Gebühr pro Token. Unterstützt werden beliebte offene Modelle wie Llama, Qwen, Gemma und gpt-oss.

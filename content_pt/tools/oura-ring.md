@@ -5,6 +5,7 @@ subtitle: "Anel inteligente para acompanhar sono, recuperação e prontidão"
 slug: 'oura-ring'
 description: "O Oura Ring é um monitor de saúde vestível usado no dedo. Mede sono, frequência cardíaca, atividade e temperatura corporal, e o aplicativo transforma os dados em pontuações diárias de prontidão e sono, com um consultor de IA para responder a perguntas."
 website: 'https://ouraring.com'
+company: 'oura'
 logo_url: ''
 category: 'fitness'
 category_name: "Condicionamento físico"
@@ -15,7 +16,7 @@ alternatives:
   - whoop
 date: '2026-11-05'
 tags: [ai_powered, intelligent, platform, tool, service, solution, saas, online]
-i18n_source: 'fcf83684a91a'
+i18n_source: 'a97de4d7fcf4'
 ---
 
 Oura reúne sensores em um anel confortável para usar dia e noite. Acompanha estágios do sono, frequência cardíaca em repouso, variabilidade da frequência cardíaca, temperatura corporal e movimento, e depois fornece pontuações de sono e prontidão para sugerir o nível de esforço adequado a cada dia. Muitas pessoas o escolhem para acompanhar o sono, pois um anel incomoda menos que um relógio na cama, e a bateria dura vários dias.

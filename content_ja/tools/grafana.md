@@ -5,6 +5,7 @@ subtitle: 'オープンソースのダッシュボードとオブザーバビリ
 slug: 'grafana'
 description: 'Grafanaは、多くのデータソースから取ったメトリクス、ログ、トレースでダッシュボードを作るオープンソースのプラットフォームです。Grafana Labsは、ホスト型のオブザーバビリティサービスであるGrafana Cloudと、AIアシスタントも出しています。'
 website: 'https://grafana.com'
+company: 'grafana-labs'
 logo_url: ''
 category: 'observability'
 category_name: 'オブザーバビリティ'
@@ -19,7 +20,7 @@ alternatives:
   - better-stack
 date: '2026-11-05'
 tags: [open_source, cloud_based, analytics, community_driven, ai_powered, intelligent, platform, tool]
-i18n_source: 'dacb6f8df9d4'
+i18n_source: '42b55f3e0c3d'
 ---
 
 Grafanaは、多くのエンジニアリングチームがまず手に取るダッシュボードのツールです。Prometheus、Loki、Elasticsearch、PostgreSQL、クラウドの監視サービスなどのデータソースにつながり、時系列データを見せるパネルとダッシュボードを作れます。異常があればチームに知らせるアラートもあります。データそのものは保存しないので、すでに集めているものの上に置けます。広く使われる大きな理由の一つです。

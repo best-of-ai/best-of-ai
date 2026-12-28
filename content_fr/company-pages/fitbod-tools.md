@@ -4,4 +4,5 @@ name: 'Fitbod'
 company: 'fitbod'
 list_kind: 'tools'
 url: '/fr/companies/fitbod/tools/'
+i18n_source: '4a51ce370404'
 ---

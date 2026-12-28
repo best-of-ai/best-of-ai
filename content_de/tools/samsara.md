@@ -5,6 +5,7 @@ subtitle: 'Plattform für vernetzte Abläufe, Flottenortung und Fahrersicherheit
 slug: 'samsara'
 description: 'Samsara verbindet Telematik, KI-Dashcams, Geräteüberwachung und Workflow-Werkzeuge für Transport, Bau, Außendienst und Logistik.'
 website: 'https://www.samsara.com'
+company: 'samsara'
 logo_url: ''
 category: 'fleet-management'
 category_name: 'Flottenmanagement'
@@ -17,7 +18,7 @@ alternatives:
   - fleetio
 date: '2025-10-01'
 tags: [cloud_based, ai_powered, intelligent, platform, tool, service, solution, saas]
-i18n_source: 'ca16c3182392'
+i18n_source: 'f8397b441594'
 ---
 Samsara erfasst Daten aus der physischen Welt und macht sie nutzbar. In Fahrzeuge, Anhänger und Geräte installierte Gateways und Kameras melden Standort, Motordaten, Fahrerverhalten und Betriebsbedingungen. Die Cloudplattform stellt diese Informationen in Dashboards und Apps dar. Flottenmanager nutzen sie für Ortung, Routenplanung, Wartung, Einhaltung von Lenkzeitregeln und Sicherheitscoaching.
 

@@ -5,6 +5,7 @@ subtitle: 'Open-source real-time audio and video infrastructure for voice agents
 slug: 'livekit'
 description: 'LiveKit is open-source infrastructure for real-time audio and video, along with an Agents framework for building voice AI. Developers use it to add video calls, livestreams, and conversational agents to apps, and run it in LiveKit Cloud or self-hosted.'
 website: 'https://livekit.io'
+company: 'livekit'
 logo_url: ''
 category: 'devtools'
 category_name: 'DevTools'

@@ -5,6 +5,7 @@ subtitle: 'Online marketplace for new and used goods, auctions, and collectibles
 slug: 'ebay'
 description: 'eBay is a large online marketplace where individuals and businesses sell new and used items through auctions and fixed-price listings.'
 website: 'https://www.ebay.com'
+company: 'ebay'
 logo_url: ''
 category: 'e-commerce'
 category_name: 'E-Commerce'

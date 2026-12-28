@@ -5,6 +5,7 @@ subtitle: 'Mercado en línea de artículos nuevos y de segunda mano, subastas y 
 slug: 'ebay'
 description: 'eBay es un gran mercado en línea donde particulares y empresas venden artículos nuevos y usados mediante subastas y anuncios a precio fijo.'
 website: 'https://www.ebay.com'
+company: 'ebay'
 logo_url: ''
 category: 'e-commerce'
 category_name: 'Comercio electrónico'
@@ -17,7 +18,7 @@ alternatives:
   - liveauctioneers
 date: '2026-11-08'
 tags: [ecommerce, business, marketing, retail, shopping, online_store, product_catalog, checkout, conversions]
-i18n_source: '85de8ad7ce81'
+i18n_source: 'a6d5305dc2b2'
 ---
 
 Los vendedores lo usan para publicar antigüedades, objetos de colección, piezas y artículos en general. Sus herramientas para vendedores incluyen la creación de anuncios asistida por IA a partir de fotos y los anuncios promocionados. Las ventas completadas se pueden consultar, lo que ayuda a fijar precios.

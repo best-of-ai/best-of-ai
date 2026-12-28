@@ -5,6 +5,7 @@ subtitle: "MongoDB managé avec recherche vectorielle intégrée"
 slug: 'mongodb-atlas'
 description: "MongoDB Atlas est le service cloud entièrement managé pour MongoDB, une base de données document. Il tourne sur AWS, Azure et Google Cloud et inclut Atlas Vector Search, pour que les équipes stockent des embeddings à côté des données applicatives pour des fonctions d'IA."
 website: 'https://www.mongodb.com/atlas'
+company: 'mongodb-inc'
 logo_url: ''
 category: 'devtools'
 category_name: "Outils de développement"
@@ -20,7 +21,7 @@ alternatives:
   - elasticsearch
 date: '2026-11-05'
 tags: [developer_tools, code_generation, infrastructure, deployment, development, devops, ci_cd, cloud, api, collaboration]
-i18n_source: '38c8f7841c9e'
+i18n_source: '6073ce6b1571'
 ---
 
 MongoDB stocke les données sous forme de documents souples, proches du JSON, plutôt qu'en lignes et colonnes, ce qui convient aux applications dont la forme des données change souvent. Atlas le fait tourner en service managé : il gère le provisionnement, les sauvegardes, la montée en charge et la sécurité, et fonctionne sur les grands clouds. Les développeurs se connectent avec des drivers pour la plupart des langages, et des fonctions comme la réplication et le sharding soutiennent la haute disponibilité et les grands jeux de données. Une offre gratuite permet les petits projets et l'apprentissage.

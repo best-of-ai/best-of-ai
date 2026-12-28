@@ -5,6 +5,7 @@ subtitle: "Plateforme d'authentification et d'autorisation pour les développeur
 slug: 'auth0'
 description: "Auth0, propriété d'Okta, est une plateforme d'identité qui ajoute la connexion, l'authentification unique, l'authentification multifacteur et la gestion des utilisateurs aux apps. Elle fournit aussi l'authentification pour des agents et des outils d'IA."
 website: 'https://auth0.com'
+company: 'okta'
 logo_url: ''
 category: 'identity'
 category_name: "Identité"
@@ -16,7 +17,7 @@ alternatives:
   - microsoft-entra-id
 date: '2026-11-05'
 tags: [ai_powered, intelligent, platform, tool, service, solution, saas, online]
-i18n_source: '9bfa6bde89a2'
+i18n_source: '344c27203444'
 ---
 
 Auth0 évite aux développeurs de construire eux-mêmes les systèmes de connexion, une tâche où les erreurs coûtent cher. Tu ajoutes son SDK à une app, et il gère l'inscription, la connexion, la réinitialisation du mot de passe, les connexions sociales comme Google ou Apple, et des options sans mot de passe comme les codes à usage unique et les passkeys. Il peut se connecter aux fournisseurs d'identité d'entreprise pour l'authentification unique, appliquer une authentification multifacteur et adaptative, et gérer rôles et permissions. Une page de connexion hébergée peut être adaptée à ta marque.

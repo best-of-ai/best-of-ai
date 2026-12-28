@@ -6,6 +6,7 @@ slug: splunk
 description: Splunk gehört inzwischen zu Cisco und sammelt und durchsucht Maschinendaten für Überwachung, Fehlerbehebung und
   Sicherheit. Unternehmen nutzen Splunk für Log-Analysen, SIEM und Observability. KI-Assistenten unterstützen Suche und Untersuchung.
 website: https://www.splunk.com
+company: cisco
 logo_url: ''
 category: observability
 category_name: Observability
@@ -28,7 +29,7 @@ tags:
 - tool
 - service
 - solution
-i18n_source: '8d4ff9cd87f2'
+i18n_source: '3c418dda3dc7'
 ---
 
 Splunk machte Maschinendaten durchsuchbar. Die Plattform nimmt Logs, Messwerte und Ereignisse von Servern, Anwendungen, Netzwerken und Cloud-Diensten auf, indexiert sie und ermöglicht die Suche und Visualisierung mit der Search Processing Language. Unternehmen beheben damit Ausfälle, überwachen die Leistung und untersuchen Sicherheitsvorfälle. Seit vielen Jahren gehört Splunk zur Grundausstattung von Security Operations Centern.

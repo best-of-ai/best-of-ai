@@ -7,6 +7,7 @@ description: A Cresta é uma plataforma de IA para centrais de atendimento. Ela 
   chamadas ao vivo e sugere o que os agentes devem dizer, avalia conversas para orientação
   e oferece agentes de IA que atendem chamadas por conta própria.
 website: https://cresta.com
+company: cresta
 logo_url: ''
 category: customer-support
 category_name: Atendimento ao cliente
@@ -29,7 +30,7 @@ tags:
 - live_chat
 - service
 - resolution
-i18n_source: '56c5daa1c113'
+i18n_source: '39f00937795d'
 ---
 
 A Cresta atende equipes de atendimento ao cliente e vendas. Durante uma chamada ou conversa por chat, analisa o diálogo e orienta o agente em tempo real, sugerindo a melhor resposta seguinte, lembrando-o de abordar um requisito de conformidade ou recomendando um produto relevante. Novos agentes ganham experiência mais rápido, e os mais experientes recebem ajuda em conversas difíceis.

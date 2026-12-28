@@ -7,6 +7,7 @@ description: O Greptile indexa um repositório inteiro para que suas revisões d
   de pull request identifiquem como uma alteração afeta o código em outros lugares.
   Publica comentários no GitHub e no GitLab e aprende com o feedback dos revisores.
 website: https://www.greptile.com
+company: greptile
 logo_url: ''
 category: code-assistant
 category_name: Assistentes de código
@@ -32,7 +33,7 @@ tags:
 - refactoring
 - ide
 - community_driven
-i18n_source: 'cb586edd4e70'
+i18n_source: '9815ca0735b3'
 ---
 
 O Greptile é um revisor de código com IA que prioriza o contexto da base de código. Em vez de ler apenas as diferenças, ele cria uma compreensão de todo o repositório, incluindo as relações entre funções e módulos, para que os comentários apontem impactos em arquivos que a solicitação de pull request não alterou.

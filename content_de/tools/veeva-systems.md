@@ -6,6 +6,7 @@ slug: veeva-systems
 description: Veeva Systems bietet Cloudsoftware für die Biowissenschaften, darunter CRM, klinische Studien, Zulassungseinreichungen
   und Qualitätsmanagement. Die Vault-Plattform und KI-Agenten richten sich an Pharma- und Biotechnologieunternehmen.
 website: https://www.veeva.com
+company: veeva-systems
 logo_url: ''
 category: healthcare
 category_name: Gesundheitswesen
@@ -27,7 +28,7 @@ tags:
 - ehr
 - telemedicine
 - cloud_based
-i18n_source: 'fe4a8243af37'
+i18n_source: '1ac863c92171'
 ---
 
 Veeva ist ein führender Softwareanbieter für Pharmaunternehmen. Das CRM unterstützt Vertriebs- und Medizinteams bei der Arbeit mit Ärzt:innen. Vault ist eine Cloudplattform zur Verwaltung von Dokumenten und Prozessen in Bereichen wie klinischer Betrieb, Zulassungseinreichungen, Qualität und Sicherheit. Datenprodukte liefern Informationen zu Gesundheitsdienstleistern und Märkten. Unternehmen nutzen diese Werkzeuge für regulierte, dokumentenintensive Abläufe.

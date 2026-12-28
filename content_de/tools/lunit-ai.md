@@ -5,6 +5,7 @@ subtitle: 'KI für Krebsvorsorge und Pathologieanalyse'
 slug: 'lunit-ai'
 description: 'Lunit ist ein koreanisches Medizintechnik-KI-Unternehmen mit Software zur Krebserkennung und -behandlung. Produkte analysieren Thoraxröntgen und Mammografien; weitere Werkzeuge untersuchen Pathologieschnitte zur Unterstützung der Krebstherapie.'
 website: 'https://lunit.io'
+company: 'lunit'
 logo_url: ''
 category: 'healthcare'
 category_name: 'Healthcare'
@@ -20,7 +21,7 @@ alternatives:
   - zebra-medical
 date: '2025-09-21'
 tags: [healthcare, medical, health, wellness, clinical, diagnosis, patient, ehr, telemedicine]
-i18n_source: '70c6a84f7e4f'
+i18n_source: '9c6dcfea4456'
 ---
 
 Lunit setzt Deep Learning auf medizinische Bilder an. Insight CXR prüft Thoraxröntgen und markiert Auffälligkeiten wie Knoten oder Tuberkulosezeichen. Insight MMG wertet Mammografien aus und unterstützt Radiologen bei der Erkennung von Brustkrebs. Markierte Bereiche und Wahrscheinlichkeitswerte helfen bei der Befundung.

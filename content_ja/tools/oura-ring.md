@@ -5,6 +5,7 @@ subtitle: '睡眠、回復、コンディションを記録するスマートリ
 slug: 'oura-ring'
 description: 'Oura Ringは指にはめるウェアラブルの健康トラッカーです。睡眠、心拍数、活動量、体温を測り、アプリがそのデータを毎日のコンディションスコアと睡眠スコアにします。質問できるAIアドバイザーも付いています。'
 website: 'https://ouraring.com'
+company: 'oura'
 logo_url: ''
 category: 'fitness'
 category_name: 'フィットネス'
@@ -15,7 +16,7 @@ alternatives:
   - whoop
 date: '2026-11-05'
 tags: [ai_powered, intelligent, platform, tool, service, solution, saas, online]
-i18n_source: 'fcf83684a91a'
+i18n_source: 'a97de4d7fcf4'
 ---
 
 Ouraは、昼も夜も着けていて苦にならないリングにセンサーを詰め込んでいます。睡眠ステージ、安静時心拍数、心拍変動、体温、動きを記録し、睡眠とコンディションのスコアを出して、その日どれくらい頑張るべきかの目安にします。ベッドの中では時計よりリングのほうが邪魔になりにくいため、睡眠の記録を目的に選ぶ人が多く、バッテリーは数日持ちます。

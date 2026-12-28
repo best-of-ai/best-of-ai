@@ -5,6 +5,7 @@ slug: render
 description: Render ist eine Cloudplattform für die Bereitstellung von Web-Apps, APIs, Hintergrunddiensten und Datenbanken mit automatischer Skalierung und Ausfällen vorbeugenden Deployments. Entwickler:innen
   nutzen sie als Heroku-Alternative.
 website: https://render.com
+company: render
 logo_url: ''
 category: devtools
 category_name: Entwicklertools
@@ -31,7 +32,7 @@ tags:
 - api
 - collaboration
 - cloud_based
-i18n_source: '9f7b7548c912'
+i18n_source: 'd96a8492011e'
 ---
 
 Render vereinfacht das Hosting. Entwickler:innen verbinden ein Repository; Render baut die Anwendung, führt sie aus, verwaltet TLS-Zertifikate und skaliert bei Bedarf. Unterstützt werden Webdienste, statische Websites, Cronjobs, private Dienste sowie verwaltete Postgres- und Redis-Datenbanken.

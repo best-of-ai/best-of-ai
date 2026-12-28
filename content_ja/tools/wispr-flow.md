@@ -5,6 +5,7 @@ subtitle: 'どこでも速く明確に書ける、AI音声ディクテーショ�
 slug: 'wispr-flow'
 description: 'Wispr Flowは、素早く明確に書くために作られた音声ディクテーションツールです。正確な文字起こし、スマートな書式設定で、あらゆるアプリに代わりに入力し、間違いを直すために止まらず自然に話せます。'
 website: 'https://wispr.flow'
+company: 'wispr-flow'
 category: 'productivity'
 category_name: '生産性'
 price: 'Freemium'
@@ -20,7 +21,7 @@ alternatives:
   - styletyper
 date: '2025-01-01'
 tags: [productivity, ai_assistant, efficiency, workflow, organization, tasks, focus, time_management, collaboration, voice_enabled, fast]
-i18n_source: 'eb5e40213f18'
+i18n_source: '08c1af65d957'
 ---
 
 Wispr Flowは、話した言葉を整ったテキストにします。キーを押して話すと、整えられたテキストがカーソルの位置に現れます。AIが「えー」などの言い淀みを取り除き、言い直しを直し、句読点を付け、アプリに合わせてトーンを調整するので、メッセージやドキュメントが入力したように読めます。

@@ -6,6 +6,7 @@ slug: spotify-podcasters
 description: Spotify for Podcasters, inzwischen Teil von Spotify for Creators, bietet kostenloses Podcast-Hosting, Verteilung
   und Analysen. Creator können Audio und Video aufnehmen und veröffentlichen und mit Werbung und Abos Geld verdienen.
 website: https://podcasters.spotify.com
+company: spotify
 logo_url: ''
 category: podcast
 category_name: Podcasts
@@ -32,7 +33,7 @@ tags:
 - free_tier
 - analytics
 - easy_to_use
-i18n_source: 'b5a61cae44c3'
+i18n_source: '54d71b52d45f'
 ---
 
 Spotify for Podcasters entstand aus Anchor, einer App, die Podcasting kostenlos und einfach machte. Creator nehmen mit Telefon oder Computer auf, laden Folgen hoch und veröffentlichen sie von einem Ort aus bei Spotify, Apple Podcasts und anderen Verzeichnissen – ohne Hostinggebühren. Einfache Bearbeitung, Musik und Soundeffekte sowie die Möglichkeit, Gäste aus der Ferne einzuladen, sind enthalten.

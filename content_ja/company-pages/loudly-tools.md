@@ -4,4 +4,5 @@ name: 'Loudly'
 company: 'loudly'
 list_kind: 'tools'
 url: '/ja/companies/loudly/tools/'
+i18n_source: 'dc88eb5c873d'
 ---

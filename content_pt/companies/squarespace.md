@@ -12,6 +12,6 @@ founders:
   - 'Anthony Casalena'
 ai_native: false
 date: '2026-07-16'
-rank: 5
-i18n_source: '625c50c92076'
+rank: 8
+i18n_source: 'b50e34ac3193'
 ---

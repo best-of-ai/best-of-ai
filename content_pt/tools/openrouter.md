@@ -5,6 +5,7 @@ subtitle: 'API unificada para mais de 300 modelos de IA dos principais provedore
 slug: 'openrouter'
 description: 'O OpenRouter é uma API unificada que encaminha solicitações a centenas de modelos de linguagem da OpenAI, Anthropic, Google, Meta, Mistral e muitos outros por meio de um endpoint compatível com OpenAI. Oferece cobrança agrupada, alternativas automáticas e classificações de modelos.'
 website: 'https://openrouter.ai'
+company: 'openrouter'
 logo_url: ''
 category: 'devtools'
 category_name: 'Ferramentas para desenvolvedores'
@@ -21,7 +22,7 @@ alternatives:
   - otari
 date: '2025-09-21'
 tags: [developer_tools, code_generation, infrastructure, deployment, development, devops, ci_cd, cloud, api, api_available, model_based]
-i18n_source: 'e1e9fe5e877e'
+i18n_source: '52a307d568ee'
 ---
 
 O OpenRouter resolve o problema de administrar contas em muitos provedores de IA. O desenvolvedor recebe uma única chave de API e um único endpoint e pode chamar qualquer modelo compatível alterando seu nome e usando o mesmo formato de solicitação da API da OpenAI. A cobrança é unificada, com créditos que funcionam entre provedores, facilitando testar modelos novos assim que aparecem, inclusive modelos de código aberto hospedados por diferentes empresas.

@@ -4,4 +4,5 @@ name: 'Anyword'
 company: 'anyword'
 list_kind: 'tools'
 url: '/fr/companies/anyword/tools/'
+i18n_source: '82716eeff228'
 ---

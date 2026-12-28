@@ -12,6 +12,6 @@ founders:
   - 'Fabrizio Del Maffeo'
 ai_native: true
 date: '2026-09-18'
-rank: 4
-i18n_source: '700c6c831b85'
+rank: 5
+i18n_source: '1d9c3eadf977'
 ---

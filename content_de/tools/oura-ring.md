@@ -5,6 +5,7 @@ subtitle: 'Smart Ring zur Erfassung von Schlaf, Erholung und Tagesform'
 slug: 'oura-ring'
 description: 'Der Oura Ring ist ein am Finger getragener Gesundheits-Tracker. Er misst Schlaf, Herzfrequenz, Aktivität und Körpertemperatur. Die App erstellt daraus tägliche Werte für Bereitschaft und Schlaf und bietet einen KI-Berater für Fragen.'
 website: 'https://ouraring.com'
+company: 'oura'
 logo_url: ''
 category: 'fitness'
 category_name: 'Fitness'
@@ -15,7 +16,7 @@ alternatives:
   - whoop
 date: '2026-11-05'
 tags: [ai_powered, intelligent, platform, tool, service, solution, saas, online]
-i18n_source: 'fcf83684a91a'
+i18n_source: 'a97de4d7fcf4'
 ---
 Oura verpackt Sensoren in einen Ring, der Tag und Nacht bequem getragen werden kann. Er erfasst Schlafphasen, Ruheherzfrequenz, Herzfrequenzvariabilität, Körpertemperatur und Bewegung. Daraus erstellt er Schlaf- und Bereitschaftswerte, die anzeigen sollen, wie stark man sich täglich belasten sollte. Viele nutzen ihn zur Schlafüberwachung, da ein Ring im Bett weniger stört als eine Uhr und der Akku mehrere Tage hält.
 

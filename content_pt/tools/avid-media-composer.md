@@ -5,6 +5,7 @@ subtitle: "Software profissional de edição de vídeo usado há muito tempo em 
 slug: 'avid-media-composer'
 description: "Media Composer é o editor de vídeo não linear da Avid. Longas-metragens, programas de TV e operações jornalísticas o utilizam, especialmente em projetos com equipes grandes."
 website: 'https://www.avid.com/media-composer'
+company: 'avid-technology'
 logo_url: ''
 category: 'video-editor'
 category_name: "Edição de vídeo"
@@ -17,7 +18,7 @@ alternatives:
   - final-cut-pro
 date: '2026-11-08'
 tags: [video_editing, creative, video, production, media, cutting, transitions, effects, export, collaboration]
-i18n_source: 'ad89e9c56eb8'
+i18n_source: '30fd2db9e297'
 ---
 
 Editores trabalham com grandes estruturas de bins, armazenamento compartilhado e ferramentas detalhadas de linha do tempo. Os recursos de colaboração permitem que vários editores trabalhem no mesmo projeto. As versões mais recentes incluem transcrição com IA e busca em roteiros (PhraseFind e ScriptSync).

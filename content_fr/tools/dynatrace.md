@@ -5,6 +5,7 @@ subtitle: 'Plateforme d''observabilité avec analyse de cause racine pilotée pa
 slug: 'dynatrace'
 description: 'Dynatrace est une plateforme d''observabilité et de sécurité applicative pour les grandes entreprises. Son OneAgent collecte les données automatiquement, et son moteur Davis AI utilise une analyse causale pour remonter les problèmes jusqu''à leur cause racine.'
 website: 'https://www.dynatrace.com'
+company: 'dynatrace'
 logo_url: ''
 category: 'observability'
 category_name: 'Observabilité'
@@ -19,7 +20,7 @@ alternatives:
   - better-stack
 date: '2026-11-05'
 tags: [enterprise, cloud_based, ai_powered, intelligent, platform, tool, service, solution]
-i18n_source: '84198e7a6098'
+i18n_source: '6b5ca52e323a'
 ---
 
 Dynatrace est l'un des noms établis de la supervision de grands environnements informatiques complexes. Un seul agent, OneAgent, s'installe sur les serveurs, les conteneurs et les services cloud et découvre automatiquement les applications et leurs dépendances, puis collecte métriques, traces, logs et données d'expérience utilisateur sans beaucoup de configuration manuelle. Un modèle des relations entre composants, tenu à jour automatiquement, permet à la plateforme de voir comment un ralentissement dans un service en affecte d'autres.

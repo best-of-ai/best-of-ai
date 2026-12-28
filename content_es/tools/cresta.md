@@ -5,6 +5,7 @@ subtitle: 'Coaching en tiempo real y agentes de IA para centros de contacto'
 slug: 'cresta'
 description: 'Cresta es una plataforma de IA para centros de contacto. Escucha las llamadas en directo y sugiere qué deben decir los agentes, puntúa las conversaciones para el coaching y ofrece agentes de IA que atienden llamadas por su cuenta.'
 website: 'https://cresta.com'
+company: 'cresta'
 logo_url: ''
 category: 'customer-support'
 category_name: 'Atención al cliente'
@@ -18,7 +19,7 @@ alternatives:
   - sapling
 date: '2026-11-05'
 tags: [customer_support, chatbot, business, help_desk, support, ticketing, live_chat, service, resolution]
-i18n_source: '56c5daa1c113'
+i18n_source: '39f00937795d'
 ---
 
 Cresta trabaja con equipos de atención al cliente y de ventas. Durante una llamada o un chat en directo, analiza la conversación y da al agente orientación en tiempo real, como la mejor respuesta siguiente, un recordatorio para cubrir un punto de cumplimiento normativo o un aviso para ofrecer un producto relevante. Los agentes nuevos se ponen al día antes, y los experimentados reciben apoyo en las conversaciones difíciles.

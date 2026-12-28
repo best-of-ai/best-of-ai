@@ -8,6 +8,7 @@ description: Xero é um software de contabilidade em nuvem para pequenas e médi
   regiões e relatórios; também adiciona recursos de IA para categorizar transações
   e automatizar tarefas contábeis rotineiras.
 website: https://www.xero.com
+company: xero
 logo_url: ''
 category: tax-accounting
 category_name: Impostos e contabilidade
@@ -30,7 +31,7 @@ tags:
 - tool
 - service
 - solution
-i18n_source: '0ed64a30cb7b'
+i18n_source: 'da6460ad0e8d'
 ---
 Xero é uma plataforma de contabilidade online bastante usada no Reino Unido, na Austrália, na Nova Zelândia e cada vez mais em outros lugares. Empresários e contadores conectam suas contas bancárias para importar transações automaticamente e conciliá-las com faturas e contas; as sugestões da Xero tornam esse processo rápido. A plataforma gera faturas, acompanha despesas e fluxo de caixa e produz relatórios, como demonstrativos de resultados e balanços patrimoniais.
 

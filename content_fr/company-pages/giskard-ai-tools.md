@@ -4,4 +4,5 @@ name: 'Giskard'
 company: 'giskard-ai'
 list_kind: 'tools'
 url: '/fr/companies/giskard-ai/tools/'
+i18n_source: 'febaa4a7868f'
 ---

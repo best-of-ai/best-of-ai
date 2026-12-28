@@ -5,6 +5,7 @@ subtitle: 'Quadros de projeto no estilo Kanban da Atlassian'
 slug: 'trello'
 description: 'O Trello é uma ferramenta visual de quadros de projeto em que o trabalho é organizado em cartões dentro de listas. É fácil de aprender, oferece regras de automação e inclui recursos de IA da Atlassian para resumir e criar cartões.'
 website: 'https://trello.com'
+company: 'atlassian'
 logo_url: ''
 category: 'project-management'
 category_name: 'Gerenciamento de projetos'
@@ -23,7 +24,7 @@ alternatives:
   - layerpx
 date: '2026-11-05'
 tags: [project_management, productivity, team, collaboration, planning, tasks, milestones, tracking, agile, easy_to_use]
-i18n_source: 'd007b48d06ea'
+i18n_source: '146367d8f33d'
 ---
 
 O Trello organiza o trabalho em um quadro. Listas representam etapas como A fazer, Em andamento e Concluído; cada tarefa é um cartão arrastado de uma lista para outra. Cartões podem conter descrições, listas de verificação, prazos, anexos, comentários e pessoas responsáveis. A simplicidade é o objetivo: a maioria aprende a usá-lo em minutos, tornando-o popular entre equipes pequenas, projetos pessoais, calendários de conteúdo e fluxos simples, como recrutamento ou planejamento de eventos.

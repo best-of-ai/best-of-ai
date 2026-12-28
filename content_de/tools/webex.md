@@ -5,6 +5,7 @@ subtitle: 'Ciscos Plattform für Meetings und Telefonie mit KI-Assistent'
 slug: 'webex'
 description: 'Webex bietet Videokonferenzen, Telefonie, Nachrichten und Webinare. Der KI-Assistent erstellt Notizen und Zusammenfassungen und verbessert Audio; die Plattform ist auf Unternehmenssicherheit ausgelegt.'
 website: 'https://www.webex.com'
+company: 'cisco'
 logo_url: ''
 category: 'meeting-assistants'
 category_name: 'Meeting-Assistenten'
@@ -18,7 +19,7 @@ alternatives:
   - fireflies-ai
 date: '2026-11-05'
 tags: [meeting, productivity, transcription, collaboration, notes, summaries, action_items, video_calls, recap]
-i18n_source: '4396ab054402'
+i18n_source: '7564a71eb4d2'
 ---
 Webex gehört zu den ältesten Marken für Videokonferenzen. Cisco hält den Dienst durch Hardware, Telefonie- und Zusammenarbeitstools wettbewerbsfähig. Unternehmen nutzen ihn für Meetings, Webinare, Teamnachrichten, Telefonanlagen und Konferenzraumgeräte. Sicherheits- und Compliance-Kontrollen richten sich auch an regulierte Branchen und Behörden.
 

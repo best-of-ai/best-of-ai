@@ -5,6 +5,7 @@ subtitle: 'Anillo inteligente para seguir el sueño, la recuperación y la prepa
 slug: 'oura-ring'
 description: 'El Oura Ring es un rastreador de salud que se lleva en el dedo. Mide el sueño, la frecuencia cardiaca, la actividad y la temperatura corporal, y la app convierte los datos en puntuaciones diarias de preparación y sueño, con un asesor de IA para resolver dudas.'
 website: 'https://ouraring.com'
+company: 'oura'
 logo_url: ''
 category: 'fitness'
 category_name: 'Fitness'
@@ -15,7 +16,7 @@ alternatives:
   - whoop
 date: '2026-11-05'
 tags: [ai_powered, intelligent, platform, tool, service, solution, saas, online]
-i18n_source: 'fcf83684a91a'
+i18n_source: 'a97de4d7fcf4'
 ---
 
 Oura reúne sensores en un anillo cómodo de llevar de día y de noche. Registra las fases del sueño, la frecuencia cardiaca en reposo, la variabilidad de la frecuencia cardiaca, la temperatura corporal y el movimiento, y da puntuaciones de sueño y de preparación que sugieren cuánto esfuerzo conviene hacer cada día. Mucha gente lo elige para seguir el sueño, ya que un anillo molesta menos que un reloj en la cama, y la batería dura varios días.

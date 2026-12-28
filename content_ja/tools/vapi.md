@@ -5,6 +5,7 @@ subtitle: '電話や音声エージェントのアプリを作るための音声
 slug: 'vapi'
 description: 'Vapiは、電話をかけたり受けたりする音声AIエージェントを作るための開発者向けプラットフォームです。電話回線、音声認識、言語モデル、音声合成を、低い遅延で管理します。'
 website: 'https://vapi.ai'
+company: 'vapi'
 logo_url: ''
 category: 'devtools'
 category_name: '開発者向け'
@@ -21,7 +22,7 @@ alternatives:
   - agentcall
 date: '2025-09-21'
 tags: [developer_tools, code_generation, infrastructure, deployment, development, devops, ci_cd, cloud, api, customizable, integrations, voice_enabled]
-i18n_source: '1b03e858c809'
+i18n_source: 'ce828937521e'
 ---
 
 Vapiは、音声エージェントの面倒な部分を引き受けます。開発者はプロンプトとツールでアシスタントを定義して電話番号をつなぎ、Vapiが音声認識、言語モデル、音声合成を取りまとめます。割り込みや発話の順番の扱いも含まれます。プロバイダーを自分で選んで持ち込めるので、部品を入れ替えられます。

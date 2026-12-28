@@ -5,6 +5,7 @@ subtitle: 'Perguntas, resumos e extração de dados com IA para arquivos armazen
 slug: 'box-ai'
 description: 'Box AI acrescenta respostas a perguntas, resumos e extração de dados aos documentos no Box. Respeita permissões existentes, oferece vários modelos de IA e agentes para processar contratos, formulários e outros conteúdos.'
 website: 'https://www.box.com/ai'
+company: 'box'
 logo_url: ''
 category: 'knowledge-management'
 category_name: 'Gestão do conhecimento'
@@ -19,7 +20,7 @@ alternatives:
   - adobe-acrobat-ai
 date: '2026-11-05'
 tags: [knowledge_base, productivity, note_taking, organization, information, second_brain, wiki, search, retrieval]
-i18n_source: '801ad5a6a29d'
+i18n_source: '1e9d4fd5dc15'
 ---
 Box é uma plataforma de gerenciamento de conteúdo, e Box AI acrescenta inteligência aos arquivos armazenados nela. Usuários podem fazer perguntas sobre um documento, comparar vários arquivos, resumir um relatório longo ou gerar texto com base no conteúdo de uma pasta. As respostas vêm dos próprios arquivos e podem ser rastreadas até uma fonte.
 

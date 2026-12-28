@@ -5,6 +5,7 @@ subtitle: "Index de citations de Clarivate pour la recherche académique"
 slug: 'web-of-science'
 description: "Web of Science est la base de citations de Clarivate pour la littérature de recherche. Elle couvre des revues en sciences, sciences sociales et humanités, soutient la recherche documentaire et l'analyse de citations, et inclut un assistant de recherche par IA. L'accès passe surtout par des abonnements institutionnels."
 website: 'https://clarivate.com/academia-government/scientific-and-academic-research/research-discovery-and-referencing/web-of-science/'
+company: 'clarivate'
 logo_url: ''
 category: 'research-tools'
 category_name: 'Outils de recherche'
@@ -19,7 +20,7 @@ alternatives:
   - scite-ai
 date: '2026-11-05'
 tags: [research, analytics, academic, studies, investigation, literature_review, citations, discovery, synthesis]
-i18n_source: '1a558521c39c'
+i18n_source: 'cb205867eb75'
 ---
 
 Web of Science est l'un des index de littérature savante les plus anciens et les plus influents. Il couvre des ensembles sélectionnés de revues, d'actes de conférence et de livres, et enregistre quels travaux citent lesquels, ce qui permet de suivre les idées en avant et en arrière dans la littérature. Les chercheurs s'en servent pour trouver des articles pertinents, suivre les citations et analyser les tendances d'un domaine.

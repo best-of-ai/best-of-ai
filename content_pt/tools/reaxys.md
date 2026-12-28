@@ -7,6 +7,7 @@ description: Reaxys pesquisa uma base de dados de reações químicas, substânc
   propriedades extraídas de periódicos e patentes e sugere rotas de síntese plausíveis
   para compostos desejados. Químicos e pesquisadores farmacêuticos a utilizam.
 website: https://www.reaxys.com
+company: elsevier
 logo_url: ''
 category: research-tools
 category_name: Pesquisa
@@ -29,7 +30,7 @@ tags:
 - citations
 - discovery
 - synthesis
-i18n_source: 'd01a19a448ce'
+i18n_source: '177139e22fc9'
 ---
 
 Reaxys é uma base de dados de pesquisa em química da Elsevier. Químicos podem pesquisar por estrutura, reação ou propriedade e encontrar dados experimentais sobre compostos, as reações usadas para produzi-los e suas fontes. Isso ajuda a planejar sínteses e evitar repetir trabalhos já conhecidos.

@@ -8,6 +8,7 @@ description: Raycast é um lançador para Mac e Windows que substitui o Spotligh
   com chat e comandos acessíveis por atalho de teclado. A IA usa modelos de vários
   provedores.
 website: https://raycast.com/ai
+company: raycast
 logo_url: ''
 category: productivity
 category_name: Produtividade
@@ -36,7 +37,7 @@ tags:
 - customizable
 - model_based
 - extensible
-i18n_source: 'fd532230c5b7'
+i18n_source: '19d2b6449052'
 ---
 
 Raycast coloca uma barra de comandos no teclado. Pressione um atalho, digite algumas letras e você pode abrir aplicativos, pesquisar arquivos, fazer cálculos, organizar janelas, colar trechos, controlar música e usar centenas de extensões conectadas a ferramentas como GitHub, Linear, Notion e Slack. Usuários avançados valorizam a redução do uso do mouse e da alternância entre aplicativos.

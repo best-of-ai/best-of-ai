@@ -5,6 +5,7 @@ subtitle: "Analytique on-chain avec des wallets étiquetés"
 slug: 'nansen'
 description: "Nansen est une plateforme d'analytique blockchain qui étiquette les wallets pour que tu voies ce que font fonds, plateformes d'échange et traders connus. Traders crypto et chercheurs s'en servent pour suivre les flux de tokens et l'activité du smart money."
 website: 'https://www.nansen.ai'
+company: 'nansen'
 logo_url: ''
 category: 'web3'
 category_name: "Web3"
@@ -17,7 +18,7 @@ alternatives:
   - alchemy-web3
 date: '2026-11-05'
 tags: [ai_powered, intelligent, platform, tool, service, solution, saas, online]
-i18n_source: '1d5b792ca50b'
+i18n_source: '8cf779fb048d'
 ---
 
 Nansen transforme des données blockchain brutes en information lisible. Chaque wallet d'une chaîne publique est une chaîne de caractères anonyme, donc Nansen construit une base d'étiquettes, en taguant les wallets qui appartiennent à des plateformes d'échange, des fonds, des protocoles et des traders qui ont un historique. Voir qu'un fonds étiqueté a acheté un token est plus informatif que voir une adresse inconnue.

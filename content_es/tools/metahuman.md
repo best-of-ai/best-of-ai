@@ -5,6 +5,7 @@ subtitle: 'Herramienta de Epic Games para crear humanos digitales realistas'
 slug: 'metahuman'
 description: 'MetaHuman es el framework de Epic Games para crear humanos digitales realistas con rigs completos y animación facial. Puedes crear personajes en MetaHuman Creator, escanear caras y animar con captura de actuación, para usarlos en Unreal Engine.'
 website: 'https://www.unrealengine.com/metahuman'
+company: 'epic-games'
 logo_url: ''
 category: 'character-design'
 category_name: 'Diseño de personajes'
@@ -18,7 +19,7 @@ alternatives:
   - autodesk-maya
 date: '2026-11-05'
 tags: [free_tier, ai_powered, intelligent, platform, tool, service, solution, saas]
-i18n_source: '7ed86c9596ff'
+i18n_source: '3b5b0ee59d71'
 ---
 
 MetaHuman puso los humanos digitales de alta calidad al alcance de todos. En MetaHuman Creator partes de preajustes y modificas los rasgos faciales, la piel, el pelo, los ojos, los dientes y la ropa, y obtienes un personaje con rig completo y detalles realistas que funciona con Unreal Engine. En lugar de semanas de escultura y rigging, un estudio o una persona aficionada puede tener un personaje creíble en poco tiempo.

@@ -5,6 +5,7 @@ subtitle: "Plataforma de resposta a incidentes com triagem e resumos assistidos 
 slug: 'pagerduty'
 description: "PagerDuty encaminha alertas de ferramentas de monitoramento ao engenheiro de plantão adequado e acompanha um incidente desde o primeiro chamado até a resolução. Sua IA resume alterações, sugere causas prováveis com base em incidentes semelhantes e automatiza etapas de resposta."
 website: 'https://www.pagerduty.com'
+company: 'pagerduty'
 logo_url: ''
 category: 'observability'
 category_name: "Observabilidade"
@@ -18,7 +19,7 @@ alternatives:
   - everbridge
 date: '2026-02-10'
 tags: [collaboration, ai_powered, intelligent, platform, tool, service, solution, saas]
-i18n_source: '706b3cad8ce5'
+i18n_source: '37f91801b38b'
 ---
 
 PagerDuty é uma plataforma de gestão de incidentes. Ferramentas de monitoramento enviam alertas, e PagerDuty decide quem deve responder com base em escalas e regras de escalonamento, notificando a pessoa por telefone, mensagem de texto ou aplicativo. A plataforma agrupa alertas relacionados para evitar que um único problema gere uma enxurrada de notificações.

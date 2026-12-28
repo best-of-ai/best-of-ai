@@ -6,6 +6,7 @@ slug: reaxys
 description: Reaxys durchsucht Datenbanken chemischer Reaktionen, Stoffe und Eigenschaften aus Fachzeitschriften und Patenten und schlägt plausible Synthesewege für Zielverbindungen vor. Chemiker:innen
   und Forschende in der Pharmaindustrie nutzen es.
 website: https://www.reaxys.com
+company: elsevier
 logo_url: ''
 category: research-tools
 category_name: Forschung
@@ -28,7 +29,7 @@ tags:
 - citations
 - discovery
 - synthesis
-i18n_source: 'd01a19a448ce'
+i18n_source: '177139e22fc9'
 ---
 
 Reaxys ist eine Chemiedatenbank von Elsevier. Chemiker:innen suchen nach Struktur, Reaktion oder Eigenschaft und finden experimentelle Daten zu Verbindungen, dazugehörige Synthesereaktionen und Quellen. Das unterstützt die Planung von Synthesen und vermeidet die Wiederholung bereits bekannter Arbeit.

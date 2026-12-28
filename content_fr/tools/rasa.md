@@ -5,6 +5,7 @@ subtitle: 'Framework open source pour construire des assistants conversationnels
 slug: 'rasa'
 description: 'Rasa est un framework open source pour construire des assistants de chat et de voix qui tournent sur une infrastructure que tu contrôles. Les grandes entreprises le choisissent quand les données doivent rester en interne et qu''elles veulent maîtriser la logique de dialogue.'
 website: 'https://rasa.com'
+company: 'rasa'
 logo_url: ''
 category: 'chatbot-builders'
 category_name: 'Créateurs de chatbots'
@@ -18,7 +19,7 @@ alternatives:
   - kore-ai
 date: '2026-11-05'
 tags: [open_source, voice_enabled, community_driven, ai_powered, intelligent, platform, tool, service]
-i18n_source: '9de91e8a57d6'
+i18n_source: 'b1d0fa311d73'
 ---
 
 Rasa est une boîte à outils pour les développeurs qui construisent des assistants conversationnels. Il a commencé avec des composants de machine learning pour comprendre les messages et gérer le dialogue, et a évolué pour combiner des modèles de langage et une logique métier structurée. Les équipes définissent des flux pour des tâches comme mettre à jour une adresse ou prendre un rendez-vous, et le modèle gère la langue.

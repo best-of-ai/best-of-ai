@@ -5,6 +5,7 @@ subtitle: 'コンプライアンスと調査のためのブロックチェーン
 slug: 'chainalysis'
 description: 'Chainalysisは、暗号資産の取引をたどるブロックチェーン分析ソフトを提供しています。取引所、銀行、政府機関が、コンプライアンス、調査、不正の検知に使います。'
 website: 'https://www.chainalysis.com'
+company: 'chainalysis'
 logo_url: ''
 category: 'web3'
 category_name: 'Web3'
@@ -17,7 +18,7 @@ alternatives:
   - certik
 date: '2026-11-05'
 tags: [ai_powered, intelligent, platform, tool, service, solution, saas, online]
-i18n_source: 'f69fd596df73'
+i18n_source: '313685fb5340'
 ---
 
 Chainalysisは、公開されているブロックチェーンを読み解きます。暗号資産の取引は見える一方で仮名のままで、アドレスの背後に誰がいるかは分かりにくいです。Chainalysisはアドレスをクラスタにまとめ、取引所やミキサーなどのサービスを特定し、大量のデータとヒューリスティックで活動を既知の主体に結びつけます。調査担当者は送金の連鎖をたどって資金を追え、コンプライアンスのチームは、取引がリスクの高い相手や制裁対象の相手に触れているかを確認できます。

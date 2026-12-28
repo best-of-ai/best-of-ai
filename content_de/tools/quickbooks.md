@@ -7,6 +7,7 @@ description: QuickBooks ist die Buchhaltungssoftware von Intuit für kleine Unte
   Banktransaktionen, Lohnabrechnungen, Berichte und Steuervorbereitungen. Intuit Assist ergänzt KI, die Transaktionen kategorisiert
   und Fragen zur Buchführung beantwortet.
 website: https://quickbooks.intuit.com
+company: intuit
 logo_url: ''
 category: tax-accounting
 category_name: Tax & Accounting
@@ -29,7 +30,7 @@ tags:
 - service
 - solution
 - saas
-i18n_source: 'c56a5afdadb5'
+i18n_source: 'f5eba9df6174'
 ---
 
 QuickBooks ist die Buchhaltungssoftware, die den meisten kleinen Unternehmen und ihren Buchhaltern vertraut ist. QuickBooks Online läuft im Browser und auf dem Smartphone, verbindet sich mit Bankkonten und importiert Transaktionen. Du kannst Rechnungen versenden, Ausgaben und offene Rechnungen verwalten sowie Gewinn-und-Verlust-Rechnungen, Bilanzen und Cashflow-Berichte erstellen. Außerdem bietet es die Erfassung der Umsatzsteuer, in höheren Tarifen eine Lagerverwaltung sowie Zugriff für mehrere Nutzer, etwa Buchhalter und Steuerberater. Für Unternehmen, die installierte Software bevorzugen, gibt es weiterhin eine Desktop-Version.

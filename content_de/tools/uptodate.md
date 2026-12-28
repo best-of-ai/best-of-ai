@@ -6,6 +6,7 @@ slug: uptodate
 description: UpToDate ist ein klinisches Nachschlagewerk von Wolters Kluwer. Ärzt:innen nutzen es, um am Behandlungsort evidenzbasierte
   Antworten zu finden.
 website: https://www.wolterskluwer.com/en/solutions/uptodate
+company: wolters-kluwer
 logo_url: ''
 category: healthcare
 category_name: Gesundheitswesen
@@ -27,7 +28,7 @@ tags:
 - patient
 - ehr
 - telemedicine
-i18n_source: '33de45b3b597'
+i18n_source: 'e8159c129002'
 ---
 
 Die Themen werden von Ärzt:innen verfasst und geprüft. Sie fassen Empfehlungen zusammen und kennzeichnen die Stärke der Belege. Ergänzend gibt es Arzneimittelinformationen und Rechner. Abonnements werden an Einzelpersonen und Institutionen verkauft. KI-Suchfunktionen helfen dabei, Antworten zu finden.

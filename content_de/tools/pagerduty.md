@@ -6,6 +6,7 @@ slug: pagerduty
 description: PagerDuty leitet Warnungen aus Überwachungstools an die zuständige Bereitschaftsperson weiter und begleitet Vorfälle bis zur Lösung. KI fasst Änderungen zusammen, schlägt anhand ähnlicher Vorfälle
   Ursachen vor und automatisiert Reaktionsschritte.
 website: https://www.pagerduty.com
+company: pagerduty
 logo_url: ''
 category: observability
 category_name: Observability
@@ -27,7 +28,7 @@ tags:
 - service
 - solution
 - saas
-i18n_source: '706b3cad8ce5'
+i18n_source: '37f91801b38b'
 ---
 
 PagerDuty ist eine Plattform für das Vorfallmanagement. Überwachungstools senden Warnungen; PagerDuty bestimmt anhand von Dienstplänen und Eskalationsregeln, wer reagieren soll, und benachrichtigt die Person per Anruf, SMS oder App. Zusammengehörige Warnungen werden gruppiert, damit ein Problem nicht eine Flut einzelner Meldungen auslöst.

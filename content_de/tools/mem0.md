@@ -6,6 +6,7 @@ slug: mem0
 description: Mem0 ist eine Open-Source-Erinnerungsschicht für LLM-Anwendungen und Agenten. Sie speichert und ruft Nutzerpräferenzen,
   Gesprächsverläufe und Fakten über Sitzungen hinweg ab, damit Assistenten sich an Menschen erinnern.
 website: https://mem0.ai
+company: mem0
 logo_url: ''
 category: devtools
 category_name: Entwicklertools
@@ -32,7 +33,7 @@ tags:
 - open_source
 - model_based
 - community_driven
-i18n_source: '52c67fdb5bb6'
+i18n_source: '84e9585d70d8'
 ---
 
 Mem0 gibt KI-Anwendungen ein Langzeitgedächtnis. Sprachmodelle vergessen Gesprächsinhalte, sofern die Anwendung keinen Kontext bereitstellt. Mem0 extrahiert wichtige Fakten, speichert sie und ruft passende Informationen später ab. So kann ein Chatbot Vorlieben und frühere Anliegen wiedererkennen.

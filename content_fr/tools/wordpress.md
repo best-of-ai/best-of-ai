@@ -5,6 +5,7 @@ subtitle: 'La plateforme de sites web open source la plus utilisée'
 slug: 'wordpress'
 description: "WordPress est un système de gestion de contenu gratuit et open source, utilisé pour des blogs, des sites d'entreprise, des boutiques et des publications. Thèmes, plugins et éditeur de blocs permettent de le personnaliser, et des outils d'IA sont disponibles via des plugins et des services hébergés."
 website: 'https://wordpress.org'
+company: 'wordpress'
 logo_url: ''
 category: 'website-builders'
 category_name: 'Créateurs de sites web'
@@ -20,7 +21,7 @@ alternatives:
   - 10web
 date: '2026-11-05'
 tags: [website_builder, no_code, design, web, creation, cms, hosting, templates, publishing, open_source, image_based, community_driven]
-i18n_source: 'fc8bb1befba6'
+i18n_source: 'e2566fef5f0b'
 ---
 
 WordPress est le logiciel derrière une grande part du web. On l'installe chez un hébergeur ou on s'inscrit à un service hébergé, et on gère pages, articles, médias et utilisateurs depuis un tableau de bord. Un éditeur de blocs permet de construire des mises en page visuellement, et des milliers de thèmes contrôlent l'apparence d'un site. Des plugins l'étendent pour le SEO, les formulaires de contact, les adhésions, le cache, l'analytique et les boutiques en ligne via WooCommerce.

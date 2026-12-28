@@ -5,6 +5,7 @@ subtitle: 'App de citas basada en deslizar perfiles'
 slug: 'tinder'
 description: 'Tinder es una app de citas basada en deslizar, propiedad de Match Group. Ves perfiles, deslizas para dar like o descartar y chateas cuando dos personas hacen match. Entre sus funciones de IA hay un selector de fotos que elige las mejores imágenes de perfil.'
 website: 'https://tinder.com'
+company: 'match-group'
 logo_url: ''
 category: 'dating'
 category_name: 'Citas'
@@ -18,7 +19,7 @@ alternatives:
   - wingman
 date: '2026-11-05'
 tags: [ai_powered, intelligent, platform, tool, service, solution, saas, online]
-i18n_source: '636631eee486'
+i18n_source: '68ee8898e979'
 ---
 
 Tinder popularizó el gesto de deslizar. Ves un perfil con fotos y una biografía breve, deslizas a la derecha para dar like o a la izquierda para descartar, y si a la otra persona también le gustas, hacéis match y podéis escribiros. El formato es rápido e informal, lo que encaja con su gran base de usuarios jóvenes en muchos países. Se usa para tener citas, buscar pareja y conocer gente nueva, y los ajustes permiten filtrar por distancia, edad y género.

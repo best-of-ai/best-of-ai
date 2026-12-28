@@ -5,6 +5,7 @@ subtitle: 'Documentação clínica com IA para automatizar anotações médicas'
 slug: 'ambience-healthcare'
 description: 'Ambience cria IA para a papelada associada ao atendimento médico. Com o consentimento do paciente, o sistema registra a conversa entre profissional e paciente e gera uma anotação estruturada no formato preferido pelo profissional. O profissional revisa e assina a anotação, reduzindo o tempo gasto preenchendo prontuários após o expediente.'
 website: 'https://www.ambiencehealthcare.com'
+company: 'ambience-healthcare'
 logo_url: ''
 category: 'healthcare'
 category_name: 'Saúde'
@@ -20,7 +21,7 @@ alternatives:
   - nabla
 date: '2026-11-05'
 tags: [healthcare, medical, health, wellness, clinical, diagnosis, patient, ehr, telemedicine, integrations]
-i18n_source: '68cd1fb0a0b1'
+i18n_source: '88c1cba24de1'
 ---
 Ambience cria IA para a documentação relacionada ao atendimento médico. Com o consentimento do paciente, seu sistema captura a conversa entre profissional de saúde e paciente e gera uma nota estruturada no formato preferido pelo profissional. Este revisa e assina o documento, reduzindo o tempo gasto preenchendo prontuários depois do expediente.
 

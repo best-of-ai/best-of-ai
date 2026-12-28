@@ -5,6 +5,7 @@ subtitle: 'Plattform für KI-Governance, Risiken, Richtlinien und Compliance'
 slug: 'credo-ai'
 description: 'Credo AI hilft Organisationen, KI-Systeme zu erfassen, Risiken zu bewerten und Compliance zu dokumentieren. Projekte lassen sich Frameworks wie dem EU AI Act und dem NIST AI RMF zuordnen.'
 website: 'https://www.credo.ai'
+company: 'credo-ai'
 logo_url: ''
 category: 'compliance'
 category_name: 'Compliance'
@@ -17,7 +18,7 @@ alternatives:
   - giskard
 date: '2026-11-08'
 tags: [ai_powered, intelligent, platform, tool, service, solution, saas, online]
-i18n_source: '16e904c801c8'
+i18n_source: 'f757eb92b725'
 ---
 
 Teams registrieren KI-Anwendungsfälle, führen Bewertungen durch und sammeln Nachweise für Prüfungen und Audits. Richtlinienpakete übersetzen Vorschriften in Prüfschritte für Produkt- und Rechtsteams. Berichte dokumentieren für die Leitung, was geprüft und genehmigt wurde.

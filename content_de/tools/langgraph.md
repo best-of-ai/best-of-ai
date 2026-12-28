@@ -7,6 +7,7 @@ description: LangGraph ist ein quelloffenes Framework des LangChain-Teams zum Er
   aus einzelnen Schritten. Es unterstützt Verzweigungen, Schleifen, dauerhaftes Gedächtnis, Freigaben durch Menschen und Streaming.
   LangSmith ergänzt Bereitstellung und Überwachung.
 website: https://www.langchain.com/langgraph
+company: langchain
 logo_url: ''
 category: ai-agents
 category_name: AI Agents
@@ -34,7 +35,7 @@ tags:
 - agentic
 - collaboration
 - model_based
-i18n_source: '560cc2a3af25'
+i18n_source: 'df73d43b1b3d'
 ---
 
 LangGraph bildet einen Agenten als Graph ab. Jeder Knoten ist ein Schritt, etwa ein Modell aufzurufen, ein Werkzeug auszuführen oder eine Bedingung zu prüfen. Kanten legen den Ablauf zwischen den Schritten fest, einschließlich Schleifen und Verzweigungen. Ein gemeinsames Zustandsobjekt gibt Informationen weiter. Diese explizite Struktur ermöglicht Entwicklern zu steuern, was der Agent wann tut. Komplexe Agenten lassen sich dadurch besser nachvollziehen als freie Schleifen.

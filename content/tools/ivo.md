@@ -5,6 +5,7 @@ subtitle: 'AI contract review platform that now covers the whole deal, not just 
 slug: 'ivo'
 description: 'Ivo reviews and redlines contracts against a legal team''s playbooks inside Word and Google Docs. Its Collaborate product extends this to routing, negotiation, and approval across an organization.'
 website: 'https://www.ivo.ai'
+company: 'ivo-legal'
 logo_url: ''
 category: 'contract-management'
 category_name: 'Contract Management'

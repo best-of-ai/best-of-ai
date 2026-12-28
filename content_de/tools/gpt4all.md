@@ -5,6 +5,7 @@ subtitle: 'Desktop-App zum lokalen Ausführen von Sprachmodellen'
 slug: 'gpt4all'
 description: 'GPT4All von Nomic lädt offene Modelle herunter und führt sie lokal aus. Die App kann eigene Dokumente durchsuchen, benötigt kein Konto und hält Daten auf dem Gerät.'
 website: 'https://www.nomic.ai/gpt4all'
+company: 'nomic-ai'
 logo_url: ''
 category: 'devtools'
 category_name: 'Entwicklerwerkzeuge'
@@ -19,7 +20,7 @@ alternatives:
   - open-webui
 date: '2026-11-05'
 tags: [developer_tools, code_generation, infrastructure, deployment, development, devops, ci_cd, cloud, api, model_based]
-i18n_source: 'b75ac6ff9ed3'
+i18n_source: '870bf914767c'
 ---
 GPT4All bringt Sprachmodelle auf persönliche Computer. Nach der Installation unter Windows, macOS oder Linux wählen Nutzer ein Modell aus einer integrierten Liste, laden es herunter und chatten ohne Internetverbindung. Alles läuft auf der eigenen CPU oder GPU; Prompts und Dateien werden nicht an einen entfernten Server gesendet.
 

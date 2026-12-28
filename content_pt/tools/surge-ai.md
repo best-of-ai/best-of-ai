@@ -5,6 +5,7 @@ subtitle: "Dados humanos de alta qualidade para treinar e avaliar modelos"
 slug: 'surge-ai'
 description: "Surge AI fornece dados humanos para treinamento de IA, incluindo anotação para aprendizado por reforço com feedback humano, avaliação de modelos e testes red team. A empresa prioriza avaliadores especializados e trabalha com laboratórios de IA de ponta."
 website: 'https://surgehq.ai'
+company: 'surge-ai'
 logo_url: ''
 category: 'data-labeling'
 category_name: "Rotulagem de dados"
@@ -18,7 +19,7 @@ alternatives:
   - cvat
 date: '2026-11-05'
 tags: [collaboration, ai_powered, intelligent, platform, tool, service, solution, saas]
-i18n_source: 'bf224f8196b1'
+i18n_source: 'ffd53ccbbcf0'
 ---
 
 Surge AI fornece o julgamento humano usado nos modelos de linguagem modernos. Laboratórios precisam de pessoas para comparar respostas, escrever respostas ideais e avaliar qualidade; essas classificações treinam modelos por meio de técnicas como RLHF. Surge recruta e gerencia anotadores com habilidades especializadas, como programação e redação, além de conhecimentos em ciência, direito ou medicina.

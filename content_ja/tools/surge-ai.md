@@ -5,6 +5,7 @@ subtitle: 'モデルの学習と評価に使う高品質な人間のデータ'
 slug: 'surge-ai'
 description: 'Surge AIは、AIの学習用に人間のデータを提供します。人間のフィードバックによる強化学習（RLHF）のアノテーション、モデルの評価、レッドチーミングが含まれます。スキルの高い評価者に絞っており、最先端のAIラボと取引しています。'
 website: 'https://surgehq.ai'
+company: 'surge-ai'
 logo_url: ''
 category: 'data-labeling'
 category_name: 'データラベリング'
@@ -18,7 +19,7 @@ alternatives:
   - cvat
 date: '2026-11-05'
 tags: [collaboration, ai_powered, intelligent, platform, tool, service, solution, saas]
-i18n_source: 'bf224f8196b1'
+i18n_source: 'ffd53ccbbcf0'
 ---
 
 Surge AIは、現代の言語モデルに必要な人間の判断を供給します。ラボには、回答を比べる人、理想的な回答を書く人、品質を採点する人が必要で、こうした評価がRLHFなどの手法でモデルを訓練します。Surgeは、プログラミングや文章、科学、法律、医学の専門知識など、特殊なスキルを持つアノテーターを採用して管理しています。

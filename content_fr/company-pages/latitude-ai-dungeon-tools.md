@@ -4,4 +4,5 @@ name: 'Latitude'
 company: 'latitude-ai-dungeon'
 list_kind: 'tools'
 url: '/fr/companies/latitude-ai-dungeon/tools/'
+i18n_source: '919a74607a21'
 ---

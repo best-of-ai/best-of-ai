@@ -1,0 +1,18 @@
+---
+title: 'Clio'
+name: 'Clio'
+slug: 'clio'
+subtitle: 'Gestión de despachos jurídicos'
+description: 'Clio crea software de gestión para despachos de abogados y sumó trabajo jurídico con IA al adquirir vLex y con su asistente Vincent.'
+website: 'https://www.clio.com'
+logo_url: ''
+founded: '2008'
+headquarters: 'Burnaby, Canada'
+founders:
+  - 'Jack Newton'
+  - 'Rian Gauvreau'
+ai_native: false
+date: '2026-12-28'
+rank: 8
+i18n_source: 'a437f9068349'
+---

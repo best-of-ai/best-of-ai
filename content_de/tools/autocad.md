@@ -6,6 +6,7 @@ slug: autocad
 description: AutoCAD ist Autodesks CAD-Programm für technische Zeichnungen. Ingenieur:innen, Architekt:innen und Designer:innen
   erstellen damit Pläne, Zeichnungen und technische Dokumentationen.
 website: https://www.autodesk.com/products/autocad
+company: autodesk
 logo_url: ''
 category: construction
 category_name: Bauwesen
@@ -26,7 +27,7 @@ tags:
 - solution
 - saas
 - online
-i18n_source: '5e26864e9e85'
+i18n_source: '62aa9ee126c6'
 ---
 
 AutoCAD unterstützt präzise 2D-Zeichnungen, 3D-Modellierung und Plansätze. Spezialisierte Toolsets ergänzen Funktionen für Architektur, Maschinenbau und Elektrotechnik. Neuere Versionen bieten KI-gestützte Funktionen wie intelligente Blöcke und den Import von Markierungen.

@@ -5,6 +5,7 @@ subtitle: 'Le chat IA privé de DuckDuckGo, sans compte'
 slug: 'duck-ai'
 description: 'Duck.ai est le chat IA de DuckDuckGo. Tu peux discuter avec des modèles d''OpenAI, d''Anthropic, de Meta et de Mistral sans compte, et DuckDuckGo masque ton adresse IP aux fournisseurs. Les conversations restent sur ton appareil, et l''offre gratuite a des limites quotidiennes.'
 website: 'https://duck.ai'
+company: 'duckduckgo'
 logo_url: ''
 category: 'chatbots'
 category_name: 'Chatbots'
@@ -20,7 +21,7 @@ alternatives:
   - claude
 date: '2026-11-25'
 tags: [chatbot, text_generation, ai_assistant, conversational, nlp, dialogue, llm, general_ai, question_answering, free_tier, model_based]
-i18n_source: '2cb5419857d5'
+i18n_source: '373ca684cc5d'
 ---
 
 Duck.ai est une interface de chat de DuckDuckGo qui permet d'utiliser plusieurs modèles tiers au même endroit. Tu ouvres duck.ai, tu choisis un modèle et tu écris. Aucune connexion n'est nécessaire. La sélection a compris de petits modèles GPT d'OpenAI, Claude Haiku d'Anthropic, Llama de Meta et des modèles Mistral, et elle évolue avec le temps.

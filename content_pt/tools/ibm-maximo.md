@@ -5,6 +5,7 @@ subtitle: 'Software de gestão de ativos e manutenção para operações industr
 slug: 'ibm-maximo'
 description: 'IBM Maximo é um software empresarial de gestão de ativos. Equipes de manutenção o usam para programar trabalhos, rastrear ativos, gerenciar peças e manter registros de conformidade.'
 website: 'https://www.ibm.com/products/maximo'
+company: 'ibm'
 logo_url: ''
 category: 'manufacturing'
 category_name: 'Manufatura'
@@ -17,7 +18,7 @@ alternatives:
   - aquant
 date: '2026-11-08'
 tags: [collaboration, enterprise, ai_powered, intelligent, platform, tool, service, solution]
-i18n_source: 'ba7ecf6fcb9b'
+i18n_source: '2775228d7615'
 ---
 
 O IBM Maximo armazena o histórico de manutenção de equipamentos, cria ordens de serviço e acompanha inspeções. Módulos adicionais aplicam IA para prever falhas, interpretar imagens de inspeção e monitorar condições. Operadores de aviação usam a edição para aviação para manter registros de manutenção de aeronaves e cartões de tarefas.

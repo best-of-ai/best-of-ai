@@ -5,6 +5,7 @@ subtitle: 'Automatisation robotisée des processus avec IA'
 slug: 'uipath'
 description: "UiPath est une plateforme majeure d'automatisation robotisée des processus et d'automatisation agentique. Des robots logiciels et des agents d'IA automatisent les tâches répétitives sur les apps de bureau et web et les systèmes d'entreprise, avec des outils de conception, d'orchestration et de gouvernance."
 website: 'https://uipath.com'
+company: 'uipath'
 logo_url: ''
 category: 'workflow-automation'
 category_name: 'Automatisation des flux de travail'
@@ -19,7 +20,7 @@ alternatives:
   - tray-io
 date: '2025-09-21'
 tags: [automation, workflow, productivity, efficiency, process, integration, triggers, bots, orchestration, mobile_app, enterprise, free_tier]
-i18n_source: '2510c19b3274'
+i18n_source: '459cf2c8c113'
 ---
 
 UiPath a popularisé l'automatisation robotisée des processus, où des robots logiciels imitent ce qu'une personne fait à l'écran. Les développeurs construisent des automatisations dans un studio en enregistrant et en enchaînant des étapes, comme cliquer, copier des données entre systèmes et remplir des formulaires, puis les exécutent sur des serveurs ou des postes. C'est utile pour les entreprises dont les anciens systèmes n'ont pas d'API, puisque les bots passent par les mêmes interfaces que les gens.

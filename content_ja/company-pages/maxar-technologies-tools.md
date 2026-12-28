@@ -4,4 +4,5 @@ name: 'Maxar Technologies'
 company: 'maxar-technologies'
 list_kind: 'tools'
 url: '/ja/companies/maxar-technologies/tools/'
+i18n_source: 'cf724338c322'
 ---

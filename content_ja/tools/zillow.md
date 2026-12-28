@@ -5,6 +5,7 @@ subtitle: 'AIによる物件査定と不動産プラットフォーム'
 slug: 'zillow'
 description: 'Zillowは、売買や賃貸の住宅を探せる大手の不動産マーケットプレイスです。物件情報、Zestimateと呼ばれる価格推定、周辺情報、住宅ローンのツールを表示し、住宅を探すAI検索もあります。'
 website: 'https://zillow.com'
+company: 'zillow-group'
 logo_url: ''
 category: 'real-estate'
 category_name: '不動産'
@@ -18,7 +19,7 @@ alternatives:
   - zumper
 date: '2025-09-21'
 tags: [real_estate, business, property, housing, investment, listings, mortgage, valuation, market_data, model_based, fast]
-i18n_source: 'd632a62157b1'
+i18n_source: 'af9be593e488'
 ---
 
 Zillowは、多くの人が家探しを始める場所です。売買と賃貸の物件が、写真、価格の履歴、税金、学校の情報とともに地図とリストに表示されます。価格、広さ、設備で絞り込み、検索条件を保存し、条件に合う物件が出ると通知を受け取れます。不動産会社や大家は、広告や掲載の管理に料金を払います。

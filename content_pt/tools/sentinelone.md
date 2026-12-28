@@ -5,6 +5,7 @@ subtitle: "Plataforma de segurança de endpoints e nuvem com IA"
 slug: 'sentinelone'
 description: "SentinelOne vende segurança de endpoints, nuvem e identidade com base em sua plataforma Singularity. Sua IA detecta ameaças e responde a elas automaticamente, e Purple AI ajuda analistas a investigar e procurar ataques usando linguagem simples."
 website: 'https://www.sentinelone.com'
+company: 'sentinelone'
 logo_url: ''
 category: 'cybersecurity'
 category_name: "Cibersegurança"
@@ -18,7 +19,7 @@ alternatives:
   - wiz
 date: '2026-11-05'
 tags: [cloud_based, secure, ai_powered, intelligent, platform, tool, service, solution]
-i18n_source: '0abb757022a2'
+i18n_source: 'c50a9bc429b5'
 ---
 
 SentinelOne é uma empresa de cibersegurança conhecida por sua proteção autônoma de endpoints. Seu agente funciona em computadores e servidores, usa aprendizagem de máquina para detectar comportamentos maliciosos no dispositivo e pode responder automaticamente isolando uma máquina, encerrando um processo ou revertendo alterações feitas por ransomware. Essa tomada de decisão local funciona mesmo quando o dispositivo está offline.

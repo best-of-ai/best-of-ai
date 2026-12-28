@@ -5,6 +5,7 @@ subtitle: 'LLMアプリ向けのAI評価・安全性テストプラットフォ�
 slug: 'patronus-ai'
 description: 'Patronus AIは、言語モデルを使ったアプリの正確さ、ハルシネーション、有害性、コンプライアンスをテスト、レッドチーミング、監視する自動評価プラットフォームです。既成の評価器とカスタム評価器があります。'
 website: 'https://patronus.ai'
+company: 'patronus-ai'
 logo_url: ''
 category: 'devtools'
 category_name: '開発者向け'
@@ -22,7 +23,7 @@ alternatives:
   - plurai
 date: '2025-06-15'
 tags: [developer_tools, code_generation, infrastructure, deployment, development, devops, ci_cd, cloud, api, collaboration, customizable, model_based]
-i18n_source: '235551204f06'
+i18n_source: '7eb88e62d126'
 ---
 
 Patronus AIは、AIアプリの問題点を見つけるのを手伝います。開発者が自分のシステムにテストセットを流すと、Patronusが評価器で出力を採点し、ハルシネーション、安全でない内容、機密データの漏えい、ポリシー違反を調べます。レッドチーミングのツールは、敵対的な入力で弱点を探ります。

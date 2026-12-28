@@ -5,6 +5,7 @@ subtitle: 'Serviço de tradução com IA conhecido pela alta precisão'
 slug: 'deepl'
 description: 'A DeepL é um serviço de tradução com IA conhecido por traduções naturais. Oferece tradutor na web, aplicativos, o assistente de escrita DeepL Write, tradução por voz e de documentos e uma API, além de glossários e controles empresariais.'
 website: 'https://deepl.com'
+company: 'deepl'
 logo_url: ''
 category: 'translator'
 category_name: 'Tradução'
@@ -20,7 +21,7 @@ alternatives:
   - phrase-ai
 date: '2025-09-21'
 tags: [translation, language, multilingual, communication, localization, globalization, language_ai, interpretation, text, voice_enabled]
-i18n_source: 'd80be0b64e07'
+i18n_source: 'df97ad650a4f'
 ---
 
 A DeepL construiu sua reputação com traduções que soam mais naturais que as de muitos concorrentes, especialmente em idiomas europeus. Você cola um texto ou envia um documento, como arquivo Word, PDF ou PowerPoint, e recebe uma tradução que preserva a formatação. É possível escolher um tom formal ou informal, adicionar glossários para termos específicos e ver opções alternativas para frases.

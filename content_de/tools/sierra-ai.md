@@ -5,6 +5,7 @@ subtitle: 'KI-Agenten für Kundenservice großer Marken'
 slug: 'sierra-ai'
 description: 'Sierra entwickelt dialogbasierte Kundenservice-Agenten für Unternehmen, die Support per Chat und Sprache bearbeiten, Aktionen in Unternehmenssystemen ausführen und nach Ergebnissen abgerechnet werden.'
 website: 'https://sierra.ai'
+company: 'sierra'
 logo_url: ''
 category: 'customer-support'
 category_name: 'Kundensupport'
@@ -20,7 +21,7 @@ alternatives:
   - zendesk
 date: '2026-11-05'
 tags: [customer_support, chatbot, business, help_desk, support, ticketing, live_chat, service, resolution, customizable]
-i18n_source: '7a406bdf678c'
+i18n_source: '3acb8ba5464f'
 ---
 Sierra will skriptbasierte Chatbots durch Agenten ersetzen, die Kundenanliegen tatsächlich lösen können. Verbrauchermarken und Abodienste setzen Sierra-Agenten ein, um Fragen zu beantworten, Rücksendungen abzuwickeln, Tarife zu ändern, Termine zu vereinbaren und weitere Aufgaben in verbundenen Backendsystemen auszuführen. Der Agent folgt Richtlinien und Tonfall des Unternehmens und übergibt bei Bedarf an einen Menschen.
 

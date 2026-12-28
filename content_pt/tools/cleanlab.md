@@ -8,6 +8,7 @@ description: O Cleanlab é uma plataforma de IA centrada em dados que detecta er
   treinamento. Ajuda equipes a selecionar dados melhores e oferece ferramentas para
   aumentar a confiabilidade das respostas de modelos de linguagem.
 website: https://cleanlab.ai
+company: cleanlab
 logo_url: ''
 category: data
 category_name: Dados
@@ -36,7 +37,7 @@ tags:
 - collaboration
 - training
 - model_based
-i18n_source: '81054c757173'
+i18n_source: '9a732cfad54e'
 ---
 
 O Cleanlab parte da ideia de que a qualidade do modelo depende da qualidade dos dados. Conjuntos de dados reais contêm erros: imagens com rótulos incorretos, exemplos duplicados e valores atípicos. A biblioteca de código aberto do Cleanlab usa métodos estatísticos e previsões de modelos para localizar os exemplos com maior probabilidade de estarem incorretos, permitindo que a equipe os corrija em vez de revisar tudo.

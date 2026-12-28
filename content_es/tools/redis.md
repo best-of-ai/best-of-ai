@@ -5,6 +5,7 @@ subtitle: 'Base de datos en memoria que se usa para caché y búsqueda vectorial
 slug: 'redis'
 description: 'Redis es un almacén de datos en memoria que se usa para caché, colas, sesiones y funciones en tiempo real. También admite búsqueda vectorial, JSON y caché semántica, por lo que los equipos lo usan en aplicaciones de IA que necesitan consultas rápidas.'
 website: 'https://redis.io'
+company: 'redis-inc'
 logo_url: ''
 category: 'devtools'
 category_name: 'Herramientas para desarrolladores'
@@ -19,7 +20,7 @@ alternatives:
   - elasticsearch
 date: '2026-11-05'
 tags: [developer_tools, code_generation, infrastructure, deployment, development, devops, ci_cd, cloud, api, collaboration, fast]
-i18n_source: '294da6bd62ae'
+i18n_source: 'f843ce475d87'
 ---
 
 Redis guarda los datos en memoria, lo que hace que leerlos y escribirlos sea muy rápido. Los desarrolladores lo usan como caché delante de una base de datos más lenta, como almacén de sesiones de usuarios autenticados, como cola de mensajes, y para rankings, limitación de peticiones y contadores. Sus tipos de datos, como listas, conjuntos, conjuntos ordenados, hashes y streams, facilitan construir estos patrones con comandos sencillos. Es una de las piezas de infraestructura más desplegadas de la web.

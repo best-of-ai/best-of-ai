@@ -5,6 +5,7 @@ subtitle: 'App de citas en la que las mujeres dan el primer paso'
 slug: 'bumble'
 description: 'Bumble es una app de citas en la que, en los emparejamientos entre hombres y mujeres, son ellas quienes envían el primer mensaje. También tiene modos para hacer amistades y para el networking profesional, y usa IA para detectar perfiles falsos y contenido inapropiado.'
 website: 'https://bumble.com'
+company: 'bumble'
 logo_url: ''
 category: 'dating'
 category_name: 'Citas'
@@ -18,7 +19,7 @@ alternatives:
   - wingman
 date: '2026-11-05'
 tags: [ai_powered, intelligent, platform, tool, service, solution, saas, online]
-i18n_source: 'e73076098042'
+i18n_source: '6e225284c6c6'
 ---
 
 Bumble se diferenció cambiando quién inicia la conversación. Cuando se emparejan un hombre y una mujer, ella tiene que enviar el primer mensaje dentro de un plazo, algo que según la empresa reduce los mensajes no deseados y da a las mujeres más control. En los emparejamientos entre personas del mismo sexo, cualquiera de las dos puede empezar. La app usa el formato de deslizar y ofrece filtros por intereses, intenciones y distancia.

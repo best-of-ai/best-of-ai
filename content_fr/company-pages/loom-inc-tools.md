@@ -4,4 +4,5 @@ name: 'Loom'
 company: 'loom-inc'
 list_kind: 'tools'
 url: '/fr/companies/loom-inc/tools/'
+i18n_source: '8f096b2ee8bd'
 ---

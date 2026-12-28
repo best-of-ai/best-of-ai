@@ -5,6 +5,7 @@ subtitle: '創薬にAlphaFold型のAIを使う、DeepMindのスピンアウト'
 slug: 'isomorphic-labs'
 description: 'Isomorphic Labsは、Alphabetの創薬企業です。AlphaFoldの背景にあるタンパク質構造予測の研究を土台にし、それを病気の標的に対する新しい分子の設計へ広げています。提携と自社のプログラムを通じて進めます。'
 website: 'https://www.isomorphiclabs.com'
+company: 'isomorphic-labs'
 logo_url: ''
 category: 'drug-discovery'
 category_name: '創薬'
@@ -21,7 +22,7 @@ alternatives:
   - exscientia
 date: '2026-02-10'
 tags: [model_based, ai_powered, intelligent, platform, tool, service, solution, saas]
-i18n_source: '7ae6830afcb4'
+i18n_source: 'aba9003d798e'
 ---
 
 Isomorphic Labsは、AIで薬を設計することを目指しています。土台は、タンパク質の構造を予測するDeepMindの研究です。その考えを、タンパク質と薬の分子との間の相互作用へ広げ、モデルが標的に結合する化合物を提案できるようにします。狙いは、候補を見つける時間と費用を減らすことです。

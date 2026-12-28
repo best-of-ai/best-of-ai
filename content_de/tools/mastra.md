@@ -6,6 +6,7 @@ slug: mastra
 description: Mastra ist ein quelloffenes TypeScript-Framework zum Entwickeln von KI-Agenten, Workflows und Retrieval-Pipelines.
   Es verbindet Sprachmodelle, Werkzeuge und Speichersysteme und hilft, Agenten produktiv einzusetzen.
 website: https://mastra.ai
+company: mastra
 logo_url: ''
 category: devtools
 category_name: Entwicklertools
@@ -33,7 +34,7 @@ tags:
 - open_source
 - integrations
 - model_based
-i18n_source: '4ee6191fa703'
+i18n_source: '92a8ea648588'
 ---
 
 Mastra richtet sich an JavaScript- und TypeScript-Entwickler:innen, die KI-Funktionen bauen. Es bietet Bausteine für Agenten mit Werkzeugzugriff, Workflows mit Schritten und Verzweigungen, Dokumentensuche, Speicher, Evaluation und Observability. Lokal lässt es sich in einem Playground testen und debuggen.

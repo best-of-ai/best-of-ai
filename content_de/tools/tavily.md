@@ -6,6 +6,7 @@ slug: tavily
 description: Tavily ist eine Such-API für KI-Agenten und Retrieval-Augmented Generation. Sie liefert bereinigte, relevante Ergebnisse in einem für Sprachmodelle geeigneten Format und bietet Funktionen zur
   Extraktion und zum Crawling.
 website: https://tavily.com
+company: tavily
 logo_url: ''
 category: devtools
 category_name: Entwicklertools
@@ -33,7 +34,7 @@ tags:
 - api
 - api_available
 - model_based
-i18n_source: 'fd77c51317f9'
+i18n_source: '86bcc4bd1cd9'
 ---
 
 Tavily ermöglicht Websuche für Maschinen. Entwickler:innen senden eine Anfrage und erhalten sortierte Ergebnisse mit bereinigten Inhalten und Quellen – zugeschnitten auf den Bedarf eines Sprachmodells. So können Agenten ihre Antworten auf aktuelle Informationen stützen. Zusätzliche Endpunkte extrahieren Seitentexte, durchsuchen Websites und führen vertiefte Recherchen durch.

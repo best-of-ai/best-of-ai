@@ -5,6 +5,7 @@ subtitle: "Empresa derivada da DeepMind que aplica IA no estilo AlphaFold à des
 slug: 'isomorphic-labs'
 description: "Isomorphic Labs é a empresa de descoberta de medicamentos da Alphabet. Ela se baseia no trabalho de previsão de estruturas de proteínas por trás do AlphaFold e o estende ao design de novas moléculas contra alvos de doenças. A empresa trabalha por meio de parcerias e de programas próprios."
 website: 'https://www.isomorphiclabs.com'
+company: 'isomorphic-labs'
 logo_url: ''
 category: 'drug-discovery'
 category_name: "Descoberta de medicamentos"
@@ -21,7 +22,7 @@ alternatives:
   - exscientia
 date: '2026-02-10'
 tags: [model_based, ai_powered, intelligent, platform, tool, service, solution, saas]
-i18n_source: '7ae6830afcb4'
+i18n_source: 'aba9003d798e'
 ---
 
 Isomorphic Labs busca usar IA para projetar medicamentos. A empresa se baseia no trabalho da DeepMind de previsão de estruturas de proteínas e amplia essa abordagem para as interações entre proteínas e moléculas de medicamentos, permitindo que os modelos proponham compostos que se liguem a um alvo. O objetivo é reduzir o tempo e o custo para encontrar candidatos.

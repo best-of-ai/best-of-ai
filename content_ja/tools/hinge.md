@@ -5,6 +5,7 @@ subtitle: '交際を重視し、AIによる相性の推薦を使う出会いア�
 slug: 'hinge'
 description: 'Hingeは、詳しいプロフィールのプロンプトと音声メモを軸にした出会いアプリで、相性の合いそうな相手を提案するAI機能があります。Match Groupが所有し、削除されることを前提に設計したと自ら宣伝しています。'
 website: 'https://hinge.co'
+company: 'match-group'
 logo_url: ''
 category: 'dating'
 category_name: '出会い'
@@ -18,7 +19,7 @@ alternatives:
   - wingman
 date: '2025-10-01'
 tags: [voice_enabled, ai_powered, intelligent, platform, tool, service, solution, saas]
-i18n_source: '502d680dc586'
+i18n_source: '7ccc1f059d52'
 ---
 
 Hingeは、スワイプを中心にした出会いアプリとは違うやり方を取ります。プロフィールは写真に加え、プロンプトへの文章または音声の回答で作り、相手が具体的に反応できる材料になります。利用者はプロフィールの特定の部分にいいねやコメントを付け、文脈のある会話が始まります。

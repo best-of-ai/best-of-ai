@@ -8,6 +8,7 @@ description: UiPath é uma plataforma importante de automação robótica de pro
   em aplicativos para computador e web e em sistemas corporativos, com ferramentas
   de criação, orquestração e governança.
 website: https://uipath.com
+company: uipath
 logo_url: ''
 category: workflow-automation
 category_name: Automação de fluxos de trabalho
@@ -34,7 +35,7 @@ tags:
 - mobile_app
 - enterprise
 - free_tier
-i18n_source: '2510c19b3274'
+i18n_source: '459cf2c8c113'
 ---
 A UiPath popularizou a automação robótica de processos, na qual robôs de software imitam o que uma pessoa faz na tela. Desenvolvedores criam automações em um ambiente de desenvolvimento, gravando e organizando etapas como clicar, copiar dados entre sistemas e preencher formulários, e as executam em servidores ou computadores. Isso é valioso para empresas com sistemas legados sem APIs, pois os robôs conseguem operar pelas mesmas interfaces usadas pelas pessoas.
 

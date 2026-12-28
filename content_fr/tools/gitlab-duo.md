@@ -5,6 +5,7 @@ subtitle: 'Assistant d''IA intégré à GitLab'
 slug: 'gitlab-duo'
 description: 'GitLab Duo ajoute l''IA à la plateforme GitLab, avec des suggestions de code, un chat, des résumés de merge requests, une analyse de cause racine pour les pipelines en échec, et des explications de vulnérabilités. C''est un choix naturel pour les équipes qui construisent et sécurisent déjà leur code sur GitLab.'
 website: 'https://about.gitlab.com/gitlab-duo/'
+company: 'gitlab'
 logo_url: ''
 category: 'code-assistant'
 category_name: 'Assistants de code'
@@ -20,7 +21,7 @@ alternatives:
   - sourcegraph-cody
 date: '2026-11-05'
 tags: [code_generation, developer_tools, productivity, coding, programming, autocomplete, debugging, refactoring, ide, collaboration]
-i18n_source: 'fb8b42fda513'
+i18n_source: '304f98d230d3'
 ---
 GitLab Duo intègre l'IA aux endroits où les développeurs travaillent déjà dans GitLab. Dans l'éditeur, il suggère du code et génère des tests, dans les merge requests il résume les changements et aide à la revue de code, et un assistant de chat répond aux questions sur le code, les issues et GitLab lui-même. Côté DevSecOps, il peut expliquer des vulnérabilités de sécurité et proposer des correctifs, et aider à trouver la cause racine quand un pipeline de CI/CD échoue.
 

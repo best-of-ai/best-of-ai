@@ -12,6 +12,6 @@ founders:
   - 'Andrew Ng'
 ai_native: true
 date: '2026-07-16'
-rank: 5
-i18n_source: '4caa5a71dd74'
+rank: 7
+i18n_source: '800039126731'
 ---

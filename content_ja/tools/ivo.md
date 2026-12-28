@@ -5,6 +5,7 @@ subtitle: '赤入れを超え、案件全体を扱うようになったAIの契�
 slug: 'ivo'
 description: 'Ivoは、WordとGoogle Docsの中で、法務チームのプレイブックに照らして契約を確認し、赤入れします。Collaborateは、これを組織の中の回付、交渉、承認へ広げます。'
 website: 'https://www.ivo.ai'
+company: 'ivo-legal'
 logo_url: ''
 category: 'contract-management'
 category_name: '契約管理'
@@ -21,7 +22,7 @@ alternatives:
   - evisort
 date: '2026-08-17'
 tags: [collaboration, ai_powered, intelligent, platform, tool, service, solution, saas]
-i18n_source: '50ce7b87c69a'
+i18n_source: '50810647c18b'
 ---
 
 Ivoは、企業内の法務チーム向けに作られたAIの契約レビューツールです。弁護士が届いた契約を開くと、Ivoはチームが望む立場と照らし合わせ、問題を指摘し、その弁護士がすでに使っているエディタ上の文書で赤入れを提案します。

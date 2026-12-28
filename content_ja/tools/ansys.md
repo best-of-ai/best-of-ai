@@ -5,6 +5,7 @@ subtitle: '構造、流体、熱、電磁界向けのエンジニアリングシ
 slug: 'ansys'
 description: 'Ansysは、エンジニアが実物を作る前に設計を仮想で試すシミュレーションソフトを作っています。構造、流体、熱、電磁界の解析をカバーします。'
 website: 'https://www.ansys.com'
+company: 'synopsys'
 logo_url: ''
 category: 'manufacturing'
 category_name: '製造'
@@ -16,7 +17,7 @@ alternatives:
   - ntopology
 date: '2026-11-08'
 tags: [ai_powered, intelligent, platform, tool, service, solution, saas, online]
-i18n_source: '4bc2abf2d66f'
+i18n_source: 'a6a56c67bce0'
 ---
 
 エンジニアはモデルを用意し、荷重と境界条件を与えて解き、応力、気流、熱、電磁界の挙動を見ます。機械学習の機能は、一部の解析を速くする助けになります。航空宇宙、自動車、エネルギー、電子機器の分野でよく使われます。

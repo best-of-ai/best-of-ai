@@ -4,4 +4,5 @@ name: 'Krea AI'
 company: 'krea-ai'
 list_kind: 'tools'
 url: '/fr/companies/krea-ai/tools/'
+i18n_source: 'f9b67e30259a'
 ---

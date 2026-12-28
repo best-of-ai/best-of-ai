@@ -6,6 +6,7 @@ slug: reducto
 description: Reducto ist eine KI-gestützte API, die Text, Tabellen und strukturierte Daten aus komplexen PDFs, Scans und handschriftlichen Formularen extrahiert. Sie richtet sich an Entwickler:innen dokumentenintensiver
   KI-Anwendungen.
 website: https://reducto.ai
+company: reducto
 logo_url: ''
 category: document-ai
 category_name: Dokument-KI
@@ -34,7 +35,7 @@ tags:
 - parsing
 - api_available
 - collaboration
-i18n_source: '17bf972f7975'
+i18n_source: '5208a6215b11'
 ---
 
 Reducto wandelt unübersichtliche Dokumente in saubere Daten um. Entwickler:innen senden ein PDF oder Bild an die API und erhalten strukturierte Ausgaben, die Layout, Tabellen und Abbildungen erhalten. Diese Daten können anschließend Sprachmodellen oder Datenbanken zugeführt werden. Zur Verarbeitung schwieriger Seiten kombiniert das Tool Bildmodelle mit klassischen Verfahren.

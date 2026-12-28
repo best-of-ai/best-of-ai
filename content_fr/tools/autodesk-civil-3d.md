@@ -5,6 +5,7 @@ subtitle: "Logiciel de conception de génie civil pour les routes, le terrasseme
 slug: 'autodesk-civil-3d'
 description: "Civil 3D est le logiciel d'Autodesk pour la conception d'infrastructures civiles. Les ingénieurs s'en servent pour les routes, le terrassement, le drainage et l'aménagement foncier."
 website: 'https://www.autodesk.com/products/civil-3d'
+company: 'autodesk'
 logo_url: ''
 category: 'construction'
 category_name: "Construction"
@@ -17,7 +18,7 @@ alternatives:
   - procore
 date: '2026-11-08'
 tags: [ai_powered, intelligent, platform, tool, service, solution, saas, online]
-i18n_source: 'f7c553adb3b1'
+i18n_source: 'e766d6191610'
 ---
 
 Il s'appuie sur AutoCAD et garde les objets de conception dynamiques, donc changer un axe met à jour profils et coupes. Les outils couvrent la modélisation de surface, les réseaux de canalisations et la conception de corridors. Il travaille avec Revit et InfraWorks pour la coordination.

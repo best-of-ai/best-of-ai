@@ -5,6 +5,7 @@ subtitle: 'KI-gestützte Pathologie für Krebsdiagnosen'
 slug: 'paige-ai'
 description: 'Paige entwickelt digitale Pathologie- und Krebsdiagnoselösungen und gehört inzwischen zu Tempus. Paige Prostate war die erste von der FDA zugelassene KI-Anwendung für Pathologie.'
 website: 'https://paige.ai'
+company: 'paige'
 logo_url: ''
 category: 'healthcare'
 category_name: 'Gesundheitswesen'
@@ -19,7 +20,7 @@ alternatives:
   - tempus-ai
 date: '2025-09-21'
 tags: [healthcare, medical, health, wellness, clinical, diagnosis, patient, ehr, telemedicine, image_based]
-i18n_source: '55a049e3accf'
+i18n_source: '128d5eecb2ab'
 ---
 Paige arbeitet in einem medizinischen Bereich, in dem KI viel bewirken kann: der Pathologie, in der Fachleute Gewebeproben zur Krebsdiagnose untersuchen. Präparate werden als sehr große digitale Bilder gescannt. Die Algorithmen von Paige analysieren sie, markieren verdächtige Bereiche und helfen Pathologen, Krebs effizienter und konsistenter zu erkennen. Die Software zur Erkennung von Prostatakrebs war das erste KI-Pathologiewerkzeug mit FDA-Zulassung.
 

@@ -5,6 +5,7 @@ subtitle: 'スウェーデン発、弁護士向けのAIワークスペース'
 slug: 'legora'
 description: 'Legora（旧Leya）は、契約書のレビュー、法務リサーチ、ドラフト作成を担う法律事務所向けのAIプラットフォームです。Microsoft Wordの中で動き、法務チーム向けの共同作業スペースがあり、欧州と米国で急速に広がっています。'
 website: 'https://legora.com'
+company: 'legora'
 logo_url: ''
 category: 'legal-assistants'
 category_name: '法律アシスタント'
@@ -20,7 +21,7 @@ alternatives:
   - robin-ai
 date: '2026-11-05'
 tags: [legal, document_ai, business, contracts, compliance, law, legal_research, due_diligence, drafting]
-i18n_source: '0175f0811b5d'
+i18n_source: 'c2e72a5b9bca'
 ---
 
 Legoraはスウェーデン発のリーガルAI企業で、世界に展開しています。弁護士は、そのアシスタントを使って、契約書のレビューや多数の文書からの主要条件の抽出、法的な問いのリサーチ、資料の要約、文書の作成と修正を行います。Wordのアドインがこれらの機能を、弁護士がふだん使うエディタの中に持ち込み、提案は変更履歴として表示されます。

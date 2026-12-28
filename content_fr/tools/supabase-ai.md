@@ -5,6 +5,7 @@ subtitle: 'Assistant d''IA et stockage vectoriel dans la plateforme Supabase'
 slug: 'supabase-ai'
 description: 'Supabase est une plateforme backend open source construite sur Postgres, avec authentification, stockage et fonctions temps réel. Ses outils d''IA incluent pgvector pour les embeddings, des fonctions edge et un assistant dans le dashboard, ce qui en fait un backend courant pour les apps d''IA.'
 website: 'https://supabase.com/ai'
+company: 'supabase'
 logo_url: ''
 category: 'devtools'
 category_name: 'Outils de développement'
@@ -19,7 +20,7 @@ alternatives:
   - volcano-kong
 date: '2025-09-21'
 tags: [developer_tools, code_generation, infrastructure, deployment, development, devops, ci_cd, cloud, api, open_source, integrations, analytics]
-i18n_source: 'dc01dc48ba2d'
+i18n_source: '624771700c48'
 ---
 
 Supabase fournit ce dont une application a besoin en coulisses. Il donne aux développeurs une base Postgres hébergée avec des API générées automatiquement, l'authentification des utilisateurs, le stockage de fichiers, des mises à jour en temps réel et des fonctions edge serverless, le tout gérable depuis un dashboard web. On le décrit souvent comme une alternative open source à Firebase, avec l'avantage d'utiliser le SQL standard et une base portable.

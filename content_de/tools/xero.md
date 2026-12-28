@@ -7,6 +7,7 @@ description: Xero ist eine Cloud-Buchhaltungssoftware für kleine und mittelgro�
   Ausgaben, in einigen Regionen die Lohnabrechnung und Berichte. KI-Funktionen kategorisieren Transaktionen und automatisieren
   Routineaufgaben der Buchhaltung.
 website: https://www.xero.com
+company: xero
 logo_url: ''
 category: tax-accounting
 category_name: Steuern und Buchhaltung
@@ -29,7 +30,7 @@ tags:
 - tool
 - service
 - solution
-i18n_source: '0ed64a30cb7b'
+i18n_source: 'da6460ad0e8d'
 ---
 
 Xero ist eine Online-Buchhaltungsplattform, die besonders im Vereinigten Königreich, in Australien und Neuseeland verbreitet ist und auch anderswo wächst. Unternehmen und Buchhalter:innen verbinden Bankkonten, damit Transaktionen automatisch eingehen. Diese werden Rechnungen und Belegen zugeordnet; vorgeschlagene Übereinstimmungen beschleunigen den Bankabgleich. Xero erstellt Rechnungen, erfasst Ausgaben und Zahlungsströme und erstellt Berichte wie Gewinn- und Verlustrechnungen sowie Bilanzen.

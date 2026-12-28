@@ -5,6 +5,7 @@ subtitle: '電話通話向けの音声エージェントのプラットフォー
 slug: 'retell-ai'
 description: 'Retellでは、開発者が低遅延で着信と発信の電話に対応するAI電話エージェントを作れます。企業はサポート窓口、予約受付、リードの選別に使っています。'
 website: 'https://www.retellai.com'
+company: 'retell-ai'
 logo_url: ''
 category: 'customer-support'
 category_name: 'カスタマーサポート'
@@ -20,7 +21,7 @@ alternatives:
   - agentcall
 date: '2026-11-05'
 tags: [customer_support, chatbot, business, help_desk, support, ticketing, live_chat, service, resolution]
-i18n_source: 'b254250bce4b'
+i18n_source: 'a452726f1dc2'
 ---
 
 Retellは音声エージェントの基盤を提供します。開発者がエージェントのプロンプトとツールを定義して電話番号をつなぐと、音声認識、言語モデル、音声合成、通話制御をプラットフォームが担い、自然な発話の交代や割り込みにも対応します。

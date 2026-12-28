@@ -6,6 +6,7 @@ slug: tractable
 description: Tractable analysiert Fotos beschädigter Fahrzeuge oder Immobilien und schätzt Reparaturkosten sowie Schadensschwere wie erfahrene Gutachter:innen. Totalschäden und Fälle mit weiterem Prüfbedarf
   werden markiert.
 website: https://tractable.ai
+company: tractable-ai
 logo_url: ''
 category: insurance
 category_name: Versicherungen
@@ -27,7 +28,7 @@ tags:
 - service
 - solution
 - saas
-i18n_source: '6beeaa6c1aa8'
+i18n_source: 'f2d8a4e97cbc'
 ---
 
 Tractable setzt Computer Vision für Versicherungsfälle ein. Nach einem Unfall laden Versicherungsnehmer:innen oder Reparaturbetriebe Fotos hoch. Die KI erkennt beschädigte Teile und schätzt Reparaturkosten, wodurch Entscheidungen schneller fallen als bei einer Prüfung vor Ort.

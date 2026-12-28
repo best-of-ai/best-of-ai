@@ -5,6 +5,7 @@ subtitle: '音楽制作とライブ演奏のためのデジタル・オーディ
 slug: 'ableton-live'
 description: 'Ableton Liveは、ループを基にしたSession Viewと柔軟なArrangement Viewで知られるデジタル・オーディオ・ワークステーションです。プロデューサーは作曲と演奏に使います。'
 website: 'https://www.ableton.com/en/live/'
+company: 'ableton'
 logo_url: ''
 category: 'audio'
 category_name: 'オーディオ'
@@ -17,7 +18,7 @@ alternatives:
   - splice
 date: '2026-11-08'
 tags: [audio, creative, sound, music, recording, audio_editing, sound_design, mixing, production, voice_enabled, versatile]
-i18n_source: 'f602b6cfe7aa'
+i18n_source: '365b384ada4b'
 ---
 
 楽器、エフェクト、MIDIツールに加え、独自のデバイスを作るMax for Liveが含まれます。新しいバージョンには、ステム分離などの補助機能があります。LiveはWindowsとmacOSで動きます。

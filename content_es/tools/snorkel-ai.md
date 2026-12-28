@@ -5,6 +5,7 @@ subtitle: 'Plataforma de etiquetado programático y desarrollo de datos'
 slug: 'snorkel-ai'
 description: 'Snorkel AI nació de un proyecto de investigación de Stanford sobre supervisión débil. Ayuda a los equipos a crear datos de entrenamiento y evaluación escribiendo funciones de etiquetado y apoyándose en expertos para revisar, en lugar de etiquetar cada ejemplo a mano.'
 website: 'https://snorkel.ai'
+company: 'snorkel-ai'
 logo_url: ''
 category: 'data-labeling'
 category_name: 'Etiquetado de datos'
@@ -19,7 +20,7 @@ alternatives:
   - surge-ai
 date: '2026-11-05'
 tags: [collaboration, training, ai_powered, intelligent, platform, tool, service, solution]
-i18n_source: '93f405d26ce6'
+i18n_source: '755279b9bfa1'
 ---
 
 Snorkel empezó como un proyecto académico que se preguntaba si se podían etiquetar datos de forma programática. En vez de marcar miles de ejemplos uno a uno, un experto del dominio escribe funciones de etiquetado, que son reglas, patrones o llamadas a modelos que votan una etiqueta. Snorkel combina sus resultados ruidosos en etiquetas de entrenamiento, una técnica llamada supervisión débil.

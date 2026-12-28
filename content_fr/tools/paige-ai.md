@@ -5,6 +5,7 @@ subtitle: 'Pathologie par IA pour le diagnostic du cancer'
 slug: 'paige-ai'
 description: "Paige est une entreprise d'IA pour la pathologie numérique et le diagnostic du cancer, maintenant dans Tempus. Son logiciel Paige Prostate a été la première application d'IA pour la pathologie autorisée par la FDA, et elle construit des modèles de fondation sur de grands jeux de données de pathologie."
 website: 'https://paige.ai'
+company: 'paige'
 logo_url: ''
 category: 'healthcare'
 category_name: 'Santé'
@@ -19,7 +20,7 @@ alternatives:
   - tempus-ai
 date: '2025-09-21'
 tags: [healthcare, medical, health, wellness, clinical, diagnosis, patient, ehr, telemedicine, image_based]
-i18n_source: '55a049e3accf'
+i18n_source: '128d5eecb2ab'
 ---
 
 Paige travaille sur une partie de la médecine où l'IA pourrait faire une vraie différence : la pathologie, où des spécialistes examinent des lames de tissu pour diagnostiquer le cancer. Les lames sont numérisées en très grandes images, et les algorithmes de Paige les analysent, en signalant les zones qui paraissent suspectes et en aidant les pathologistes à trouver le cancer de façon plus efficace et plus constante. Son logiciel de détection du cancer de la prostate a été le premier outil de pathologie par IA à recevoir une autorisation de la FDA.

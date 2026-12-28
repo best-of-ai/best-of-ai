@@ -5,6 +5,7 @@ subtitle: 'Plataforma en la nube para analizar imágenes de satélite y conjunto
 slug: 'google-earth-engine'
 description: 'Google Earth Engine es una plataforma en la nube para el análisis geoespacial a escala planetaria. Los científicos la usan para procesar imágenes de satélite sin descargar los datos.'
 website: 'https://earthengine.google.com'
+company: 'google'
 logo_url: ''
 category: 'geospatial'
 category_name: 'Geoespacial'
@@ -18,7 +19,7 @@ alternatives:
   - waldo-wherobots
 date: '2026-11-08'
 tags: [cloud_based, image_based, ai_powered, intelligent, platform, tool, service, solution]
-i18n_source: '68e5fcd8641e'
+i18n_source: 'ff30af802a40'
 ---
 
 Aloja décadas de conjuntos de datos de satélite y de clima, como Landsat y Sentinel. Los usuarios escriben scripts en JavaScript o Python para calcular cambios a lo largo del tiempo, como la pérdida de bosques o de hielo marino. Los resultados se exportan a mapas y tablas.

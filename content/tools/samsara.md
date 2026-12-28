@@ -5,6 +5,7 @@ subtitle: 'Connected operations platform providing AI-powered fleet tracking, dr
 slug: 'samsara'
 description: 'Samsara is a connected operations platform for fleets and physical operations. It combines vehicle telematics, AI dashcams, equipment monitoring, and workflow tools for transportation, construction, field services, and logistics companies.'
 website: 'https://www.samsara.com'
+company: 'samsara'
 logo_url: ''
 category: 'fleet-management'
 category_name: 'Fleet Management'

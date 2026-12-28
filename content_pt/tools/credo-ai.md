@@ -7,6 +7,7 @@ description: O Credo AI é uma plataforma de governança que ajuda organizaçõe
   sistemas de IA, avaliar riscos e documentar conformidade. Ela relaciona projetos
   a estruturas como o EU AI Act e o NIST AI RMF.
 website: https://www.credo.ai
+company: credo-ai
 logo_url: ''
 category: compliance
 category_name: Conformidade
@@ -27,7 +28,7 @@ tags:
 - solution
 - saas
 - online
-i18n_source: '16e904c801c8'
+i18n_source: 'f757eb92b725'
 ---
 
 As equipes registram casos de uso de IA, fazem avaliações e reúnem evidências para revisões e auditorias. Pacotes de políticas traduzem regulamentações em verificações que as equipes de produto e jurídica podem seguir. Relatórios oferecem aos líderes um registro do que foi revisado e aprovado.

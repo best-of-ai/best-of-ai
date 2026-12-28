@@ -5,6 +5,7 @@ subtitle: 'Appleのプロ向けデジタルオーディオワークステーシ�
 slug: 'logic-pro'
 description: 'Logic ProはMacとiPad向けのAppleのデジタルオーディオワークステーションです。ミュージシャンやプロデューサーが録音、ミキシング、作曲に使います。'
 website: 'https://www.apple.com/logic-pro/'
+company: 'apple'
 logo_url: ''
 category: 'audio'
 category_name: 'オーディオ'
@@ -17,7 +18,7 @@ alternatives:
   - audacity
 date: '2026-11-08'
 tags: [audio, creative, sound, music, recording, audio_editing, sound_design, mixing, production, voice_enabled]
-i18n_source: '36b72425d48d'
+i18n_source: '95ae1f6bf73d'
 ---
 
 楽器とループの大きなライブラリがあり、ドラム、ベース、キーボードのパートを生成するSession Playersなどのツールも使えます。ステム分離は、ミックス済みの音声からトラックを分けます。Dolby Atmosのミキシングにも対応しています。

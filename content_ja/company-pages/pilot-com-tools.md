@@ -4,4 +4,5 @@ name: 'Pilot'
 company: 'pilot-com'
 list_kind: 'tools'
 url: '/ja/companies/pilot-com/tools/'
+i18n_source: '7072df18d145'
 ---

@@ -7,6 +7,7 @@ description: Tenable desenvolve software de gestão de vulnerabilidades, incluin
   Nessus e Tenable One. Equipes de segurança o usam para escanear sistemas e priorizar
   quais falhas corrigir primeiro.
 website: https://www.tenable.com
+company: tenable
 logo_url: ''
 category: cybersecurity
 category_name: Cibersegurança
@@ -27,7 +28,7 @@ tags:
 - tool
 - service
 - solution
-i18n_source: '72f378937f3d'
+i18n_source: '5d5909cae7e7'
 ---
 
 Scanners identificam atualizações ausentes, configurações incorretas e serviços expostos em servidores, contas na nuvem e aplicativos web. Pontuações de risco combinam gravidade com atividade de exploração e importância dos ativos; recursos de IA generativa resumem caminhos de ataque para analistas.

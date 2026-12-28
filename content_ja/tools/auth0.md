@@ -5,6 +5,7 @@ subtitle: '開発者向けの認証と認可のプラットフォーム'
 slug: 'auth0'
 description: 'Oktaが所有するAuth0は、アプリにログイン、シングルサインオン、多要素認証、ユーザー管理を加えるIDプラットフォームです。AIエージェントとツール向けの認証も行います。'
 website: 'https://auth0.com'
+company: 'okta'
 logo_url: ''
 category: 'identity'
 category_name: '本人確認'
@@ -16,7 +17,7 @@ alternatives:
   - microsoft-entra-id
 date: '2026-11-05'
 tags: [ai_powered, intelligent, platform, tool, service, solution, saas, online]
-i18n_source: '9bfa6bde89a2'
+i18n_source: '344c27203444'
 ---
 
 Auth0は、開発者がログインの仕組みを自分で作らなくて済むようにします。この作業は、間違いのコストが大きい領域です。SDKをアプリに加えると、登録、ログイン、パスワードの再設定、GoogleやAppleのようなソーシャルログイン、ワンタイムコードやパスキーのようなパスワードレスの手段を扱います。企業のIDプロバイダーにつないでシングルサインオンを行い、多要素認証と適応型認証を適用し、ロールと権限を管理できます。ホストされたログインページは、ブランドに合わせて変えられます。

@@ -5,6 +5,7 @@ subtitle: '構成管理とデプロイのためのオープンソース自動化
 slug: 'ansible'
 description: 'Ansibleは、サーバーの構成とデプロイを自動化するRed Hatのツールです。システム管理者はYAMLでプレイブックを書きます。'
 website: 'https://www.ansible.com'
+company: 'red-hat'
 logo_url: ''
 category: 'automation'
 category_name: '自動化'
@@ -17,7 +18,7 @@ alternatives:
   - n8n
 date: '2026-11-08'
 tags: [automation, workflow, productivity, repetitive_tasks, efficiency, process_automation, triggers, scheduling, bots, machine_learning]
-i18n_source: '8f28bc3caa6e'
+i18n_source: '0fdf2033fe96'
 ---
 
 プレイブックはマシンのあるべき状態を書き、AnsibleはSSHで接続してそれを適用します。対象にエージェントは不要です。ロールと多数のモジュールで、よくある作業のほとんどをカバーします。

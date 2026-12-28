@@ -5,6 +5,7 @@ subtitle: '胸部X線と頭部CTの読影向け、複数所見のAI'
 slug: 'annalise-ai'
 description: 'Annalise.aiは、1つのモデルで胸部X線と非造影の頭部CTから多くの所見を検出し、放射線科医向けに強調表示します。FDAのクリアランスを複数受けています。'
 website: 'https://annalise.ai'
+company: 'harrison-ai'
 logo_url: ''
 category: 'medical-imaging'
 category_name: '医用画像'
@@ -16,7 +17,7 @@ alternatives:
   - lunit-ai
 date: '2026-11-08'
 tags: [image_based, ai_powered, intelligent, platform, tool, service, solution, saas]
-i18n_source: '8acda82244d3'
+i18n_source: '32088cee8f98'
 ---
 
 Annalise.aiは、アルゴリズムごとに1つの疾患を探すのではなく、一度に多くの所見を探す放射線科向けAIを作っています。胸部X線の製品は長い異常の一覧をカバーし、頭部CTの製品は出血などの緊急所見を対象にします。

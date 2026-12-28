@@ -14,6 +14,6 @@ founders:
   - 'Ehud Shamir'
 ai_native: true
 date: '2026-07-16'
-rank: 5
-i18n_source: '67ecd342a4b1'
+rank: 8
+i18n_source: '5adb943ade6b'
 ---

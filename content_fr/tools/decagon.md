@@ -5,6 +5,7 @@ subtitle: "Agents de support client par IA pour le chat, l'e-mail et la voix"
 slug: 'decagon'
 description: "Decagon vend des agents de support par IA qui résolvent des tickets clients sur le chat, l'e-mail et la voix. Les équipes de support définissent le comportement en langage clair via des règles, et l'agent passe la main à un humain quand il ne peut pas finir."
 website: 'https://decagon.ai'
+company: 'decagon'
 logo_url: ''
 category: 'customer-support'
 category_name: "Support client"
@@ -20,7 +21,7 @@ alternatives:
   - zowie-ai
 date: '2026-11-05'
 tags: [customer_support, chatbot, business, help_desk, support, ticketing, live_chat, service, resolution, collaboration]
-i18n_source: '9e3fa8ea9d6f'
+i18n_source: 'bfbe3a3d8f19'
 ---
 
 Decagon construit des agents d'IA pour le service client. Les entreprises le connectent à leur centre d'aide, à leurs politiques et à leurs systèmes internes, et l'agent répond aux questions, cherche des commandes, traite des remboursements et gère des changements de compte. Il vise à résoudre le problème au lieu de seulement renvoyer les gens vers des articles.

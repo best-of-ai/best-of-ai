@@ -8,6 +8,7 @@ description: Tinder é um aplicativo de namoro baseado em deslizar perfis, perte
   quando há interesse mútuo. Recursos de IA incluem um seletor de fotos que escolhe
   as melhores imagens de perfil.
 website: https://tinder.com
+company: match-group
 logo_url: ''
 category: dating
 category_name: Relacionamentos
@@ -29,7 +30,7 @@ tags:
 - solution
 - saas
 - online
-i18n_source: '636631eee486'
+i18n_source: '68ee8898e979'
 ---
 
 Tinder popularizou o gesto de deslizar. Você vê um perfil com fotos e uma breve descrição, desliza para a direita para curtir ou para a esquerda para passar e, se a outra pessoa também curtir, vocês dão match e podem conversar. O formato é rápido e casual e atende sua grande base de usuários jovens em muitos países. As pessoas usam o aplicativo para namoro, relacionamentos e conhecer gente nova; configurações permitem filtrar distância, idade e preferências de gênero.

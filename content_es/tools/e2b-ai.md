@@ -5,6 +5,7 @@ subtitle: 'Ejecución de código en entornos aislados y de código abierto para 
 slug: 'e2b-ai'
 description: 'E2B ofrece entornos en la nube seguros y aislados donde los agentes de IA ejecutan código. Los asistentes de IA lo usan para ejecutar código no confiable en contenedores aislados con arranque rápido, controlados mediante SDK.'
 website: 'https://e2b.dev'
+company: 'e2b'
 logo_url: ''
 category: 'ai-agents'
 category_name: 'Agentes de IA'
@@ -21,7 +22,7 @@ alternatives:
   - createos-sandbox
 date: '2025-09-21'
 tags: [ai_agent, automation, autonomous, ai_assistants, agents, multi_agent, task_automation, orchestration, agentic, cloud_based, secure]
-i18n_source: '9ae7b0725d5d'
+i18n_source: '5692d9edc287'
 ---
 
 E2B da a los agentes de IA un ordenador seguro. Cuando un modelo de lenguaje escribe código, ejecutarlo directamente en un servidor es arriesgado. E2B crea un sandbox aislado en la nube, ejecuta el código, devuelve la salida y los archivos, y lo apaga. El arranque es lo bastante rápido como para usarlo dentro de un bucle de agente.

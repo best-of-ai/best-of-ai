@@ -5,6 +5,7 @@ subtitle: '状態を持つ長時間稼働のエージェント向けのグラフ
 slug: 'langgraph'
 description: 'LangGraphは、LangChainチームによるオープンソースのフレームワークで、状態を持つエージェントをステップのグラフとして作ります。分岐、ループ、永続的なメモリ、人の承認ステップ、ストリーミングに対応し、デプロイと監視ではLangSmithと組み合わせます。'
 website: 'https://www.langchain.com/langgraph'
+company: 'langchain'
 logo_url: ''
 category: 'ai-agents'
 category_name: 'AIエージェント'
@@ -21,7 +22,7 @@ alternatives:
   - zots
 date: '2026-11-05'
 tags: [ai_agent, automation, autonomous, ai_assistants, agents, multi_agent, task_automation, orchestration, agentic, collaboration, model_based]
-i18n_source: '560cc2a3af25'
+i18n_source: 'df73d43b1b3d'
 ---
 
 LangGraphは、エージェントをグラフとしてモデル化します。各ノードは、モデルの呼び出し、ツールの実行、条件の確認といった1つのステップで、エッジがループや分岐を含むステップ間の流れを定義します。共有の状態オブジェクトが情報を受け渡します。この明示的な構造により、開発者はエージェントが何をいつ行うかを制御でき、自由に回り続けるループよりも複雑なエージェントを把握しやすくなります。

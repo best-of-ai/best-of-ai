@@ -5,6 +5,7 @@ subtitle: "Banco de dados de resumos e citações da Elsevier"
 slug: 'scopus'
 description: "Scopus é o grande banco de dados de resumos e citações da Elsevier para literatura revisada por pares. Oferece pesquisa bibliográfica, métricas de autores e revistas e avaliação de pesquisas, além de Scopus AI para resumos e respostas."
 website: 'https://www.scopus.com'
+company: 'elsevier'
 logo_url: ''
 category: 'research-tools'
 category_name: "Pesquisa"
@@ -19,7 +20,7 @@ alternatives:
   - scite-ai
 date: '2026-11-05'
 tags: [research, analytics, academic, studies, investigation, literature_review, citations, discovery, synthesis]
-i18n_source: '161806cb2609'
+i18n_source: '990aed1ca82d'
 ---
 
 Scopus indexa revistas científicas, livros e artigos de conferências nas áreas de ciência, tecnologia, medicina, ciências sociais, artes e humanidades e acompanha as citações entre eles. Pesquisadores a usam para pesquisar literatura, seguir trilhas de citações e encontrar trabalhos relacionados. O conteúdo é selecionado: precisa atender a critérios de qualidade para ser incluído, o que dá ao banco uma reputação de confiabilidade.

@@ -5,6 +5,7 @@ subtitle: '医療データ、分析、臨床研究のサービス'
 slug: 'iqvia'
 description: 'IQVIAは、医療データ、分析、臨床研究のサービスを大きく手がける提供者です。製薬会社は、処方と患者のデータ、市場の知見、臨床試験の実施に使い、AIとエージェントの利用も増えています。'
 website: 'https://www.iqvia.com'
+company: 'iqvia'
 logo_url: ''
 category: 'healthcare'
 category_name: '医療'
@@ -17,7 +18,7 @@ alternatives:
   - medidata
 date: '2026-11-05'
 tags: [healthcare, medical, health, wellness, clinical, diagnosis, patient, ehr, telemedicine, analytics]
-i18n_source: '5cbb65d918d9'
+i18n_source: 'e4e94da43172'
 ---
 
 IQVIAは、製薬業界の情報の流れの中心にいます。処方、医療の利用、患者の活動のデータを多数の情報源から集め、販売しています。企業はこれを、市場の把握、機会の規模の見積もり、商業戦略の計画に使います。同社はまた、患者の募集、施設の管理、データの扱いを医薬品の開発者に代わって行う、大手の開発業務受託機関でもあります。

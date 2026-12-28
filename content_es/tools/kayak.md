@@ -5,6 +5,7 @@ subtitle: 'Buscador de viajes de vuelos, hoteles y coches'
 slug: 'kayak'
 description: 'KAYAK es un buscador de viajes que compara precios de vuelos, hoteles, coches de alquiler y paquetes en muchos sitios de reserva. Ofrece alertas de precio, previsiones de tarifas y búsqueda asistida por IA, y forma parte de Booking Holdings.'
 website: 'https://www.kayak.com'
+company: 'kayak'
 logo_url: ''
 category: 'travel'
 category_name: 'Viajes'
@@ -18,7 +19,7 @@ alternatives:
   - tripmojo
 date: '2026-11-05'
 tags: [ai_powered, intelligent, platform, tool, service, solution, saas, online]
-i18n_source: 'e9dba417019c'
+i18n_source: 'db027abd3c1f'
 ---
 
 KAYAK no vende viajes por sí mismo. Busca a la vez en aerolíneas, agencias de viajes online y sitios de hoteles y muestra las opciones en un solo lugar, con filtros de precio, escalas, aerolíneas y horarios. Cuando eliges una opción, te lleva al proveedor para reservar. Ahorra tiempo frente a consultar muchos sitios por separado, y la interfaz ofrece cuadrículas de fechas flexibles y búsquedas en aeropuertos cercanos para encontrar opciones más baratas.

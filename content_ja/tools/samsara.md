@@ -5,6 +5,7 @@ subtitle: 'AIによる車両追跡、ドライバーの安全管理、機器の�
 slug: 'samsara'
 description: 'Samsaraは、車両や現場作業を抱える企業向けのコネクテッド・オペレーション・プラットフォームです。車両テレマティクス、AIドライブレコーダー、機器の監視、ワークフローのツールをまとめ、運輸、建設、フィールドサービス、物流の企業が使っています。'
 website: 'https://www.samsara.com'
+company: 'samsara'
 logo_url: ''
 category: 'fleet-management'
 category_name: 'フリート管理'
@@ -17,7 +18,7 @@ alternatives:
   - fleetio
 date: '2025-10-01'
 tags: [cloud_based, ai_powered, intelligent, platform, tool, service, solution, saas]
-i18n_source: 'ca16c3182392'
+i18n_source: 'f8397b441594'
 ---
 
 Samsaraは、現実世界のデータを集めて業務に活かすサービスです。車両、トレーラー、機器に取り付けたゲートウェイやカメラが、位置情報、エンジンのデータ、ドライバーの運転、周囲の状況を送り、クラウド側のプラットフォームがダッシュボードやアプリに表示します。フリート管理者は、追跡、ルート設定、整備、運転時間規制の順守、安全指導に使います。

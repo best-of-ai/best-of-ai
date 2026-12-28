@@ -7,6 +7,7 @@ description: ELSA Speak hilft Menschen, deren Muttersprache nicht Englisch ist, 
   und Sicherheit beim Sprechen zu verbessern. Die App gibt sofort Rückmeldung zur Aussprache und bietet eine zweisprachige
   KI-Lernbegleitung und Rollenspielszenarien.
 website: https://elsaspeak.com
+company: elsa-speak
 logo_url: ''
 category: language-learning
 category_name: Sprachenlernen
@@ -29,7 +30,7 @@ tags:
 - immersion
 - mobile_app
 - fast
-i18n_source: 'f89f5cf5da05'
+i18n_source: '6f528917cea5'
 ---
 
 ELSA Speak konzentriert sich auf gesprochenes Englisch. Du sprichst in die App, die deine Aussprache analysiert und dir zeigt, an welchen Lauten du arbeiten solltest. Ein personalisierter Lernpfad stellt Lektionen passend zu deinen Schwierigkeiten zusammen. Die Fortschrittsanzeige macht Verbesserungen im Laufe der Zeit sichtbar.

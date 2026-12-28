@@ -5,6 +5,7 @@ subtitle: 'Fluxos de automação e CI/CD integrados ao GitHub'
 slug: 'github-actions'
 description: 'GitHub Actions executa fluxos de trabalho quando ocorrem eventos em um repositório, como um envio de código ou uma solicitação de pull. Equipes usam a ferramenta para compilações, testes e implantações.'
 website: 'https://github.com/features/actions'
+company: 'github'
 logo_url: ''
 category: 'devtools'
 category_name: 'Ferramentas para desenvolvedores'
@@ -17,7 +18,7 @@ alternatives:
   - terraform
 date: '2026-11-08'
 tags: [developer_tools, code_generation, infrastructure, deployment, development, devops, ci_cd, cloud, api, collaboration, community_driven]
-i18n_source: '11ff9da55244'
+i18n_source: 'aed2b8773e6f'
 ---
 
 Fluxos de trabalho são arquivos YAML que chamam ações reutilizáveis de um marketplace. Executores hospedados funcionam em Linux, Windows e macOS, ou as equipes podem usar os próprios. Segredos e ambientes controlam as implantações.

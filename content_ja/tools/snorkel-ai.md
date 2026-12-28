@@ -5,6 +5,7 @@ subtitle: 'プログラムによるデータラベリングと開発のプラッ
 slug: 'snorkel-ai'
 description: 'Snorkel AIは、弱教師あり学習に関するスタンフォードの研究プロジェクトから生まれました。すべての例を手でラベル付けする代わりに、ラベリング関数を書き、専門家のレビューを使って、学習用と評価用のデータを作れるようにします。'
 website: 'https://snorkel.ai'
+company: 'snorkel-ai'
 logo_url: ''
 category: 'data-labeling'
 category_name: 'データラベリング'
@@ -19,7 +20,7 @@ alternatives:
   - surge-ai
 date: '2026-11-05'
 tags: [collaboration, training, ai_powered, intelligent, platform, tool, service, solution]
-i18n_source: '93f405d26ce6'
+i18n_source: '755279b9bfa1'
 ---
 
 Snorkelは、データをプログラムでラベル付けできないか、という学術プロジェクトとして始まりました。数千件の例を1つずつタグ付けする代わりに、分野の専門家がラベリング関数を書きます。これは、ルール、パターン、モデルの呼び出しで、それぞれがラベルに投票します。Snorkelはノイズを含むそれらの出力を学習用のラベルにまとめます。この手法は弱教師あり学習と呼ばれます。

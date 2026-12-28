@@ -5,6 +5,7 @@ subtitle: '大手ブランド向けにカスタマーサービス用に作られ
 slug: 'sierra-ai'
 description: 'Sierraは、カスタマーサービス向けのAIエージェントを作っています。Bret TaylorとClay Bavorが設立し、チャットと音声でのサポート対応、社内システムでの操作を行う会話型エージェントを企業に提供しており、料金は成果に応じて決まります。'
 website: 'https://sierra.ai'
+company: 'sierra'
 logo_url: ''
 category: 'customer-support'
 category_name: 'カスタマーサポート'
@@ -20,7 +21,7 @@ alternatives:
   - zendesk
 date: '2026-11-05'
 tags: [customer_support, chatbot, business, help_desk, support, ticketing, live_chat, service, resolution, customizable]
-i18n_source: '7a406bdf678c'
+i18n_source: '3acb8ba5464f'
 ---
 
 Sierraは、台本どおりのチャットボットを、顧客の問題を実際に解決できるエージェントに置き換えることに取り組んでいます。消費者向けブランドやサブスクリプションサービスなどの企業が、Sierraのエージェントを導入し、質問への回答、返品の処理、プランの変更、予約の調整といった作業を、基幹システムにつないで処理させています。エージェントは企業のポリシーと口調に従い、必要なときは人に引き継ぎます。

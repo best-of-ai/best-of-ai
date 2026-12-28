@@ -7,6 +7,7 @@ description: Unreal Engine é o motor 3D em tempo real da Epic Games. Desenvolve
   o usam para criar jogos, cenários de produção virtual, visualizações arquitetônicas
   e experiências interativas.
 website: https://www.unrealengine.com
+company: epic-games
 logo_url: ''
 category: gaming
 category_name: Jogos
@@ -30,7 +31,7 @@ tags:
 - immersive
 - real_time
 - image_based
-i18n_source: 'e95de2275b1b'
+i18n_source: '472043907c6d'
 ---
 O motor inclui um sistema de programação visual chamado Blueprints, que permite criar mecânicas de jogo sem escrever C++. Lumen cuida da iluminação dinâmica e Nanite de geometrias muito detalhadas, recursos adequados a cenas cinematográficas. O MetaHuman Creator, que funciona com o motor, produz personagens digitais realistas.
 

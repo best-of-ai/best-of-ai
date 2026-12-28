@@ -5,6 +5,7 @@ subtitle: 'Software en la nube para farmacéuticas y ciencias de la vida'
 slug: 'veeva-systems'
 description: 'Veeva Systems ofrece software en la nube para el sector de las ciencias de la vida, con CRM, ensayos clínicos, presentaciones regulatorias y gestión de calidad. Su plataforma Vault y sus agentes de IA dan servicio a empresas farmacéuticas y biotecnológicas.'
 website: 'https://www.veeva.com'
+company: 'veeva-systems'
 logo_url: ''
 category: 'healthcare'
 category_name: 'Salud'
@@ -16,7 +17,7 @@ alternatives:
   - iqvia
 date: '2026-11-05'
 tags: [healthcare, medical, health, wellness, clinical, diagnosis, patient, ehr, telemedicine, cloud_based]
-i18n_source: 'fe4a8243af37'
+i18n_source: '1ac863c92171'
 ---
 
 Veeva es el proveedor de software dominante entre las empresas farmacéuticas. Su CRM apoya a los equipos comerciales y médicos que tratan con médicos, Vault es una plataforma en la nube para gestionar documentos y procesos en áreas como operaciones clínicas, presentaciones regulatorias, calidad y seguridad, y los productos de datos aportan información sobre profesionales sanitarios y mercados. Las empresas usan estas herramientas para llevar procesos regulados y con mucha documentación.

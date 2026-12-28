@@ -5,6 +5,7 @@ subtitle: 'Intuitの小規模事業者向け会計ソフト'
 slug: 'quickbooks'
 description: 'QuickBooksは、Intuitの小規模事業者向け会計ソフトです。請求書、経費、銀行連携、給与、レポート、税務申告の準備を扱い、Intuit Assistは、取引を分類し、帳簿についての質問に答えるAIを加えます。'
 website: 'https://quickbooks.intuit.com'
+company: 'intuit'
 logo_url: ''
 category: 'tax-accounting'
 category_name: '税務・会計'
@@ -19,7 +20,7 @@ alternatives:
   - bill-com-ai
 date: '2026-11-05'
 tags: [fast, ai_powered, intelligent, platform, tool, service, solution, saas]
-i18n_source: 'c56a5afdadb5'
+i18n_source: 'f5eba9df6174'
 ---
 
 QuickBooksは、ほとんどの小規模事業者とその会計士が知っている会計ソフトです。QuickBooks Onlineはブラウザとスマートフォンで動き、銀行口座に接続して取引を取り込み、請求書を送り、支払いと経費を管理し、損益計算書、貸借対照表、キャッシュフローのレポートを作成します。売上税の管理にも対応し、上位プランでは在庫管理、経理担当者や会計士向けの複数ユーザーのアクセスも使えます。インストール型のソフトを好む事業者向けに、デスクトップ版も残っています。

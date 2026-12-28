@@ -4,4 +4,5 @@ name: 'Suki AI'
 company: 'suki-ai'
 list_kind: 'tools'
 url: '/fr/companies/suki-ai/tools/'
+i18n_source: '260784c67696'
 ---

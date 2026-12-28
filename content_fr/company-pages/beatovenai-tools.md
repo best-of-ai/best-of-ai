@@ -4,4 +4,5 @@ name: 'Beatoven.ai'
 company: 'beatovenai'
 list_kind: 'tools'
 url: '/fr/companies/beatovenai/tools/'
+i18n_source: 'f53ec2289fdf'
 ---

@@ -5,6 +5,7 @@ subtitle: 'Cloud platform for analyzing satellite imagery and geospatial dataset
 slug: 'google-earth-engine'
 description: 'Google Earth Engine is a cloud platform for planetary-scale geospatial analysis. Scientists use it to process satellite imagery without downloading data.'
 website: 'https://earthengine.google.com'
+company: 'google'
 logo_url: ''
 category: 'geospatial'
 category_name: 'Geospatial'

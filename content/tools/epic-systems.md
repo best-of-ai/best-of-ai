@@ -5,6 +5,7 @@ subtitle: 'Electronic health record system used by large hospitals and health sy
 slug: 'epic-systems'
 description: 'Epic is an electronic health record platform used by many large hospitals and health systems. It covers clinical records, scheduling, billing, and patient access.'
 website: 'https://www.epic.com'
+company: 'epic-systems'
 logo_url: ''
 category: 'healthcare'
 category_name: 'Healthcare'

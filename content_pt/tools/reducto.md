@@ -7,6 +7,7 @@ description: Reducto é uma API de análise de documentos com IA que extrai text
   e dados estruturados de PDFs complexos, documentos digitalizados e formulários manuscritos.
   Foi projetada para desenvolvedores de aplicativos de IA que processam muitos documentos.
 website: https://reducto.ai
+company: reducto
 logo_url: ''
 category: document-ai
 category_name: Documentos
@@ -35,7 +36,7 @@ tags:
 - parsing
 - api_available
 - collaboration
-i18n_source: '17bf972f7975'
+i18n_source: '5208a6215b11'
 ---
 
 Reducto transforma documentos desorganizados em dados limpos. Um desenvolvedor envia um PDF ou imagem, e a API retorna dados estruturados que preservam layout, tabelas e figuras, prontos para alimentar modelos de linguagem ou bancos de dados. Combina modelos de visão e técnicas tradicionais para lidar com páginas difíceis.

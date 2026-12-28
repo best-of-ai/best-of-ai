@@ -5,6 +5,7 @@ subtitle: 'Bague connectée pour le suivi du sommeil, de la récupération et de
 slug: 'oura-ring'
 description: "L'Oura Ring est un tracker de santé porté au doigt. Il mesure le sommeil, la fréquence cardiaque, l'activité et la température corporelle, et l'app transforme les données en scores quotidiens de forme et de sommeil, avec un conseiller d'IA pour les questions."
 website: 'https://ouraring.com'
+company: 'oura'
 logo_url: ''
 category: 'fitness'
 category_name: 'Fitness'
@@ -15,7 +16,7 @@ alternatives:
   - whoop
 date: '2026-11-05'
 tags: [ai_powered, intelligent, platform, tool, service, solution, saas, online]
-i18n_source: 'fcf83684a91a'
+i18n_source: 'a97de4d7fcf4'
 ---
 
 Oura loge des capteurs dans une bague confortable à porter jour et nuit. Elle suit les stades de sommeil, la fréquence cardiaque au repos, la variabilité de la fréquence cardiaque, la température corporelle et le mouvement, puis donne des scores de sommeil et de forme qui suggèrent à quel point pousser chaque jour. Beaucoup la choisissent pour le suivi du sommeil, car une bague gêne moins qu'une montre au lit, et la batterie tient plusieurs jours.

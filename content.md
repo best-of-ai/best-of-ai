@@ -10,7 +10,7 @@ Content inventory, data models, and indexes for the bestofai.io directory.
 | `content/professionals/*.md` | ~538 | Profession pages aggregating tools |
 | `content/categories/*.md` | ~142 | Auto-generated from `data/categories.yaml` |
 | `data/categories.yaml` | 142 entries | Source of truth for category slugs/names/order |
-| `content/companies/*.md` | ~775 | One file per AI company/lab |
+| `content/companies/*.md` | ~937 | One file per AI company/lab |
 | `content/hardware/*.md` | ~200 (target) | One file per GPU/AI accelerator |
 | `content/models/*.md` | varies | One file per AI model/LLM |
 | `content/skills/*.md` | ~318 | One file per Agent Skill for Claude/LLMs |

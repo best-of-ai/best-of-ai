@@ -19,7 +19,7 @@ founders:
 - David Glusic
 ai_native: true
 date: '2026-09-02'
-rank: 3
-i18n_source: '1bf92509ba02'
+rank: 5
+i18n_source: 'd80f4c30a833'
 ---
 

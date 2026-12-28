@@ -7,6 +7,7 @@ description: Scopus ist Elseviers umfangreiche Datenbank für Abstracts und Zita
   die Literatursuche, Kennzahlen zu Autor:innen und Fachzeitschriften sowie die Forschungsevaluation. Scopus AI ergänzt Zusammenfassungen
   und Antworten.
 website: https://www.scopus.com
+company: elsevier
 logo_url: ''
 category: research-tools
 category_name: Forschung
@@ -30,7 +31,7 @@ tags:
 - citations
 - discovery
 - synthesis
-i18n_source: '161806cb2609'
+i18n_source: '990aed1ca82d'
 ---
 
 Scopus indexiert Fachzeitschriften, Bücher und Konferenzbeiträge aus Naturwissenschaften, Technik, Medizin, Sozialwissenschaften, Kunst und Geisteswissenschaften und erfasst Zitate zwischen ihnen. Forschende nutzen die Datenbank zur Literatursuche, zum Verfolgen von Zitierketten und zum Auffinden verwandter Arbeiten. Die Inhalte werden kuratiert und müssen Qualitätskriterien erfüllen, was zum Ruf der Datenbank beiträgt.

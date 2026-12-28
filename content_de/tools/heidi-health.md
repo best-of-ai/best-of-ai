@@ -5,6 +5,7 @@ subtitle: 'KI-Medizinassistenz erstellt klinische Notizen aus Gesprächen'
 slug: 'heidi-health'
 description: 'Heidi Health hört einer klinischen Beratung zu und entwirft anschließend eine Notiz nach den Vorlagen und Fachgebieten des Arztes. Außerdem erstellt es Überweisungsschreiben, Patientenzusammenfassungen und Nachsorgedokumente.'
 website: 'https://www.heidihealth.com'
+company: 'heidi-health'
 logo_url: ''
 category: 'healthcare'
 category_name: 'Healthcare'
@@ -21,7 +22,7 @@ alternatives:
   - ambience-healthcare
 date: '2026-02-10'
 tags: [healthcare, medical, health, wellness, clinical, diagnosis, patient, ehr, telemedicine, templates]
-i18n_source: '6055803154d3'
+i18n_source: '3ebf1e1df412'
 ---
 
 Heidi ist ein KI-Dokumentationsassistent für Kliniker. Während eines Besuchs zeichnet es mit Einwilligung des Patienten das Gespräch auf, transkribiert es und erstellt eine Notiz in der gewünschten Struktur, etwa SOAP oder einer Fachvorlage. Der Kliniker prüft und bearbeitet den Text vor der Übernahme in die Akte.

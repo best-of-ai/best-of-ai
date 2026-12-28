@@ -6,6 +6,7 @@ slug: bumble
 description: Bumble ist eine Dating-App, bei der bei Matches zwischen Männern und Frauen die Frau die erste Nachricht sendet.
   Es gibt auch Modi zum Finden von Freundschaften und beruflichen Kontakten. KI erkennt Fake-Profile und unangemessene Inhalte.
 website: https://bumble.com
+company: bumble
 logo_url: ''
 category: dating
 category_name: Dating
@@ -27,7 +28,7 @@ tags:
 - solution
 - saas
 - online
-i18n_source: 'e73076098042'
+i18n_source: '6e225284c6c6'
 ---
 
 Bumble hebt sich dadurch ab, dass es festlegt, wer ein Gespräch beginnt. Wenn ein Mann und eine Frau ein Match haben, muss die Frau innerhalb eines bestimmten Zeitraums die erste Nachricht senden. Laut Unternehmen verringert das unerwünschte Nachrichten und gibt Frauen mehr Kontrolle. Bei gleichgeschlechtlichen Matches kann jede Person anfangen. Die App verwendet das Wischprinzip und bietet Filter für Interessen, Absichten und Entfernung.

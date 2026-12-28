@@ -5,6 +5,7 @@ subtitle: 'VS Code向けの、AIを載せたGit拡張'
 slug: 'gitlens-ai'
 description: 'GitLensは、各行を誰がなぜ変えたかを示す、よく使われるVS Code向けのGit拡張です。AI機能はコミットメッセージを作り、コミットとブランチを説明し、変更を要約します。開発元はGitKrakenです。'
 website: 'https://gitkraken.com/gitlens'
+company: 'gitkraken'
 logo_url: ''
 category: 'devtools'
 category_name: '開発者向け'
@@ -18,7 +19,7 @@ alternatives:
   - swimm-ai
 date: '2025-09-21'
 tags: [developer_tools, code_generation, infrastructure, deployment, development, devops, ci_cd, cloud, api, nlp, extensible]
-i18n_source: '25c5707535c5'
+i18n_source: '865100345151'
 ---
 
 GitLensは、VS CodeにGitの履歴を足します。インラインのblame注釈で、その行を最後に変えた人、日時、どのコミットかを示し、エディタを離れずにファイル、行、ブランチの履歴をたどれます。機能にはコミットグラフ、ブランチ間の比較、pull requestとissueを集めるLaunchpadがあります。VS Codeで最もダウンロードされている拡張の一つです。

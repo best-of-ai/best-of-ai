@@ -7,6 +7,7 @@ description: Trello ist ein visuelles Werkzeug für Projektboards, in dem Arbeit
   ist leicht zu erlernen, unterstützt Automatisierungsregeln und bietet KI-Funktionen von Atlassian zum Zusammenfassen und
   Erstellen von Karten.
 website: https://trello.com
+company: atlassian
 logo_url: ''
 category: project-management
 category_name: Project Management
@@ -35,7 +36,7 @@ tags:
 - tracking
 - agile
 - easy_to_use
-i18n_source: 'd007b48d06ea'
+i18n_source: '146367d8f33d'
 ---
 
 Trello organisiert Arbeit auf einem Board. Listen stehen für Phasen wie „Zu erledigen“, „In Arbeit“ und „Erledigt“. Jede Aufgabe ist eine Karte, die du von einer Liste in die nächste ziehst. Karten können Beschreibungen, Checklisten, Fälligkeitstermine, Anhänge, Kommentare und zugewiesene Personen enthalten. Die Einfachheit ist der Kern des Produkts: Die meisten lernen es in wenigen Minuten. Daher ist es bei kleinen Teams, persönlichen Projekten, Redaktionskalendern und einfachen Abläufen wie Einstellungen oder Veranstaltungsplanung beliebt.

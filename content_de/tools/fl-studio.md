@@ -6,6 +6,7 @@ slug: fl-studio
 description: FL Studio ist eine digitale Audio-Workstation von Image-Line. Sie ist bei Beat-Machern und Produzenten elektronischer
   Musik beliebt.
 website: https://www.image-line.com/fl-studio
+company: image-line
 logo_url: ''
 category: audio
 category_name: Audio
@@ -29,7 +30,7 @@ tags:
 - production
 - image_based
 - voice_enabled
-i18n_source: 'dacaa896e97c'
+i18n_source: '32e779260064'
 ---
 
 Der patternbasierte Step-Sequenzer und das Piano Roll machen es einfach, Ideen schnell zu skizzieren. FL Studio enthält Synthesizer, Sampler und Effekte sowie die Trennung von Tonspuren. Image-Line bietet lebenslang kostenlose Updates.

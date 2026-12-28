@@ -5,6 +5,7 @@ subtitle: 'Fais tourner de grands modèles de langage en local sur ta machine'
 slug: 'ollama'
 description: 'Ollama est un outil gratuit pour faire tourner des grands modèles de langage ouverts sur ton propre ordinateur. Il télécharge les modèles avec une commande simple, sert une API locale, et fonctionne sur macOS, Windows et Linux, avec une bibliothèque de modèles qui grandit et une app de bureau.'
 website: 'https://ollama.com'
+company: 'ollama'
 logo_url: ''
 category: 'devtools'
 category_name: 'Outils de développement'
@@ -19,7 +20,7 @@ alternatives:
   - gpt4all
 date: '2025-09-21'
 tags: [developer_tools, code_generation, infrastructure, deployment, development, devops, ci_cd, cloud, api, open_source, api_available, cloud_based]
-i18n_source: '21ceed14b466'
+i18n_source: 'a124e8ca8606'
 ---
 
 Ollama a rendu l'IA locale simple. Tu l'installes, tu lances une commande comme ollama run avec un nom de modèle, et il télécharge le modèle puis démarre un chat dans le terminal. Il gère les détails de la quantification et de l'accélération GPU, donc des modèles comme Llama, Mistral, Gemma, Qwen et beaucoup d'autres tournent sur des portables et des ordinateurs de bureau ordinaires. Tout reste sur ta machine, donc c'est privé et ça marche hors ligne.

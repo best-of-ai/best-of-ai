@@ -7,6 +7,7 @@ description: Raycast ist ein Launcher für Mac und Windows, der Spotlight ersetz
   werden durch eine KI-Ebene ergänzt, die Chat und Befehle per Tastenkürzel verfügbar macht. Die KI nutzt Modelle verschiedener
   Anbieter.
 website: https://raycast.com/ai
+company: raycast
 logo_url: ''
 category: productivity
 category_name: Produktivität
@@ -35,7 +36,7 @@ tags:
 - customizable
 - model_based
 - extensible
-i18n_source: 'fd532230c5b7'
+i18n_source: '19d2b6449052'
 ---
 
 Raycast bringt eine Befehlsleiste auf die Tastatur. Drücke eine Tastenkombination, gib einige Buchstaben ein und starte Apps, suche Dateien, führe Berechnungen aus, verwalte Fenster, füge Textbausteine ein, steuere Musik und nutze Hunderte Erweiterungen für Tools wie GitHub, Linear, Notion und Slack. Power-User:innen schätzen, wie viele Mausaktionen und Kontextwechsel sich vermeiden lassen.

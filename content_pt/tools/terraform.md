@@ -7,6 +7,7 @@ description: Terraform é uma ferramenta de infraestrutura como código da Hashi
   Engenheiros descrevem recursos de nuvem em arquivos de configuração e os aplicam
   para criar e atualizar infraestrutura.
 website: https://www.terraform.io
+company: hashicorp
 logo_url: ''
 category: devtools
 category_name: Ferramentas para desenvolvedores
@@ -29,7 +30,7 @@ tags:
 - cloud
 - api
 - cloud_based
-i18n_source: '99b1b3ca600f'
+i18n_source: '433f48005238'
 ---
 
 Equipes escrevem arquivos declarativos para servidores, redes e serviços gerenciados em muitos provedores de nuvem. Planos mostram as alterações antes da execução, e o estado acompanha os recursos existentes. Um registro oferece módulos compartilhados.

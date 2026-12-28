@@ -5,6 +5,7 @@ subtitle: "Plataforma integrada de projeto e fabricação de produtos"
 slug: 'autodesk-fusion'
 description: "Autodesk Fusion combina as etapas de criação de um produto físico em um único aplicativo."
 website: 'https://www.autodesk.com/products/fusion-360/overview'
+company: 'autodesk'
 logo_url: ''
 category: '3d'
 category_name: "3D"
@@ -17,7 +18,7 @@ alternatives:
   - sketchup
 date: '2026-11-05'
 tags: [3d, design, creative, modeling, rendering, visualization, 3d_art, digital_art, sculpting, cloud_based, training]
-i18n_source: 'c445621f84dc'
+i18n_source: 'd3eae6bee296'
 ---
 
 Fusion combina as etapas de criação de um produto físico em um único aplicativo. Você modela peças e conjuntos em 3D, executa simulações para testar tensão e calor e gera trajetórias de ferramentas para máquinas CNC e impressoras 3D. Também inclui ferramentas de projeto eletrônico e desenho técnico. Como funciona com dados conectados à nuvem, as equipes podem compartilhar projetos e colaborar; o programa funciona em Windows e macOS. Projetistas de produtos, engenheiros, operadores de máquinas e entusiastas usam a ferramenta.

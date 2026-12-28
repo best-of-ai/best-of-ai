@@ -5,6 +5,7 @@ subtitle: 'Tutor de idiomas com IA focado na prática oral'
 slug: 'speak'
 description: 'O Speak é um aplicativo de aprendizado de idiomas centrado na conversação com um tutor de IA. Nas aulas, você fala em situações simuladas e recebe correções; também oferece dramatizações e prática de conversação em inglês, espanhol e outros idiomas.'
 website: 'https://www.speak.com'
+company: 'speak-language'
 logo_url: ''
 category: 'language-learning'
 category_name: 'Aprendizado de idiomas'
@@ -20,7 +21,7 @@ alternatives:
   - memrise
 date: '2026-11-05'
 tags: [language_learning, education, languages, learning, multilingual, vocabulary, grammar, speaking, immersion, mobile_app]
-i18n_source: 'aaeca96d70af'
+i18n_source: '350a5f658150'
 ---
 
 O Speak prioriza a prática oral. Em vez de tocar em exercícios de vocabulário, você fala em aulas que simulam situações reais, como pedir comida, se apresentar ou participar de uma entrevista de emprego. O aplicativo escuta, corrige pronúncia e gramática e pede que tente novamente, ajudando a ganhar confiança ao falar, algo que muitos aplicativos negligenciam.

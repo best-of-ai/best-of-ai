@@ -5,6 +5,7 @@ subtitle: 'キャッシュとベクトル検索に使われるインメモリデ
 slug: 'redis'
 description: 'Redisは、キャッシュ、キュー、セッション、リアルタイム機能に使われるインメモリのデータストアです。ベクトル検索、JSON、セマンティックキャッシュにも対応しているため、高速な検索が必要なAIアプリケーションに使われます。'
 website: 'https://redis.io'
+company: 'redis-inc'
 logo_url: ''
 category: 'devtools'
 category_name: '開発者向け'
@@ -19,7 +20,7 @@ alternatives:
   - elasticsearch
 date: '2026-11-05'
 tags: [developer_tools, code_generation, infrastructure, deployment, development, devops, ci_cd, cloud, api, collaboration, fast]
-i18n_source: '294da6bd62ae'
+i18n_source: 'f843ce475d87'
 ---
 
 Redisはデータをメモリに保存するので、読み書きが極めて高速です。開発者は、遅いデータベースの前に置くキャッシュ、ログインユーザーのセッションストア、メッセージキュー、さらにリーダーボード、レート制限、カウンターに使います。リスト、セット、ソート済みセット、ハッシュ、ストリームといったデータ型により、これらのパターンを簡単なコマンドで作れます。ウェブ上で最も広く展開されているインフラの1つです。

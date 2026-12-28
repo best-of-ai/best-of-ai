@@ -5,6 +5,7 @@ subtitle: "Drones autonomes qui naviguent et inspectent sans pilote"
 slug: 'skydio'
 description: "Skydio construit des drones avec une IA embarquée pour l'évitement d'obstacles et le vol autonome, pour qu'un opérateur fixe un objectif, comme inspecter une antenne, au lieu de piloter à la main. Sécurité publique, utilities et clients défense s'en servent."
 website: 'https://www.skydio.com'
+company: 'skydio'
 logo_url: ''
 category: 'robotics'
 category_name: "Robotique"
@@ -17,7 +18,7 @@ alternatives:
   - propeller-aero
 date: '2026-02-10'
 tags: [autonomous, ai_powered, intelligent, platform, tool, service, solution, saas]
-i18n_source: 'e8bc838372e3'
+i18n_source: 'eb9c750accb4'
 ---
 Les drones Skydio volent tout seuls en sécurité. Caméras et calcul embarqué permettent au drone de voir son environnement et d'éviter les obstacles en temps réel, même dans des endroits complexes comme sous les ponts ou autour de structures, ce qui réduit les accidents et le niveau de compétence demandé à l'opérateur.
 

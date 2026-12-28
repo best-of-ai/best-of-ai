@@ -6,6 +6,7 @@ slug: persefoni
 description: Persefoni ist eine Plattform zur CO₂-Bilanzierung. Sie erfasst Scope-1-, Scope-2- und Scope-3-Emissionen eines
   Unternehmens und erstellt Berichte für Aufsichtsbehörden und Investor:innen. Ein KI-Assistent beantwortet Fragen zur CO₂-Bilanzierung.
 website: https://www.persefoni.com
+company: persefoni
 logo_url: ''
 category: climate
 category_name: Klima
@@ -29,7 +30,7 @@ tags:
 - renewable_energy
 - esg
 - net_zero
-i18n_source: 'e0e1ec573c0a'
+i18n_source: '897eba8fb8b3'
 ---
 
 Persefoni hilft Unternehmen, Treibhausgasemissionen zu berechnen und zu melden. Die Plattform sammelt Daten aus Energierechnungen, Reisen, Einkauf und Lieferketten, wendet Emissionsfaktoren an und berechnet direkte Emissionen, Emissionen aus eingekaufter Energie und Emissionen der Wertschöpfungskette. Ein Prüfpfad ermöglicht die Überprüfung der Zahlen.

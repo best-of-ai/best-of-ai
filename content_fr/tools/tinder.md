@@ -5,6 +5,7 @@ subtitle: "App de rencontres basée sur le swipe"
 slug: 'tinder'
 description: "Tinder est une app de rencontres basée sur le swipe, détenue par Match Group. On parcourt des profils, on swipe pour aimer ou passer, et on discute quand deux personnes matchent. Les fonctions d'IA comprennent un sélecteur de photos qui choisit les meilleures photos de profil."
 website: 'https://tinder.com'
+company: 'match-group'
 logo_url: ''
 category: 'dating'
 category_name: "Rencontres"
@@ -18,7 +19,7 @@ alternatives:
   - wingman
 date: '2026-11-05'
 tags: [ai_powered, intelligent, platform, tool, service, solution, saas, online]
-i18n_source: '636631eee486'
+i18n_source: '68ee8898e979'
 ---
 
 Tinder a popularisé le swipe. On voit un profil avec des photos et une courte bio, on swipe à droite pour aimer ou à gauche pour passer, et si l'autre personne aime aussi, on matche et on peut écrire. Le format est rapide et décontracté, ce qui colle à sa large base d'utilisateurs jeunes, dans de nombreux pays. Les gens s'en servent pour des rencontres, des relations et pour rencontrer du monde, et des réglages permettent de filtrer par distance, âge et préférences de genre.

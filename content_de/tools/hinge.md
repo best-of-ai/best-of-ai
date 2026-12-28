@@ -6,6 +6,7 @@ slug: hinge
 description: Hinge ist eine Dating-App mit ausführlichen Profilfragen und Sprachnachrichten. KI schlägt passende Kontakte
   vor. Eigentümer ist Match Group; der Werbespruch lautet, die App sei zum Löschen gedacht.
 website: https://hinge.co
+company: match-group
 logo_url: ''
 category: dating
 category_name: Dating
@@ -27,7 +28,7 @@ tags:
 - service
 - solution
 - saas
-i18n_source: '502d680dc586'
+i18n_source: '7ccc1f059d52'
 ---
 
 Hinge verfolgt einen anderen Ansatz als Dating-Apps, die vor allem auf Wischen setzen. Profile bestehen aus Fotos und schriftlichen oder gesprochenen Antworten auf Fragen, auf die andere gezielt reagieren können. Nutzer:innen liken oder kommentieren einen bestimmten Profilteil und beginnen so ein Gespräch mit Kontext.

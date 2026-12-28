@@ -4,4 +4,5 @@ name: 'Eightfold AI'
 company: 'eightfold-ai'
 list_kind: 'tools'
 url: '/ja/companies/eightfold-ai/tools/'
+i18n_source: 'fac23bfd4832'
 ---

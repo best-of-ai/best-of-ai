@@ -4,4 +4,5 @@ name: 'Mutable AI'
 company: 'mutable-ai'
 list_kind: 'tools'
 url: '/fr/companies/mutable-ai/tools/'
+i18n_source: '7fae9ef9870f'
 ---

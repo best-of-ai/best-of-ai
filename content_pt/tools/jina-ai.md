@@ -7,6 +7,7 @@ description: A Jina AI desenvolveu modelos abertos e APIs para busca multimodal,
   embeddings, rerankers e um leitor que converte páginas da web em texto adequado
   a LLMs. A Elastic a adquiriu, e suas ferramentas continuam amplamente utilizadas.
 website: https://jina.ai
+company: jina-ai
 logo_url: ''
 category: devtools
 category_name: Ferramentas para desenvolvedores
@@ -35,7 +36,7 @@ tags:
 - open_source
 - api_available
 - multimodal
-i18n_source: '6855395369ed'
+i18n_source: '53dee8d9e93f'
 ---
 
 A Jina AI se concentra na etapa de recuperação de informações em aplicações de IA. Seus modelos de embeddings transformam textos e imagens em vetores para busca em vários idiomas; rerankers reordenam resultados por relevância; e uma API de leitura converte páginas da web em texto limpo que modelos de linguagem podem usar. Endpoints de busca e pesquisa aprofundada ampliam esses recursos.

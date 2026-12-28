@@ -5,6 +5,7 @@ subtitle: 'Editor de vídeo com correção de cores padrão do setor'
 slug: 'davinci-resolve'
 description: 'O DaVinci Resolve é o editor de vídeo da Blackmagic Design, com correção de cores, efeitos visuais, gráficos em movimento e pós-produção de áudio integrados. Há uma versão gratuita bastante completa, e a versão paga Studio inclui mais ferramentas de IA.'
 website: 'https://www.blackmagicdesign.com/products/davinciresolve'
+company: 'blackmagic-design'
 logo_url: ''
 category: 'video-editor'
 category_name: 'Edição de vídeo'
@@ -20,7 +21,7 @@ alternatives:
   - after-effects
 date: '2026-11-05'
 tags: [video_editing, creative, video, production, media, cutting, transitions, effects, export, collaboration, free_tier, image_based]
-i18n_source: '421d977752d5'
+i18n_source: '5b8134d91661'
 ---
 
 O DaVinci Resolve começou como um sistema de correção de cores usado em filmes de Hollywood e se tornou uma suíte completa de pós-produção. Ele reúne um editor de vídeo, a página Color para correção de cores, o Fusion para efeitos visuais e gráficos em movimento, o Fairlight para mixagem de áudio e uma página de entrega para exportação. Como tudo fica em um único aplicativo, o projeto passa da edição à cor e ao som sem exportações ou nova vinculação de arquivos. Está disponível para Windows, macOS e Linux.

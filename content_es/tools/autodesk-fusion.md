@@ -5,6 +5,7 @@ subtitle: 'CAD, CAM y simulación en la nube con diseño generativo'
 slug: 'autodesk-fusion'
 description: 'Autodesk Fusion, antes Fusion 360, es una herramienta conectada a la nube para CAD 3D, CAM y simulación. Apoya el diseño de producto y la fabricación, e incluye diseño generativo que propone formas que cumplen restricciones de carga y de fabricación.'
 website: 'https://www.autodesk.com/products/fusion-360/overview'
+company: 'autodesk'
 logo_url: ''
 category: '3d'
 category_name: '3D'
@@ -17,7 +18,7 @@ alternatives:
   - sketchup
 date: '2026-11-05'
 tags: [3d, design, creative, modeling, rendering, visualization, 3d_art, digital_art, sculpting, cloud_based, training]
-i18n_source: 'c445621f84dc'
+i18n_source: 'd3eae6bee296'
 ---
 
 Fusion reúne en una sola aplicación los pasos para fabricar un producto físico. Modelas piezas y ensamblajes en 3D, ejecutas simulaciones para probar tensiones y calor, y generas trayectorias de herramienta para máquinas CNC e impresoras 3D. También incluye diseño electrónico y herramientas de dibujo. Como funciona con datos conectados a la nube, los equipos pueden compartir diseños y colaborar, y funciona tanto en Windows como en macOS. Lo usan diseñadores de producto, ingenieros, mecanizadores y aficionados.

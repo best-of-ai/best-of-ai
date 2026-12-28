@@ -13,8 +13,8 @@ founders:
   - 'Jeffrey Quesnelle'
 ai_native: true
 date: '2026-07-16'
-rank: 5
-i18n_source: '425d3bc4d3b1'
+rank: 8
+i18n_source: 'fe64b2b52d38'
 ---
 
 Nous Researchは、Hermesのオープンモデルと、最近ではHermes Agentで知られています。2026年10月7日には、評価額15億ドルとされる9,000万ドルのシリーズBを確認し、累計の調達額は約1億5,800万ドルになりました。報じられている投資家には、NVIDIA、Union Square Ventures、Menlo Ventures、Samsung、1789 Capitalが含まれます。評価額はNous自身は確認していません。この資金調達と同時に、Hermes Agentをベースにした企業向け製品Hermes for Businessesが発表されましたが、公開日と料金は未定です。

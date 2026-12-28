@@ -15,6 +15,6 @@ founders:
   - 'Simon Willnauer'
 ai_native: false
 date: '2026-07-16'
-rank: 5
-i18n_source: '65a9e93512d9'
+rank: 8
+i18n_source: '47450323a9d1'
 ---

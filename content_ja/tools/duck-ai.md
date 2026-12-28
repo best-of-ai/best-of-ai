@@ -5,6 +5,7 @@ subtitle: 'DuckDuckGoのプライベートAIチャット。アカウント不要
 slug: 'duck-ai'
 description: 'Duck.aiはDuckDuckGoのAIチャットです。アカウントなしで、OpenAI、Anthropic、Meta、Mistralのモデルと会話でき、DuckDuckGoがIPアドレスをプロバイダーから隠します。チャット履歴は端末に残り、無料枠には1日あたりの上限があります。'
 website: 'https://duck.ai'
+company: 'duckduckgo'
 logo_url: ''
 category: 'chatbots'
 category_name: 'チャットボット'
@@ -20,7 +21,7 @@ alternatives:
   - claude
 date: '2026-11-25'
 tags: [chatbot, text_generation, ai_assistant, conversational, nlp, dialogue, llm, general_ai, question_answering, free_tier, model_based]
-i18n_source: '2cb5419857d5'
+i18n_source: '373ca684cc5d'
 ---
 
 Duck.aiは、複数のサードパーティ製モデルを1か所で使えるDuckDuckGoのチャット画面です。duck.aiを開いてモデルを選び、入力するだけで、サインインは必要ありません。これまでのラインナップには、OpenAIの小型GPTモデル、AnthropicのClaude Haiku、MetaのLlama、Mistralのモデルが含まれており、時期によって入れ替わります。

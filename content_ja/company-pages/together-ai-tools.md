@@ -4,4 +4,5 @@ name: 'Together AI'
 company: 'together-ai'
 list_kind: 'tools'
 url: '/ja/companies/together-ai/tools/'
+i18n_source: 'e9c7875339e0'
 ---

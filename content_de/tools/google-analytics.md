@@ -6,6 +6,7 @@ slug: google-analytics
 description: Google Analytics misst, wie Menschen Websites und Apps nutzen. Marketingfachleute sehen damit Zugriffsquellen,
   Verhalten und Conversions.
 website: https://marketingplatform.google.com/about/analytics/
+company: google
 logo_url: ''
 category: data
 category_name: Daten
@@ -27,7 +28,7 @@ tags:
 - reporting
 - dashboards
 - sql
-i18n_source: 'fc797188ee21'
+i18n_source: 'd02531909866'
 ---
 
 GA4 basiert auf Ereignissen und bietet Berichte zu Akquisition, Interaktion und Umsatz. Es lässt sich mit Google Ads und BigQuery verbinden. Machine Learning prognostiziert Zielgruppen und weist auf Anomalien hin.

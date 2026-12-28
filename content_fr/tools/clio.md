@@ -5,6 +5,7 @@ subtitle: 'Logiciel de gestion de cabinet pour les études d''avocats'
 slug: 'clio'
 description: "Clio est un logiciel cloud pour les cabinets d'avocats, qui couvre la gestion des dossiers, le suivi du temps, la facturation, l'accueil des clients et les paiements. Clio Duo est son assistant d'IA, et l'entreprise s'est étendue à la recherche juridique et à la rédaction."
 website: 'https://www.clio.com'
+company: 'clio'
 logo_url: ''
 category: 'legal-assistants'
 category_name: 'Assistants juridiques'
@@ -18,7 +19,7 @@ alternatives:
   - legora
 date: '2026-11-05'
 tags: [legal, document_ai, business, contracts, compliance, law, legal_research, due_diligence, drafting]
-i18n_source: 'b878a5627aae'
+i18n_source: '0c877e4d0eb2'
 ---
 
 Clio est un système de gestion de cabinet pour les études d'avocats petites et moyennes. Il garde les dossiers, les contacts, les documents, les agendas et les communications au même endroit, suit le temps facturable, produit des factures, et encaisse via la comptabilité de fonds en fiducie et la facturation en ligne. Des outils d'accueil captent les nouvelles demandes et les contrôles de conflit, et un portail client laisse les clients voir documents et messages de façon sécurisée. Pour beaucoup de cabinets, il remplace un patchwork de tableurs et d'apps séparées.

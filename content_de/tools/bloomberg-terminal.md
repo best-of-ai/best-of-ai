@@ -7,6 +7,7 @@ description: Bloomberg Terminal ist eine abonnierbare Desktop-Plattform für Fin
   Analysen, Handelswerkzeuge und Messaging. KI-Funktionen durchsuchen Dokumente und fassen Geschäftsberichte und Nachrichten
   zusammen.
 website: https://www.bloomberg.com/professional/products/bloomberg-terminal/
+company: bloomberg
 logo_url: ''
 category: finance
 category_name: Finanzen
@@ -30,7 +31,7 @@ tags:
 - budgeting
 - fintech
 - reporting
-i18n_source: '70e1fcf129d1'
+i18n_source: 'ddda423cbb3e'
 ---
 
 Bloomberg Terminal ist der zentrale Arbeitsplatz für Händler:innen, Portfoliomanager:innen, Analyst:innen und Banker:innen. Es liefert aktuelle und historische Kurse für Aktien, Anleihen, Währungen und Rohstoffe sowie Nachrichten, Recherche, Unternehmensdaten und Analysen. Über eine befehlsbasierte Oberfläche rufen Nutzer:innen Funktionen mit kurzen Codes auf. Deshalb verwenden tägliche Nutzer:innen kaum Menüs. Auch das Nachrichtensystem Bloomberg Chat ist ein wichtiger Handelskanal für den Markt.

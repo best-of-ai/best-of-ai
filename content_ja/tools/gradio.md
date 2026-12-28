@@ -5,6 +5,7 @@ subtitle: '機械学習のデモ画面を作るPythonライブラリ'
 slug: 'gradio'
 description: 'Gradioは、数行のコードで機械学習のモデルや関数の周りにWeb画面を作るオープンソースのPythonライブラリです。Hugging Face Spacesの多くのデモを動かしており、Hugging Faceが所有しています。'
 website: 'https://www.gradio.app'
+company: 'hugging-face'
 logo_url: ''
 category: 'devtools'
 category_name: '開発者向け'
@@ -17,7 +18,7 @@ alternatives:
   - hugging-face
 date: '2026-11-05'
 tags: [developer_tools, code_generation, infrastructure, deployment, development, devops, ci_cd, cloud, api, model_based]
-i18n_source: '561349bd6740'
+i18n_source: 'bbbbbbf968c8'
 ---
 
 Gradioを使うと、モデルをほかの人に見せやすくなります。数行のPythonで、画像を受け取ってキャプションを返すような関数をラップすると、Gradioは入力と出力に合うWeb画面を作ります。テキスト欄、画像のアップロード、音声の録音、スライダーなどです。スクリプトを実行するとローカルのWebアプリになり、共有オプションで一時的な公開リンクを作れます。デモやフィードバックに向いています。

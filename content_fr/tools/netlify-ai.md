@@ -5,6 +5,7 @@ subtitle: "Plateforme de développement web avec des builds par IA"
 slug: 'netlify-ai'
 description: "Netlify est une plateforme de développement web qui automatise le déploiement d'apps web modernes, avec CI/CD, fonctions serverless, calcul en edge et formulaires. Les fonctions d'IA incluent un agent qui construit et retouche des sites à partir de prompts."
 website: 'https://netlify.com'
+company: 'netlify'
 logo_url: ''
 category: 'devtools'
 category_name: "Outils de développement"
@@ -21,7 +22,7 @@ alternatives:
   - volcano-kong
 date: '2025-09-21'
 tags: [developer_tools, code_generation, infrastructure, deployment, development, devops, ci_cd, cloud, api, integrations]
-i18n_source: '2f9409ff018b'
+i18n_source: '8bed00a6120e'
 ---
 
 Netlify a popularisé l'idée de pousser du code vers Git et de voir un site se construire et se déployer tout seul. Les développeurs connectent un dépôt, et Netlify construit à chaque changement, donne une URL de preview à chaque pull request et sert le site depuis un réseau mondial. Les fonctions serverless et les fonctions edge ajoutent du comportement dynamique sans serveurs.

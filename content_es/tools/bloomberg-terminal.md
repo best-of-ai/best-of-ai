@@ -5,6 +5,7 @@ subtitle: 'Terminal de datos de mercado y noticias para profesionales de las fin
 slug: 'bloomberg-terminal'
 description: 'Bloomberg Terminal es una plataforma de escritorio por suscripción para profesionales de las finanzas. Reúne datos de mercado en vivo, noticias, analítica, herramientas de trading y mensajería, con funciones de IA para buscar en documentos y resumir llamadas de resultados y noticias.'
 website: 'https://www.bloomberg.com/professional/products/bloomberg-terminal/'
+company: 'bloomberg'
 logo_url: ''
 category: 'finance'
 category_name: 'Finanzas'
@@ -19,7 +20,7 @@ alternatives:
   - kensho
 date: '2026-11-05'
 tags: [finance, business, analytics, accounting, investment, financial_planning, budgeting, fintech, reporting]
-i18n_source: '70e1fcf129d1'
+i18n_source: 'ddda423cbb3e'
 ---
 
 Bloomberg Terminal es la estación de trabajo principal de traders, gestores de carteras, analistas y banqueros. Ofrece precios en tiempo real e históricos de acciones, bonos, divisas y materias primas, junto con noticias, informes de análisis, datos de empresas y analítica. Una interfaz basada en comandos permite llamar a las funciones con códigos cortos, y por eso quienes lo usan a diario casi nunca tocan los menús. Su sistema de mensajería, Bloomberg Chat, es además donde buena parte del mercado cierra sus operaciones.

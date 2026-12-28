@@ -5,6 +5,7 @@ subtitle: "Cloud GPU et data centers d'IA"
 slug: 'crusoe-ai'
 description: "Crusoe est une entreprise de cloud et d'infrastructure d'IA. Elle loue des clusters de GPU pour l'entraînement et l'inférence et construit de grands data centers, et elle a commencé en utilisant du gaz naturel échoué pour le calcul."
 website: 'https://crusoe.ai'
+company: 'crusoe-energy'
 logo_url: ''
 category: 'models'
 category_name: "Modèles"
@@ -19,7 +20,7 @@ alternatives:
   - together-inference
 date: '2026-11-05'
 tags: [llm, foundation_model, ai_model, machine_learning, neural, inference, fine_tuning, api, open_source, cloud_based]
-i18n_source: '7a350b52da80'
+i18n_source: 'e10feae7451a'
 ---
 
 Crusoe est parti d'une idée précise : utiliser du gaz naturel qui serait sinon brûlé à la torche sur des puits de pétrole pour alimenter des ordinateurs. Cette approche d'abord énergétique est devenue une activité de cloud, puis d'infrastructure d'IA, à mesure que la demande de GPU montait. Aujourd'hui, elle construit et exploite des data centers conçus pour des charges d'IA à haute densité.

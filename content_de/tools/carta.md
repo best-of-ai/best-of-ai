@@ -6,6 +6,7 @@ slug: carta
 description: Carta verwaltet Beteiligungstabellen, Aktienzuteilungen und 409A-Bewertungen. Gründer:innen nutzen die Plattform,
   um die Eigentumsverhältnisse ihres Start-ups nachzuverfolgen.
 website: https://carta.com
+company: carta
 logo_url: ''
 category: finance
 category_name: Finanzen
@@ -27,7 +28,7 @@ tags:
 - budgeting
 - fintech
 - reporting
-i18n_source: 'a9bfe9166b03'
+i18n_source: '19c207e4ce8b'
 ---
 
 Gründer:innen geben Optionen aus, modellieren Finanzierungsrunden und teilen Eigentumsinformationen mit Mitarbeitenden. Investor:innen und Fonds verwenden verwandte Produkte für Berichte. Die Plattform verwaltet auch Unterlagen zur Einhaltung regulatorischer Anforderungen.

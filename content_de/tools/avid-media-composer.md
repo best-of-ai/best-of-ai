@@ -6,6 +6,7 @@ slug: avid-media-composer
 description: Media Composer ist der nichtlineare Videoschnitt von Avid. Spielfilme, Fernsehsendungen und Nachrichtensender
   nutzen ihn, besonders für Projekte mit großen Teams.
 website: https://www.avid.com/media-composer
+company: avid-technology
 logo_url: ''
 category: video-editor
 category_name: Video Editor
@@ -28,7 +29,7 @@ tags:
 - effects
 - export
 - collaboration
-i18n_source: 'ad89e9c56eb8'
+i18n_source: '30fd2db9e297'
 ---
 
 Editoren arbeiten mit großen Bin-Strukturen, gemeinsamem Speicher und detaillierten Werkzeugen für die Zeitleiste. Funktionen zur Zusammenarbeit ermöglichen mehreren Editoren, an einem Projekt zu arbeiten. Neuere Versionen bieten KI-gestützte Transkription und Skriptsuche mit PhraseFind und ScriptSync.

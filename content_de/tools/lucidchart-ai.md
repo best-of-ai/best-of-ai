@@ -6,6 +6,7 @@ slug: lucidchart-ai
 description: Lucidchart ist ein Diagrammwerkzeug für Flussdiagramme, Organigramme, Netzwerkdiagramme und UML. KI erstellt
   Diagramme aus Textprompts und Daten. Integrationen verbinden es mit Google Workspace, Microsoft 365, Atlassian und Slack.
 website: https://lucidchart.com
+company: lucid-software
 logo_url: ''
 category: graphic-design
 category_name: Grafikdesign
@@ -33,7 +34,7 @@ tags:
 - collaboration
 - machine_learning
 - image_based
-i18n_source: 'b1ca79c4318c'
+i18n_source: 'ae62fef8ff04'
 ---
 
 Lucidchart ist ein ausgereiftes Online-Diagrammwerkzeug von Lucid Software. Nutzer:innen erstellen Flussdiagramme, Prozesskarten, Organigramme, Wireframes, Netzwerkdiagramme und technische Zeichnungen mithilfe großer Bibliotheken mit Formen und Vorlagen. Teams arbeiten in Echtzeit mit Kommentaren und Versionsverlauf zusammen. Da Lucidchart im Browser läuft und sich mit bestehenden Teamwerkzeugen verbindet, ist es in Unternehmen und der IT beliebt.

@@ -5,6 +5,7 @@ subtitle: 'Marketplace de préstamos con IA para préstamos personales y bancos 
 slug: 'upstart'
 description: 'Upstart es un marketplace de préstamos que usa aprendizaje automático para evaluar a los solicitantes con factores que van más allá de la puntuación crediticia, como la formación y el historial laboral. Bancos y cooperativas de crédito usan su plataforma para ofrecer préstamos personales y otros productos.'
 website: 'https://www.upstart.com'
+company: 'upstart'
 logo_url: ''
 category: 'fintech'
 category_name: 'FinTech'
@@ -17,7 +18,7 @@ alternatives:
   - finastra
 date: '2026-11-05'
 tags: [machine_learning, model_based, ai_powered, intelligent, platform, tool, service, solution]
-i18n_source: '782835fbe425'
+i18n_source: '16f5f762699c'
 ---
 
 Upstart nació para mejorar cómo deciden los prestamistas a quién conceden crédito. Sus modelos usan muchas variables, entre ellas la formación, el historial laboral y los datos crediticios, para predecir la probabilidad de que el solicitante devuelva el préstamo, con el objetivo de aprobar a más personas y con tipos más bajos que con las puntuaciones tradicionales por sí solas. Los solicitantes tramitan todo en línea, suelen recibir una decisión rápida y los préstamos los financian bancos y cooperativas de crédito asociados.

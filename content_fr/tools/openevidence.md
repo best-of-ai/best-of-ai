@@ -5,6 +5,7 @@ subtitle: 'Moteur de recherche par IA sur la littérature médicale relue par de
 slug: 'openevidence'
 description: "OpenEvidence permet aux médecins de poser une question clinique en langage clair et d'obtenir une réponse sourcée dans des revues relues par des pairs, avec des citations sur chaque affirmation. Il est conçu pour l'usage clinique et il est gratuit pour les professionnels vérifiés."
 website: 'https://www.openevidence.com'
+company: 'openevidence'
 logo_url: ''
 category: 'healthcare'
 category_name: 'Santé'
@@ -17,7 +18,7 @@ alternatives:
   - consensus
 date: '2026-02-10'
 tags: [healthcare, medical, health, wellness, clinical, diagnosis, patient, ehr, telemedicine, free_tier]
-i18n_source: '8ced322ccd09'
+i18n_source: '644e1d9b5925'
 ---
 
 OpenEvidence fonctionne comme un moteur de recherche médical qui rédige des réponses. Un clinicien pose une question, par exemple le traitement de première ligne d'une affection ou comment gérer une interaction médicamenteuse, et le système cherche dans la littérature médicale puis produit un résumé avec des références aux études et aux recommandations sous-jacentes.

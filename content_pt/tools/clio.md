@@ -8,6 +8,7 @@ description: O Clio é um software na nuvem para escritórios de advocacia que a
   O Clio Duo é seu assistente de IA, e a empresa ampliou sua atuação para pesquisa
   e elaboração jurídica.
 website: https://www.clio.com
+company: clio
 logo_url: ''
 category: legal-assistants
 category_name: Assistentes jurídicos
@@ -30,7 +31,7 @@ tags:
 - legal_research
 - due_diligence
 - drafting
-i18n_source: 'b878a5627aae'
+i18n_source: '0c877e4d0eb2'
 ---
 
 O Clio é um sistema de gestão de escritórios para bancas jurídicas de pequeno e médio porte. Ele reúne processos, contatos, documentos, calendários e comunicações, controla horas faturáveis, emite faturas e recebe pagamentos por meio de contabilidade de contas fiduciárias e cobrança online. Ferramentas de cadastro de clientes registram novos contatos e verificam conflitos de interesse, e um portal permite que clientes consultem documentos e mensagens com segurança. Para muitos escritórios, ele substitui uma combinação de planilhas e aplicativos separados.

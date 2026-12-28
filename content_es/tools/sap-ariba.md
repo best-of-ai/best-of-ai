@@ -5,6 +5,7 @@ subtitle: 'Plataforma de compras y cadena de suministro con IA'
 slug: 'sap-ariba'
 description: 'SAP Ariba es una plataforma en la nube de compras y colaboración con proveedores, y una red de negocios. Los compradores gestionan abastecimiento, contratos, compras y facturación, y los proveedores se conectan a través de Ariba Network, con ayuda de IA de Joule de SAP.'
 website: 'https://ariba.com'
+company: 'sap-ai'
 logo_url: ''
 category: 'supply-chain'
 category_name: 'Cadena de suministro'
@@ -18,7 +19,7 @@ alternatives:
   - tipalti-ai
 date: '2025-09-21'
 tags: [supply_chain, logistics, business, inventory, management, procurement, distribution, forecasting, operations, collaboration, enterprise, analytics]
-i18n_source: 'de10657c9470'
+i18n_source: 'eb9deee3e43f'
 ---
 
 SAP Ariba ayuda a las grandes organizaciones a comprar lo que necesitan de forma ordenada. Los equipos de compras la usan para encontrar y evaluar proveedores, lanzar eventos de abastecimiento, gestionar contratos, procesar pedidos y facturas y vigilar el riesgo de los proveedores. Ariba Network conecta a compradores y proveedores por vía electrónica, de modo que los pedidos y las facturas circulan entre sistemas sin introducción manual.

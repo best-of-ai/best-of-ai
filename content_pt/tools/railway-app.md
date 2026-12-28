@@ -5,6 +5,7 @@ subtitle: "Plataforma simples de implantação na nuvem para qualquer aplicativo
 slug: 'railway-app'
 description: "Railway é uma plataforma de implantação projetada para ser simples. Desenvolvedores implantam aplicativos web, bancos de dados e processos em segundo plano a partir de um repositório sem trabalho de DevOps, e um assistente de IA ajuda na configuração."
 website: 'https://railway.app'
+company: 'railway'
 logo_url: ''
 category: 'devtools'
 category_name: "Ferramentas para desenvolvedores"
@@ -21,7 +22,7 @@ alternatives:
   - volcano-kong
 date: '2025-09-21'
 tags: [developer_tools, code_generation, infrastructure, deployment, development, devops, ci_cd, cloud, api, machine_learning, nlp, model_based]
-i18n_source: 'c40784a89fdc'
+i18n_source: 'a5a176000c6a'
 ---
 
 Railway facilita a hospedagem. Um desenvolvedor conecta um repositório do GitHub, e Railway detecta a linguagem, compila o aplicativo e o executa; bancos de dados como Postgres, Redis e MySQL podem ser adicionados com um clique. Ambientes, variáveis e redes são gerenciados em uma tela visual.

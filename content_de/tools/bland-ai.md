@@ -6,6 +6,7 @@ slug: bland-ai
 description: Bland entwickelt KI-Telefonagenten für Unternehmen, die Support-, Vertriebs- und Terminanrufe übernehmen. Entwickler:innen
   gestalten Gesprächsabläufe mit Conversational Pathways; bei Bedarf kann der Agent an einen Menschen weiterleiten.
 website: https://www.bland.ai
+company: bland-ai
 logo_url: ''
 category: customer-support
 category_name: Kundensupport
@@ -31,7 +32,7 @@ tags:
 - service
 - resolution
 - enterprise
-i18n_source: '5aeb03ff609c'
+i18n_source: 'c8e3cf80920b'
 ---
 
 Bland bietet Sprachagenten für echte Telefonate. Unternehmen setzen sie ein, um eingehende Anrufe anzunehmen, Interessierte anzurufen, Termine zu bestätigen und Umfragen durchzuführen. Die Agenten sprechen natürlich, gehen auf Unterbrechungen ein und sind rund um die Uhr verfügbar.

@@ -5,6 +5,7 @@ subtitle: 'Plateforme de recherche par IA pour investisseurs, banquiers et équi
 slug: 'hebbia'
 description: 'Hebbia est une plateforme d''IA pour les professionnels de la finance. Matrix analyse beaucoup de documents et d''entreprises à la fois à travers les dépôts et les données financières, et Max agit comme un analyste IA pour les équipes de deal.'
 website: 'https://www.hebbia.com'
+company: 'hebbia-ai'
 logo_url: ''
 category: 'finance'
 category_name: 'Finance'
@@ -16,7 +17,7 @@ alternatives:
   - rogo-ai
 date: '2026-11-08'
 tags: [finance, business, analytics, accounting, investment, financial_planning, budgeting, fintech, reporting, collaboration, powerful]
-i18n_source: '95f3ff10acea'
+i18n_source: 'ef588c39f2d5'
 ---
 Hebbia est construit pour le travail où la réponse est dans des centaines de documents. Investisseurs, banquiers, avocats et consultants s'en servent pour extraire et comparer de l'information à travers des dépôts, des contrats et des données financières, au lieu de lire chaque fichier à la main.
 

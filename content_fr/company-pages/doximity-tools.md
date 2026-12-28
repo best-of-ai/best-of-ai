@@ -4,4 +4,5 @@ name: 'Doximity'
 company: 'doximity'
 list_kind: 'tools'
 url: '/fr/companies/doximity/tools/'
+i18n_source: 'cd02be00f5da'
 ---

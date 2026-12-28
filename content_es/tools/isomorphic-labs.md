@@ -5,6 +5,7 @@ subtitle: 'Spinout de DeepMind que aplica IA al estilo AlphaFold al diseño de f
 slug: 'isomorphic-labs'
 description: 'Isomorphic Labs es la empresa de descubrimiento de fármacos de Alphabet. Parte del trabajo de predicción de estructuras de proteínas de AlphaFold y lo extiende al diseño de moléculas nuevas contra dianas de enfermedades. Trabaja mediante alianzas y programas propios.'
 website: 'https://www.isomorphiclabs.com'
+company: 'isomorphic-labs'
 logo_url: ''
 category: 'drug-discovery'
 category_name: 'Descubrimiento de fármacos'
@@ -21,7 +22,7 @@ alternatives:
   - exscientia
 date: '2026-02-10'
 tags: [model_based, ai_powered, intelligent, platform, tool, service, solution, saas]
-i18n_source: '7ae6830afcb4'
+i18n_source: 'aba9003d798e'
 ---
 
 Isomorphic Labs quiere usar la IA para diseñar medicamentos. Parte del trabajo de DeepMind en la predicción de estructuras de proteínas y extiende la idea a las interacciones entre proteínas y moléculas de fármacos, de modo que los modelos puedan proponer compuestos que se unan a una diana. El objetivo es reducir el tiempo y el coste de encontrar candidatos.

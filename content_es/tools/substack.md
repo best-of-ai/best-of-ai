@@ -5,6 +5,7 @@ subtitle: 'Publicación de boletines con suscripciones de pago integradas'
 slug: 'substack'
 description: 'Substack es una plataforma para publicar boletines y podcasts, con suscripciones y pagos integrados. Los autores son dueños de sus listas de correo y pueden cobrar a los lectores, y hay una app de lectura y un feed social llamado Notes.'
 website: 'https://substack.com'
+company: 'substack'
 logo_url: ''
 category: 'writing-assistants'
 category_name: 'Asistentes de escritura'
@@ -19,7 +20,7 @@ alternatives:
   - mailchimp
 date: '2026-11-05'
 tags: [writing, text_generation, productivity, content, editing, grammar, paraphrasing, ai_writing, drafting]
-i18n_source: 'ab267dd8100b'
+i18n_source: 'cc2230a9d31b'
 ---
 
 Substack hace sencillo lanzar un boletín de pago. Quien escribe crea una publicación, redacta las entradas en un editor y las envía a los suscriptores por correo y en la web. La plataforma se encarga del alojamiento, el envío de correos y los pagos, así que no hay configuración técnica. Los autores pueden ofrecer niveles gratuitos y de pago, y los suscriptores pagan al mes o al año; Substack se queda con un porcentaje de las suscripciones de pago, además de las comisiones de procesamiento de pagos.

@@ -5,6 +5,7 @@ subtitle: 'Software de escultura digital para personajes y criaturas 3D con much
 slug: 'zbrush'
 description: 'ZBrush es una herramienta de escultura digital en la que los artistas modelan figuras 3D como si fueran arcilla, hasta los poros de la piel y los pliegues de la tela. Es un estándar en cine, videojuegos y coleccionismo.'
 website: 'https://www.maxon.net/en/zbrush'
+company: 'maxon'
 logo_url: ''
 category: '3d'
 category_name: '3D'
@@ -17,7 +18,7 @@ alternatives:
   - masterpiece-studio
 date: '2026-11-08'
 tags: [3d, design, creative, modeling, rendering, visualization, 3d_art, digital_art, sculpting, model_based]
-i18n_source: 'ba7d6a9046d4'
+i18n_source: '13f4c04675ba'
 ---
 
 ZBrush trabaja con millones de polígonos a la vez, así que los artistas pueden llevar un modelo desde un bloqueo en bruto hasta un detalle fino de superficie sin cambiar de programa. Su sistema de pinceles cubre desde grandes cambios de forma hasta arrugas y escamas pequeñas. DynaMesh y ZRemesher ayudan a mantener la geometría limpia mientras esculpes.

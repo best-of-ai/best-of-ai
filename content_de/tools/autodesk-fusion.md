@@ -7,6 +7,7 @@ description: Autodesk Fusion, früher Fusion 360, ist ein cloudverbundenes Werkz
   Produktentwicklung und Fertigung und enthält generatives Design, das Formen anhand von Belastungs- und Fertigungsbedingungen
   vorschlägt.
 website: https://www.autodesk.com/products/fusion-360/overview
+company: autodesk
 logo_url: ''
 category: 3d
 category_name: 3D
@@ -30,7 +31,7 @@ tags:
 - sculpting
 - cloud_based
 - training
-i18n_source: 'c445621f84dc'
+i18n_source: 'd3eae6bee296'
 ---
 
 Fusion vereint die Schritte zur Entwicklung eines physischen Produkts in einer Anwendung. Du modellierst Teile und Baugruppen in 3D, simulierst Belastungen und Wärme und erzeugst Werkzeugwege für CNC-Maschinen und 3D-Drucker. Dazu kommen Werkzeuge für Elektronikentwicklung und technische Zeichnungen. Da die Daten mit der Cloud verbunden sind, können Teams Entwürfe teilen und gemeinsam daran arbeiten. Fusion läuft unter Windows und macOS. Produktdesigner, Ingenieure, Zerspanungsmechaniker und Hobbyanwender nutzen das Programm.

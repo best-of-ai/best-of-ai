@@ -6,6 +6,7 @@ slug: epic-systems
 description: Epic ist eine Plattform für elektronische Patientenakten, die von vielen großen Krankenhäusern und Gesundheitssystemen
   genutzt wird. Sie umfasst klinische Akten, Terminplanung, Abrechnung und Patientenzugriff.
 website: https://www.epic.com
+company: epic-systems
 logo_url: ''
 category: healthcare
 category_name: Gesundheitswesen
@@ -27,7 +28,7 @@ tags:
 - patient
 - ehr
 - telemedicine
-i18n_source: '88b9b4d6ed92'
+i18n_source: '7d0cedf47196'
 ---
 
 Kliniker:innen dokumentieren Behandlungen, ordnen Tests an und prüfen Ergebnisse in einem System. Patient:innen nutzen MyChart, um ihre Akten einzusehen und Termine zu buchen. Epic hat generative KI-Funktionen zum Entwerfen von Nachrichten und Notizen ergänzt.

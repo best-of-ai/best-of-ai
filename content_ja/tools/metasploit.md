@@ -5,6 +5,7 @@ subtitle: '多数のエクスプロイトを収録したペネトレーション
 slug: 'metasploit'
 description: 'Metasploitは、システムに既知の脆弱性がないかをテストするためのフレームワークです。セキュリティの専門家が、許可を得たペネトレーションテストで使います。'
 website: 'https://www.metasploit.com'
+company: 'rapid7'
 logo_url: ''
 category: 'cybersecurity'
 category_name: 'サイバーセキュリティ'
@@ -17,7 +18,7 @@ alternatives:
   - tenable
 date: '2026-11-08'
 tags: [secure, powerful, ai_powered, intelligent, platform, tool, service, solution]
-i18n_source: '119c22bf2094'
+i18n_source: 'a00c92dfd754'
 ---
 
 テスターはエクスプロイトを選び、ペイロードを設定して、テストの許可を得た対象に対して実行します。フレームワークにはスキャナーと侵入後のモジュールが含まれます。Rapid7が保守しています。

@@ -5,6 +5,7 @@ subtitle: '豊富なタイトル群を備え、AIを取り入れた、Amazonの�
 slug: 'audible'
 description: 'Audibleは、Amazonのオーディオブックと音声のサービスです。会員制でオーディオブック、ポッドキャスト、オリジナル作品の大きなライブラリを販売し、AIによる朗読と翻訳を加えてきています。'
 website: 'https://www.audible.com'
+company: 'amazon'
 logo_url: ''
 category: 'reading'
 category_name: '読書'
@@ -18,7 +19,7 @@ alternatives:
   - readwise
 date: '2025-10-01'
 tags: [voice_enabled, ai_powered, intelligent, platform, tool, service, solution, saas]
-i18n_source: '72173b98c76b'
+i18n_source: 'ae76f427682e'
 ---
 
 Audibleは、オーディオブックを一般的なものにしました。会員は毎月のクレジットで、手元に残るオーディオブックを買い、含まれるタイトル、ポッドキャスト、オリジナル作品のカタログにもアクセスできます。スマホ、タブレット、スマートスピーカーのアプリで聞けます。再生速度の変更、ブックマーク、スリープタイマー、Kindleの本との聞き読みの同期といった機能があり、通勤や家事のあいだに使いやすいです。

@@ -5,6 +5,7 @@ subtitle: 'Hochwertige menschliche Daten zum Trainieren und Bewerten von Modelle
 slug: 'surge-ai'
 description: 'Surge AI liefert menschlich annotierte KI-Trainingsdaten, RLHF-Bewertungen, Modellevaluation und Red Teaming und arbeitet mit erfahrenen Ratern für führende KI-Labore.'
 website: 'https://surgehq.ai'
+company: 'surge-ai'
 logo_url: ''
 category: 'data-labeling'
 category_name: 'Datenbeschriftung'
@@ -18,7 +19,7 @@ alternatives:
   - cvat
 date: '2026-11-05'
 tags: [collaboration, ai_powered, intelligent, platform, tool, service, solution, saas]
-i18n_source: 'bf224f8196b1'
+i18n_source: 'ffd53ccbbcf0'
 ---
 Surge AI liefert menschliche Bewertungen für moderne Sprachmodelle. KI-Labore benötigen Menschen, die Antworten vergleichen, ideale Antworten verfassen und Qualität bewerten. Solche Bewertungen trainieren Modelle mit Verfahren wie RLHF. Surge rekrutiert und verwaltet Annotatoren mit Spezialkenntnissen in Programmierung, Schreiben sowie Wissenschaft, Recht und Medizin.
 

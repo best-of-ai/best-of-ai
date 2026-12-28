@@ -5,6 +5,7 @@ subtitle: '言語モデルをローカルで動かすデスクトップアプリ
 slug: 'gpt4all'
 description: 'NomicのGPT4Allは、オープンなモデルをダウンロードして自分のコンピュータ上でローカルに動かすデスクトップアプリです。自分の文書についてチャットでき、アカウントは不要で、データは端末内に残ります。'
 website: 'https://www.nomic.ai/gpt4all'
+company: 'nomic-ai'
 logo_url: ''
 category: 'devtools'
 category_name: '開発者向け'
@@ -19,7 +20,7 @@ alternatives:
   - open-webui
 date: '2026-11-05'
 tags: [developer_tools, code_generation, infrastructure, deployment, development, devops, ci_cd, cloud, api, model_based]
-i18n_source: 'b75ac6ff9ed3'
+i18n_source: '870bf914767c'
 ---
 
 GPT4Allは、言語モデルを個人のコンピュータで使えるようにします。Windows、macOS、Linuxにアプリを入れたあと、内蔵の一覧からモデルを選び、ダウンロードして、インターネットなしでチャットできます。処理は自分のCPUまたはGPUで行われ、プロンプトとファイルは遠隔のサーバーに送られません。

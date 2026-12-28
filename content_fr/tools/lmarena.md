@@ -5,6 +5,7 @@ subtitle: "Classement voté par la foule, qui range les modèles d'IA face à fa
 slug: 'lmarena'
 description: "LMArena, désormais Arena, est un classement public qui range les modèles d'IA par des votes à l'aveugle, face à face. On compare deux réponses anonymes au même prompt et on choisit la meilleure, et les votes deviennent des classements."
 website: 'https://arena.ai'
+company: 'lmarena'
 logo_url: ''
 category: 'ai-directories'
 category_name: "Annuaires d'IA"
@@ -22,7 +23,7 @@ alternatives:
   - topai-tools
 date: '2026-11-05'
 tags: [leaderboard, benchmarks, models, llm, ranking, comparison, evaluation, community, reference, free, directory]
-i18n_source: '7bee3dd6b0bb'
+i18n_source: '32980105268d'
 ---
 LMArena a commencé comme le LMSYS Chatbot Arena, un projet de recherche de chercheurs de l'UC Berkeley. Tu saisis un prompt, tu reçois des réponses de deux modèles anonymes, et tu votes pour celle que tu préfères. Les noms des modèles ne sont révélés qu'ensuite. Les votes d'un très grand nombre de personnes sont convertis en notes, avec une méthode statistique proche des scores Elo aux échecs, ce qui produit un classement qui reflète des préférences réelles plutôt que des questions de test fixes.
 

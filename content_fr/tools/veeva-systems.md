@@ -5,6 +5,7 @@ subtitle: 'Logiciel cloud pour la pharma et les sciences de la vie'
 slug: 'veeva-systems'
 description: "Veeva Systems fournit un logiciel cloud pour l'industrie des sciences de la vie, couvrant le CRM, les essais cliniques, les soumissions réglementaires et la gestion de la qualité. Sa plateforme Vault et ses agents d'IA servent les entreprises pharmaceutiques et biotech."
 website: 'https://www.veeva.com'
+company: 'veeva-systems'
 logo_url: ''
 category: 'healthcare'
 category_name: 'Santé'
@@ -16,7 +17,7 @@ alternatives:
   - iqvia
 date: '2026-11-05'
 tags: [healthcare, medical, health, wellness, clinical, diagnosis, patient, ehr, telemedicine, cloud_based]
-i18n_source: 'fe4a8243af37'
+i18n_source: '1ac863c92171'
 ---
 
 Veeva est l'éditeur de logiciel dominant pour les entreprises pharmaceutiques. Son CRM soutient les équipes commerciales et médicales qui échangent avec les médecins, Vault est une plateforme cloud pour gérer documents et processus dans des domaines comme les opérations cliniques, les soumissions réglementaires, la qualité et la sécurité, et des produits de données fournissent des informations sur les professionnels de santé et les marchés. Les entreprises utilisent ces outils pour faire tourner des processus réglementés, lourds en documents.

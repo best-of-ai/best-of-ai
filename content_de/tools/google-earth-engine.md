@@ -6,6 +6,7 @@ slug: google-earth-engine
 description: Google Earth Engine ist eine Cloud-Plattform für Geodatenanalysen im globalen Maßstab. Forschende verarbeiten
   damit Satellitenbilder, ohne die Daten herunterladen zu müssen.
 website: https://earthengine.google.com
+company: google
 logo_url: ''
 category: geospatial
 category_name: Geodaten
@@ -27,7 +28,7 @@ tags:
 - tool
 - service
 - solution
-i18n_source: '68e5fcd8641e'
+i18n_source: 'ff30af802a40'
 ---
 
 Die Plattform hostet jahrzehntelange Satelliten- und Klimadatensätze, darunter Landsat und Sentinel. Nutzer:innen schreiben JavaScript- oder Python-Skripte, um Veränderungen im Zeitverlauf zu berechnen, etwa Waldverlust oder Meereis. Ergebnisse lassen sich als Karten und Tabellen exportieren.

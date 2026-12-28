@@ -13,8 +13,8 @@ founders:
   - 'Jeffrey Quesnelle'
 ai_native: true
 date: '2026-07-16'
-rank: 5
-i18n_source: '425d3bc4d3b1'
+rank: 8
+i18n_source: 'fe64b2b52d38'
 ---
 
 A Nous Research se la conoce por los modelos abiertos Hermes y, más recientemente, por Hermes Agent. El 7 de octubre de 2026 confirmó una Serie B de 90 millones de dólares, con una valoración informada de 1 500 millones, lo que deja la financiación total en unos 158 millones de dólares. Entre los inversores citados están NVIDIA, Union Square Ventures, Menlo Ventures, Samsung y 1789 Capital. Nous no ha confirmado por su cuenta la valoración. Con la ronda llegó la noticia de Hermes for Businesses, un producto para empresas construido sobre Hermes Agent, sin fecha de lanzamiento ni precios.

@@ -7,6 +7,7 @@ description: O Heidi Health escuta uma consulta clínica e depois redige a anota
   no formato dos modelos e da especialidade do profissional. Também gera cartas de
   encaminhamento, resumos para pacientes e documentos de acompanhamento.
 website: https://www.heidihealth.com
+company: heidi-health
 logo_url: ''
 category: healthcare
 category_name: Saúde
@@ -33,7 +34,7 @@ tags:
 - ehr
 - telemedicine
 - templates
-i18n_source: '6055803154d3'
+i18n_source: '3ebf1e1df412'
 ---
 
 O Heidi é um escriba de IA para profissionais de saúde. Durante uma consulta, com o consentimento do paciente, grava e transcreve a conversa e depois gera uma anotação no formato preferido pelo profissional, como SOAP ou um modelo específico da especialidade. O profissional revisa e edita a anotação antes de salvá-la no prontuário.

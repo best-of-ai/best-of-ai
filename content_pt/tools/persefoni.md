@@ -7,6 +7,7 @@ description: Persefoni é uma plataforma de contabilidade de carbono que mede as
   de Escopos 1, 2 e 3 de uma empresa e produz relatórios para órgãos reguladores e
   investidores. Inclui um assistente de IA para dúvidas sobre contabilidade de carbono.
 website: https://www.persefoni.com
+company: persefoni
 logo_url: ''
 category: climate
 category_name: Clima
@@ -30,7 +31,7 @@ tags:
 - renewable_energy
 - esg
 - net_zero
-i18n_source: 'e0e1ec573c0a'
+i18n_source: '897eba8fb8b3'
 ---
 
 Persefoni ajuda empresas a calcular e divulgar suas emissões de gases de efeito estufa. Reúne dados de contas de energia, viagens, compras e fornecedores, aplica fatores de emissão e calcula totais de emissões diretas, energia adquirida e cadeia de valor. O sistema mantém uma trilha de auditoria para que os números possam ser verificados.

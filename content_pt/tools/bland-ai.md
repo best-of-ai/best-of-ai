@@ -8,6 +8,7 @@ description: A Bland cria agentes telefônicos de IA para empresas, capazes de f
   de chamadas com o Conversational Pathways, e o agente pode transferir a ligação
   a uma pessoa quando necessário.
 website: https://www.bland.ai
+company: bland-ai
 logo_url: ''
 category: customer-support
 category_name: Atendimento ao cliente
@@ -33,7 +34,7 @@ tags:
 - service
 - resolution
 - enterprise
-i18n_source: '5aeb03ff609c'
+i18n_source: 'c8e3cf80920b'
 ---
 
 A Bland oferece agentes de voz que conversam em chamadas telefônicas reais. Empresas os usam para atender ligações, contatar leads, confirmar compromissos e realizar pesquisas, substituindo ou complementando equipes de call center. Os agentes falam naturalmente, lidam com interrupções e podem funcionar o dia todo.

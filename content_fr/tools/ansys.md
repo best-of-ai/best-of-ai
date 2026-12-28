@@ -5,6 +5,7 @@ subtitle: "Logiciel de simulation pour les structures, les fluides, le thermique
 slug: 'ansys'
 description: "Ansys édite un logiciel de simulation que les ingénieurs utilisent pour tester des conceptions virtuellement avant de les fabriquer. Il couvre l'analyse structurale, fluide, thermique et électromagnétique."
 website: 'https://www.ansys.com'
+company: 'synopsys'
 logo_url: ''
 category: 'manufacturing'
 category_name: "Fabrication"
@@ -16,7 +17,7 @@ alternatives:
   - ntopology
 date: '2026-11-08'
 tags: [ai_powered, intelligent, platform, tool, service, solution, saas, online]
-i18n_source: '4bc2abf2d66f'
+i18n_source: 'a6a56c67bce0'
 ---
 
 Les ingénieurs montent un modèle, appliquent des charges et des conditions aux limites, puis résolvent pour voir les contraintes, l'écoulement, la chaleur ou le comportement électromagnétique. Des fonctions de machine learning aident à accélérer certaines études. C'est courant dans l'aérospatiale, l'automobile, l'énergie et l'électronique.

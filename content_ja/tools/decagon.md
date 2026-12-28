@@ -5,6 +5,7 @@ subtitle: 'チャット、メール、音声向けのAIカスタマーサポー�
 slug: 'decagon'
 description: 'Decagonは、チャット、メール、音声にまたがる顧客チケットを解決するAIサポートエージェントを販売しています。サポートチームはルールを平易な言葉で書いて振る舞いを決め、エージェントは最後まで処理できないときに人へ引き継ぎます。'
 website: 'https://decagon.ai'
+company: 'decagon'
 logo_url: ''
 category: 'customer-support'
 category_name: 'カスタマーサポート'
@@ -20,7 +21,7 @@ alternatives:
   - zowie-ai
 date: '2026-11-05'
 tags: [customer_support, chatbot, business, help_desk, support, ticketing, live_chat, service, resolution, collaboration]
-i18n_source: '9e3fa8ea9d6f'
+i18n_source: 'bfbe3a3d8f19'
 ---
 
 Decagonは、カスタマーサービス向けのAIエージェントを作ります。企業はヘルプセンター、方針、社内システムにつなぎ、エージェントは質問に答え、注文を調べ、返金を処理し、アカウントの変更を扱います。記事へ人を誘導して済ませるのではなく、問題そのものの解決を目指します。

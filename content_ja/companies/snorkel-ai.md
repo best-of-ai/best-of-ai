@@ -13,6 +13,6 @@ founders:
   - 'Christopher Ré'
 ai_native: true
 date: '2026-07-16'
-rank: 5
-i18n_source: '0c7633e42ed8'
+rank: 6
+i18n_source: '6849e71639ca'
 ---

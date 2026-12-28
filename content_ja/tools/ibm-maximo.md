@@ -5,6 +5,7 @@ subtitle: '工業と航空の運用向けの、資産管理と保全のソフト
 slug: 'ibm-maximo'
 description: 'IBM Maximoは、企業向けの資産管理ソフトウェアです。保全チームは、作業の計画、資産の追跡、部品の管理、コンプライアンス記録の維持に使います。'
 website: 'https://www.ibm.com/products/maximo'
+company: 'ibm'
 logo_url: ''
 category: 'manufacturing'
 category_name: '製造'
@@ -17,7 +18,7 @@ alternatives:
   - aquant
 date: '2026-11-08'
 tags: [collaboration, enterprise, ai_powered, intelligent, platform, tool, service, solution]
-i18n_source: 'ba7ecf6fcb9b'
+i18n_source: '2775228d7615'
 ---
 
 設備の保全履歴を保存し、作業指示を作り、点検を追跡します。アドオンのモジュールは、AIで故障を予測し、点検の画像を読み、状態を監視します。航空の事業者は、航空機の整備記録とタスクカードに、航空向けエディションを使います。

@@ -5,6 +5,7 @@ subtitle: 'スタートアップと投資家向けのキャップテーブルと
 slug: 'carta'
 description: 'Cartaは、キャップテーブル、株式の付与、409A評価を管理します。スタートアップの創業者は、誰が何を持っているかの把握に使います。'
 website: 'https://carta.com'
+company: 'carta'
 logo_url: ''
 category: 'finance'
 category_name: 'ファイナンス'
@@ -17,7 +18,7 @@ alternatives:
   - stripe
 date: '2026-11-08'
 tags: [finance, business, analytics, accounting, investment, financial_planning, budgeting, fintech, reporting]
-i18n_source: 'a9bfe9166b03'
+i18n_source: '19c207e4ce8b'
 ---
 
 創業者はストックオプションを発行し、資金調達ラウンドをモデル化し、従業員に持分の状況を共有します。投資家とファンドは、関連製品を報告に使います。このプラットフォームは、コンプライアンスの書類も扱います。

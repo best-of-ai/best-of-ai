@@ -4,6 +4,7 @@ name: 'Render'
 slug: 'render'
 description: 'Renderは、ウェブアプリ、API、バックグラウンドワーカー、データベースをデプロイするクラウドプラットフォームで、自動スケーリングとダウンタイムなしのデプロイを備えています。開発者はHerokuの代替として使います。'
 website: 'https://render.com'
+company: 'render'
 logo_url: ''
 category: 'devtools'
 category_name: '開発者向け'
@@ -19,7 +20,7 @@ alternatives:
   - spacefast
 date: '2026-06-15'
 tags: [developer_tools, code_generation, infrastructure, deployment, development, devops, ci_cd, cloud, api, collaboration, cloud_based]
-i18n_source: '9f7b7548c912'
+i18n_source: 'd96a8492011e'
 ---
 
 Renderはホスティングを簡単にします。開発者がリポジトリをつなぐと、Renderがアプリをビルドして動かし、TLS証明書を扱い、必要に応じてスケールします。ウェブサービス、静的サイト、cronジョブ、プライベートサービス、マネージドのPostgresとRedisに対応しています。

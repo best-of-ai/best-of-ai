@@ -5,6 +5,7 @@ subtitle: "Análise estática e verificação de segurança de código com IA"
 slug: 'semgrep-ai'
 description: "Semgrep é uma ferramenta rápida e de código aberto de análise estática para encontrar erros e vulnerabilidades de segurança em várias linguagens. Seus recursos assistidos por IA ajudam a escrever regras e priorizar descobertas."
 website: 'https://semgrep.dev'
+company: 'semgrep'
 logo_url: ''
 category: 'devtools'
 category_name: "Ferramentas para desenvolvedores"
@@ -19,7 +20,7 @@ alternatives:
   - coderabbit
 date: '2025-09-21'
 tags: [developer_tools, code_generation, infrastructure, deployment, development, devops, ci_cd, cloud, api, open_source, customizable, secure]
-i18n_source: '123138cd0631'
+i18n_source: '1ad08c36251f'
 ---
 
 Semgrep verifica padrões no código. As regras se parecem com o código que analisam, tornando-as mais fáceis de escrever que as consultas de analisadores tradicionais. Equipes usam regras comunitárias para vulnerabilidades comuns e criam regras personalizadas para seus próprios padrões, executando análises em pipelines de integração contínua e nas máquinas dos desenvolvedores.

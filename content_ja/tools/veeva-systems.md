@@ -5,6 +5,7 @@ subtitle: '製薬・ライフサイエンス向けのクラウドソフトウェ
 slug: 'veeva-systems'
 description: 'Veeva Systems は、CRM、治験、規制当局への申請、品質管理を扱うライフサイエンス業界向けのクラウドソフトウェアを提供しています。Vault プラットフォームとAIエージェントは、製薬・バイオ企業が使っています。'
 website: 'https://www.veeva.com'
+company: 'veeva-systems'
 logo_url: ''
 category: 'healthcare'
 category_name: '医療'
@@ -16,7 +17,7 @@ alternatives:
   - iqvia
 date: '2026-11-05'
 tags: [healthcare, medical, health, wellness, clinical, diagnosis, patient, ehr, telemedicine, cloud_based]
-i18n_source: 'fe4a8243af37'
+i18n_source: '1ac863c92171'
 ---
 
 Veeva は、製薬会社向けソフトウェアの最大手です。CRM は医師と接する営業チームやメディカルチームを支え、Vault は臨床業務、規制当局への申請、品質、安全性などの分野で文書やプロセスを管理するクラウドプラットフォームです。データ製品は医療提供者や市場の情報を供給します。各社は、これらのツールで、規制があり文書の多い業務を回しています。

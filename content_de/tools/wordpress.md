@@ -7,6 +7,7 @@ description: WordPress ist ein kostenloses, quelloffenes Content-Management-Syst
   und Publikationen. Themes, Plugins und ein Block-Editor ermöglichen die Anpassung. KI-Werkzeuge sind über Plugins und gehostete
   Dienste verfügbar.
 website: https://wordpress.org
+company: wordpress
 logo_url: ''
 category: website-builders
 category_name: Website Builders
@@ -34,7 +35,7 @@ tags:
 - open_source
 - image_based
 - community_driven
-i18n_source: 'fc8bb1befba6'
+i18n_source: 'e2566fef5f0b'
 ---
 
 WordPress steckt hinter einem großen Teil des Webs. Du installierst es bei einem Webhoster oder meldest dich bei einem gehosteten Dienst an. Seiten, Beiträge, Medien und Nutzer verwaltest du über ein Dashboard. Mit dem Block-Editor erstellst du Layouts visuell. Tausende Themes bestimmen das Aussehen der Website. Plugins erweitern WordPress um SEO, Kontaktformulare, Mitgliedschaften, Caching, Analysen und mit WooCommerce um Online-Shops.

@@ -5,6 +5,7 @@ subtitle: 'ログ分析、オブザーバビリティ、セキュリティのプ
 slug: 'splunk'
 description: 'Splunkは現在Ciscoの傘下にあり、監視、トラブルシューティング、セキュリティのためにマシンデータを収集して検索します。組織はログ分析、SIEM、オブザーバビリティに使い、検索や調査のためのAIアシスタントもあります。'
 website: 'https://www.splunk.com'
+company: 'cisco'
 logo_url: ''
 category: 'observability'
 category_name: 'オブザーバビリティ'
@@ -19,7 +20,7 @@ alternatives:
   - elasticsearch
 date: '2026-11-05'
 tags: [enterprise, secure, ai_powered, intelligent, platform, tool, service, solution]
-i18n_source: '8d4ff9cd87f2'
+i18n_source: '3c418dda3dc7'
 ---
 
 Splunkは、マシンデータを検索できるようにしました。サーバー、アプリケーション、ネットワーク、クラウドサービスからログ、メトリクス、イベントを取り込んでインデックス化し、Search Processing Languageで検索と可視化ができます。企業は障害のトラブルシューティング、パフォーマンスの監視、セキュリティインシデントの調査に使っており、長年にわたってセキュリティオペレーションセンターの定番でした。

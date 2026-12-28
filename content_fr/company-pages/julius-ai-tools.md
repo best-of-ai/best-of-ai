@@ -4,4 +4,5 @@ name: 'Julius AI'
 company: 'julius-ai'
 list_kind: 'tools'
 url: '/fr/companies/julius-ai/tools/'
+i18n_source: '284f02c413a5'
 ---

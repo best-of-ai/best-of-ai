@@ -5,6 +5,7 @@ subtitle: 'AI assistant and vector storage built into the Supabase developer pla
 slug: 'supabase-ai'
 description: 'Supabase is an open-source backend platform built on Postgres, with authentication, storage, and real-time features. Its AI tools include pgvector for embeddings, edge functions, and an assistant in the dashboard, making it a common backend for AI apps.'
 website: 'https://supabase.com/ai'
+company: 'supabase'
 logo_url: ''
 category: 'devtools'
 category_name: 'DevTools'

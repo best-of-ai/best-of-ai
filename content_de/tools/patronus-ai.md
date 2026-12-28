@@ -6,6 +6,7 @@ slug: patronus-ai
 description: Patronus AI testet, prüft und überwacht Sprachmodellanwendungen automatisiert auf Genauigkeit, Halluzinationen, Toxizität und Regelkonformität. Das Angebot umfasst vorgefertigte und eigene
   Evaluatoren.
 website: https://patronus.ai
+company: patronus-ai
 logo_url: ''
 category: devtools
 category_name: Entwicklertools
@@ -35,7 +36,7 @@ tags:
 - collaboration
 - customizable
 - model_based
-i18n_source: '235551204f06'
+i18n_source: '7eb88e62d126'
 ---
 
 Patronus AI hilft Teams, Probleme in KI-Anwendungen aufzudecken. Entwickler:innen lassen Testdatensätze durch ihre Systeme laufen; Evaluatoren prüfen die Ausgaben auf Halluzinationen, unsichere Inhalte, Offenlegung sensibler Daten und Regelverstöße. Red-Team-Werkzeuge suchen mit gezielten gegnerischen Eingaben nach Schwachstellen.

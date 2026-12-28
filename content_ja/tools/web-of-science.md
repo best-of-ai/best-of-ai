@@ -5,6 +5,7 @@ subtitle: 'Clarivateの学術研究向け引用索引'
 slug: 'web-of-science'
 description: 'Web of ScienceはClarivateが提供する研究文献の引用データベースです。自然科学、社会科学、人文学の学術誌を収録し、文献検索と引用分析ができ、AIリサーチアシスタントも備えています。主に機関契約で利用します。'
 website: 'https://clarivate.com/academia-government/scientific-and-academic-research/research-discovery-and-referencing/web-of-science/'
+company: 'clarivate'
 logo_url: ''
 category: 'research-tools'
 category_name: 'リサーチ'
@@ -19,7 +20,7 @@ alternatives:
   - scite-ai
 date: '2026-11-05'
 tags: [research, analytics, academic, studies, investigation, literature_review, citations, discovery, synthesis]
-i18n_source: '1a558521c39c'
+i18n_source: 'cb205867eb75'
 ---
 
 Web of Scienceは、学術文献の索引として最も歴史が長く、影響力のあるものの一つです。選んだ学術誌、会議録、書籍を収録し、どの論文がどの論文を引用しているかも記録しているため、文献をたどって過去にも未来にも遡れます。研究者は関連論文を探し、引用を追い、分野の動向を分析するのに使います。

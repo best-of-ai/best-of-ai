@@ -5,6 +5,7 @@ subtitle: 'Einheitliche Plattform für Personal, IT und Finanzen mit KI-Automati
 slug: 'rippling-ai'
 description: 'Rippling vereint Personalverwaltung, Lohnabrechnung, IT und Ausgabenmanagement. KI automatisiert Onboarding-Abläufe, erstellt Stellenbeschreibungen und richtet Freigabeketten ein.'
 website: 'https://rippling.com'
+company: 'rippling'
 logo_url: ''
 category: 'hr'
 category_name: 'HR'
@@ -22,7 +23,7 @@ alternatives:
   - hibob-ai
 date: '2025-09-21'
 tags: [hr, business, recruitment, employees, human_resources, onboarding, performance, payroll, talent, customizable, analytics]
-i18n_source: 'a8ef52b0238e'
+i18n_source: '53b690703b61'
 ---
 
 Rippling verbindet Beschäftigtendaten mit davon abhängigen Systemen. Tritt jemand neu ein, richtet Rippling Lohnabrechnung und Sozialleistungen ein, stellt Laptop und Softwarekonten bereit und bestellt Ausstattung – alles anhand einer zentralen Datenquelle. Änderungen am Personaldatensatz werden in andere Systeme übertragen.

@@ -7,6 +7,7 @@ description: Oracle NetSuite ist ein Cloud-ERP-System für Buchhaltung, Lagerver
   und CRM. Es richtet sich an wachsende und mittelgroße Unternehmen. Generative KI kann Daten zusammenfassen, Texte entwerfen
   und Analysen unterstützen.
 website: https://www.netsuite.com
+company: oracle-ai
 logo_url: ''
 category: finance
 category_name: Finanzen
@@ -30,7 +31,7 @@ tags:
 - fintech
 - reporting
 - cloud_based
-i18n_source: '4c84f56045f7'
+i18n_source: '9a002052c988'
 ---
 
 NetSuite war eines der ersten Cloud-ERP-Systeme und wird von wachsenden Unternehmen häufig eingesetzt. Ein einziges System verwaltet Finanzen, Lager, Beschaffung, Aufträge, Rechnungsstellung und Kundenbeziehungen. So greifen Abteilungen auf dieselben Daten zu, statt Tabellen abzugleichen. Branchenversionen passen das System an Großhandel, Fertigung, Einzelhandel und Softwareunternehmen an. Unterstützung für mehrere Tochtergesellschaften, Währungen und Steuervorschriften eignet sich für international expandierende Unternehmen.

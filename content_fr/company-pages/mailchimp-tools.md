@@ -4,4 +4,5 @@ name: 'Mailchimp'
 company: 'mailchimp'
 list_kind: 'tools'
 url: '/fr/companies/mailchimp/tools/'
+i18n_source: '167c4a4b7cb4'
 ---

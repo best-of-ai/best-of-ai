@@ -5,6 +5,7 @@ subtitle: 'AIコマンドを内蔵したMac向け生産性ランチャー'
 slug: 'raycast-ai'
 description: 'Raycastは、SpotlightのかわりになるMacとWindows向けのランチャーです。拡張機能、スニペット、ウィンドウ管理に加え、キーボードショートカットからチャットやコマンドを呼び出せるAI機能があります。AIは複数のプロバイダのモデルを使います。'
 website: 'https://raycast.com/ai'
+company: 'raycast'
 logo_url: ''
 category: 'productivity'
 category_name: '生産性'
@@ -21,7 +22,7 @@ alternatives:
   - nico-ai
 date: '2025-09-21'
 tags: [productivity, ai_assistant, efficiency, workflow, organization, tasks, focus, time_management, collaboration, customizable, model_based, extensible]
-i18n_source: 'fd532230c5b7'
+i18n_source: '19d2b6449052'
 ---
 
 Raycastは、キーボードの上にコマンドバーを置くツールです。ホットキーを押して数文字入力すれば、アプリの起動、ファイル検索、計算、ウィンドウ管理、スニペットの貼り付け、音楽の操作ができ、GitHub、Linear、Notion、Slackなどにつながる数百の拡張機能も使えます。マウス操作やコンテキストの切り替えを大きく減らせる点が、使い込む人に評価されています。

@@ -5,6 +5,7 @@ subtitle: 'ゲーム、映画、可視化向けのEpic Gamesのリアルタイ�
 slug: 'unreal-engine'
 description: 'Unreal Engineは、Epic Gamesのリアルタイム3Dエンジンです。開発者はゲーム、バーチャルプロダクションのセット、建築の可視化、インタラクティブな体験を作るために使います。'
 website: 'https://www.unrealengine.com'
+company: 'epic-games'
 logo_url: ''
 category: 'gaming'
 category_name: 'ゲーム'
@@ -17,7 +18,7 @@ alternatives:
   - wanaka-studio
 date: '2026-11-08'
 tags: [gaming, creative, entertainment, games, interactive, game_development, procedural, npcs, immersive, real_time, image_based]
-i18n_source: 'e95de2275b1b'
+i18n_source: '472043907c6d'
 ---
 
 エンジンにはBlueprintsというビジュアルスクリプトの仕組みがあり、C++を書かなくてもゲームプレイを作れます。Lumenは動的なライティングを、Naniteは非常に細かいジオメトリを扱い、映画のようなシーンに向いています。エンジンと一緒に動くMetaHuman Creatorは、リアルなデジタルキャラクターを作ります。

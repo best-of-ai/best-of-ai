@@ -7,6 +7,7 @@ description: LiveKit ist eine Open-Source-Infrastruktur für Echtzeit-Audio und 
   Aufbau von Sprach-KI. Entwickler:innen integrieren Videoanrufe, Livestreams und dialogbasierte Agenten in Apps und betreiben
   sie in LiveKit Cloud oder selbst gehostet.
 website: https://livekit.io
+company: livekit
 logo_url: ''
 category: devtools
 category_name: Entwicklertools
@@ -33,7 +34,7 @@ tags:
 - open_source
 - mobile_app
 - real_time
-i18n_source: 'ddf9bf6920f6'
+i18n_source: '5847690689d4'
 ---
 
 LiveKit begann als Open-Source-WebRTC-Plattform zur Lösung schwieriger Aufgaben der Echtzeitkommunikation: Audio und Video zwischen vielen Teilnehmenden weiterleiten, große Räume skalieren und Web- und Mobilgeräte unterstützen. Entwickler:innen bauen damit Videokonferenzen, Livestreams, Telemedizin und interaktive Übertragungen. Sie können LiveKit auf eigenen Servern betreiben oder die gehostete LiveKit Cloud nutzen.

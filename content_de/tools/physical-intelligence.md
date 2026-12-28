@@ -7,6 +7,7 @@ description: Physical Intelligence ist ein Robotikunternehmen, das vielseitige M
   Aufgaben erledigen können. Das Unternehmen hat die pi-zero-Modelle veröffentlicht, deren Code auf GitHub offen zugänglich
   ist, und arbeitet an einem Modell für verschiedene Robotertypen.
 website: https://www.physicalintelligence.company
+company: physical-intelligence
 logo_url: ''
 category: robotics
 category_name: Robotik
@@ -27,7 +28,7 @@ tags:
 - tool
 - service
 - solution
-i18n_source: '5cb70d9ee8c8'
+i18n_source: '613120b27390'
 ---
 
 Physical Intelligence entwickelt Grundlagenmodelle für Roboter. Die meisten Roboter werden für eine einzelne Aufgabe programmiert. Das Unternehmen möchte dagegen ein allgemeines Modell trainieren, das viele Robotertypen für unterschiedliche Aufgaben steuern kann, etwa Wäsche falten, Tische abräumen oder Gegenstände verpacken. Dafür lernt das Modell aus großen Mengen von Roboterdaten.

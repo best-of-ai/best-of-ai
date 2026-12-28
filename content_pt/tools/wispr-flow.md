@@ -5,6 +5,7 @@ subtitle: 'Ditado por voz com IA para escrever com rapidez e clareza em qualquer
 slug: 'wispr-flow'
 description: 'O Wispr Flow é uma ferramenta de ditado por voz criada para produzir textos com rapidez e clareza. Ela digita em qualquer aplicativo, com transcrição precisa, formatação inteligente e a possibilidade de falar naturalmente sem parar para corrigir erros.'
 website: 'https://wispr.flow'
+company: 'wispr-flow'
 category: 'productivity'
 category_name: 'Produtividade'
 price: 'Freemium'
@@ -20,7 +21,7 @@ alternatives:
   - styletyper
 date: '2025-01-01'
 tags: [productivity, ai_assistant, efficiency, workflow, organization, tasks, focus, time_management, collaboration, voice_enabled, fast]
-i18n_source: 'eb5e40213f18'
+i18n_source: '08c1af65d957'
 ---
 
 O Wispr Flow transforma fala em texto bem acabado. O usuário pressiona uma tecla, fala, e o texto revisado aparece onde estiver o cursor. A IA remove palavras de preenchimento, corrige falsos começos, cuida da pontuação e adapta o tom ao aplicativo, para que mensagens e documentos pareçam ter sido digitados.

@@ -5,6 +5,7 @@ subtitle: '自動化ラボのフィードバックで作る、AI設計の医薬�
 slug: 'exscientia'
 description: 'Exscientiaは、低分子の候補を設計し、自動化された実験室で試験していたAI創薬の企業でした。Recursionに合併し、その技術は同社の中で続いています。'
 website: 'https://www.exscientia.ai'
+company: 'exscientia'
 logo_url: ''
 category: 'drug-discovery'
 category_name: '創薬'
@@ -23,7 +24,7 @@ alternatives:
   - benevolentai
 date: '2026-02-10'
 tags: [model_based, fast, ai_powered, intelligent, platform, tool, service, solution]
-i18n_source: '271ebcd6d79a'
+i18n_source: 'ee1d547179a3'
 ---
 
 Exscientiaは、AIモデルで低分子の医薬品候補を設計し、上位の予測を合成して試験する自動化ラボを動かしていました。結果はモデルに戻り、次のラウンドを改善します。発見の時間を短くし、作らなければならない化合物の数を減らすことを狙った、閉じたループです。

@@ -5,6 +5,7 @@ subtitle: 'KI-Rechercheplattform für Investoren, Banker und Deal-Teams'
 slug: 'hebbia'
 description: 'Hebbia analysiert Finanzdokumente und Unternehmen parallel. Matrix durchsucht Unterlagen, und Max unterstützt Deal-Teams als KI-Analyst.'
 website: 'https://www.hebbia.com'
+company: 'hebbia-ai'
 logo_url: ''
 category: 'finance'
 category_name: 'Finanzen'
@@ -16,7 +17,7 @@ alternatives:
   - rogo-ai
 date: '2026-11-08'
 tags: [finance, business, analytics, accounting, investment, financial_planning, budgeting, fintech, reporting, collaboration, powerful]
-i18n_source: '95f3ff10acea'
+i18n_source: 'ef588c39f2d5'
 ---
 Hebbia richtet sich an Aufgaben, bei denen die Antwort in Hunderten von Dokumenten steckt. Investoren, Banker, Anwälte und Berater extrahieren und vergleichen Informationen aus Meldungen, Verträgen und Finanzdaten, statt jede Datei einzeln zu lesen.
 

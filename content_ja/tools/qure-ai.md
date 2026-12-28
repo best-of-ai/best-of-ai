@@ -5,6 +5,7 @@ subtitle: '胸部X線と頭部CTの読影を支援するAI'
 slug: 'qure-ai'
 description: 'Qure.aiは、胸部X線と頭部CTの所見を示すディープラーニングのソフトウェアを開発しています。結核、肺結節、脳出血などが対象で、多くの国の病院や検診プログラムで使われています。'
 website: 'https://www.qure.ai'
+company: 'qure-ai'
 logo_url: ''
 category: 'medical-imaging'
 category_name: '医用画像'
@@ -19,7 +20,7 @@ alternatives:
   - arterys
 date: '2026-11-05'
 tags: [machine_learning, ai_powered, intelligent, platform, tool, service, solution, saas]
-i18n_source: '0b9d1cd0591f'
+i18n_source: '82105dc823e7'
 ---
 
 Qure.aiは、放射線科向けのAIツールを作っています。ソフトウェアが医用画像を読み取り、胸部X線の結核や肺炎の兆候、頭部CTの出血といった、疑わしい異常を強調表示します。注釈付きの画像と短い要約が返ってくるので、放射線科医や臨床医は緊急の症例を優先できます。

@@ -5,6 +5,7 @@ subtitle: "Marketing SMS et e-mail avec IA pour le retail"
 slug: 'attentive-ai'
 description: "Attentive est une plateforme de marketing conversationnel pour des SMS et des e-mails personnalisés, surtout pour les marques e-commerce et retail. Son IA décide quoi envoyer à chaque abonné et quand, selon son comportement et son historique d'achat."
 website: 'https://attentivemobile.com'
+company: 'attentive-ai'
 logo_url: ''
 category: 'marketing'
 category_name: "Marketing"
@@ -19,7 +20,7 @@ alternatives:
   - clevertap
 date: '2025-09-21'
 tags: [marketing, business, campaigns, growth, promotion, demand_generation, brand, digital_marketing, roi, customizable]
-i18n_source: '2ca674280cc0'
+i18n_source: '740ea8175bb5'
 ---
 
 Attentive aide les marques à faire du marketing par texto. Les acheteurs s'inscrivent via des formulaires et des popups, et la marque envoie des campagnes, des alertes produit et des messages automatiques, comme des rappels de panier abandonné et des avis de retour en stock. Les messages peuvent inclure des images et des liens, et les clients peuvent répondre pour lancer une conversation.

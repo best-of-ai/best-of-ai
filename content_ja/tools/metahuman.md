@@ -5,6 +5,7 @@ subtitle: 'Epic Gamesのリアルなデジタルヒューマン作成ツール'
 slug: 'metahuman'
 description: 'MetaHumanは、完全なリグと表情アニメーションを備えたリアルなデジタルヒューマンを作る、Epic Gamesのフレームワークです。MetaHuman Creatorでキャラクターを作り、顔をスキャンし、パフォーマンスキャプチャでアニメーションを付けて、Unreal Engineで使えます。'
 website: 'https://www.unrealengine.com/metahuman'
+company: 'epic-games'
 logo_url: ''
 category: 'character-design'
 category_name: 'キャラクターデザイン'
@@ -18,7 +19,7 @@ alternatives:
   - autodesk-maya
 date: '2026-11-05'
 tags: [free_tier, ai_powered, intelligent, platform, tool, service, solution, saas]
-i18n_source: '7ed86c9596ff'
+i18n_source: '3b5b0ee59d71'
 ---
 
 MetaHumanは、高品質なデジタルヒューマンを誰でも使えるようにしました。MetaHuman Creatorでは、プリセットから始めて、顔の特徴、肌、髪、目、歯、服を調整し、リアルな細部を持つ、完全にリグ済みでUnreal Engineで動くキャラクターが手に入ります。数週間のスカルプトとリギングの代わりに、スタジオでも趣味の制作者でも、短時間で説得力のあるキャラクターを用意できます。

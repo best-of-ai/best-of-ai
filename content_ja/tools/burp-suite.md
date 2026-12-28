@@ -5,6 +5,7 @@ subtitle: 'ウェブアプリケーションのセキュリティテスト用ツ
 slug: 'burp-suite'
 description: 'Burp Suiteは、ウェブアプリケーションをテストするPortSwiggerのツールキットです。ペネトレーションテスターはトラフィックを傍受して書き換え、脆弱性を見つけます。'
 website: 'https://portswigger.net/burp'
+company: 'portswigger'
 logo_url: ''
 category: 'cybersecurity'
 category_name: 'サイバーセキュリティ'
@@ -17,7 +18,7 @@ alternatives:
   - wiz
 date: '2026-11-08'
 tags: [ai_powered, intelligent, platform, tool, service, solution, saas, online]
-i18n_source: 'd44b53f22819'
+i18n_source: 'b4eefcd433e8'
 ---
 
 プロキシがブラウザとサイトの間に入るので、テスターはリクエストを調べて書き換えられます。Scanner、Repeater、Intruderは、インジェクションやアクセス制御の不備といった問題を探します。拡張機能で機能を足せます。AIを補助に使うものもあります。

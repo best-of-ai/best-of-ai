@@ -5,6 +5,7 @@ subtitle: "Plataforma de vídeo para equipos de ventas y marketing"
 slug: 'vidyard'
 description: "Vidyard graba y aloja vídeos para ventas y marketing, con estadísticas de visualización e integraciones con CRM. Ofrece avatares de IA y guiones redactados con IA para mensajes personalizados."
 website: 'https://www.vidyard.com'
+company: 'vidyard'
 logo_url: ''
 category: 'video'
 category_name: "Vídeo"
@@ -18,7 +19,7 @@ alternatives:
   - videco
 date: '2026-11-05'
 tags: [video, creative, media, content, production, recording, streaming, publishing, video_creation, customizable, integrations, analytics]
-i18n_source: 'aeb74b397ff5'
+i18n_source: '3ae716cad7bf'
 ---
 
 Vidyard es una plataforma de vídeo para equipos empresariales. Los comerciales graban vídeos rápidos con la cámara web o la pantalla para posibles clientes, los envían por correo o enlace y ven quién los miró y durante cuánto tiempo. Los equipos de marketing alojan vídeos en sus sitios web con reproductores de marca y formularios de acceso.

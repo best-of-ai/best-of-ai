@@ -12,8 +12,8 @@ founders:
   - 'Lei Jun'
 ai_native: false
 date: '2026-10-03'
-rank: 7
-i18n_source: '7f12e40d15c0'
+rank: 5
+i18n_source: 'db88aa32b093'
 ---
 
 Xiaomi hat die offene Modellfamilie MiMo aufgebaut, die auf Smartphones, Autos und Smart-Home-Produkten laufen soll. MiMo-V2-Pro und Omni für Agenten und multimodale Anwendungen erschienen im März 2026. MiMo-V2.5 und V2.5-Pro folgten am 28. April unter MIT-Lizenz. MiMo-V2.6-Pro, Flash und ein 9B-Modell kamen am 21. September 2026 mit offenen Gewichten, Trainingscode und Reinforcement-Learning-Umgebungen heraus. Flash ist ein Mixture-of-Experts-Modell mit insgesamt 309 Milliarden Parametern, davon 15 Milliarden aktiv. Pro erreichte beim Start 46 Punkte im Intelligence Index von Artificial Analysis – damals der höchste Wert für ein Modell mit offenen Gewichten.

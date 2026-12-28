@@ -5,6 +5,7 @@ subtitle: "Aplicativo para computador que executa modelos de linguagem localment
 slug: 'gpt4all'
 description: "GPT4All, da Nomic, é um aplicativo para computador que baixa modelos abertos e os executa localmente. Permite conversar com seus documentos, não exige conta e mantém dados no dispositivo."
 website: 'https://www.nomic.ai/gpt4all'
+company: 'nomic-ai'
 logo_url: ''
 category: 'devtools'
 category_name: "Ferramentas para desenvolvedores"
@@ -19,7 +20,7 @@ alternatives:
   - open-webui
 date: '2026-11-05'
 tags: [developer_tools, code_generation, infrastructure, deployment, development, devops, ci_cd, cloud, api, model_based]
-i18n_source: 'b75ac6ff9ed3'
+i18n_source: '870bf914767c'
 ---
 
 GPT4All leva modelos de linguagem a computadores pessoais. Depois de instalar o aplicativo em Windows, macOS ou Linux, você escolhe um modelo de uma lista integrada, baixa-o e conversa sem conexão com a internet. Tudo é executado na CPU ou GPU local, então prompts e arquivos não vão para um servidor remoto.

@@ -5,6 +5,7 @@ subtitle: 'Plataforma de simulación de robots basada en Omniverse'
 slug: 'nvidia-isaac-sim'
 description: 'Isaac Sim es el simulador de robótica de NVIDIA. Los ingenieros lo usan para probar robots en entornos virtuales realistas y generar datos sintéticos.'
 website: 'https://developer.nvidia.com/isaac/sim'
+company: 'nvidia'
 logo_url: ''
 category: 'robotics'
 category_name: 'Robótica'
@@ -17,7 +18,7 @@ alternatives:
   - nvidia-cuda
 date: '2026-11-08'
 tags: [ai_powered, intelligent, platform, tool, service, solution, saas, online]
-i18n_source: 'f7feabf76d81'
+i18n_source: '0dedd7fc7931'
 ---
 
 Los usuarios importan modelos de robots, construyen escenas con física y sensores, y ejecutan pruebas. Puede generar imágenes etiquetadas para entrenar modelos de visión. La integración con ROS permite a los equipos reutilizar código.

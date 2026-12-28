@@ -5,6 +5,7 @@ subtitle: 'AIエージェント向けのツール連携プラットフォーム'
 slug: 'composio-ai'
 description: 'Composioは、GitHub、Slack、Notion、HubSpotなど、AIエージェントとLLMアプリケーション向けに、あらかじめ用意したツール連携を数百持っています。開発者は、連携を一つずつ一から作らずに、エージェントをこれらのツールへつなげられます。'
 website: 'https://composio.dev'
+company: 'composio'
 logo_url: ''
 category: 'ai-agents'
 category_name: 'AIエージェント'
@@ -20,7 +21,7 @@ alternatives:
   - scalekit
 date: '2025-09-21'
 tags: [ai_agent, automation, autonomous, ai_assistants, agents, multi_agent, task_automation, orchestration, agentic, integrations, model_based, community_driven]
-i18n_source: '42baddd8fb8f'
+i18n_source: 'b88007eff163'
 ---
 
 Composioは、AIエージェント向けの連携の層です。エージェントがほかのソフトで操作するには、サービスごとの認証とAPIの詳細を扱う必要があります。Composioは、サインインの流れを処理し、モデルが呼べる形で操作を出すコネクタの一覧を用意しているので、開発者は数行のコードで、エージェントに多くのアプリへのアクセスを与えられます。

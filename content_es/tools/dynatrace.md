@@ -5,6 +5,7 @@ subtitle: 'Plataforma de observabilidad con análisis de causa raíz impulsado p
 slug: 'dynatrace'
 description: 'Dynatrace es una plataforma de observabilidad y seguridad de aplicaciones para grandes empresas. Su OneAgent recopila datos automáticamente, y su motor de IA Davis usa análisis causal para rastrear los problemas hasta su causa raíz.'
 website: 'https://www.dynatrace.com'
+company: 'dynatrace'
 logo_url: ''
 category: 'observability'
 category_name: 'Observabilidad'
@@ -19,7 +20,7 @@ alternatives:
   - better-stack
 date: '2026-11-05'
 tags: [enterprise, cloud_based, ai_powered, intelligent, platform, tool, service, solution]
-i18n_source: '84198e7a6098'
+i18n_source: '6b5ca52e323a'
 ---
 
 Dynatrace es uno de los nombres consolidados en la monitorización de entornos de TI grandes y complejos. Un único agente, OneAgent, se instala en servidores, contenedores y servicios en la nube, descubre automáticamente las aplicaciones y sus dependencias, y recopila métricas, trazas, registros y datos de experiencia de usuario sin mucha configuración manual. Un modelo de cómo se relacionan los componentes, actualizado automáticamente, permite a la plataforma ver cómo una lentitud en un servicio afecta a los demás.

@@ -5,6 +5,7 @@ subtitle: "Base de résumés et de citations d'Elsevier"
 slug: 'scopus'
 description: "Scopus est la grande base de résumés et de citations d'Elsevier pour la littérature évaluée par les pairs. Elle sert à la recherche bibliographique, aux métriques d'auteurs et de revues, et à l'évaluation de la recherche, et inclut Scopus AI pour des résumés et des réponses."
 website: 'https://www.scopus.com'
+company: 'elsevier'
 logo_url: ''
 category: 'research-tools'
 category_name: "Outils de recherche"
@@ -19,7 +20,7 @@ alternatives:
   - scite-ai
 date: '2026-11-05'
 tags: [research, analytics, academic, studies, investigation, literature_review, citations, discovery, synthesis]
-i18n_source: '161806cb2609'
+i18n_source: '990aed1ca82d'
 ---
 Scopus indexe des revues savantes, des livres et des actes de conférence dans les sciences, la technologie, la médecine, les sciences sociales et les arts et humanités, et suit les citations entre eux. Les chercheurs s'en servent pour chercher la littérature, suivre des pistes de citations et trouver des travaux liés. C'est sélectionné : le contenu doit remplir des critères de qualité pour être inclus, ce qui donne à la base une réputation de fiabilité.
 

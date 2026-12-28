@@ -6,6 +6,7 @@ slug: chainalysis
 description: Chainalysis bietet Blockchain-Analysesoftware zur Nachverfolgung von Kryptowährungstransaktionen. Börsen, Banken
   und Behörden setzen sie für Compliance, Ermittlungen und Betrugserkennung ein.
 website: https://www.chainalysis.com
+company: chainalysis
 logo_url: ''
 category: web3
 category_name: Web3
@@ -26,7 +27,7 @@ tags:
 - solution
 - saas
 - online
-i18n_source: 'f69fd596df73'
+i18n_source: '313685fb5340'
 ---
 
 Chainalysis hilft, öffentliche Blockchains zu verstehen. Kryptowährungstransaktionen sind sichtbar, aber pseudonym, sodass unklar sein kann, wer hinter einer Adresse steht. Chainalysis gruppiert Adressen, erkennt Dienste wie Börsen und Mixer und verknüpft Aktivitäten mithilfe umfangreicher Daten und Heuristiken mit bekannten Unternehmen. Ermittler:innen verfolgen Geld über mehrere Transaktionen hinweg. Compliance-Teams prüfen, ob eine Transaktion riskante oder sanktionierte Gegenparteien berührt.

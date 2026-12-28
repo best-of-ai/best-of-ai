@@ -4,4 +4,5 @@ name: 'Amplitude AI'
 company: 'amplitude-ai'
 list_kind: 'tools'
 url: '/fr/companies/amplitude-ai/tools/'
+i18n_source: '46aadb8986c3'
 ---

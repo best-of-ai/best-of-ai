@@ -4,4 +4,5 @@ name: 'Kaedim'
 company: 'kaedim'
 list_kind: 'tools'
 url: '/fr/companies/kaedim/tools/'
+i18n_source: 'ac61b4b4e237'
 ---

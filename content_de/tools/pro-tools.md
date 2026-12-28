@@ -6,6 +6,7 @@ slug: pro-tools
 description: Pro Tools ist die digitale Audio-Workstation von Avid. Studios nutzen sie für die Aufnahme, den Schnitt und die
   Mischung von Musik und Audio für Film und andere Produktionen.
 website: https://www.avid.com/pro-tools
+company: avid-technology
 logo_url: ''
 category: audio
 category_name: Audio
@@ -29,7 +30,7 @@ tags:
 - production
 - mobile_app
 - voice_enabled
-i18n_source: '816e03e909f6'
+i18n_source: 'da3d9c96a09f'
 ---
 
 Pro Tools unterstützt Mehrspuraufnahmen, Comping und die Verwaltung großer Sessions. Surround-Sound und Dolby-Atmos-Mischungen werden ebenfalls unterstützt. Die Software funktioniert mit Interfaces und Plug-ins von Avid und Drittanbietern. Ergänzend kamen unterstützte Funktionen wie die Trennung von Tonspuren hinzu.

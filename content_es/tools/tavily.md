@@ -5,6 +5,7 @@ subtitle: "API de búsqueda con IA optimizada para agentes LLM y RAG"
 slug: 'tavily'
 description: "Tavily es una API de búsqueda diseñada para agentes de IA y generación aumentada por recuperación. Devuelve resultados pertinentes y depurados en un formato apto para modelos de lenguaje, con opciones de extracción y rastreo."
 website: 'https://tavily.com'
+company: 'tavily'
 logo_url: ''
 category: 'devtools'
 category_name: "Herramientas para desarrolladores"
@@ -21,7 +22,7 @@ alternatives:
   - ateve
 date: '2025-06-15'
 tags: [developer_tools, code_generation, infrastructure, deployment, development, devops, ci_cd, cloud, api, api_available, model_based]
-i18n_source: 'fd77c51317f9'
+i18n_source: '86bcc4bd1cd9'
 ---
 
 Tavily ofrece búsqueda web para máquinas. Un desarrollador envía una consulta y recibe resultados ordenados con contenido limpio y fuentes, reducidos a lo que necesita un modelo de lenguaje para fundamentar respuestas con información actual. Otras funciones de la API extraen texto de páginas, rastrean sitios y realizan investigaciones más profundas.

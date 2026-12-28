@@ -5,6 +5,7 @@ subtitle: 'AIによる根本原因分析があるオブザーバビリティの�
 slug: 'dynatrace'
 description: 'Dynatraceは、大企業向けのオブザーバビリティとアプリケーションセキュリティのプラットフォームです。OneAgentがデータを自動で集め、Davis AIエンジンは因果分析で問題を根本原因までたどります。'
 website: 'https://www.dynatrace.com'
+company: 'dynatrace'
 logo_url: ''
 category: 'observability'
 category_name: 'オブザーバビリティ'
@@ -19,7 +20,7 @@ alternatives:
   - better-stack
 date: '2026-11-05'
 tags: [enterprise, cloud_based, ai_powered, intelligent, platform, tool, service, solution]
-i18n_source: '84198e7a6098'
+i18n_source: '6b5ca52e323a'
 ---
 
 Dynatraceは、大規模で複雑なIT環境の監視で、長く名前が通っている製品の一つです。単一のエージェントであるOneAgentをサーバー、コンテナ、クラウドサービスに入れると、アプリケーションとその依存関係を自動で見つけ、メトリクス、トレース、ログ、ユーザー体験のデータを、手作業の設定をあまりせずに集めます。コンポーネントの関係を自動で最新に保つモデルにより、あるサービスの遅延がほかにどう影響するかを見られます。

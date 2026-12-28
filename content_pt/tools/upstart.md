@@ -8,6 +8,7 @@ description: Upstart é um marketplace de empréstimos que usa aprendizado de m�
   histórico profissional. Bancos e cooperativas de crédito usam a plataforma para
   oferecer empréstimos pessoais e outros produtos.
 website: https://www.upstart.com
+company: upstart
 logo_url: ''
 category: fintech
 category_name: Fintech
@@ -28,7 +29,7 @@ tags:
 - tool
 - service
 - solution
-i18n_source: '782835fbe425'
+i18n_source: '16f5f762699c'
 ---
 A Upstart surgiu com a proposta de melhorar a forma como instituições decidem quem recebe crédito. Seus modelos usam diversas variáveis, incluindo formação, histórico profissional e dados de crédito, para estimar a probabilidade de pagamento, com o objetivo de aprovar mais pessoas a taxas menores do que seria possível usando apenas pontuações tradicionais. Os interessados fazem a solicitação online, muitas vezes recebem uma decisão rapidamente, e os empréstimos são financiados por bancos e cooperativas de crédito parceiros.
 

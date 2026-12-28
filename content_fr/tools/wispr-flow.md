@@ -5,6 +5,7 @@ subtitle: 'Dictée vocale avec IA pour écrire vite et clairement, partout'
 slug: 'wispr-flow'
 description: "Wispr Flow est un outil de dictée vocale conçu pour une écriture rapide et claire. Il tape à ta place dans n'importe quelle app, avec une transcription précise, une mise en forme intelligente, et la possibilité de parler naturellement sans t'arrêter pour corriger."
 website: 'https://wispr.flow'
+company: 'wispr-flow'
 category: 'productivity'
 category_name: 'Productivité'
 price: 'Freemium'
@@ -20,7 +21,7 @@ alternatives:
   - styletyper
 date: '2025-01-01'
 tags: [productivity, ai_assistant, efficiency, workflow, organization, tasks, focus, time_management, collaboration, voice_enabled, fast]
-i18n_source: 'eb5e40213f18'
+i18n_source: '08c1af65d957'
 ---
 
 Wispr Flow transforme la parole en texte soigné. On appuie sur une touche, on parle, et le texte nettoyé apparaît là où se trouve le curseur. L'IA retire les mots de remplissage, corrige les faux départs, gère la ponctuation et ajuste le ton à l'app, pour que messages et documents se lisent comme s'ils avaient été tapés.

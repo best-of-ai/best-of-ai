@@ -9,5 +9,5 @@ logo_url: ''
 founded: '2024'
 ai_native: true
 date: '2026-11-04'
-rank: 6
+rank: 5
 ---

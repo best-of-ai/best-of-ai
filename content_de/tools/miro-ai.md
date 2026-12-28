@@ -6,6 +6,7 @@ slug: miro-ai
 description: Miro ist ein gemeinsames Online-Whiteboard für Brainstormings, Planung und Workshops. KI wandelt Prompts in Diagramme
   um, fasst Haftnotizen zusammen, erstellt Prototypen und stellt Sidekicks bereit, die Aufgaben unterstützen.
 website: https://miro.com
+company: miro
 logo_url: ''
 category: productivity
 category_name: Produktivität
@@ -31,7 +32,7 @@ tags:
 - time_management
 - collaboration
 - image_based
-i18n_source: 'c5ad6b0d61c1'
+i18n_source: '3be313914f3b'
 ---
 
 Miro bietet eine unendlich große gemeinsame Arbeitsfläche, auf der Teams Haftnotizen, Diagramme, Dokumente und Bilder platzieren und live oder zeitversetzt zusammenarbeiten. Das Tool dient Brainstormings, Retrospektiven, User-Journey-Karten, Roadmaps und Workshops, besonders in verteilten Teams. Eine große Vorlagenbibliothek, Integrationen mit Jira, Slack und Google Drive sowie Moderationsfunktionen wie Timer und Abstimmungen machen Miro vielseitig.

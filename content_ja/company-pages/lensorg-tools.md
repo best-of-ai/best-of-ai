@@ -4,4 +4,5 @@ name: 'Lens.org'
 company: 'lensorg'
 list_kind: 'tools'
 url: '/ja/companies/lensorg/tools/'
+i18n_source: '3f7d27fd0d3b'
 ---

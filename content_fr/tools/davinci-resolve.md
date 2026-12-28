@@ -5,6 +5,7 @@ subtitle: "Éditeur vidéo avec un étalonnage couleur de référence"
 slug: 'davinci-resolve'
 description: "DaVinci Resolve est l'éditeur vidéo de Blackmagic Design, avec étalonnage couleur, effets visuels, motion graphics et post-production audio intégrés. Une version gratuite capable existe, et la version Studio payante ajoute davantage d'outils pilotés par l'IA."
 website: 'https://www.blackmagicdesign.com/products/davinciresolve'
+company: 'blackmagic-design'
 logo_url: ''
 category: 'video-editor'
 category_name: "Éditeurs vidéo"
@@ -20,7 +21,7 @@ alternatives:
   - after-effects
 date: '2026-11-05'
 tags: [video_editing, creative, video, production, media, cutting, transitions, effects, export, collaboration, free_tier, image_based]
-i18n_source: '421d977752d5'
+i18n_source: '5b8134d91661'
 ---
 
 DaVinci Resolve a commencé comme un système d'étalonnage couleur utilisé sur des films hollywoodiens et est devenu une suite de post-production complète. Il réunit un éditeur vidéo, la page Color pour l'étalonnage, Fusion pour les effets visuels et le motion graphics, Fairlight pour le mixage audio, et une page de livraison pour l'export. Comme tout cela est dans une seule application, un projet peut passer du montage à la couleur puis au son sans être exporté ni relié à nouveau. Il tourne sur Windows, macOS et Linux.

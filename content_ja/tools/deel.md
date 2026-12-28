@@ -5,6 +5,7 @@ subtitle: '世界規模の給与計算とコンプライアンスのプラット
 slug: 'deel'
 description: 'Deelは、複数の国の従業員と契約者に支払う企業のために、給与計算、契約、税のコンプライアンスを扱います。雇用主代行として働き、AIで契約とコンプライアンスの確認を助けます。'
 website: 'https://www.deel.com'
+company: 'deel'
 logo_url: ''
 category: 'hr'
 category_name: '人事'
@@ -19,7 +20,7 @@ alternatives:
   - personio-ai
 date: '2026-10-03'
 tags: [hr, business, recruitment, employees, human_resources, onboarding, performance, payroll, talent]
-i18n_source: '156d0ff7b59d'
+i18n_source: 'f625ba1a2b80'
 ---
 
 Deelは、世界規模の採用と支払いのプラットフォームです。別の国で人を雇いたい企業は、Deelを雇用主代行として使えます。これは、現地での法的な雇用関係をDeelが持ち、契約、給与、福利厚生、税を扱う、という意味です。契約者の管理も行い、多くの通貨での契約と支払いに対応します。

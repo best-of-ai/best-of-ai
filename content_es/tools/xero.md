@@ -5,6 +5,7 @@ subtitle: 'Software de contabilidad en la nube para pequeñas empresas'
 slug: 'xero'
 description: 'Xero es un software de contabilidad en la nube para pequeñas y medianas empresas. Se encarga de facturación, conciliación bancaria, facturas de proveedores, nóminas en algunas regiones e informes, y añade funciones de IA para categorizar transacciones y automatizar la contabilidad rutinaria.'
 website: 'https://www.xero.com'
+company: 'xero'
 logo_url: ''
 category: 'tax-accounting'
 category_name: 'Impuestos y contabilidad'
@@ -19,7 +20,7 @@ alternatives:
   - bill-com-ai
 date: '2026-11-05'
 tags: [cloud_based, analytics, ai_powered, intelligent, platform, tool, service, solution]
-i18n_source: '0ed64a30cb7b'
+i18n_source: 'da6460ad0e8d'
 ---
 
 Xero es una plataforma de contabilidad online muy usada en Reino Unido, Australia y Nueva Zelanda, y cada vez más en otros lugares. Propietarios y contables conectan sus cuentas bancarias para que las transacciones entren solas y luego las casan con facturas y recibos en una conciliación que Xero agiliza con sugerencias de coincidencias. Genera facturas, sigue gastos y flujo de caja, y produce informes como la cuenta de pérdidas y ganancias y el balance.

@@ -4,4 +4,5 @@ name: 'Amazon'
 company: 'amazon'
 list_kind: 'tools'
 url: '/ja/companies/amazon/tools/'
+i18n_source: 'fd53348e45b6'
 ---

@@ -7,6 +7,7 @@ description: MongoDB Atlas ist der vollständig verwaltete Cloud-Dienst für die
   Azure und Google Cloud und umfasst Atlas Vector Search. So können Teams Embeddings neben ihren Anwendungsdaten speichern,
   um KI-Funktionen zu entwickeln.
 website: https://www.mongodb.com/atlas
+company: mongodb-inc
 logo_url: ''
 category: devtools
 category_name: Entwicklertools
@@ -32,7 +33,7 @@ tags:
 - cloud
 - api
 - collaboration
-i18n_source: '38c8f7841c9e'
+i18n_source: '6073ce6b1571'
 ---
 
 MongoDB speichert Daten als flexible, JSON-ähnliche Dokumente statt in Zeilen und Spalten. Das eignet sich für Anwendungen, deren Datenstruktur sich häufig ändert. Atlas stellt MongoDB als verwalteten Dienst bereit und kümmert sich um Bereitstellung, Backups, Skalierung und Sicherheit. Der Dienst läuft bei den großen Cloud-Anbietern. Entwickler:innen verbinden sich über Treiber für die meisten Programmiersprachen. Replikation und Sharding unterstützen hohe Verfügbarkeit und große Datenmengen. Für kleine Projekte und zum Lernen gibt es einen kostenlosen Tarif.

@@ -4,4 +4,5 @@ name: 'LG AI Research'
 company: 'lg-ai-research'
 list_kind: 'models'
 url: '/fr/companies/lg-ai-research/models/'
+i18n_source: '3c3f84fa1b17'
 ---

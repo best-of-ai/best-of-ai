@@ -5,6 +5,7 @@ subtitle: 'Agentes telefónicos de IA para llamadas entrantes y salientes'
 slug: 'bland-ai'
 description: 'Bland crea agentes telefónicos de IA para empresas que atienden y realizan llamadas de soporte, ventas y citas. Los desarrolladores diseñan los flujos de llamada con Conversational Pathways, y el agente puede pasar la llamada a una persona cuando hace falta.'
 website: 'https://www.bland.ai'
+company: 'bland-ai'
 logo_url: ''
 category: 'customer-support'
 category_name: 'Atención al cliente'
@@ -20,7 +21,7 @@ alternatives:
   - call-e
 date: '2026-11-05'
 tags: [customer_support, chatbot, business, help_desk, support, ticketing, live_chat, service, resolution, enterprise]
-i18n_source: '5aeb03ff609c'
+i18n_source: 'c8e3cf80920b'
 ---
 
 Bland ofrece agentes de voz que hablan en llamadas telefónicas reales. Las empresas los usan para responder llamadas entrantes, llamar a leads, confirmar citas y hacer encuestas, en sustitución o como complemento del personal del centro de llamadas. Los agentes hablan con naturalidad, gestionan las interrupciones y pueden trabajar a cualquier hora.

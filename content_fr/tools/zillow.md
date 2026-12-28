@@ -5,6 +5,7 @@ subtitle: 'Plateforme immobilière et estimation de biens avec IA'
 slug: 'zillow'
 description: "Zillow est une grande place de marché immobilière pour parcourir des logements à vendre et à louer. Elle montre des annonces, des estimations de prix appelées Zestimates, des informations de quartier et des outils de crédit immobilier, et propose une recherche par IA pour trouver des logements."
 website: 'https://zillow.com'
+company: 'zillow-group'
 logo_url: ''
 category: 'real-estate'
 category_name: 'Immobilier'
@@ -18,7 +19,7 @@ alternatives:
   - zumper
 date: '2025-09-21'
 tags: [real_estate, business, property, housing, investment, listings, mortgage, valuation, market_data, model_based, fast]
-i18n_source: 'd632a62157b1'
+i18n_source: 'af9be593e488'
 ---
 
 Zillow est l'endroit où beaucoup de gens commencent à chercher un logement. Les annonces à vendre et à louer apparaissent sur des cartes et des listes, avec photos, historique de prix, taxes et détails d'écoles, et on peut filtrer par prix, taille et caractéristiques, enregistrer des recherches et recevoir des alertes quand des logements correspondants apparaissent. Agents et bailleurs paient pour faire de la publicité ou gérer des annonces.

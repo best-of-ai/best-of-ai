@@ -5,6 +5,7 @@ subtitle: Sprach-KI-Plattform für Telefon- und Sprachagenten
 slug: vapi
 description: Vapi ist eine Entwicklerplattform für KI-Sprachagenten, die Anrufe tätigen und entgegennehmen. Sie verwaltet Telefonie, Spracherkennung, Sprachmodelle und Sprachsynthese mit geringer Verzögerung.
 website: https://vapi.ai
+company: vapi
 logo_url: ''
 category: devtools
 category_name: Entwicklertools
@@ -33,7 +34,7 @@ tags:
 - customizable
 - integrations
 - voice_enabled
-i18n_source: '1b03e858c809'
+i18n_source: 'ce828937521e'
 ---
 
 Vapi übernimmt die komplexen Teile von Sprachagenten. Entwickler:innen definieren einen Assistenten mit Prompt und Werkzeugen, verbinden eine Telefonnummer und Vapi koordiniert Sprache-zu-Text, Sprachmodell und Text-zu-Sprache. Unterbrechungen und Gesprächswechsel werden berücksichtigt. Komponenten lassen sich je nach bevorzugtem Anbieter austauschen.

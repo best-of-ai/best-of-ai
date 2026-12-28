@@ -5,6 +5,7 @@ subtitle: "Dados, análises e serviços de pesquisa clínica na área da saúde"
 slug: 'iqvia'
 description: "IQVIA é uma grande provedora de dados, análises e serviços de pesquisa clínica na área da saúde. Empresas farmacêuticas usam a plataforma para dados de prescrições e pacientes, informações de mercado e condução de ensaios clínicos, com uso crescente de IA e agentes."
 website: 'https://www.iqvia.com'
+company: 'iqvia'
 logo_url: ''
 category: 'healthcare'
 category_name: "Saúde"
@@ -17,7 +18,7 @@ alternatives:
   - medidata
 date: '2026-11-05'
 tags: [healthcare, medical, health, wellness, clinical, diagnosis, patient, ehr, telemedicine, analytics]
-i18n_source: '5cbb65d918d9'
+i18n_source: 'e4e94da43172'
 ---
 
 IQVIA ocupa uma posição central no fluxo de informações da indústria farmacêutica. A empresa coleta e vende dados sobre prescrições, utilização de serviços de saúde e atividade de pacientes provenientes de muitas fontes. As empresas usam esses dados para entender mercados, dimensionar oportunidades e planejar estratégias comerciais. A IQVIA também é uma importante organização de pesquisa por contrato, que conduz ensaios clínicos, recruta pacientes, gerencia centros de pesquisa e cuida dos dados em nome de desenvolvedores de medicamentos.

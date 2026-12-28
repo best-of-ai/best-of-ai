@@ -7,6 +7,7 @@ description: O Blender é uma suíte gratuita e de código aberto para criação
   modelagem, escultura, animação, renderização, simulação e edição de vídeo; um amplo
   ecossistema de complementos inclui ferramentas de IA para texturização e geração.
 website: https://www.blender.org
+company: blender-foundation
 logo_url: ''
 category: 3d
 category_name: 3D
@@ -33,7 +34,7 @@ tags:
 - open_source
 - free_tier
 - model_based
-i18n_source: 'bfc5fc87a992'
+i18n_source: 'e28c9d67ada5'
 ---
 
 O Blender é um programa 3D completo e gratuito. Em um só aplicativo, oferece modelagem e escultura, rigging e animação, simulação física, renderização, composição e edição básica de vídeo. É usado em filmes de animação, recursos para jogos, visualização de produtos, renderizações arquitetônicas e motion graphics. O software é distribuído sob a licença GPL e desenvolvido publicamente pela Blender Foundation e por uma comunidade mundial, com financiamento de doações e patrocinadores corporativos.

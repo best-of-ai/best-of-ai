@@ -13,6 +13,6 @@ founders:
   - 'Xavier Anguera'
 ai_native: true
 date: '2026-07-16'
-rank: 5
-i18n_source: 'f3d86b708e7c'
+rank: 6
+i18n_source: '070af076b641'
 ---

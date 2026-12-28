@@ -5,6 +5,7 @@ subtitle: '3Dアーティスト向けのテクスチャ、マテリアル作成�
 slug: 'adobe-substance-3d'
 description: 'Adobe Substance 3Dは、3Dモデルにテクスチャを塗り、マテリアルを作るためのスイートです。Painter、Designer、Samplerが、手描き、プロシージャルなマテリアル、写真からマテリアルへの変換をカバーします。'
 website: 'https://www.adobe.com/products/substance3d.html'
+company: 'adobe'
 logo_url: ''
 category: '3d'
 category_name: '3D'
@@ -17,7 +18,7 @@ alternatives:
   - cinema-4d
 date: '2026-11-08'
 tags: [3d, design, creative, modeling, rendering, visualization, 3d_art, digital_art, sculpting, model_based]
-i18n_source: '974eb9765505'
+i18n_source: 'dd417b3d0430'
 ---
 
 Substance 3D Painterでは、アーティストがレイヤー、マスク、下の形に反応するスマートマテリアルを使い、モデルへ直接ペイントできます。Designerはノードグラフからプロシージャルなマテリアルを作るので、一つのマテリアルから多くのバリエーションを出せます。Samplerは写真やスキャンを、繰り返して敷けるマテリアルに変え、AI機能はその変換を助けます。

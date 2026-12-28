@@ -5,6 +5,7 @@ subtitle: 'Camada de memória persistente e de código aberto para aplicações 
 slug: 'mem0'
 description: 'Mem0 é uma camada de memória de código aberto para aplicações e agentes com modelos de linguagem grandes. Armazena e recupera preferências de usuários, histórico de conversas e fatos entre sessões para que assistentes se lembrem das pessoas ao longo do tempo.'
 website: 'https://mem0.ai'
+company: 'mem0'
 logo_url: ''
 category: 'devtools'
 category_name: 'Ferramentas para desenvolvedores'
@@ -19,7 +20,7 @@ alternatives:
   - skillbox
 date: '2025-06-15'
 tags: [developer_tools, code_generation, infrastructure, deployment, development, devops, ci_cd, cloud, api, open_source, model_based, community_driven]
-i18n_source: '52c67fdb5bb6'
+i18n_source: '84e9585d70d8'
 ---
 
 Mem0 dá às aplicações de IA uma memória de longo prazo. Modelos de linguagem esquecem tudo entre conversas, a menos que a aplicação forneça contexto. Mem0 extrai fatos importantes das interações, armazena-os e recupera os relevantes quando necessário, permitindo que um chatbot recorde preferências ou solicitações anteriores de um usuário.

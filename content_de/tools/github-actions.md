@@ -6,6 +6,7 @@ slug: github-actions
 description: GitHub Actions führt Arbeitsabläufe aus, wenn Ereignisse in einem Repository eintreten, etwa ein Push oder Pull
   Request. Teams nutzen es für Builds, Tests und Bereitstellungen.
 website: https://github.com/features/actions
+company: github
 logo_url: ''
 category: devtools
 category_name: DevTools
@@ -29,7 +30,7 @@ tags:
 - api
 - collaboration
 - community_driven
-i18n_source: '11ff9da55244'
+i18n_source: 'aed2b8773e6f'
 ---
 
 Arbeitsabläufe sind YAML-Dateien, die wiederverwendbare Aktionen aus einem Marktplatz aufrufen. Gehostete Runner laufen unter Linux, Windows und macOS. Teams können auch eigene Runner betreiben. Geheimnisse und Umgebungen steuern Bereitstellungen.

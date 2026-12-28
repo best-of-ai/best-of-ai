@@ -5,6 +5,7 @@ subtitle: 'App de escritorio para ejecutar modelos de lenguaje en local'
 slug: 'gpt4all'
 description: 'GPT4All, de Nomic, es una app de escritorio que descarga modelos abiertos y los ejecuta en local en tu ordenador. Puede chatear sobre tus propios documentos, no necesita cuenta y mantiene los datos en tu dispositivo.'
 website: 'https://www.nomic.ai/gpt4all'
+company: 'nomic-ai'
 logo_url: ''
 category: 'devtools'
 category_name: 'Herramientas para desarrolladores'
@@ -19,7 +20,7 @@ alternatives:
   - open-webui
 date: '2026-11-05'
 tags: [developer_tools, code_generation, infrastructure, deployment, development, devops, ci_cd, cloud, api, model_based]
-i18n_source: 'b75ac6ff9ed3'
+i18n_source: '870bf914767c'
 ---
 
 GPT4All lleva los modelos de lenguaje a los ordenadores personales. Tras instalar la app en Windows, macOS o Linux, eliges un modelo de una lista integrada, lo descargas y chateas sin conexión a internet. Todo se ejecuta en tu propia CPU o GPU, así que tus prompts y archivos no van a un servidor remoto.

@@ -5,6 +5,7 @@ subtitle: 'Real-time 3D engine from Epic Games for games, film, and visualizatio
 slug: 'unreal-engine'
 description: 'Unreal Engine is Epic Games'' real-time 3D engine. Developers use it to make games, virtual production sets, architectural visualizations, and interactive experiences.'
 website: 'https://www.unrealengine.com'
+company: 'epic-games'
 logo_url: ''
 category: 'gaming'
 category_name: 'Gaming'

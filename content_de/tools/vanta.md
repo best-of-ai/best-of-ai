@@ -7,6 +7,7 @@ description: 'Vanta automatisiert Compliance: Die Plattform überwacht Sicherhei
   wie SOC 2, ISO 27001 und HIPAA. Sie verbindet Cloud- und Geschäftssysteme, verwaltet Richtlinien und Lieferantenrisiken
   und beschleunigt mit KI die Beantwortung von Fragebögen.'
 website: https://www.vanta.com
+company: vanta
 logo_url: ''
 category: compliance
 category_name: Compliance
@@ -28,7 +29,7 @@ tags:
 - ai_powered
 - intelligent
 - platform
-i18n_source: 'da943ec3da48'
+i18n_source: 'dba7f662f2b6'
 ---
 
 Vanta hilft Unternehmen nachzuweisen, dass sie sicher arbeiten. Die Plattform lässt sich mit AWS, Google Workspace, GitHub, Okta und HR-Systemen verbinden. Sie prüft fortlaufend, ob Kontrollen wie Verschlüsselung, Zugriffsprüfungen und Mitarbeiterschulungen eingerichtet sind, und sammelt Nachweise für Audits. So ersetzt sie manuelle Screenshots und Tabellen und hält Unternehmen das ganze Jahr über auditbereit.

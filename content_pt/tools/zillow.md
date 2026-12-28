@@ -7,6 +7,7 @@ description: Zillow é um grande marketplace imobiliário para buscar casas à v
   e para alugar. Exibe anúncios, estimativas de preço chamadas Zestimates, informações
   sobre bairros e ferramentas para hipotecas, além de busca de imóveis com IA.
 website: https://zillow.com
+company: zillow-group
 logo_url: ''
 category: real-estate
 category_name: Imóveis
@@ -31,7 +32,7 @@ tags:
 - market_data
 - model_based
 - fast
-i18n_source: 'd632a62157b1'
+i18n_source: 'af9be593e488'
 ---
 Muitas pessoas começam a procurar uma casa no Zillow. Anúncios de imóveis à venda e para alugar aparecem em mapas e listas com fotos, histórico de preços, impostos e informações sobre escolas. Os usuários podem filtrar por preço, tamanho e características, salvar pesquisas e receber alertas quando surgem imóveis correspondentes. Corretores e proprietários pagam para anunciar ou gerenciar listagens.
 

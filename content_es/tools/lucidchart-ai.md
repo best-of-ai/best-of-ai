@@ -5,6 +5,7 @@ subtitle: 'Plataforma de diagramas con IA e inteligencia visual'
 slug: 'lucidchart-ai'
 description: 'Lucidchart es una herramienta de diagramas para diagramas de flujo, organigramas, diagramas de red y UML. Sus funciones de IA generan diagramas a partir de indicaciones de texto y de datos, y se integra con Google Workspace, Microsoft 365, Atlassian y Slack.'
 website: 'https://lucidchart.com'
+company: 'lucid-software'
 logo_url: ''
 category: 'graphic-design'
 category_name: 'Diseño gráfico'
@@ -20,7 +21,7 @@ alternatives:
   - excalidraw
 date: '2025-09-21'
 tags: [design, image_editing, creative, visual, branding, typography, layouts, ui_design, illustration, collaboration, machine_learning, image_based]
-i18n_source: 'b1ca79c4318c'
+i18n_source: 'ae62fef8ff04'
 ---
 
 Lucidchart es una herramienta de diagramas en línea consolidada, de Lucid Software. Los usuarios crean diagramas de flujo, mapas de procesos, organigramas, wireframes, diagramas de red y dibujos técnicos con una amplia biblioteca de formas y plantillas, y colaboran en tiempo real con comentarios e historial de versiones. Como funciona en el navegador y se integra con las herramientas que los equipos ya usan, es popular en empresas y en departamentos de TI.

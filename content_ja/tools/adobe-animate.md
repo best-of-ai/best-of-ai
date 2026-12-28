@@ -5,6 +5,7 @@ subtitle: 'Web、ゲーム、動画向けの2Dアニメーションソフト'
 slug: 'adobe-animate'
 description: 'Adobe Animateは、タイムライン、ベクター描画、リギングを備えた2Dアニメーションツールです。アニメーターが、カートゥーン、インタラクティブなコンテンツ、ゲーム用の素材を作るのに使います。'
 website: 'https://www.adobe.com/products/animate.html'
+company: 'adobe'
 logo_url: ''
 category: 'animation'
 category_name: 'アニメーション'
@@ -17,7 +18,7 @@ alternatives:
   - cartoon-animator
 date: '2026-11-08'
 tags: [animation, video, creative, motion, graphics, motion_design, 2d_animation, 3d_animation, visual_effects]
-i18n_source: '93f3a90bfe6a'
+i18n_source: '5f1482fb642a'
 ---
 
 フレームごとのアニメーション、トゥイーン、キャラクターのリグに対応し、動画、GIF、HTML5 Canvas、スプライトシートへ書き出せます。他のAdobeアプリと連携するので、IllustratorやPhotoshopのアートワークを取り込みやすいです。

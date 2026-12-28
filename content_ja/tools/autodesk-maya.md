@@ -5,6 +5,7 @@ subtitle: 'プロ向けの3Dモデリング、アニメーション、エフェ�
 slug: 'autodesk-maya'
 description: 'Autodesk Mayaは、モデリング、リギング、アニメーション、シミュレーション、レンダリング向けのプロ用3Dアプリケーションです。映画、テレビ、ゲームのスタジオで長く標準とされてきました。'
 website: 'https://www.autodesk.com/products/maya/overview'
+company: 'autodesk'
 logo_url: ''
 category: '3d'
 category_name: '3D'
@@ -18,7 +19,7 @@ alternatives:
   - masterpiece-studio
 date: '2026-11-05'
 tags: [3d, design, creative, modeling, rendering, visualization, 3d_art, digital_art, sculpting, mobile_app, model_based]
-i18n_source: '9ca1e5e11c61'
+i18n_source: '99a7bc1eed76'
 ---
 
 Mayaは、エンターテインメント分野で最も古く、定着した3Dツールの一つです。アーティストはキャラクターと環境をモデリングし、スケルトンとコントロールでリグを組み、アニメーションし、布、髪、流体、エフェクトをシミュレーションして、結果をレンダリングします。強力なグラフエディタとリギングの仕組みを含むアニメーション機能が、アニメーションスタジオの標準になった理由です。プラグインと、PythonおよびMELでのスクリプティングにより、スタジオは自社のパイプラインに合わせてカスタマイズできます。

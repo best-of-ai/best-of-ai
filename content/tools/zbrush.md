@@ -5,6 +5,7 @@ subtitle: 'Digital sculpting software for high-detail 3D characters and creature
 slug: 'zbrush'
 description: 'ZBrush is a digital sculpting tool where artists shape 3D models like clay, down to skin pores and fabric folds. It is a standard in film, games, and collectibles work.'
 website: 'https://www.maxon.net/en/zbrush'
+company: 'maxon'
 logo_url: ''
 category: '3d'
 category_name: '3D'

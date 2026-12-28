@@ -5,6 +5,7 @@ subtitle: '検索と埋め込みのためのマルチモーダルAIインフラ'
 slug: 'jina-ai'
 description: 'Jina AIは、埋め込み、リランカー、ウェブページをLLMで扱いやすいテキストに変換するリーダーなど、マルチモーダル検索のためのオープンモデルとAPIを作りました。Elasticが買収し、ツールは今も広く使われています。'
 website: 'https://jina.ai'
+company: 'jina-ai'
 logo_url: ''
 category: 'devtools'
 category_name: '開発者向け'
@@ -21,7 +22,7 @@ alternatives:
   - ateve
 date: '2025-06-15'
 tags: [developer_tools, code_generation, infrastructure, deployment, development, devops, ci_cd, cloud, api, open_source, api_available, multimodal]
-i18n_source: '6855395369ed'
+i18n_source: '53dee8d9e93f'
 ---
 
 Jina AIは、AIアプリケーションの検索の側に力を入れています。埋め込みモデルはテキストと画像を多くの言語での検索用のベクトルに変え、リランカーは結果を関連性順に並べ替え、リーダーAPIはウェブページを言語モデルが使えるきれいなテキストに変換します。検索とディープリサーチのエンドポイントは、これらを土台にしています。

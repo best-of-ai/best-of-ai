@@ -6,6 +6,7 @@ slug: lakera
 description: Lakera schützt Sprachmodellanwendungen zur Laufzeit vor Prompt Injection, Jailbreaks und schädlichen Inhalten. Die Lakera-Guard-API prüft Ein- und Ausgaben. Check Point hat das Unternehmen
   übernommen.
 website: https://lakera.ai
+company: lakera
 logo_url: ''
 category: devtools
 category_name: Entwicklertools
@@ -31,7 +32,7 @@ tags:
 - api_available
 - secure
 - model_based
-i18n_source: '5eee77717926'
+i18n_source: '4459c39b5827'
 ---
 
 Lakera schützt Anwendungen, die auf Sprachmodellen basieren. Das Produkt Guard sitzt zwischen Nutzer:innen und Modell. Es prüft Prompts auf Versuche, Anweisungen zu überschreiben, Geheimnisse auszulesen oder schädliche Inhalte einzuschleusen, und kontrolliert Antworten auf Datenlecks und gefährliche Inhalte. Entwickler:innen binden es über einen API-Aufruf ein.

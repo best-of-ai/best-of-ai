@@ -5,6 +5,7 @@ subtitle: "Agents de recherche par IA pour la littérature scientifique et la d�
 slug: 'futurehouse'
 description: "FutureHouse est un labo de recherche à but non lucratif qui construit des agents d'IA pour la science. Ses agents, dont Crow, Falcon et Owl, soutiennent la recherche et la revue de littérature, et son système Robin a enchaîné des agents pour proposer un candidat traitement qu'il a testé en labo."
 website: 'https://www.futurehouse.org'
+company: 'futurehouse'
 logo_url: ''
 category: 'research-tools'
 category_name: "Outils de recherche"
@@ -19,7 +20,7 @@ alternatives:
   - clawsgo-science
 date: '2026-11-05'
 tags: [research, analytics, academic, studies, investigation, literature_review, citations, discovery, synthesis]
-i18n_source: 'f88c4612afa4'
+i18n_source: '12089858244f'
 ---
 FutureHouse travaille à automatiser la recherche scientifique. Le labo construit des agents de modèles de langage qui lisent et raisonnent sur la littérature de recherche, et en rend certains disponibles aux scientifiques sur une plateforme. Crow répond à des questions avec des sources citées tirées d'articles, Falcon fait des revues de littérature plus profondes, et Owl aide à vérifier si un sujet a déjà été étudié.
 

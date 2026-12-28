@@ -4,4 +4,5 @@ name: 'Moonshot AI'
 company: 'moonshot-ai'
 list_kind: 'tools'
 url: '/ja/companies/moonshot-ai/tools/'
+i18n_source: 'd6d5fc7010a0'
 ---

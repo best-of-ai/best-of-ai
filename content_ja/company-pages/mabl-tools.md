@@ -4,4 +4,5 @@ name: 'Mabl'
 company: 'mabl'
 list_kind: 'tools'
 url: '/ja/companies/mabl/tools/'
+i18n_source: 'f4d6ddeb8d9b'
 ---

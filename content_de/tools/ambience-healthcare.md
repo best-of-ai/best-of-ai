@@ -5,6 +5,7 @@ subtitle: 'Ambient-KI für klinische Dokumentation und Abrechnungscodes'
 slug: 'ambience-healthcare'
 description: 'Ambience Healthcare hört Patiententermine an, erstellt klinische Notizen, schlägt Abrechnungscodes vor und integriert sich in elektronische Patientenakten wie Epic.'
 website: 'https://www.ambiencehealthcare.com'
+company: 'ambience-healthcare'
 logo_url: ''
 category: 'healthcare'
 category_name: 'Gesundheitswesen'
@@ -20,7 +21,7 @@ alternatives:
   - nabla
 date: '2026-11-05'
 tags: [healthcare, medical, health, wellness, clinical, diagnosis, patient, ehr, telemedicine, integrations]
-i18n_source: '68cd1fb0a0b1'
+i18n_source: '88c1cba24de1'
 ---
 Ambience entwickelt KI für den Papieraufwand rund um medizinische Versorgung. Mit Einwilligung des Patienten zeichnet das System das Gespräch zwischen Patient und medizinischem Personal auf und erstellt daraus eine strukturierte Notiz im bevorzugten Format des Behandlers. Dieser prüft und signiert sie; so sinkt der Zeitaufwand für Dokumentation nach Feierabend.
 

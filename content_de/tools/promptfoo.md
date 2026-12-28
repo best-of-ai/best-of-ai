@@ -5,6 +5,7 @@ slug: promptfoo
 description: Promptfoo ist ein Open-Source-Werkzeug zum Testen und Red-Teaming von Sprachmodell-Prompts und Anwendungen vor
   dem Produktivbetrieb. OpenAI hat das Unternehmen zur Stärkung der Agentensicherheit übernommen.
 website: https://promptfoo.dev
+company: promptfoo
 logo_url: ''
 category: devtools
 category_name: Entwicklertools
@@ -34,7 +35,7 @@ tags:
 - open_source
 - collaboration
 - customizable
-i18n_source: 'fba3d3d57a19'
+i18n_source: '771954380435'
 ---
 
 Promptfoo hilft Entwickler:innen, KI-Systeme systematisch zu testen. Testfälle und Kriterien werden in einer Konfigurationsdatei definiert; Prompts laufen über mehrere Modelle und Ausgaben lassen sich nebeneinander vergleichen. Prüfregeln kontrollieren erwartete Inhalte, Formate oder Sicherheit. Das Werkzeug läuft lokal und in CI-Pipelines.

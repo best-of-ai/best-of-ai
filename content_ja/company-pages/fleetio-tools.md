@@ -4,4 +4,5 @@ name: 'Fleetio'
 company: 'fleetio'
 list_kind: 'tools'
 url: '/ja/companies/fleetio/tools/'
+i18n_source: '3bebfcb31a42'
 ---

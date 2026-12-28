@@ -4,4 +4,5 @@ name: 'Manus'
 company: 'manus'
 list_kind: 'tools'
 url: '/ja/companies/manus/tools/'
+i18n_source: '5923c001179e'
 ---

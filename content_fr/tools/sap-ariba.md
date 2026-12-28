@@ -5,6 +5,7 @@ subtitle: "Plateforme d'achats et de chaîne logistique avec IA"
 slug: 'sap-ariba'
 description: "SAP Ariba est une plateforme cloud d'achats et de collaboration fournisseurs, ainsi qu'un réseau d'affaires. Les acheteurs gèrent le sourcing, les contrats, les commandes et la facturation, et les fournisseurs se connectent via l'Ariba Network, avec l'aide de l'IA de Joule, l'assistant de SAP."
 website: 'https://ariba.com'
+company: 'sap-ai'
 logo_url: ''
 category: 'supply-chain'
 category_name: "Chaîne logistique"
@@ -18,7 +19,7 @@ alternatives:
   - tipalti-ai
 date: '2025-09-21'
 tags: [supply_chain, logistics, business, inventory, management, procurement, distribution, forecasting, operations, collaboration, enterprise, analytics]
-i18n_source: 'de10657c9470'
+i18n_source: 'eb9deee3e43f'
 ---
 SAP Ariba aide les grandes organisations à acheter ce dont elles ont besoin de façon organisée. Les équipes achats s'en servent pour trouver et évaluer des fournisseurs, lancer des événements de sourcing, gérer les contrats, traiter les bons de commande et les factures, et surveiller le risque fournisseur. L'Ariba Network relie acheteurs et fournisseurs par voie électronique, pour que commandes et factures circulent entre les systèmes sans saisie manuelle.
 

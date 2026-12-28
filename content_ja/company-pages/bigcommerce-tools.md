@@ -4,4 +4,5 @@ name: 'BigCommerce'
 company: 'bigcommerce'
 list_kind: 'tools'
 url: '/ja/companies/bigcommerce/tools/'
+i18n_source: 'a0be347de68a'
 ---

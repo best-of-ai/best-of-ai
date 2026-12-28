@@ -5,6 +5,7 @@ subtitle: 'Revue de code par IA qui comprend tout le dépôt'
 slug: 'greptile'
 description: 'Greptile indexe un dépôt entier pour que ses revues de pull request puissent signaler comment un changement affecte le code ailleurs. Il poste des commentaires sur GitHub et GitLab et apprend des retours que donnent les relecteurs.'
 website: 'https://www.greptile.com'
+company: 'greptile'
 logo_url: ''
 category: 'code-assistant'
 category_name: 'Assistants de code'
@@ -20,7 +21,7 @@ alternatives:
   - openqodex
 date: '2026-11-05'
 tags: [code_generation, developer_tools, productivity, coding, programming, autocomplete, debugging, refactoring, ide, community_driven]
-i18n_source: 'cb586edd4e70'
+i18n_source: '9815ca0735b3'
 ---
 Greptile est un relecteur de code par IA centré sur le contexte du code source. Au lieu de lire seulement le diff, il construit une compréhension de tout le dépôt, y compris comment les fonctions et les modules se relient, pour que les commentaires puissent pointer des impacts dans des fichiers que la pull request n'a pas touchés.
 

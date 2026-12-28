@@ -5,6 +5,7 @@ subtitle: 'KI-Codeprüfung mit Verständnis des gesamten Repositorys'
 slug: 'greptile'
 description: 'Greptile indexiert ein vollständiges Repository, um bei Pull-Request-Prüfungen Auswirkungen auf andere Codebereiche zu erkennen. Es kommentiert auf GitHub und GitLab und lernt aus dem Feedback der Prüfer.'
 website: 'https://www.greptile.com'
+company: 'greptile'
 logo_url: ''
 category: 'code-assistant'
 category_name: 'Code Assistant'
@@ -20,7 +21,7 @@ alternatives:
   - openqodex
 date: '2026-11-05'
 tags: [code_generation, developer_tools, productivity, coding, programming, autocomplete, debugging, refactoring, ide, community_driven]
-i18n_source: 'cb586edd4e70'
+i18n_source: '9815ca0735b3'
 ---
 
 Greptile ist ein KI-Codeprüfer mit Schwerpunkt auf dem Kontext der Codebasis. Statt nur den Diff zu lesen, erfasst es das gesamte Repository einschließlich der Beziehungen zwischen Funktionen und Modulen. Kommentare können dadurch auch Auswirkungen in Dateien ansprechen, die der Pull Request nicht verändert.

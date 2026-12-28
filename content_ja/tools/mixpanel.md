@@ -5,6 +5,7 @@ subtitle: 'ユーザーのイベントとファネルを追跡するプロダク
 slug: 'mixpanel'
 description: 'Mixpanelは、アプリやウェブサイトでのユーザーの行動を追跡し、ファネル、リテンション、コホートを表示するプロダクト分析のプラットフォームです。セッションリプレイ、実験、データを調べるAIアシスタントもあります。'
 website: 'https://mixpanel.com'
+company: 'mixpanel'
 logo_url: ''
 category: 'data'
 category_name: 'データ'
@@ -20,7 +21,7 @@ alternatives:
   - altertable
 date: '2026-11-05'
 tags: [data_analysis, analytics, business, insights, visualization, data_science, reporting, dashboards, sql]
-i18n_source: '743797f7df49'
+i18n_source: '4f718a52eae5'
 ---
 
 Mixpanelは、プロダクトチームがユーザーの行動を理解するのを助けます。サインアップ、検索、購入などのイベントを、ユーザーに関する属性とともにプロダクトから送ると、Mixpanelがレポートにします。ファネルはどこで離脱するかを示し、リテンションのグラフは誰が戻ってくるかを示し、フローは人がたどる経路を描き、コホートは行動でユーザーをまとめます。セルフサービスのレポートなので、プロダクトマネージャーやマーケターがSQLを書かずに疑問に答えられます。

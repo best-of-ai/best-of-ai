@@ -4,4 +4,5 @@ name: 'Etched'
 company: 'etched'
 list_kind: 'hardware'
 url: '/ja/companies/etched/hardware/'
+i18n_source: 'defd2293e96b'
 ---

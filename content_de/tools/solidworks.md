@@ -6,6 +6,7 @@ slug: solidworks
 description: SolidWorks ist eine CAD-Software von Dassault Systèmes zur Entwicklung mechanischer Bauteile und Baugruppen.
   Ingenieur:innen modellieren, simulieren und dokumentieren damit Produkte für die Fertigung.
 website: https://www.solidworks.com
+company: dassault-systemes
 logo_url: ''
 category: manufacturing
 category_name: Fertigung
@@ -26,7 +27,7 @@ tags:
 - service
 - solution
 - saas
-i18n_source: '0f025c9ba7b8'
+i18n_source: '0c49f849b6b3'
 ---
 
 Nutzer:innen skizzieren Elemente, erstellen 3D-Bauteile und Baugruppen und erzeugen technische Zeichnungen. Erweiterungen decken Simulation, Blechbearbeitung, Schweißkonstruktionen und Produktdatenmanagement ab. Neuere Versionen ergänzen KI-gestützte Funktionen für Aufgaben wie das Erstellen von Zeichnungen.

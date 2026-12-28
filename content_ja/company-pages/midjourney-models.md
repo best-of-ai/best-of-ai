@@ -4,4 +4,5 @@ name: 'Midjourney'
 company: 'midjourney'
 list_kind: 'models'
 url: '/ja/companies/midjourney/models/'
+i18n_source: '774e292365e1'
 ---

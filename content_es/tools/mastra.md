@@ -5,6 +5,7 @@ subtitle: 'Framework de código abierto en TypeScript para crear agentes de IA'
 slug: 'mastra'
 description: 'Mastra es un framework de código abierto en TypeScript para crear agentes de IA, flujos de trabajo y canalizaciones de recuperación. Se integra con modelos de lenguaje, herramientas y sistemas de memoria, y ayuda a los desarrolladores a llevar los agentes a producción.'
 website: 'https://mastra.ai'
+company: 'mastra'
 logo_url: ''
 category: 'devtools'
 category_name: 'Herramientas para desarrolladores'
@@ -20,7 +21,7 @@ alternatives:
   - agno-ai
 date: '2025-06-15'
 tags: [developer_tools, code_generation, infrastructure, deployment, development, devops, ci_cd, cloud, api, open_source, integrations, model_based]
-i18n_source: '4ee6191fa703'
+i18n_source: '92a8ea648588'
 ---
 
 Mastra se dirige a desarrolladores de JavaScript y TypeScript que crean funciones de IA. Aporta bloques de construcción: agentes que llaman a herramientas, flujos de trabajo con pasos y ramificaciones, recuperación sobre documentos, memoria, evaluaciones y observabilidad. Se puede ejecutar en local con un playground para probar y depurar.

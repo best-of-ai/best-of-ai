@@ -7,6 +7,7 @@ description: UiPath ist eine führende Plattform für robotergestützte Prozessa
   Software-Roboter und KI-Agenten automatisieren wiederkehrende Aufgaben in Desktop- und Web-Apps sowie Unternehmenssystemen.
   Die Plattform bietet Werkzeuge für Entwicklung, Orchestrierung und Governance.
 website: https://uipath.com
+company: uipath
 logo_url: ''
 category: workflow-automation
 category_name: Workflow-Automatisierung
@@ -33,7 +34,7 @@ tags:
 - mobile_app
 - enterprise
 - free_tier
-i18n_source: '2510c19b3274'
+i18n_source: '459cf2c8c113'
 ---
 
 UiPath hat die robotergestützte Prozessautomatisierung bekannt gemacht, bei der Software-Roboter die Bildschirmaktionen von Menschen nachahmen. Entwickler:innen erstellen Automatisierungen in einer Entwicklungsumgebung, indem sie Schritte wie Klicken, Datenübertragung zwischen Systemen und das Ausfüllen von Formularen aufzeichnen und anordnen. Die Abläufe werden auf Servern oder Desktoprechnern ausgeführt. Das ist für Unternehmen mit älteren Systemen ohne APIs nützlich, weil Bots dieselben Oberflächen wie Menschen bedienen können.

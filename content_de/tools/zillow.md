@@ -5,6 +5,7 @@ subtitle: 'KI-Immobilienbewertung und Immobilienplattform'
 slug: 'zillow'
 description: 'Zillow ist ein großer Marktplatz für Kauf- und Mietimmobilien mit Angeboten, Zestimates, Nachbarschaftsinformationen, Hypothekenwerkzeugen und KI-Suche.'
 website: 'https://zillow.com'
+company: 'zillow-group'
 logo_url: ''
 category: 'real-estate'
 category_name: 'Immobilien'
@@ -18,7 +19,7 @@ alternatives:
   - zumper
 date: '2025-09-21'
 tags: [real_estate, business, property, housing, investment, listings, mortgage, valuation, market_data, model_based, fast]
-i18n_source: 'd632a62157b1'
+i18n_source: 'af9be593e488'
 ---
 Viele Menschen beginnen die Immobiliensuche bei Zillow. Kauf- und Mietangebote erscheinen auf Karten und in Listen mit Fotos, Preisverlauf, Steuern und Schuldaten. Nutzer filtern nach Preis, Größe und Ausstattung, speichern Suchen und erhalten Benachrichtigungen über passende Häuser. Makler und Vermieter bezahlen für Werbung oder Angebotsverwaltung.
 

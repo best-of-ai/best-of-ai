@@ -5,6 +5,7 @@ subtitle: 'Observability-Plattform mit KI-gestützter Ursachenanalyse'
 slug: 'dynatrace'
 description: 'Dynatrace ist eine Observability- und Anwendungssicherheitsplattform für große Unternehmen. OneAgent erfasst Daten automatisch. Die Davis-KI-Engine nutzt Kausalanalyse, um Probleme bis zu ihrer Ursache zurückzuverfolgen.'
 website: 'https://www.dynatrace.com'
+company: 'dynatrace'
 logo_url: ''
 category: 'observability'
 category_name: 'Observability'
@@ -19,7 +20,7 @@ alternatives:
   - better-stack
 date: '2026-11-05'
 tags: [enterprise, cloud_based, ai_powered, intelligent, platform, tool, service, solution]
-i18n_source: '84198e7a6098'
+i18n_source: '6b5ca52e323a'
 ---
 Dynatrace zählt zu den etablierten Plattformen zur Überwachung großer, komplexer IT-Umgebungen. Der einzelne Agent OneAgent wird auf Servern, Containern und Cloud-Diensten installiert. Er erkennt Anwendungen und ihre Abhängigkeiten automatisch und erfasst Metriken, Traces, Logs und Daten zur Nutzererfahrung, ohne dass viel manuelle Einrichtung nötig ist. Ein automatisch aktuell gehaltenes Modell der Beziehungen zwischen Komponenten zeigt, wie sich die Verlangsamung eines Dienstes auf andere auswirkt.
 
