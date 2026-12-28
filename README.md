@@ -7,7 +7,7 @@
 > Handpicked AI tools — no fluff, no mediocre apps. Every tool carefully selected for quality, innovation, and real-world impact.
 
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
-[![Tools](https://img.shields.io/badge/tools-2248-f97316?style=flat-square)](https://github.com/best-of-ai/best-of-ai)
+[![Tools](https://img.shields.io/badge/tools-2254-f97316?style=flat-square)](https://github.com/best-of-ai/best-of-ai)
 [![Categories](https://img.shields.io/badge/categories-143-f97316?style=flat-square)](https://github.com/best-of-ai/best-of-ai)
 [![License](https://img.shields.io/badge/license-MIT-green?style=flat-square)](LICENSE)
 
@@ -19,7 +19,7 @@
 
 ## What is this?
 
-**Best of AI** is a curated, community-driven directory of the best AI tools across 143 categories. We track 2248+ tools and hand-pick the ones worth your time — filtering out the noise so you can find tools that actually deliver.
+**Best of AI** is a curated, community-driven directory of the best AI tools across 143 categories. We track 2254+ tools and hand-pick the ones worth your time — filtering out the noise so you can find tools that actually deliver.
 
 What makes this list different:
 
@@ -102,7 +102,7 @@ Visit **[bestofai.io](https://bestofai.io)** for the full interactive directory 
   - [Document AI](#document-ai) (19)
   - [Documentation](#documentation) (5)
   - [Drug Discovery](#drug-discovery) (5)
-  - [Dubbing](#dubbing) (4)
+  - [Dubbing](#dubbing) (5)
   - [E-Commerce](#e-commerce) (25)
   - [Email Assistants](#email-assistants) (18)
   - [Energy](#energy) (6)
@@ -164,16 +164,16 @@ Visit **[bestofai.io](https://bestofai.io)** for the full interactive directory 
   - [Storytelling](#storytelling) (4)
   - [Supply Chain](#supply-chain) (16)
   - [Synthetic Data](#synthetic-data) (3)
-  - [Talking Avatar Generator](#talking-avatar-generator) (10)
+  - [Talking Avatar Generator](#talking-avatar-generator) (11)
   - [Tax & Accounting](#tax--accounting) (13)
   - [Telemedicine](#telemedicine) (3)
   - [Text to Speech](#text-to-speech) (13)
   - [Transcription](#transcription) (12)
   - [Translator](#translator) (11)
   - [Travel](#travel) (13)
-  - [Video Editor](#video-editor) (28)
+  - [Video Editor](#video-editor) (29)
   - [Video Enhancer](#video-enhancer) (4)
-  - [Video Generator](#video-generator) (48)
+  - [Video Generator](#video-generator) (51)
   - [Video Subtitling](#video-subtitling) (6)
   - [Voice Cloning](#voice-cloning) (10)
   - [Web3](#web3) (10)
@@ -1083,7 +1083,7 @@ Visit **[bestofai.io](https://bestofai.io)** for the full interactive directory 
 - **[Dubverse](https://dubverse.ai)** — [review](https://bestofai.io/tools/dubverse/) — AI-powered video dubbing platform that translates and dubs content in 30+ languages while preserv... ![Freemium](https://img.shields.io/badge/-Freemium-d29922?style=flat-square)
 - **[Papercup](https://www.papercup.com)** — [review](https://bestofai.io/tools/papercup/) — AI dubbing company that translates and dubs video content into multiple languages with natural-so... ![Paid](https://img.shields.io/badge/-Paid-8b949e?style=flat-square)
 - **[Rask AI](https://www.rask.ai)** — [review](https://bestofai.io/tools/rask-ai/) — AI video translation and dubbing ![Paid](https://img.shields.io/badge/-Paid-8b949e?style=flat-square)
-- *[View all 4 Dubbing tools on bestofai.io →](https://bestofai.io/categories/dubbing/)*
+- *[View all 5 Dubbing tools on bestofai.io →](https://bestofai.io/categories/dubbing/)*
 
 ---
 
@@ -1821,7 +1821,7 @@ Visit **[bestofai.io](https://bestofai.io)** for the full interactive directory 
 - **[D-ID](https://d-id.com)** — [review](https://bestofai.io/tools/d-id/) — AI talking head video generation platform ![Paid](https://img.shields.io/badge/-Paid-8b949e?style=flat-square)
 - **[HeyGen](https://heygen.com)** — [review](https://bestofai.io/tools/heygen/) — AI talking avatar and video generation ![Paid](https://img.shields.io/badge/-Paid-8b949e?style=flat-square)
 - **[Elai.io](https://elai.io)** — [review](https://bestofai.io/tools/elai/) — AI avatar video generator for training content ![Paid](https://img.shields.io/badge/-Paid-8b949e?style=flat-square)
-- *[View all 10 Talking Avatar Generator tools on bestofai.io →](https://bestofai.io/categories/talking-avatar-generator/)*
+- *[View all 11 Talking Avatar Generator tools on bestofai.io →](https://bestofai.io/categories/talking-avatar-generator/)*
 
 ---
 
@@ -1904,7 +1904,7 @@ Visit **[bestofai.io](https://bestofai.io)** for the full interactive directory 
 - **[DaVinci Resolve](https://www.blackmagicdesign.com/products/davinciresolve)** — [review](https://bestofai.io/tools/davinci-resolve/) — Video editor with industry-standard color grading ![Freemium](https://img.shields.io/badge/-Freemium-d29922?style=flat-square)
 - **[Avid Media Composer](https://www.avid.com/media-composer)** — [review](https://bestofai.io/tools/avid-media-composer/) — Professional video editing software long used in film and TV ![Paid](https://img.shields.io/badge/-Paid-8b949e?style=flat-square)
 - **[CapCut](https://capcut.com)** — [review](https://bestofai.io/tools/capcut/) — AI-powered video editing app for creators ![Freemium](https://img.shields.io/badge/-Freemium-d29922?style=flat-square)
-- *[View all 28 Video Editor tools on bestofai.io →](https://bestofai.io/categories/video-editor/)*
+- *[View all 29 Video Editor tools on bestofai.io →](https://bestofai.io/categories/video-editor/)*
 
 ---
 
@@ -1928,7 +1928,7 @@ Visit **[bestofai.io](https://bestofai.io)** for the full interactive directory 
 - **[Runway](https://runwayml.com)** — [review](https://bestofai.io/tools/runway/) — AI-powered video editing and generation platform ![Freemium](https://img.shields.io/badge/-Freemium-d29922?style=flat-square)
 - **[Sora](https://openai.com/sora)** — [review](https://bestofai.io/tools/sora/) — OpenAI's discontinued text-to-video model and app ![Paid](https://img.shields.io/badge/-Paid-8b949e?style=flat-square)
 - **[Kling AI](https://klingai.com)** — [review](https://bestofai.io/tools/kling-ai/) — High-quality AI video generation by Kuaishou ![Freemium](https://img.shields.io/badge/-Freemium-d29922?style=flat-square)
-- *[View all 48 Video Generator tools on bestofai.io →](https://bestofai.io/categories/video-generator/)*
+- *[View all 51 Video Generator tools on bestofai.io →](https://bestofai.io/categories/video-generator/)*
 
 ---
 

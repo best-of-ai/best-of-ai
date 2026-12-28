@@ -7,7 +7,7 @@
 > 手で選んだAIツール。水増しも、中身のないアプリもない。品質と、実際に役立つことだけで選んでいます。
 
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
-[![Tools](https://img.shields.io/badge/tools-2248-f97316?style=flat-square)](https://github.com/best-of-ai/best-of-ai)
+[![Tools](https://img.shields.io/badge/tools-2254-f97316?style=flat-square)](https://github.com/best-of-ai/best-of-ai)
 [![Categories](https://img.shields.io/badge/categories-143-f97316?style=flat-square)](https://github.com/best-of-ai/best-of-ai)
 [![License](https://img.shields.io/badge/license-MIT-green?style=flat-square)](LICENSE)
 
@@ -19,7 +19,7 @@
 
 ## これは何？
 
-**Best of AI** は、コミュニティで運営するAIツールのディレクトリです。143のカテゴリにわたって2248件以上を追い、時間を使う価値のあるものだけを手で選んでいます。
+**Best of AI** は、コミュニティで運営するAIツールのディレクトリです。143のカテゴリにわたって2254件以上を追い、時間を使う価値のあるものだけを手で選んでいます。
 
 このリストがほかと違うところ：
 
@@ -135,12 +135,12 @@
   - [出会い](#出会い) (5)
   - [創薬](#創薬) (5)
   - [動画字幕](#動画字幕) (6)
-  - [動画生成](#動画生成) (48)
-  - [動画編集](#動画編集) (28)
+  - [動画生成](#動画生成) (51)
+  - [動画編集](#動画編集) (29)
   - [動画補正](#動画補正) (4)
   - [医用画像](#医用画像) (22)
   - [合成データ](#合成データ) (3)
-  - [吹き替え](#吹き替え) (4)
+  - [吹き替え](#吹き替え) (5)
   - [営業](#営業) (27)
   - [図解](#図解) (4)
   - [地理空間](#地理空間) (18)
@@ -170,7 +170,7 @@
   - [背景除去](#背景除去) (4)
   - [行政](#行政) (7)
   - [製造](#製造) (15)
-  - [話すアバター](#話すアバター) (10)
+  - [話すアバター](#話すアバター) (11)
   - [語学学習](#語学学習) (11)
   - [読書](#読書) (7)
   - [農業](#農業) (8)
@@ -1478,7 +1478,7 @@
 - **[Runway](https://runwayml.com)** — [レビュー](https://bestofai.io/ja/tools/runway/) — AI搭載の動画編集・生成プラットフォーム ![フリーミアム](https://img.shields.io/badge/-フリーミアム-d29922?style=flat-square)
 - **[Sora](https://openai.com/sora)** — [レビュー](https://bestofai.io/ja/tools/sora/) — OpenAIの提供終了したテキストから動画への生成モデルとアプリ ![有料](https://img.shields.io/badge/-有料-8b949e?style=flat-square)
 - **[Kling AI](https://klingai.com)** — [レビュー](https://bestofai.io/ja/tools/kling-ai/) — Kuaishouによる高品質なAI動画生成 ![フリーミアム](https://img.shields.io/badge/-フリーミアム-d29922?style=flat-square)
-- *[動画生成のツール48件を bestofai.io で見る →](https://bestofai.io/ja/categories/video-generator/)*
+- *[動画生成のツール51件を bestofai.io で見る →](https://bestofai.io/ja/categories/video-generator/)*
 
 ---
 
@@ -1490,7 +1490,7 @@
 - **[DaVinci Resolve](https://www.blackmagicdesign.com/products/davinciresolve)** — [レビュー](https://bestofai.io/ja/tools/davinci-resolve/) — 業界標準のカラーグレーディングを備えた動画編集ソフト ![フリーミアム](https://img.shields.io/badge/-フリーミアム-d29922?style=flat-square)
 - **[Avid Media Composer](https://www.avid.com/media-composer)** — [レビュー](https://bestofai.io/ja/tools/avid-media-composer/) — 映画とテレビで長く使われてきた、プロ向けの動画編集ソフト ![有料](https://img.shields.io/badge/-有料-8b949e?style=flat-square)
 - **[CapCut](https://capcut.com)** — [レビュー](https://bestofai.io/ja/tools/capcut/) — 制作者向けの、AIを備えた動画編集アプリ ![フリーミアム](https://img.shields.io/badge/-フリーミアム-d29922?style=flat-square)
-- *[動画編集のツール28件を bestofai.io で見る →](https://bestofai.io/ja/categories/video-editor/)*
+- *[動画編集のツール29件を bestofai.io で見る →](https://bestofai.io/ja/categories/video-editor/)*
 
 ---
 
@@ -1537,7 +1537,7 @@
 - **[Dubverse](https://dubverse.ai)** — [レビュー](https://bestofai.io/ja/tools/dubverse/) — 30以上の言語へ翻訳して吹き替えるAIの動画吹き替えプラットフォーム... ![フリーミアム](https://img.shields.io/badge/-フリーミアム-d29922?style=flat-square)
 - **[Papercup](https://www.papercup.com)** — [レビュー](https://bestofai.io/ja/tools/papercup/) — 動画を複数の言語に翻訳して吹き替えるAI吹き替え会社... ![有料](https://img.shields.io/badge/-有料-8b949e?style=flat-square)
 - **[Rask AI](https://www.rask.ai)** — [レビュー](https://bestofai.io/ja/tools/rask-ai/) — AIによる動画の翻訳と吹き替え ![有料](https://img.shields.io/badge/-有料-8b949e?style=flat-square)
-- *[吹き替えのツール4件を bestofai.io で見る →](https://bestofai.io/ja/categories/dubbing/)*
+- *[吹き替えのツール5件を bestofai.io で見る →](https://bestofai.io/ja/categories/dubbing/)*
 
 ---
 
@@ -1893,7 +1893,7 @@
 - **[D-ID](https://d-id.com)** — [レビュー](https://bestofai.io/ja/tools/d-id/) — 話す人物の動画を生成するAIプラットフォーム ![有料](https://img.shields.io/badge/-有料-8b949e?style=flat-square)
 - **[HeyGen](https://heygen.com)** — [レビュー](https://bestofai.io/ja/tools/heygen/) — 話すアバターと動画を作るAI ![有料](https://img.shields.io/badge/-有料-8b949e?style=flat-square)
 - **[Elai.io](https://elai.io)** — [レビュー](https://bestofai.io/ja/tools/elai/) — 研修コンテンツ向けのAIアバター動画生成 ![有料](https://img.shields.io/badge/-有料-8b949e?style=flat-square)
-- *[話すアバターのツール10件を bestofai.io で見る →](https://bestofai.io/ja/categories/talking-avatar-generator/)*
+- *[話すアバターのツール11件を bestofai.io で見る →](https://bestofai.io/ja/categories/talking-avatar-generator/)*
 
 ---
 

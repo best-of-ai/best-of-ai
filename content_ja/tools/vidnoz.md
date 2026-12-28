@@ -20,9 +20,10 @@ alternatives:
   - hour-one
   - hedra
   - tavus
+  - vlogme
 date: '2025-06-15'
 tags: [avatar, video_generation, creative, video, animation, digital_human, lip_sync, presenter, synthetic_media, voice_enabled, training, powerful]
-i18n_source: '5113a14305d3'
+i18n_source: '67420205b336'
 ---
 
 Vidnozはアバターを使った動画を作れます。プレゼンターのライブラリから選び、台本を貼り付け、音声と言語を指定してクリップを生成します。テンプレートライブラリ、動画エディタ、顔の入れ替えや音声クローンなどのツールもそろっています。

@@ -18,9 +18,10 @@ alternatives:
   - rask-ai
   - heygen
   - elevenlabs
+  - dubsync
 date: '2025-10-01'
 tags: [voice_enabled, ai_powered, intelligent, platform, tool, service, solution, saas]
-i18n_source: '9ea49d0225db'
+i18n_source: 'c82a3d881ca1'
 ---
 
 Dubverse ajuda criadores a alcançar públicos que falam outros idiomas. Você envia um vídeo ou cola um link, e a plataforma transcreve a fala, traduz o roteiro e gera uma faixa de voz dublada no idioma de destino, sincronizada com o original. Oferece vários idiomas, inclusive muitos idiomas indianos, e permite editar a transcrição e a tradução antes de gerar a voz, algo importante para a precisão.

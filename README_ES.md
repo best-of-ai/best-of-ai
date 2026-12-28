@@ -7,7 +7,7 @@
 > Herramientas de IA elegidas a mano, sin relleno ni apps mediocres. Cada una está seleccionada por su calidad, su innovación y su impacto real.
 
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
-[![Tools](https://img.shields.io/badge/tools-2248-f97316?style=flat-square)](https://github.com/best-of-ai/best-of-ai)
+[![Tools](https://img.shields.io/badge/tools-2254-f97316?style=flat-square)](https://github.com/best-of-ai/best-of-ai)
 [![Categories](https://img.shields.io/badge/categories-143-f97316?style=flat-square)](https://github.com/best-of-ai/best-of-ai)
 [![License](https://img.shields.io/badge/license-MIT-green?style=flat-square)](LICENSE)
 
@@ -19,7 +19,7 @@
 
 ## ¿Qué es esto?
 
-**Best of AI** es un directorio curado y hecho por la comunidad con las mejores herramientas de IA en 143 categorías. Seguimos más de 2248 herramientas y elegimos a mano las que merecen tu tiempo, para que encuentres las que de verdad funcionan.
+**Best of AI** es un directorio curado y hecho por la comunidad con las mejores herramientas de IA en 143 categorías. Seguimos más de 2254 herramientas y elegimos a mano las que merecen tu tiempo, para que encuentres las que de verdad funcionan.
 
 Qué hace distinta a esta lista:
 
@@ -101,10 +101,10 @@ Visita **[bestofai.io](https://bestofai.io/es/)** para ver el directorio interac
   - [Diagramas](#diagramas) (4)
   - [Diseño de personajes](#diseño-de-personajes) (4)
   - [Diseño del hogar](#diseño-del-hogar) (6)
-  - [Doblaje](#doblaje) (4)
+  - [Doblaje](#doblaje) (5)
   - [Documentación](#documentación) (5)
   - [Edición de imágenes](#edición-de-imágenes) (35)
-  - [Editores de vídeo](#editores-de-vídeo) (28)
+  - [Editores de vídeo](#editores-de-vídeo) (29)
   - [Eliminadores de fondo](#eliminadores-de-fondo) (4)
   - [Energía](#energía) (6)
   - [Estudios de mercado](#estudios-de-mercado) (26)
@@ -118,10 +118,10 @@ Visita **[bestofai.io](https://bestofai.io/es/)** para ver el directorio interac
   - [Generación de leads](#generación-de-leads) (10)
   - [Generación de música](#generación-de-música) (14)
   - [Generadores de anuncios](#generadores-de-anuncios) (9)
-  - [Generadores de avatares parlantes](#generadores-de-avatares-parlantes) (10)
+  - [Generadores de avatares parlantes](#generadores-de-avatares-parlantes) (11)
   - [Generadores de logos](#generadores-de-logos) (5)
   - [Generadores de memes](#generadores-de-memes) (4)
-  - [Generadores de vídeo](#generadores-de-vídeo) (48)
+  - [Generadores de vídeo](#generadores-de-vídeo) (51)
   - [Geoespacial](#geoespacial) (18)
   - [Gestión de calendario](#gestión-de-calendario) (9)
   - [Gestión de contratos](#gestión-de-contratos) (5)
@@ -1068,7 +1068,7 @@ Visita **[bestofai.io](https://bestofai.io/es/)** para ver el directorio interac
 - **[Dubverse](https://dubverse.ai)** — [reseña](https://bestofai.io/es/tools/dubverse/) — Plataforma de doblaje de vídeo con IA que traduce y dobla contenido en más de 30 idiomas conservando la voz ![Freemium](https://img.shields.io/badge/-Freemium-d29922?style=flat-square)
 - **[Papercup](https://www.papercup.com)** — [reseña](https://bestofai.io/es/tools/papercup/) — Empresa de doblaje con IA que traducía y doblaba vídeos a varios idiomas con voces naturales ![De pago](https://img.shields.io/badge/-De_pago-8b949e?style=flat-square)
 - **[Rask AI](https://www.rask.ai)** — [reseña](https://bestofai.io/es/tools/rask-ai/) — Traducción y doblaje de vídeo con IA ![De pago](https://img.shields.io/badge/-De_pago-8b949e?style=flat-square)
-- *[Ver las 4 herramientas de Doblaje en bestofai.io →](https://bestofai.io/es/categories/dubbing/)*
+- *[Ver las 5 herramientas de Doblaje en bestofai.io →](https://bestofai.io/es/categories/dubbing/)*
 
 ---
 
@@ -1104,7 +1104,7 @@ Visita **[bestofai.io](https://bestofai.io/es/)** para ver el directorio interac
 - **[DaVinci Resolve](https://www.blackmagicdesign.com/products/davinciresolve)** — [reseña](https://bestofai.io/es/tools/davinci-resolve/) — Editor de vídeo con corrección de color de referencia en la industria ![Freemium](https://img.shields.io/badge/-Freemium-d29922?style=flat-square)
 - **[Avid Media Composer](https://www.avid.com/media-composer)** — [reseña](https://bestofai.io/es/tools/avid-media-composer/) — Software profesional de edición de vídeo, usado desde hace décadas en cine y televisión ![De pago](https://img.shields.io/badge/-De_pago-8b949e?style=flat-square)
 - **[CapCut](https://capcut.com)** — [reseña](https://bestofai.io/es/tools/capcut/) — App de edición de vídeo con IA para creadores ![Freemium](https://img.shields.io/badge/-Freemium-d29922?style=flat-square)
-- *[Ver las 28 herramientas de Editores de vídeo en bestofai.io →](https://bestofai.io/es/categories/video-editor/)*
+- *[Ver las 29 herramientas de Editores de vídeo en bestofai.io →](https://bestofai.io/es/categories/video-editor/)*
 
 ---
 
@@ -1272,7 +1272,7 @@ Visita **[bestofai.io](https://bestofai.io/es/)** para ver el directorio interac
 - **[D-ID](https://d-id.com)** — [reseña](https://bestofai.io/es/tools/d-id/) — Plataforma de generación de vídeo con IA de personas hablando ![De pago](https://img.shields.io/badge/-De_pago-8b949e?style=flat-square)
 - **[HeyGen](https://heygen.com)** — [reseña](https://bestofai.io/es/tools/heygen/) — Avatares parlantes y generación de vídeo con IA ![De pago](https://img.shields.io/badge/-De_pago-8b949e?style=flat-square)
 - **[Elai.io](https://elai.io)** — [reseña](https://bestofai.io/es/tools/elai/) — Generador de vídeos con avatares de IA para contenido de formación ![De pago](https://img.shields.io/badge/-De_pago-8b949e?style=flat-square)
-- *[Ver las 10 herramientas de Generadores de avatares parlantes en bestofai.io →](https://bestofai.io/es/categories/talking-avatar-generator/)*
+- *[Ver las 11 herramientas de Generadores de avatares parlantes en bestofai.io →](https://bestofai.io/es/categories/talking-avatar-generator/)*
 
 ---
 
@@ -1308,7 +1308,7 @@ Visita **[bestofai.io](https://bestofai.io/es/)** para ver el directorio interac
 - **[Runway](https://runwayml.com)** — [reseña](https://bestofai.io/es/tools/runway/) — Plataforma de edición y generación de vídeo con IA ![Freemium](https://img.shields.io/badge/-Freemium-d29922?style=flat-square)
 - **[Sora](https://openai.com/sora)** — [reseña](https://bestofai.io/es/tools/sora/) — Modelo y app de texto a vídeo de OpenAI, descontinuados ![De pago](https://img.shields.io/badge/-De_pago-8b949e?style=flat-square)
 - **[Kling AI](https://klingai.com)** — [reseña](https://bestofai.io/es/tools/kling-ai/) — Generación de vídeo con IA de alta calidad de Kuaishou ![Freemium](https://img.shields.io/badge/-Freemium-d29922?style=flat-square)
-- *[Ver las 48 herramientas de Generadores de vídeo en bestofai.io →](https://bestofai.io/es/categories/video-generator/)*
+- *[Ver las 51 herramientas de Generadores de vídeo en bestofai.io →](https://bestofai.io/es/categories/video-generator/)*
 
 ---
 

@@ -7,7 +7,7 @@
 > Outils d'IA choisis à la main, sans remplissage ni applications médiocres. Chacun est retenu pour sa qualité, son innovation et son impact concret.
 
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
-[![Tools](https://img.shields.io/badge/tools-2248-f97316?style=flat-square)](https://github.com/best-of-ai/best-of-ai)
+[![Tools](https://img.shields.io/badge/tools-2254-f97316?style=flat-square)](https://github.com/best-of-ai/best-of-ai)
 [![Categories](https://img.shields.io/badge/categories-143-f97316?style=flat-square)](https://github.com/best-of-ai/best-of-ai)
 [![License](https://img.shields.io/badge/license-MIT-green?style=flat-square)](LICENSE)
 
@@ -19,7 +19,7 @@
 
 ## Qu'est-ce que c'est ?
 
-**Best of AI** est un annuaire tenu par la communauté, avec les meilleurs outils d'IA dans 143 catégories. On suit plus de 2248 outils et on retient à la main ceux qui valent ton temps, pour que tu trouves ceux qui servent vraiment.
+**Best of AI** est un annuaire tenu par la communauté, avec les meilleurs outils d'IA dans 143 catégories. On suit plus de 2254 outils et on retient à la main ceux qui valent ton temps, pour que tu trouves ceux qui servent vraiment.
 
 Ce qui distingue cette liste :
 
@@ -79,7 +79,7 @@ Va sur **[bestofai.io](https://bestofai.io/fr/)** pour l'annuaire interactif com
   - [Assistants e-mail](#assistants-e-mail) (18)
   - [Assurance](#assurance) (7)
   - [Automatisation des flux de travail](#automatisation-des-flux-de-travail) (9)
-  - [Avatars parlants](#avatars-parlants) (10)
+  - [Avatars parlants](#avatars-parlants) (11)
   - [Bien-être](#bien-être) (6)
   - [Biotechnologie](#biotechnologie) (7)
   - [CRM](#crm) (18)
@@ -102,7 +102,7 @@ Va sur **[bestofai.io](https://bestofai.io/fr/)** pour l'annuaire interactif com
   - [Diagrammes](#diagrammes) (4)
   - [Documentation](#documentation) (5)
   - [Données synthétiques](#données-synthétiques) (3)
-  - [Doublage](#doublage) (4)
+  - [Doublage](#doublage) (5)
   - [Débogage](#débogage) (3)
   - [Découverte de médicaments](#découverte-de-médicaments) (5)
   - [E-commerce](#e-commerce) (25)
@@ -119,7 +119,7 @@ Va sur **[bestofai.io](https://bestofai.io/fr/)** pour l'annuaire interactif com
   - [Générateurs d'annonces](#générateurs-dannonces) (9)
   - [Générateurs de logos](#générateurs-de-logos) (5)
   - [Générateurs de mèmes](#générateurs-de-mèmes) (4)
-  - [Générateurs vidéo](#générateurs-vidéo) (48)
+  - [Générateurs vidéo](#générateurs-vidéo) (51)
   - [Génération d'images](#génération-dimages) (38)
   - [Génération de leads](#génération-de-leads) (10)
   - [Génération de musique](#génération-de-musique) (14)
@@ -174,7 +174,7 @@ Va sur **[bestofai.io](https://bestofai.io/fr/)** pour l'annuaire interactif com
   - [Vision par ordinateur](#vision-par-ordinateur) (15)
   - [Voyage](#voyage) (13)
   - [Web3](#web3) (10)
-  - [Éditeurs vidéo](#éditeurs-vidéo) (28)
+  - [Éditeurs vidéo](#éditeurs-vidéo) (29)
   - [Édition d'images](#édition-dimages) (35)
   - [Énergie](#énergie) (6)
   - [Étiquetage de données](#étiquetage-de-données) (6)
@@ -807,7 +807,7 @@ Va sur **[bestofai.io](https://bestofai.io/fr/)** pour l'annuaire interactif com
 - **[D-ID](https://d-id.com)** — [fiche](https://bestofai.io/fr/tools/d-id/) — Plateforme de génération de vidéos de têtes parlantes par IA ![Payant](https://img.shields.io/badge/-Payant-8b949e?style=flat-square)
 - **[HeyGen](https://heygen.com)** — [fiche](https://bestofai.io/fr/tools/heygen/) — Avatar parlant et génération vidéo par IA ![Payant](https://img.shields.io/badge/-Payant-8b949e?style=flat-square)
 - **[Elai.io](https://elai.io)** — [fiche](https://bestofai.io/fr/tools/elai/) — Générateur de vidéos d'avatars d'IA pour le contenu de formation ![Payant](https://img.shields.io/badge/-Payant-8b949e?style=flat-square)
-- *[Voir les 10 outils de Avatars parlants sur bestofai.io →](https://bestofai.io/fr/categories/talking-avatar-generator/)*
+- *[Voir les 11 outils de Avatars parlants sur bestofai.io →](https://bestofai.io/fr/categories/talking-avatar-generator/)*
 
 ---
 
@@ -1082,7 +1082,7 @@ Va sur **[bestofai.io](https://bestofai.io/fr/)** pour l'annuaire interactif com
 - **[Dubverse](https://dubverse.ai)** — [fiche](https://bestofai.io/fr/tools/dubverse/) — Plateforme de doublage vidéo par IA qui traduit et double du contenu dans plus de 30 langues ![Freemium](https://img.shields.io/badge/-Freemium-d29922?style=flat-square)
 - **[Papercup](https://www.papercup.com)** — [fiche](https://bestofai.io/fr/tools/papercup/) — Société de doublage par IA qui traduit et double des vidéos en plusieurs langues avec un rendu naturel... ![Payant](https://img.shields.io/badge/-Payant-8b949e?style=flat-square)
 - **[Rask AI](https://www.rask.ai)** — [fiche](https://bestofai.io/fr/tools/rask-ai/) — Traduction et doublage vidéo par IA ![Payant](https://img.shields.io/badge/-Payant-8b949e?style=flat-square)
-- *[Voir les 4 outils de Doublage sur bestofai.io →](https://bestofai.io/fr/categories/dubbing/)*
+- *[Voir les 5 outils de Doublage sur bestofai.io →](https://bestofai.io/fr/categories/dubbing/)*
 
 ---
 
@@ -1285,7 +1285,7 @@ Va sur **[bestofai.io](https://bestofai.io/fr/)** pour l'annuaire interactif com
 - **[Runway](https://runwayml.com)** — [fiche](https://bestofai.io/fr/tools/runway/) — Plateforme de montage et de génération vidéo par IA ![Freemium](https://img.shields.io/badge/-Freemium-d29922?style=flat-square)
 - **[Sora](https://openai.com/sora)** — [fiche](https://bestofai.io/fr/tools/sora/) — Modèle et app texte-vers-vidéo d'OpenAI, arrêtés ![Payant](https://img.shields.io/badge/-Payant-8b949e?style=flat-square)
 - **[Kling AI](https://klingai.com)** — [fiche](https://bestofai.io/fr/tools/kling-ai/) — Génération vidéo de haute qualité par IA, par Kuaishou ![Freemium](https://img.shields.io/badge/-Freemium-d29922?style=flat-square)
-- *[Voir les 48 outils de Générateurs vidéo sur bestofai.io →](https://bestofai.io/fr/categories/video-generator/)*
+- *[Voir les 51 outils de Générateurs vidéo sur bestofai.io →](https://bestofai.io/fr/categories/video-generator/)*
 
 ---
 
@@ -1940,7 +1940,7 @@ Va sur **[bestofai.io](https://bestofai.io/fr/)** pour l'annuaire interactif com
 - **[DaVinci Resolve](https://www.blackmagicdesign.com/products/davinciresolve)** — [fiche](https://bestofai.io/fr/tools/davinci-resolve/) — Éditeur vidéo avec un étalonnage couleur de référence ![Freemium](https://img.shields.io/badge/-Freemium-d29922?style=flat-square)
 - **[Avid Media Composer](https://www.avid.com/media-composer)** — [fiche](https://bestofai.io/fr/tools/avid-media-composer/) — Logiciel de montage vidéo professionnel, longtemps utilisé au cinéma et à la télé ![Payant](https://img.shields.io/badge/-Payant-8b949e?style=flat-square)
 - **[CapCut](https://capcut.com)** — [fiche](https://bestofai.io/fr/tools/capcut/) — App de montage vidéo avec IA pour les créateurs ![Freemium](https://img.shields.io/badge/-Freemium-d29922?style=flat-square)
-- *[Voir les 28 outils de Éditeurs vidéo sur bestofai.io →](https://bestofai.io/fr/categories/video-editor/)*
+- *[Voir les 29 outils de Éditeurs vidéo sur bestofai.io →](https://bestofai.io/fr/categories/video-editor/)*
 
 ---
 

@@ -7,7 +7,7 @@
 > Handverlesene KI-Tools, ohne Füllmaterial und mittelmäßige Apps. Jedes Tool wird nach Qualität, Innovation und praktischem Nutzen ausgewählt.
 
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
-[![Tools](https://img.shields.io/badge/tools-2248-f97316?style=flat-square)](https://github.com/best-of-ai/best-of-ai)
+[![Tools](https://img.shields.io/badge/tools-2254-f97316?style=flat-square)](https://github.com/best-of-ai/best-of-ai)
 [![Categories](https://img.shields.io/badge/categories-143-f97316?style=flat-square)](https://github.com/best-of-ai/best-of-ai)
 [![License](https://img.shields.io/badge/license-MIT-green?style=flat-square)](LICENSE)
 
@@ -19,7 +19,7 @@
 
 ## Was ist das?
 
-**Best of AI** ist ein kuratiertes, gemeinschaftlich gepflegtes Verzeichnis der besten KI-Tools aus 143 Kategorien. Wir beobachten mehr als 2248 Tools und wählen diejenigen aus, die deine Zeit wert sind.
+**Best of AI** ist ein kuratiertes, gemeinschaftlich gepflegtes Verzeichnis der besten KI-Tools aus 143 Kategorien. Wir beobachten mehr als 2254 Tools und wählen diejenigen aus, die deine Zeit wert sind.
 
 Was diese Liste auszeichnet:
 
@@ -153,11 +153,11 @@ Das vollständige interaktive Verzeichnis mit Suche, Filtern und ausführlichen 
   - [Soziale Medien](#soziale-medien) (27)
   - [Sportanalyse](#sportanalyse) (5)
   - [Sprachenlernen](#sprachenlernen) (11)
-  - [Sprechende Avatare](#sprechende-avatare) (10)
+  - [Sprechende Avatare](#sprechende-avatare) (11)
   - [Steuern und Buchhaltung](#steuern-und-buchhaltung) (13)
   - [Stimmenklonen](#stimmenklonen) (10)
   - [Stimmungsanalyse](#stimmungsanalyse) (3)
-  - [Synchronisation](#synchronisation) (4)
+  - [Synchronisation](#synchronisation) (5)
   - [Synthetische Daten](#synthetische-daten) (3)
   - [Telemedizin](#telemedizin) (3)
   - [Text-to-Speech](#text-to-speech) (13)
@@ -168,8 +168,8 @@ Das vollständige interaktive Verzeichnis mit Suche, Filtern und ausführlichen 
   - [Vertragsverwaltung](#vertragsverwaltung) (5)
   - [Vertrieb](#vertrieb) (27)
   - [Video-Untertitel](#video-untertitel) (6)
-  - [Videogenerierung](#videogenerierung) (48)
-  - [Videoschnitt](#videoschnitt) (28)
+  - [Videogenerierung](#videogenerierung) (51)
+  - [Videoschnitt](#videoschnitt) (29)
   - [Videoverbesserung](#videoverbesserung) (4)
   - [Web3](#web3) (10)
   - [Website-Baukästen](#website-baukästen) (8)
@@ -1691,7 +1691,7 @@ Das vollständige interaktive Verzeichnis mit Suche, Filtern und ausführlichen 
 - **[D-ID](https://d-id.com)** — [Eintrag](https://bestofai.io/de/tools/d-id/) — KI-Plattform zur Erstellung von Videos mit sprechenden Porträts ![Kostenpflichtig](https://img.shields.io/badge/-Kostenpflichtig-8b949e?style=flat-square)
 - **[HeyGen](https://heygen.com)** — [Eintrag](https://bestofai.io/de/tools/heygen/) — KI-Avatare und Videogenerierung mit sprechenden Personen ![Kostenpflichtig](https://img.shields.io/badge/-Kostenpflichtig-8b949e?style=flat-square)
 - **[Elai.io](https://elai.io)** — [Eintrag](https://bestofai.io/de/tools/elai/) — KI-Avatar-Videogenerator für Schulungsinhalte ![Kostenpflichtig](https://img.shields.io/badge/-Kostenpflichtig-8b949e?style=flat-square)
-- *[Alle 10 Sprechende Avatare-Tools auf bestofai.io ansehen →](https://bestofai.io/de/categories/talking-avatar-generator/)*
+- *[Alle 11 Sprechende Avatare-Tools auf bestofai.io ansehen →](https://bestofai.io/de/categories/talking-avatar-generator/)*
 
 ---
 
@@ -1738,7 +1738,7 @@ Das vollständige interaktive Verzeichnis mit Suche, Filtern und ausführlichen 
 - **[Dubverse](https://dubverse.ai)** — [Eintrag](https://bestofai.io/de/tools/dubverse/) — KI-Plattform für Video-Synchronisation in über 30 Sprachen bei passendem Timing ![Freemium](https://img.shields.io/badge/-Freemium-d29922?style=flat-square)
 - **[Papercup](https://www.papercup.com)** — [Eintrag](https://bestofai.io/de/tools/papercup/) — KI-Synchronisationsunternehmen, das Videos in mehrere Sprachen übersetzte und mit natürlichen Stimmen vertonte ![Kostenpflichtig](https://img.shields.io/badge/-Kostenpflichtig-8b949e?style=flat-square)
 - **[Rask AI](https://www.rask.ai)** — [Eintrag](https://bestofai.io/de/tools/rask-ai/) — KI-Übersetzung und Synchronisation von Videos ![Kostenpflichtig](https://img.shields.io/badge/-Kostenpflichtig-8b949e?style=flat-square)
-- *[Alle 4 Synchronisation-Tools auf bestofai.io ansehen →](https://bestofai.io/de/categories/dubbing/)*
+- *[Alle 5 Synchronisation-Tools auf bestofai.io ansehen →](https://bestofai.io/de/categories/dubbing/)*
 
 ---
 
@@ -1868,7 +1868,7 @@ Das vollständige interaktive Verzeichnis mit Suche, Filtern und ausführlichen 
 - **[Runway](https://runwayml.com)** — [Eintrag](https://bestofai.io/de/tools/runway/) — KI-Plattform zur Videobearbeitung und -generierung ![Freemium](https://img.shields.io/badge/-Freemium-d29922?style=flat-square)
 - **[Sora](https://openai.com/sora)** — [Eintrag](https://bestofai.io/de/tools/sora/) — Eingestelltes Text-zu-Video-Modell und App von OpenAI ![Kostenpflichtig](https://img.shields.io/badge/-Kostenpflichtig-8b949e?style=flat-square)
 - **[Kling AI](https://klingai.com)** — [Eintrag](https://bestofai.io/de/tools/kling-ai/) — Hochwertige KI-Videogenerierung von Kuaishou ![Freemium](https://img.shields.io/badge/-Freemium-d29922?style=flat-square)
-- *[Alle 48 Videogenerierung-Tools auf bestofai.io ansehen →](https://bestofai.io/de/categories/video-generator/)*
+- *[Alle 51 Videogenerierung-Tools auf bestofai.io ansehen →](https://bestofai.io/de/categories/video-generator/)*
 
 ---
 
@@ -1880,7 +1880,7 @@ Das vollständige interaktive Verzeichnis mit Suche, Filtern und ausführlichen 
 - **[DaVinci Resolve](https://www.blackmagicdesign.com/products/davinciresolve)** — [Eintrag](https://bestofai.io/de/tools/davinci-resolve/) — Videoeditor mit branchenüblicher Farbkorrektur ![Freemium](https://img.shields.io/badge/-Freemium-d29922?style=flat-square)
 - **[Avid Media Composer](https://www.avid.com/media-composer)** — [Eintrag](https://bestofai.io/de/tools/avid-media-composer/) — Professionelle Videoschnittsoftware für Film und Fernsehen ![Kostenpflichtig](https://img.shields.io/badge/-Kostenpflichtig-8b949e?style=flat-square)
 - **[CapCut](https://capcut.com)** — [Eintrag](https://bestofai.io/de/tools/capcut/) — KI-gestützte Videobearbeitungs-App für Kreative ![Freemium](https://img.shields.io/badge/-Freemium-d29922?style=flat-square)
-- *[Alle 28 Videoschnitt-Tools auf bestofai.io ansehen →](https://bestofai.io/de/categories/video-editor/)*
+- *[Alle 29 Videoschnitt-Tools auf bestofai.io ansehen →](https://bestofai.io/de/categories/video-editor/)*
 
 ---
 
