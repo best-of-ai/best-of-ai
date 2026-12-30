@@ -4,4 +4,5 @@ name: 'Databricks'
 company: 'databricks'
 list_kind: 'models'
 url: '/ja/companies/databricks/models/'
+i18n_source: '3302ec3d6121'
 ---

@@ -29,7 +29,7 @@ tags:
 - enhancement
 - manipulation
 - image_based
-i18n_source: a70380f853e6
+i18n_source: 'a70380f853e6'
 ---
 
 Perfect Corp desenvolve ferramentas de IA e realidade aumentada para beleza e moda. Sua análise de pele examina uma selfie, avalia aspectos que preocupam e recomenda produtos; o teste virtual mostra maquiagem, cor de cabelo e acessórios no rosto da pessoa em tempo real.

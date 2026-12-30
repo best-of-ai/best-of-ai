@@ -4,4 +4,5 @@ name: 'Reflection AI'
 company: 'reflection-ai'
 list_kind: 'models'
 url: '/ja/companies/reflection-ai/models/'
+i18n_source: '9a130f3787bd'
 ---

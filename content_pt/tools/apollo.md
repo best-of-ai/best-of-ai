@@ -23,6 +23,8 @@ alternatives:
 - outreach
 - salesloft
 - instantly
+- alsona
+- hicreator
 date: '2025-09-21'
 tags:
 - sales
@@ -35,7 +37,7 @@ tags:
 - closing
 - forecasting
 - customizable
-i18n_source: 'dbd658020428'
+i18n_source: '5ae23f79ed62'
 ---
 A Apollo é uma das ferramentas mais usadas em vendas outbound. Seu núcleo é um banco pesquisável de contatos e empresas, filtrável por cargo, setor, tamanho da empresa, localização, tecnologias utilizadas e outros critérios. Você exporta os resultados ou os adiciona a sequências, e a Apollo fornece e-mails e telefones. Startups e pequenas equipes de vendas gostam de reunir dados e prospecção em um produto acessível.
 

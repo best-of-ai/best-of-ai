@@ -4,4 +4,5 @@ name: 'deepset'
 company: 'haystack-deepset'
 list_kind: 'tools'
 url: '/ja/companies/haystack-deepset/tools/'
+i18n_source: 'a9da0ae0c18a'
 ---

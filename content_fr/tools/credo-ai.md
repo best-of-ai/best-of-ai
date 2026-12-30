@@ -5,6 +5,7 @@ subtitle: "Plateforme de gouvernance de l'IA pour le risque, les politiques et l
 slug: 'credo-ai'
 description: "Credo AI est une plateforme de gouvernance qui aide les organisations à suivre les systèmes d'IA, à évaluer le risque et à documenter la conformité. Elle rattache les projets à des cadres comme le règlement européen sur l'IA et le NIST AI RMF."
 website: 'https://www.credo.ai'
+company: 'credo-ai'
 logo_url: ''
 category: 'compliance'
 category_name: "Conformité"
@@ -17,7 +18,7 @@ alternatives:
   - giskard
 date: '2026-11-08'
 tags: [ai_powered, intelligent, platform, tool, service, solution, saas, online]
-i18n_source: '16e904c801c8'
+i18n_source: 'f757eb92b725'
 ---
 
 Les équipes enregistrent des cas d'usage d'IA, mènent des évaluations et rassemblent des preuves pour les revues et les audits. Des packs de politiques traduisent les règlements en contrôles que les équipes produit et juridiques peuvent suivre. Des rapports donnent aux dirigeants une trace de ce qui a été revu et approuvé.

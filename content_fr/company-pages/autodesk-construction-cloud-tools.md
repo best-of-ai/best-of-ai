@@ -4,4 +4,5 @@ name: 'Autodesk Construction Cloud'
 company: 'autodesk-construction-cloud'
 list_kind: 'tools'
 url: '/fr/companies/autodesk-construction-cloud/tools/'
+i18n_source: '8bd5a865095f'
 ---

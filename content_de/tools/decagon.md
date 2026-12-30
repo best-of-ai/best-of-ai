@@ -6,6 +6,7 @@ slug: decagon
 description: Decagon verkauft KI-Agenten, die Kundenanfragen per Chat, E-Mail und Telefon lösen. Supportteams legen ihr Verhalten
   in Regeln in natürlicher Sprache fest. Wenn der Agent eine Anfrage nicht abschließen kann, übergibt er sie an eine Person.
 website: https://decagon.ai
+company: decagon
 logo_url: ''
 category: customer-support
 category_name: Kundenservice
@@ -31,7 +32,7 @@ tags:
 - service
 - resolution
 - collaboration
-i18n_source: '9e3fa8ea9d6f'
+i18n_source: 'bfbe3a3d8f19'
 ---
 
 Decagon entwickelt KI-Agenten für den Kundenservice. Unternehmen verbinden den Dienst mit ihrem Helpcenter, ihren Richtlinien und internen Systemen. Der Agent beantwortet Fragen, sucht Bestellungen heraus, bearbeitet Rückerstattungen und ändert Kontoeinstellungen. Ziel ist, Anliegen zu lösen, statt Kund:innen nur auf Artikel zu verweisen.

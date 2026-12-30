@@ -5,6 +5,7 @@ subtitle: "Gestion des voyages et des notes de frais pour les grandes entreprise
 slug: 'sap-concur'
 description: "SAP Concur gère la réservation des voyages d'affaires, les notes de frais et la facturation, et c'est l'un des systèmes de notes de frais les plus utilisés dans les grandes entreprises. Il s'appuie sur l'automatisation et l'IA pour capturer les reçus, appliquer la politique et détecter les problèmes."
 website: 'https://www.concur.com'
+company: 'sap-ai'
 logo_url: ''
 category: 'finance'
 category_name: "Finance"
@@ -19,7 +20,7 @@ alternatives:
   - tipalti-ai
 date: '2026-11-05'
 tags: [finance, business, analytics, accounting, investment, financial_planning, budgeting, fintech, reporting, enterprise, voice_enabled]
-i18n_source: '026397b6f94e'
+i18n_source: '9f06e4ae319d'
 ---
 Concur est un pilier de la finance d'entreprise. Les employés réservent des voyages, capturent les reçus avec un téléphone et soumettent des notes de frais, qui passent par les validations puis dans les systèmes comptables. Les politiques s'appliquent automatiquement et signalent les dépenses hors politique, et les flux de cartes bancaires réduisent la saisie manuelle. Les équipes finance s'en servent pour maîtriser les coûts, rembourser les employés et répondre aux exigences d'audit.
 

@@ -8,6 +8,7 @@ description: A Hebbia é uma plataforma de IA para profissionais de finanças. O
   analisa vários documentos e empresas ao mesmo tempo usando documentos regulatórios
   e dados financeiros, e o Max atua como analista de IA para equipes de negócios.
 website: https://www.hebbia.com
+company: hebbia-ai
 logo_url: ''
 category: finance
 category_name: Finanças
@@ -30,7 +31,7 @@ tags:
 - reporting
 - collaboration
 - powerful
-i18n_source: '95f3ff10acea'
+i18n_source: 'ef588c39f2d5'
 ---
 
 A Hebbia foi criada para trabalhos cujas respostas estão em centenas de documentos. Investidores, banqueiros, advogados e consultores a usam para extrair e comparar informações de documentos regulatórios, contratos e dados financeiros, em vez de ler cada arquivo manualmente.

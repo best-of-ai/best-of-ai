@@ -22,6 +22,7 @@ alternatives:
 - monday
 - trello
 - notion
+- layerpx
 date: '2025-09-21'
 tags:
 - project_management
@@ -34,7 +35,7 @@ tags:
 - tracking
 - agile
 - fast
-i18n_source: '855f139214f0'
+i18n_source: '7e0f8972fecc'
 ---
 
 Linear ist ein Projektmanagement-Tool für Produkt- und Entwicklungsteams. Es soll ihnen nicht im Weg stehen: Seiten laden sofort, fast alles geht per Tastatur, und das Datenmodell ist auf die Softwareentwicklung zugeschnitten. Arbeit wird als Issues erfasst und in Zyklen (zeitlich begrenzten Sprints), Projekten und Initiativen organisiert. Roadmaps bieten den Überblick über längere Zeiträume. Viele Teams wechseln von Jira zu Linear, weil deutlich weniger Konfiguration gepflegt werden muss.

@@ -4,4 +4,5 @@ name: 'Andi'
 company: 'andi-search'
 list_kind: 'tools'
 url: '/fr/companies/andi-search/tools/'
+i18n_source: 'be22e0ad4ca9'
 ---

@@ -4,4 +4,5 @@ name: 'Kira Systems'
 company: 'kira-systems'
 list_kind: 'tools'
 url: '/fr/companies/kira-systems/tools/'
+i18n_source: '0b91ed187ad0'
 ---

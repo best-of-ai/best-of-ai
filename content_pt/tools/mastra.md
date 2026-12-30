@@ -8,6 +8,7 @@ description: Mastra é um framework de TypeScript de código aberto para criar a
   de linguagem, ferramentas e sistemas de memória e ajuda desenvolvedores a levar
   agentes para produção.
 website: https://mastra.ai
+company: mastra
 logo_url: ''
 category: devtools
 category_name: Ferramentas para desenvolvedores
@@ -35,7 +36,7 @@ tags:
 - open_source
 - integrations
 - model_based
-i18n_source: 4ee6191fa703
+i18n_source: '92a8ea648588'
 ---
 
 Mastra atende desenvolvedores de JavaScript e TypeScript que criam recursos de IA. Oferece componentes básicos: agentes que chamam ferramentas, fluxos de trabalho com etapas e ramificações, recuperação de informações em documentos, memória, avaliações e observabilidade. Desenvolvedores podem executá-lo localmente em um ambiente interativo para testar e depurar.

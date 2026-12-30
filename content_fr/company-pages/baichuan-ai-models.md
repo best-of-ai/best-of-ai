@@ -4,4 +4,5 @@ name: 'Baichuan AI'
 company: 'baichuan-ai'
 list_kind: 'models'
 url: '/fr/companies/baichuan-ai/models/'
+i18n_source: 'c7fcb8357e8b'
 ---

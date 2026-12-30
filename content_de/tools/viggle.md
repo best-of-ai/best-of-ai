@@ -17,9 +17,10 @@ alternatives:
   - runway-gen3
   - hailuo-ai
   - vidu
+  - aisma
 date: '2026-06-15'
 tags: [video_generation, creative, text_to_video, animation, production, ai_video, generative, short_form, clips, image_based]
-i18n_source: '46fab9af49a1'
+i18n_source: '7c3d79bb1359'
 ---
 
 Viggle machte Figurenanimation einfach zugänglich. Nutzer laden das Bild einer Figur, Person oder Meme-Figur hoch, wählen eine Bewegungsvorlage oder ein Referenzvideo und erhalten ein Video, in dem die Figur die Bewegung ausführt. Der physikbasierte Ansatz sorgt für glaubwürdige Bewegungen.

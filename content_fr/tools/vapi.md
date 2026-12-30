@@ -5,6 +5,7 @@ subtitle: "Plateforme d'IA vocale pour construire des apps d'agents téléphoniq
 slug: 'vapi'
 description: "Vapi est une plateforme pour développeurs qui sert à construire des agents d'IA vocale qui passent et reçoivent des appels. Elle gère la téléphonie, la reconnaissance vocale, les modèles de langage et la synthèse vocale avec une faible latence."
 website: 'https://vapi.ai'
+company: 'vapi'
 logo_url: ''
 category: 'devtools'
 category_name: 'Outils de développement'
@@ -17,9 +18,11 @@ alternatives:
   - synthflow
   - livekit
   - openai-realtime-api
+  - call-e
+  - agentcall
 date: '2025-09-21'
 tags: [developer_tools, code_generation, infrastructure, deployment, development, devops, ci_cd, cloud, api, customizable, integrations, voice_enabled]
-i18n_source: '0eeab5fa6c57'
+i18n_source: 'ce828937521e'
 ---
 
 Vapi gère les parties difficiles des agents vocaux. Les développeurs définissent un assistant avec un prompt et des outils, relient un numéro de téléphone, et Vapi orchestre la reconnaissance vocale, le modèle de langage et la synthèse vocale, avec la gestion des interruptions et des tours de parole. Le choix d'apporter son propre fournisseur permet de changer les composants.

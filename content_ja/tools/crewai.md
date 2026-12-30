@@ -21,9 +21,11 @@ alternatives:
   - dify
   - flowise
   - mastra
+  - switch-ai
+  - zots
 date: '2025-09-21'
 tags: [ai_agent, automation, autonomous, ai_assistants, agents, multi_agent, task_automation, orchestration, agentic, open_source, community_driven]
-i18n_source: '47c7e11a89ea'
+i18n_source: '8f6765d4c684'
 ---
 
 CrewAIは、チームというたとえを使います。リサーチャー、ライター、レビュアーのような役割を持つエージェントを作り、それぞれに目標とツール一式を渡し、タスクを割り当てます。エージェントは順番に、または並行して働き、結果を受け渡し、マネージャーが調整することもできます。この構造は、市場調査のレポートやコンテンツのパイプラインのように、別々の担当が扱うステップへ自然に分かれる作業に向いています。

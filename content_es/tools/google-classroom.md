@@ -5,6 +5,7 @@ subtitle: 'Herramienta gratuita de Google para gestionar el aula'
 slug: 'google-classroom'
 description: 'Google Classroom es una herramienta de gestión del aprendizaje para escuelas. El profesorado publica tareas, recoge los trabajos y da comentarios en un solo lugar.'
 website: 'https://classroom.google.com'
+company: 'google'
 logo_url: ''
 category: 'learning-tools'
 category_name: 'Herramientas de aprendizaje'
@@ -16,7 +17,7 @@ alternatives:
   - magicschool-ai
 date: '2026-11-08'
 tags: [education, learning, teaching, courses, training, tutoring, study, assessment, e_learning]
-i18n_source: '4c883d0b5ffc'
+i18n_source: '977c90698c9f'
 ---
 
 Los docentes crean clases, comparten materiales desde Drive y califican las entregas. El alumnado ve las fechas límite y entrega sus trabajos. En los planes educativos, las funciones de Gemini ayudan a redactar planes de clase y preguntas de examen.

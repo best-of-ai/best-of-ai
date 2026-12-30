@@ -5,6 +5,7 @@ subtitle: 'Tutor de idiomas con IA centrado en hablar en voz alta'
 slug: 'speak'
 description: 'Speak es una app para aprender idiomas centrada en hablar con un tutor de IA. Las lecciones te hacen conversar en distintas situaciones y recibir correcciones, y ofrece juegos de rol y un modo de práctica conversacional para inglés, español y otros idiomas.'
 website: 'https://www.speak.com'
+company: 'speak-language'
 logo_url: ''
 category: 'language-learning'
 category_name: 'Aprendizaje de idiomas'
@@ -20,7 +21,7 @@ alternatives:
   - memrise
 date: '2026-11-05'
 tags: [language_learning, education, languages, learning, multilingual, vocabulary, grammar, speaking, immersion, mobile_app]
-i18n_source: 'aaeca96d70af'
+i18n_source: '350a5f658150'
 ---
 
 Speak da prioridad a la práctica oral. En lugar de pulsar en ejercicios de vocabulario, hablas en voz alta en lecciones que simulan situaciones reales, como pedir comida, presentarte o hacer una entrevista de trabajo. La app te escucha, corrige la pronunciación y la gramática, y te invita a intentarlo de nuevo, de modo que ganas confianza al hablar, algo que muchas apps descuidan.

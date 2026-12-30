@@ -7,6 +7,7 @@ description: DaVinci Resolve ist der Videoeditor von Blackmagic Design mit integ
   Motion Graphics und Audiopostproduktion. Die leistungsfähige kostenlose Version wird durch eine kostenpflichtige Studio-Version
   mit weiteren KI-Werkzeugen ergänzt.
 website: https://www.blackmagicdesign.com/products/davinciresolve
+company: blackmagic-design
 logo_url: ''
 category: video-editor
 category_name: Videoschnitt
@@ -34,7 +35,7 @@ tags:
 - collaboration
 - free_tier
 - image_based
-i18n_source: '421d977752d5'
+i18n_source: '5b8134d91661'
 ---
 
 DaVinci Resolve begann als Farbkorrektursystem für Hollywood-Filme und wurde zu einer kompletten Postproduktionssuite. Es vereint Videoschnitt, die Color-Seite zur Farbkorrektur, Fusion für visuelle Effekte und Motion Graphics, Fairlight zum Mischen von Audio und eine Ausgabeseite für den Export. Da alles in einer Anwendung steckt, kann ein Projekt vom Schnitt über die Farbe bis zum Ton wechseln, ohne exportiert oder neu verknüpft zu werden. Resolve läuft unter Windows, macOS und Linux.

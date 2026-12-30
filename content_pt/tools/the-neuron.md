@@ -30,7 +30,7 @@ tags:
 - service
 - solution
 - saas
-i18n_source: dc105cea23c7
+i18n_source: 'dc105cea23c7'
 ---
 
 The Neuron é um e-mail gratuito para quem quer acompanhar IA sem formação técnica. Cada edição seleciona algumas notícias, explica-as em linguagem acessível e indica ferramentas que vale a pena experimentar. O tom é conversacional e evita jargão excessivo.

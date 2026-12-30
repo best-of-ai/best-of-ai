@@ -31,7 +31,7 @@ tags:
 - ai_writing
 - drafting
 - collaboration
-i18n_source: 0944e15313f7
+i18n_source: '0944e15313f7'
 ---
 
 Narrato ajuda equipes a gerenciar todo o processo de conteúdo. Um calendário editorial organiza as publicações, tarefas encaminham o trabalho a redatores e editores, e fluxos de aprovação acompanham o andamento. O redator com IA gera rascunhos, estruturas, publicações para redes sociais e textos de anúncios no estilo da equipe; ferramentas de SEO oferecem sugestões de palavras-chave e notas de otimização.

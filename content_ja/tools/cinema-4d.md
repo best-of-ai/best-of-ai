@@ -5,6 +5,7 @@ subtitle: 'モーショングラフィックスでよく使われるMaxonの3D�
 slug: 'cinema-4d'
 description: 'Cinema 4Dは、Maxonの3Dモデリング、アニメーション、レンダリングのソフトで、モーションデザイナーと視覚効果のアーティストによく使われます。取り組みやすい画面と、After Effectsなどとの密な連携で知られています。'
 website: 'https://www.maxon.net/en/cinema-4d'
+company: 'maxon'
 logo_url: ''
 category: '3d'
 category_name: '3D'
@@ -18,7 +19,7 @@ alternatives:
   - after-effects
 date: '2026-11-05'
 tags: [3d, design, creative, modeling, rendering, visualization, 3d_art, digital_art, sculpting, model_based]
-i18n_source: '32860dcaf48a'
+i18n_source: 'c58ab8da95dc'
 ---
 
 Cinema 4Dは、モーショングラフィックスの定番です。アーティストは物体をモデリングして動かし、タイトルシーケンス、製品のビジュアル、放送用グラフィックス、広告のための画像と動画をレンダリングします。多くの3Dソフトより学びやすく、画面の筋が通り、プロシージャルなツールが充実し、動作も安定している点が評価され、長い習得期間なしに3Dが必要なデザイナーに広まりました。

@@ -16,6 +16,7 @@ rank: 5
 alternatives:
 - poised
 - quantified-ai
+- oraton
 date: '2026-10-03'
 tags:
 - career
@@ -28,7 +29,7 @@ tags:
 - interview
 - hiring
 - collaboration
-i18n_source: 7391ad8787c7
+i18n_source: '5d14d240b1fe'
 ---
 Yoodli é um coach de fala com IA. O usuário grava a si mesmo ou pratica com um parceiro de simulação de IA, e a ferramenta analisa a apresentação: palavras de preenchimento, velocidade da fala, pausas e escolha de palavras. Em seguida, fornece um relatório com sugestões e tendências ao longo do tempo.
 

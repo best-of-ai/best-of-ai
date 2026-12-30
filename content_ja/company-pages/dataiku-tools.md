@@ -4,4 +4,5 @@ name: 'Dataiku'
 company: 'dataiku'
 list_kind: 'tools'
 url: '/ja/companies/dataiku/tools/'
+i18n_source: '144f6b9b95c4'
 ---

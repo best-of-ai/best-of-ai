@@ -17,9 +17,10 @@ alternatives:
   - helicone
   - braintrust
   - wandb-weave
+  - switch-ai
 date: '2026-06-15'
 tags: [developer_tools, code_generation, infrastructure, deployment, development, devops, ci_cd, cloud, api, integrations, easy_to_use]
-i18n_source: '9ef6ba960ae3'
+i18n_source: 'aaea080e2437'
 ---
 
 AgentOps traite un problème propre aux agents d'IA : ils prennent beaucoup de décisions, appellent des outils et enchaînent des requêtes de modèle, ce qui rend les échecs difficiles à comprendre. En ajoutant quelques lignes de code, les développeurs enregistrent chaque session d'agent, et la plateforme montre une timeline de prompts, de réponses du modèle, d'appels d'outils et d'erreurs. Une vue de relecture permet de suivre exactement ce que l'agent a fait, ce qui aide à voir pourquoi il a bouclé, halluciné, ou n'a pas fini.

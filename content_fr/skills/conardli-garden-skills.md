@@ -12,13 +12,13 @@ install: 'Install with the skills CLI through npx, or add the Claude Code plugin
 price: 'Free'
 open_source: true
 license: 'MIT'
-stars: 14676
-stars_this_week: 0
-stars_updated: '2026-11-08'
+stars: 17187
+stars_this_week: 240
+stars_updated: '2026-12-26'
 rank: 7
 date: '2026-11-08'
 tags: [design, video, frontend, image-generation]
-i18n_source: '46a100ac5f70'
+i18n_source: 'd33f4f4acc90'
 ---
 Ce dépôt regroupe les skills suivants :
 

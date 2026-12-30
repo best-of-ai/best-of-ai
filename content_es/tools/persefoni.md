@@ -5,6 +5,7 @@ subtitle: 'Plataforma de contabilidad de carbono e informes climáticos'
 slug: 'persefoni'
 description: 'Persefoni es una plataforma de contabilidad de carbono que mide las emisiones de alcance 1, 2 y 3 de una empresa y genera informes para reguladores e inversores. Incluye un asistente de IA para preguntas sobre contabilidad de carbono.'
 website: 'https://www.persefoni.com'
+company: 'persefoni'
 logo_url: ''
 category: 'climate'
 category_name: 'Clima'
@@ -19,7 +20,7 @@ alternatives:
   - climate-trace
 date: '2026-11-05'
 tags: [climate, environment, sustainability, emissions, green, carbon, renewable_energy, esg, net_zero]
-i18n_source: 'e0e1ec573c0a'
+i18n_source: '897eba8fb8b3'
 ---
 
 Persefoni ayuda a las empresas a calcular y reportar sus emisiones de gases de efecto invernadero. Recoge datos de facturas de energía, viajes, compras y proveedores, aplica factores de emisión y calcula los totales de emisiones directas, energía adquirida y emisiones de la cadena de valor. El sistema conserva un registro de auditoría para poder verificar las cifras.

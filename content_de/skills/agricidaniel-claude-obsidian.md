@@ -12,13 +12,13 @@ install: 'Clone the repo, run python3 scripts/claude-obsidian.py init to create 
 price: 'Free'
 open_source: true
 license: 'MIT'
-stars: 16143
-stars_this_week: 157
-stars_updated: '2026-11-04'
+stars: 17347
+stars_this_week: 122
+stars_updated: '2026-12-26'
 rank: 7
 date: '2026-11-04'
 tags: [obsidian, knowledge-management]
-i18n_source: '00ed212456fc'
+i18n_source: 'dbc8f0e6bf40'
 ---
 Dieses Repository bündelt folgende Skills:
 

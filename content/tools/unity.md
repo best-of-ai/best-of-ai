@@ -5,6 +5,7 @@ subtitle: 'Cross-platform game engine for 2D, 3D, and mobile games'
 slug: 'unity'
 description: 'Unity is a game engine used for mobile, PC, console, and XR projects. Developers use it for games and interactive 3D content.'
 website: 'https://unity.com'
+company: 'unity-technologies'
 logo_url: ''
 category: 'gaming'
 category_name: 'Gaming'
@@ -14,6 +15,7 @@ rank: 9
 alternatives:
   - unreal-engine
   - godot
+  - wanaka-studio
 date: '2026-11-08'
 tags: [gaming, creative, entertainment, games, interactive, game_development, procedural, npcs, immersive]
 ---

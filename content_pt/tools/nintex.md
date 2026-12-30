@@ -33,7 +33,7 @@ tags:
 - bots
 - orchestration
 - enterprise
-i18n_source: fc38e7f5350f
+i18n_source: 'fc38e7f5350f'
 ---
 
 Nintex ajuda organizações a digitalizar seus processos. Com um editor visual, analistas de negócios criam fluxos que encaminham solicitações, coletam aprovações, atualizam sistemas e enviam notificações; também criam formulários para iniciar esses fluxos. A ferramenta se integra ao Microsoft 365, SharePoint, Salesforce e muitos outros sistemas. Suas origens estão no ecossistema Microsoft, e muitos clientes automatizam processos no SharePoint.

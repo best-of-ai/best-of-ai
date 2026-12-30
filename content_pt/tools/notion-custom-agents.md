@@ -31,7 +31,7 @@ tags:
 - productivity
 - enterprise
 - agent
-i18n_source: bd608c5a7de0
+i18n_source: 'bd608c5a7de0'
 ---
 
 Agentes personalizados ampliam o Notion AI: em vez de apenas conversar com a ferramenta, a equipe pode deixá-la trabalhar por conta própria. A equipe configura um agente com instruções e o conteúdo que ele pode acessar e escolhe o que o acionará: um horário programado, um comentário em uma página, uma alteração no banco de dados, uma menção com @ ou mensagens em um canal público do Slack. Então o agente executa tarefas como classificar solicitações recebidas, compilar um relatório semanal, atualizar um rastreador ou responder a perguntas em um canal.

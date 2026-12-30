@@ -7,6 +7,7 @@ description: MetaHuman ist ein Framework von Epic Games zur Erstellung realistis
   Rigging und Gesichtsanimation. Mit MetaHuman Creator erstellst du Figuren, scannst Gesichter und animierst sie per Performance
   Capture für Unreal Engine.
 website: https://www.unrealengine.com/metahuman
+company: epic-games
 logo_url: ''
 category: character-design
 category_name: Figurendesign
@@ -28,7 +29,7 @@ tags:
 - service
 - solution
 - saas
-i18n_source: '7ed86c9596ff'
+i18n_source: '3b5b0ee59d71'
 ---
 
 MetaHuman machte hochwertige digitale Menschen für alle zugänglich. In MetaHuman Creator beginnst du mit Voreinstellungen und passt Gesichtszüge, Haut, Haare, Augen, Zähne und Kleidung an. Das Ergebnis ist eine vollständig geriggte Figur mit realistischen Details, die mit Unreal Engine funktioniert. Statt wochenlang zu modellieren und zu riggen, erstellen Studios und Hobbykreative in kurzer Zeit glaubwürdige Figuren.

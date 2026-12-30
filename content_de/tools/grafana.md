@@ -5,6 +5,7 @@ subtitle: 'Open-Source-Dashboards und Observability-Stack'
 slug: 'grafana'
 description: 'Grafana ist eine quelloffene Plattform zum Erstellen von Dashboards aus Metriken, Logs und Traces verschiedener Datenquellen. Grafana Labs bietet außerdem Grafana Cloud, einen gehosteten Observability-Dienst, und einen KI-Assistenten.'
 website: 'https://grafana.com'
+company: 'grafana-labs'
 logo_url: ''
 category: 'observability'
 category_name: 'Beobachtbarkeit'
@@ -19,7 +20,7 @@ alternatives:
   - better-stack
 date: '2026-11-05'
 tags: [open_source, cloud_based, analytics, community_driven, ai_powered, intelligent, platform, tool]
-i18n_source: 'dacb6f8df9d4'
+i18n_source: '42b55f3e0c3d'
 ---
 Grafana ist das Dashboard-Werkzeug, zu dem viele Engineering-Teams zuerst greifen. Es verbindet sich mit Datenquellen wie Prometheus, Loki, Elasticsearch, PostgreSQL und Cloud-Monitoring-Diensten. Teams können damit Panels und Dashboards für Zeitreihendaten erstellen und Warnmeldungen einrichten, die bei Problemen benachrichtigen. Da Grafana selbst keine Daten speichert, kann es auf bereits vorhandenen Daten aufbauen – ein wichtiger Grund für die weite Verbreitung.
 

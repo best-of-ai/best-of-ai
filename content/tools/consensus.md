@@ -20,6 +20,7 @@ alternatives:
   - semantic-scholar
   - research-rabbit
   - litmaps
+  - lenz
 date: '2025-09-21'
 tags: [research, education, academic, papers, scholars, literature, citations, peer_review, university, powerful]
 ---

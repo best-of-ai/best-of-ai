@@ -33,7 +33,7 @@ tags:
 - service
 - solution
 - saas
-i18n_source: 0f6f53c48d8d
+i18n_source: '0f6f53c48d8d'
 ---
 
 Ready Player Me permitia levar o mesmo avatar a muitos aplicativos. A pessoa tirava uma selfie ou criava um personagem na ferramenta, personalizava roupas e cabelo e recebia um avatar 3D compatível com uma rede crescente de jogos, plataformas sociais e mundos de realidade virtual. Para desenvolvedores, um SDK e ferramentas web facilitavam adicionar avatares sem criar um editor de personagens do zero, com suporte a mecanismos como Unity e Unreal.

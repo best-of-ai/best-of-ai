@@ -22,6 +22,7 @@ alternatives:
 - perplexity-computer
 - openclaw
 - multion
+- mira-ai
 date: '2025-09-21'
 tags:
 - ai_agent
@@ -34,7 +35,7 @@ tags:
 - orchestration
 - agentic
 - cloud_based
-i18n_source: 'b3e59e6e8321'
+i18n_source: '1b0073198ced'
 ---
 
 Manus machte als Agent auf sich aufmerksam, der ganze Aufgaben erledigt, statt nur Fragen zu beantworten. Du beschreibst ein Ziel – etwa einen Markt zu recherchieren, Produkte zu vergleichen, eine kleine Website zu erstellen oder eine Tabelle zu analysieren – und Manus plant die Arbeit, öffnet einen Browser, schreibt und führt Code in seiner Cloud-Umgebung aus und erstellt Ergebnisse wie Berichte, Präsentationen und Dateien. Du kannst die Arbeit verfolgen, bei Bedarf eingreifen und Manus anschließend im Hintergrund weiterarbeiten lassen.

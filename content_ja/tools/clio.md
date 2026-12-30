@@ -5,6 +5,7 @@ subtitle: '法律事務所向けの業務管理ソフト'
 slug: 'clio'
 description: 'Clioは、案件管理、時間記録、請求、クライアントの受付、決済を扱う法律事務所向けのクラウドソフトです。Clio DuoはそのAIアシスタントで、会社は法律調査と文書作成にも範囲を広げています。'
 website: 'https://www.clio.com'
+company: 'clio'
 logo_url: ''
 category: 'legal-assistants'
 category_name: '法律アシスタント'
@@ -18,7 +19,7 @@ alternatives:
   - legora
 date: '2026-11-05'
 tags: [legal, document_ai, business, contracts, compliance, law, legal_research, due_diligence, drafting]
-i18n_source: 'b878a5627aae'
+i18n_source: '0c877e4d0eb2'
 ---
 
 Clioは、小規模から中規模の法律事務所向けの業務管理システムです。案件、連絡先、文書、予定、連絡を1か所にまとめ、請求可能な時間を記録し、請求書を作り、信託会計とオンライン請求で支払いを受け付けます。クライアント受付の機能は、新しい問い合わせと利益相反の確認を取り込み、クライアントポータルでは文書とメッセージを安全に確認できます。多くの事務所では、表計算と別々のアプリを組み合わせた運用の代わりになります。

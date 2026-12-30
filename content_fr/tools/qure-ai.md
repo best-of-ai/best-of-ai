@@ -5,6 +5,7 @@ subtitle: 'IA pour l''interprétation des radios thoraciques et des scanners cé
 slug: 'qure-ai'
 description: 'Qure.ai construit un logiciel de deep learning qui signale des anomalies sur les radios thoraciques et les scanners cérébraux, dont la tuberculose, les nodules pulmonaires et les hémorragies cérébrales. Il est déployé dans des hôpitaux et des programmes de dépistage dans de nombreux pays.'
 website: 'https://www.qure.ai'
+company: 'qure-ai'
 logo_url: ''
 category: 'medical-imaging'
 category_name: 'Imagerie médicale'
@@ -19,7 +20,7 @@ alternatives:
   - arterys
 date: '2026-11-05'
 tags: [machine_learning, ai_powered, intelligent, platform, tool, service, solution, saas]
-i18n_source: '0b9d1cd0591f'
+i18n_source: '82105dc823e7'
 ---
 
 Qure.ai fabrique des outils d'IA pour la radiologie. Son logiciel lit des images médicales et met en évidence des anomalies suspectées, comme des signes de tuberculose ou de pneumonie sur une radio thoracique, ou une hémorragie sur un scanner cérébral. Il renvoie une image annotée et un court résumé, pour que radiologues et cliniciens puissent prioriser les cas urgents.

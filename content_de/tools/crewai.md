@@ -23,6 +23,8 @@ alternatives:
 - dify
 - flowise
 - mastra
+- switch-ai
+- zots
 date: '2025-09-21'
 tags:
 - ai_agent
@@ -36,7 +38,7 @@ tags:
 - agentic
 - open_source
 - community_driven
-i18n_source: '47c7e11a89ea'
+i18n_source: '8f6765d4c684'
 ---
 
 CrewAI nutzt das Bild eines Teams. Du erstellst Agenten mit bestimmten Rollen wie Recherche, Schreiben und Überprüfen, gibst jedem ein Ziel und Werkzeuge und weist Aufgaben zu. Die Agenten arbeiten nacheinander oder parallel und geben Ergebnisse untereinander weiter. Ein Manager kann sie koordinieren. Diese Struktur eignet sich für Aufgaben, die sich natürlich in Schritte aufteilen lassen, die verschiedene Fachleute übernehmen, etwa Marktberichte oder Content-Abläufe.

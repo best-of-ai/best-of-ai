@@ -26,7 +26,7 @@ tags:
 - service
 - solution
 - saas
-i18n_source: 41e0e58412df
+i18n_source: '41e0e58412df'
 ---
 A edição Landmark acrescenta ferramentas para modelagem de terrenos, bibliotecas de plantas e irrigação. Os usuários podem gerar desenhos, renderizações e cronogramas a partir do mesmo modelo. O programa funciona em Windows e macOS.
 

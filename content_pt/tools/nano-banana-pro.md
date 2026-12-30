@@ -38,7 +38,7 @@ tags:
 - image_based
 - model_based
 - fast
-i18n_source: b1d2774220b5
+i18n_source: 'b1d2774220b5'
 ---
 
 Nano Banana é o nome dado pelo Google ao seu modelo de imagens baseado no Gemini, e a versão Pro busca oferecer qualidade superior. Usuários descrevem uma imagem ou pedem a edição de uma foto, por exemplo, trocar o fundo ou combinar elementos; o modelo gera um resultado que mantém pessoas e objetos consistentes.

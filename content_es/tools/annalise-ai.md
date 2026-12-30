@@ -5,6 +5,7 @@ subtitle: 'IA de hallazgos múltiples para la lectura de radiografías de tórax
 slug: 'annalise-ai'
 description: 'Annalise.ai detecta numerosos hallazgos en radiografías de tórax y TC cerebrales sin contraste con un único modelo, y se los señala al radiólogo. Cuenta con varias autorizaciones de la FDA.'
 website: 'https://annalise.ai'
+company: 'harrison-ai'
 logo_url: ''
 category: 'medical-imaging'
 category_name: 'Imagen médica'
@@ -16,7 +17,7 @@ alternatives:
   - lunit-ai
 date: '2026-11-08'
 tags: [image_based, ai_powered, intelligent, platform, tool, service, solution, saas]
-i18n_source: '8acda82244d3'
+i18n_source: '32088cee8f98'
 ---
 
 Annalise.ai desarrolla IA para radiología que busca muchos hallazgos a la vez, en lugar de una sola afección por algoritmo. Su producto de radiografía de tórax cubre una larga lista de anomalías, y su producto de TC cerebral se centra en hallazgos urgentes como las hemorragias.

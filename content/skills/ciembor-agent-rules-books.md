@@ -12,9 +12,9 @@ install: 'Run npx skills add ciembor/agent-rules-books --all, or --list to see t
 price: 'Free'
 open_source: true
 license: 'MIT'
-stars: 3221
-stars_this_week: 0
-stars_updated: '2026-11-08'
+stars: 3579
+stars_this_week: 45
+stars_updated: '2026-12-26'
 rank: 5
 date: '2026-11-08'
 tags: [clean-code, architecture, refactoring, agents-md]

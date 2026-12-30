@@ -38,7 +38,7 @@ tags:
 - enterprise
 - free_tier
 - model_based
-i18n_source: a057bef853a6
+i18n_source: 'a057bef853a6'
 ---
 
 Pinecone oferece a camada de armazenamento e busca para aplicativos que trabalham com embeddings, representações numéricas de texto, imagens ou outros dados. Um desenvolvedor converte documentos em vetores, armazena-os no Pinecone e depois recupera os mais próximos em significado de uma consulta. Esse padrão alimenta geração aumentada por recuperação, em que um modelo de linguagem responde usando trechos armazenados relevantes, além de sistemas de busca semântica e recomendação.

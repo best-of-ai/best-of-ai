@@ -5,6 +5,7 @@ subtitle: 'Execute modelos de linguagem grandes localmente no seu próprio compu
 slug: 'ollama'
 description: 'O Ollama é uma ferramenta gratuita para executar modelos de linguagem grandes e abertos no próprio computador. Ele baixa modelos com um comando simples, oferece uma API local e funciona em macOS, Windows e Linux, com uma biblioteca de modelos crescente e um aplicativo para desktop.'
 website: 'https://ollama.com'
+company: 'ollama'
 logo_url: ''
 category: 'devtools'
 category_name: 'Ferramentas para desenvolvedores'
@@ -19,7 +20,7 @@ alternatives:
   - gpt4all
 date: '2025-09-21'
 tags: [developer_tools, code_generation, infrastructure, deployment, development, devops, ci_cd, cloud, api, open_source, api_available, cloud_based]
-i18n_source: '21ceed14b466'
+i18n_source: 'a124e8ca8606'
 ---
 
 O Ollama tornou simples executar IA localmente. Você o instala, executa um comando como ollama run com o nome de um modelo, e ele baixa o modelo e inicia um chat no terminal. A ferramenta cuida de detalhes de quantização e aceleração por GPU, permitindo executar modelos como Llama, Mistral, Gemma, Qwen e muitos outros em laptops e desktops comuns. Tudo permanece na sua máquina, garantindo privacidade e funcionamento offline.

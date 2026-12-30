@@ -35,7 +35,7 @@ tags:
 - accuracy
 - real_time
 - voice_enabled
-i18n_source: 7ae81d2b9752
+i18n_source: '7ae81d2b9752'
 ---
 
 Sonix se concentra em transcrição automática rápida e precisa com um editor refinado. Você envia um arquivo ou conecta uma fonte e recebe uma transcrição com marcações de tempo e identificação de falantes. É possível editá-la enquanto escuta; o texto fica destacado à medida que o áudio toca. Há suporte a mais de quarenta idiomas e tradução de transcrições para muitos outros. Jornalistas, pesquisadores, podcasters e produtores de vídeo usam a ferramenta para transformar gravações em textos pesquisáveis.

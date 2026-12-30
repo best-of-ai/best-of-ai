@@ -30,7 +30,7 @@ tags:
 - reminders
 - smart
 - collaboration
-i18n_source: 8922b98b53ad
+i18n_source: '8922b98b53ad'
 ---
 Zetik é um assistente pessoal de pesquisa. O usuário escolhe temas, e o sistema monitora vários tipos de fonte, classifica o que importa e entrega um resumo conciso, permitindo acompanhar as novidades sem percorrer todos os feeds. A proposta é destacar informações relevantes em fontes difíceis de acompanhar manualmente.
 

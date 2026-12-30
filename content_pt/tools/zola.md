@@ -26,7 +26,7 @@ tags:
 - solution
 - saas
 - online
-i18n_source: 0d4504abbf79
+i18n_source: '0d4504abbf79'
 ---
 Casais criam um site, gerenciam confirmações de presença e recebem presentes. Organizadores e fotógrafos podem anunciar serviços no diretório de fornecedores. Recursos de IA ajudam a escrever votos e discursos.
 

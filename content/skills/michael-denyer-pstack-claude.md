@@ -12,10 +12,10 @@ install: 'For Claude Code run /plugin marketplace add michael-denyer/pstack-clau
 price: 'Free'
 open_source: true
 license: 'MIT'
-stars: 4137
-stars_this_week: 0
-stars_updated: '2026-11-08'
-rank: 5
+stars: 5884
+stars_this_week: 146
+stars_updated: '2026-12-26'
+rank: 6
 date: '2026-11-08'
 tags: [workflows, pstack, ports, agents]
 ---

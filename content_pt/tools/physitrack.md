@@ -27,7 +27,7 @@ tags:
 - patient
 - ehr
 - telemedicine
-i18n_source: 29e7b9027597
+i18n_source: '29e7b9027597'
 ---
 
 Terapeutas selecionam exercícios, definem séries e repetições e enviam o programa. Pacientes registram a conclusão e a dor, e os terapeutas acompanham a adesão. A ferramenta também oferece teleatendimento e medidas de resultados.

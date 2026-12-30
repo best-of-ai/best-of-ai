@@ -36,7 +36,7 @@ tags:
 - collaboration
 - powerful
 - versatile
-i18n_source: 9e2561975cbc
+i18n_source: '9e2561975cbc'
 ---
 
 Notion funciona como um conjunto de blocos de construção. Uma equipe pode criar uma wiki da empresa, um rastreador de projetos com visualização em quadro, um roteiro de produto, um banco de dados de atas de reunião e um site de documentação, tudo no mesmo espaço de trabalho com permissões e comentários. Bancos de dados são centrais: os mesmos registros podem ser vistos como tabela, quadro, calendário ou linha do tempo e vinculados a outros bancos, permitindo criar sistemas personalizados sem código.

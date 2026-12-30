@@ -12,9 +12,9 @@ install: 'Run the quick-install script from the README, restart Claude Code, the
 price: 'Free'
 open_source: true
 license: 'MIT'
-stars: 5217
-stars_this_week: 0
-stars_updated: '2026-11-08'
+stars: 5801
+stars_this_week: 65
+stars_updated: '2026-12-26'
 rank: 6
 date: '2026-11-08'
 tags: [obsidian, memory, second-brain, markdown]

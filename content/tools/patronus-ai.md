@@ -5,6 +5,7 @@ subtitle: 'AI evaluation and safety testing platform for LLM applications'
 slug: 'patronus-ai'
 description: 'Patronus AI is an automated evaluation platform that tests, red-teams, and monitors language model applications for accuracy, hallucination, toxicity, and compliance. It offers pre-built and custom evaluators.'
 website: 'https://patronus.ai'
+company: 'patronus-ai'
 logo_url: ''
 category: 'devtools'
 category_name: 'DevTools'
@@ -19,6 +20,7 @@ alternatives:
   - langfuse
   - arize
   - evidently-ai
+  - plurai
 date: '2025-06-15'
 tags: [developer_tools, code_generation, infrastructure, deployment, development, devops, ci_cd, cloud, api, collaboration, customizable, model_based]
 ---

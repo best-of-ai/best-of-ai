@@ -16,9 +16,10 @@ alternatives:
   - echowrite
   - mosmos
   - whisper
+  - styletyper
 date: '2025-01-01'
 tags: [transcription, speech_to_text, audio, text, conversion, captions, subtitles, accuracy, real_time, voice_enabled, training, fast]
-i18n_source: '3c83c96ae64a'
+i18n_source: 'd07211311d4f'
 ---
 
 Voicetype AIを使うと、入力の代わりに話せます。ホットキーを押したまま話すと、使用中のアプリにテキストが現れ、句読点と書式は自動で整います。メール、ドキュメント、チャット、コードエディタで使えます。

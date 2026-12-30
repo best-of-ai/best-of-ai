@@ -34,7 +34,7 @@ tags:
 - contacts
 - deals
 - customer_data
-i18n_source: 2eab4eafc55d
+i18n_source: '2eab4eafc55d'
 ---
 Zoho CRM cobre o trabalho habitual de vendas: acompanhar leads e contatos, gerenciar negócios em um funil, registrar chamadas e e-mails e prever a receita. Oferece suporte a vários canais, incluindo telefone, e-mail, chat ao vivo e redes sociais, e permite criar módulos e campos personalizados para refletir o processo de vendas real da empresa. Regras de fluxo de trabalho, atribuição e blueprints mantêm um processo de vendas consistente sem acompanhamento manual.
 

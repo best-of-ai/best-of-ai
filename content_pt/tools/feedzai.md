@@ -7,6 +7,7 @@ description: A Feedzai é uma plataforma de gestão de riscos que usa aprendizad
   máquina para detectar fraudes e crimes financeiros em transações bancárias, de cartões
   e pagamentos enquanto acontecem. Os modelos avaliam cada transação em milissegundos.
 website: https://www.feedzai.com
+company: feedzai
 logo_url: ''
 category: fintech
 category_name: Fintech
@@ -28,7 +29,7 @@ tags:
 - tool
 - service
 - solution
-i18n_source: '28edff0b2509'
+i18n_source: '9fb4994009ce'
 ---
 
 A Feedzai oferece detecção de fraudes em tempo real para bancos, emissores de cartões e empresas de pagamento. Seus modelos analisam cada transação junto com o comportamento do cliente e do dispositivo e decidem em milissegundos se devem aprová-la, bloqueá-la ou encaminhá-la para revisão. Detectar rapidamente invasões de contas, fraudes com cartões e golpes limita as perdas.

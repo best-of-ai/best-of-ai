@@ -4,4 +4,5 @@ name: 'Shortwave'
 company: 'shortwave'
 list_kind: 'tools'
 url: '/fr/companies/shortwave/tools/'
+i18n_source: 'd757a575d65b'
 ---

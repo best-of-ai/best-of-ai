@@ -5,6 +5,7 @@ subtitle: 'KI-gestützte Betrugserkennung und Risikomanagement'
 slug: 'feedzai'
 description: 'Feedzai nutzt maschinelles Lernen, um Betrug und Finanzkriminalität in Bank-, Karten- und Zahlungsvorgängen in Echtzeit zu erkennen. Modelle bewerten jede Transaktion innerhalb von Millisekunden.'
 website: 'https://www.feedzai.com'
+company: 'feedzai'
 logo_url: ''
 category: 'fintech'
 category_name: 'FinTech'
@@ -18,7 +19,7 @@ alternatives:
   - persona
 date: '2025-09-21'
 tags: [machine_learning, model_based, ai_powered, intelligent, platform, tool, service, solution]
-i18n_source: '28edff0b2509'
+i18n_source: '9fb4994009ce'
 ---
 
 Feedzai erkennt Betrug in Echtzeit für Banken, Kartenanbieter und Zahlungsunternehmen. Modelle betrachten Transaktionen zusammen mit Kunden- und Geräteverhalten und entscheiden binnen Millisekunden, ob sie freigegeben, blockiert oder geprüft werden sollen. So lassen sich Kontoübernahmen, Kartenbetrug und Betrugsmaschen schnell eindämmen.

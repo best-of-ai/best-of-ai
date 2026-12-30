@@ -19,6 +19,7 @@ alternatives:
 - helicone
 - braintrust
 - wandb-weave
+- switch-ai
 date: '2026-06-15'
 tags:
 - developer_tools
@@ -32,7 +33,7 @@ tags:
 - api
 - integrations
 - easy_to_use
-i18n_source: '9ef6ba960ae3'
+i18n_source: 'aaea080e2437'
 ---
 
 AgentOps adressiert ein Problem von KI-Agenten: Sie treffen viele Entscheidungen, rufen Werkzeuge auf und verketten Modellanfragen. Dadurch sind Fehler schwer nachzuvollziehen. Mit wenigen Codezeilen können Entwickler:innen jede Agentensitzung aufzeichnen. Die Plattform zeigt den zeitlichen Ablauf von Prompts, Modellantworten, Werkzeugaufrufen und Fehlern. In einer Wiedergabe lässt sich genau nachvollziehen, was der Agent getan hat und warum er sich möglicherweise in einer Schleife verfing, halluzinierte oder die Aufgabe nicht abschloss.

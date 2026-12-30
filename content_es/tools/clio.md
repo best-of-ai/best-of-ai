@@ -5,6 +5,7 @@ subtitle: 'Software de gestión de despachos para firmas de abogados'
 slug: 'clio'
 description: 'Clio es software en la nube para despachos de abogados que abarca la gestión de casos, el control del tiempo, la facturación, la captación de clientes y los pagos. Clio Duo es su asistente de IA, y la empresa se ha ampliado a la investigación jurídica y la redacción.'
 website: 'https://www.clio.com'
+company: 'clio'
 logo_url: ''
 category: 'legal-assistants'
 category_name: 'Asistentes legales'
@@ -18,7 +19,7 @@ alternatives:
   - legora
 date: '2026-11-05'
 tags: [legal, document_ai, business, contracts, compliance, law, legal_research, due_diligence, drafting]
-i18n_source: 'b878a5627aae'
+i18n_source: '0c877e4d0eb2'
 ---
 
 Clio es un sistema de gestión de despachos para firmas de abogados pequeñas y medianas. Reúne en un solo lugar los asuntos, contactos, documentos, calendarios y comunicaciones, controla las horas facturables, genera facturas y cobra mediante contabilidad de fondos de clientes y facturación en línea. Las herramientas de captación de clientes recogen nuevas consultas y comprobaciones de conflictos, y un portal del cliente permite ver documentos y mensajes de forma segura. Para muchos despachos sustituye a un batiburrillo de hojas de cálculo y apps sueltas.

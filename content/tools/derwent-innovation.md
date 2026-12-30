@@ -5,6 +5,7 @@ subtitle: 'Clarivate''s patent intelligence platform providing comprehensive pat
 slug: 'derwent-innovation'
 description: 'Derwent Innovation is Clarivate''s patent intelligence platform for searching patents, analyzing portfolios, and tracking competitors. It''s known for the Derwent World Patents Index, which adds expert-written abstracts and normalized data to patent records.'
 website: 'https://www.derwentinnovation.com'
+company: 'clarivate'
 logo_url: ''
 category: 'patent-tools'
 category_name: 'Patent Tools'

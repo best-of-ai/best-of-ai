@@ -18,9 +18,10 @@ alternatives:
   - base44
   - bubble
   - flutterflow
+  - pwr
 date: '2025-01-01'
 tags: [no_code, app_builder, developer_tools, app_development, lowcode, rapid_prototyping, mobile_apps, web_apps, deployment, collaboration]
-i18n_source: '71470fb9f975'
+i18n_source: '99b62d9d9614'
 ---
 Floot appartient à la famille des créateurs d'apps par prompt. On décrit ce qu'on veut, comme un outil de réservation ou une marketplace simple, et la plateforme génère une application qui fonctionne, avec interface, logique et stockage de données, l'héberge, et laisse continuer à l'affiner par chat.
 

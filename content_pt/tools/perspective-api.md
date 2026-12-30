@@ -32,7 +32,7 @@ tags:
 - platform
 - tool
 - service
-i18n_source: cead51614492
+i18n_source: 'cead51614492'
 ---
 
 Perspective usava aprendizado de máquina para ajudar a moderar conversas on-line. Um site enviava um comentário à API e recebia pontuações de características como toxicidade, insulto, palavrões e ameaça. Editoras e plataformas usavam os resultados para sinalizar comentários para revisão, alertar autores antes da publicação ou ordenar discussões. Organizações de notícias e fóruns a usavam para lidar com grandes volumes de comentários, e pesquisadores estudavam abusos on-line com a ferramenta.

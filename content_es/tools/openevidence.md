@@ -5,6 +5,7 @@ subtitle: 'Buscador de IA en literatura médica revisada por pares para profesio
 slug: 'openevidence'
 description: 'OpenEvidence permite a los médicos hacer preguntas clínicas en lenguaje corriente y recibir respuestas basadas en revistas revisadas por pares, con citas para cada afirmación. Está diseñado para uso clínico y es gratuito para profesionales verificados.'
 website: 'https://www.openevidence.com'
+company: 'openevidence'
 logo_url: ''
 category: 'healthcare'
 category_name: 'Salud'
@@ -17,7 +18,7 @@ alternatives:
   - consensus
 date: '2026-02-10'
 tags: [healthcare, medical, health, wellness, clinical, diagnosis, patient, ehr, telemedicine, free_tier]
-i18n_source: '8ced322ccd09'
+i18n_source: '644e1d9b5925'
 ---
 
 OpenEvidence funciona como un buscador médico que redacta respuestas. Un profesional clínico plantea una pregunta, por ejemplo sobre el tratamiento inicial de una enfermedad o cómo manejar una interacción farmacológica. El sistema busca en la literatura médica y produce un resumen con referencias a los estudios y las guías correspondientes.

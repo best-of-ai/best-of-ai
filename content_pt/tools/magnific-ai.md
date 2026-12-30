@@ -32,7 +32,7 @@ tags:
 - enhancement
 - manipulation
 - image_based
-i18n_source: 25993e524f01
+i18n_source: '25993e524f01'
 ---
 
 Magnific AI recebe uma imagem de baixa resolução e produz uma versão maior, com detalhes inventados. As pessoas controlam o grau de liberdade criativa da IA usando configurações como criatividade e semelhança e podem incluir um prompt que descreva a aparência desejada dos detalhes. Isso a diferencia dos ampliadores convencionais.

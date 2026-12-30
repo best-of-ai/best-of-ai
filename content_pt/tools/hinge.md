@@ -8,6 +8,7 @@ description: O Hinge é um aplicativo de relacionamentos baseado em perguntas de
   no perfil e mensagens de voz, com recursos de IA que sugerem combinações compatíveis.
   Pertence ao Match Group e se apresenta como um aplicativo feito para ser excluído.
 website: https://hinge.co
+company: match-group
 logo_url: ''
 category: dating
 category_name: Relacionamentos
@@ -29,7 +30,7 @@ tags:
 - service
 - solution
 - saas
-i18n_source: '502d680dc586'
+i18n_source: '7ccc1f059d52'
 ---
 
 O Hinge adota uma abordagem diferente da dos aplicativos de relacionamento baseados principalmente em deslizar perfis. Os perfis combinam fotos com respostas escritas ou em áudio a perguntas, que oferecem temas específicos para iniciar uma conversa. Usuários curtem ou comentam uma parte do perfil, começando uma conversa com contexto.

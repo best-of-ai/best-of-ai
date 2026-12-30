@@ -19,9 +19,10 @@ alternatives:
   - chatgpt
   - gemini
   - microsoft-copilot
+  - nico-ai
 date: '2025-09-21'
 tags: [ai_assistant, productivity, chatbot, support, helpful, personal, tasks, reminders, smart, mobile_app, integrations, secure]
-i18n_source: 'cfde862c8aff'
+i18n_source: 'd621032e41f5'
 ---
 
 Siri es el asistente que viene con todos los dispositivos de Apple. Dices "Oye Siri" o mantienes pulsado un botón, y le pides que envíe un mensaje, ponga un temporizador, llame a alguien, reproduzca música, cambie un ajuste o controle dispositivos HomeKit. Funciona en todo el hardware de Apple, así que el mismo asistente está en tu muñeca, en el coche a través de CarPlay y en un altavoz inteligente. Su mayor ventaja es lo integrado que está en el sistema: puede actuar sobre mensajes, calendarios, recordatorios y fotos sin configuración adicional.

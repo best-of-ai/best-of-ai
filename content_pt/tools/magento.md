@@ -33,7 +33,7 @@ tags:
 - open_source
 - customizable
 - cloud_based
-i18n_source: 937cc83aa8a1
+i18n_source: '937cc83aa8a1'
 ---
 
 Magento nasceu como uma estrutura de comércio eletrônico de código aberto e se tornou uma das plataformas mais personalizáveis para lojas virtuais. Comerciantes com necessidades complexas usam a solução para gerenciar catálogos extensos, várias lojas e moedas, preços e finalização de compra personalizados, além de integrações com ERP e outros sistemas. Um amplo ecossistema de extensões, agências e desenvolvedores dá suporte à plataforma.

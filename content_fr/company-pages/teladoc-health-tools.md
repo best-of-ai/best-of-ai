@@ -4,4 +4,5 @@ name: 'Teladoc Health'
 company: 'teladoc-health'
 list_kind: 'tools'
 url: '/fr/companies/teladoc-health/tools/'
+i18n_source: 'f091e46088e5'
 ---

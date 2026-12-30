@@ -6,6 +6,7 @@ slug: ansible
 description: O Ansible é a ferramenta da Red Hat para automatizar a configuração e
   a implantação de servidores. Administradores de sistemas escrevem playbooks em YAML.
 website: https://www.ansible.com
+company: red-hat
 logo_url: ''
 category: automation
 category_name: Automação
@@ -28,7 +29,7 @@ tags:
 - scheduling
 - bots
 - machine_learning
-i18n_source: '8f28bc3caa6e'
+i18n_source: '0fdf2033fe96'
 ---
 Os playbooks descrevem o estado desejado de uma máquina, e o Ansible se conecta por SSH para aplicá-lo. Não é necessário instalar um agente nos sistemas de destino. Roles e uma ampla coleção de módulos cobrem a maioria das tarefas comuns.
 

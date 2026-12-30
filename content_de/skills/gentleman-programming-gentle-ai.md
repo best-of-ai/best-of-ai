@@ -12,11 +12,11 @@ install: 'Run the install.sh script from the README. It adds one marked line to 
 price: 'Free'
 open_source: true
 license: 'MIT'
-stars: 8585
-stars_this_week: 0
-stars_updated: '2026-11-08'
-rank: 6
+stars: 10117
+stars_this_week: 71
+stars_updated: '2026-12-26'
+rank: 7
 date: '2026-11-08'
 tags: [configuration, memory, mcp, personas]
-i18n_source: '21842d61d770'
+i18n_source: '7fb14066d77f'
 ---

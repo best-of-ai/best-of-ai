@@ -18,9 +18,10 @@ alternatives:
   - pika-video
   - sora
   - veo-3
+  - magi2-ai
 date: '2026-06-15'
 tags: [video_generation, creative, text_to_video, animation, production, ai_video, generative, short_form, clips, mobile_app, image_based, fast]
-i18n_source: 'cf73cb7ed828'
+i18n_source: '7cf74d2bab5d'
 ---
 
 Moonvalley desenvolve geração de vídeo para profissionais criativos. Seu modelo Marey é treinado com imagens licenciadas e autorizadas, o que a empresa apresenta como uma opção mais segura para estúdios preocupados com direitos autorais. Usuários geram clipes e podem controlar movimentos de câmera, movimento e estilo.

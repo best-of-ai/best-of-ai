@@ -20,9 +20,10 @@ alternatives:
   - guru
   - confluence-ai
   - claude-docs
+  - layerpx
 date: '2025-01-01'
 tags: [knowledge_base, productivity, note_taking, organization, information, second_brain, wiki, search, retrieval, collaboration]
-i18n_source: 'ead5cd08622a'
+i18n_source: '406c644fb490'
 ---
 
 Notionはメモ、文書、Wiki、データベースのためのワークスペースで、Notion AIは別のチャット画面ではなく、その中で動きます。段落を選んで、文章を引き締める、長いページを要約する、一部を翻訳する、走り書きのメモをきれいな文書に整えるといった依頼ができます。データベースのプロパティも埋められます。たとえば各行にカテゴリのタグを付けたり、会議メモからアクションアイテムを抜き出したりでき、忙しいワークスペースで手作業の整理が大きく減ります。

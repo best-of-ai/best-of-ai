@@ -22,6 +22,8 @@ alternatives:
 - figma-make
 - floot
 - fabricate-ai
+- pwr
+- 21st
 date: '2025-01-01'
 tags:
 - code_generation
@@ -34,7 +36,7 @@ tags:
 - refactoring
 - ide
 - fast
-i18n_source: '1a09ab4ca92c'
+i18n_source: '176bb92e232e'
 ---
 
 Mit Lovable beschreibst du eine App und erhältst ein lauffähiges Ergebnis. Du gibst an, was du brauchst, etwa einen Aufgaben-Tracker, ein Buchungstool oder ein Kundenportal. Lovable erstellt ein React-Frontend, richtet Seiten und Komponenten ein und zeigt eine Live-Vorschau. Anschließend kannst du weiter chatten, um das Layout zu ändern, Funktionen hinzuzufügen oder Probleme zu beheben. Gründer:innen, Designer:innen und Produktmanager:innen nutzen es gern für Prototypen ohne Entwicklungsteam.

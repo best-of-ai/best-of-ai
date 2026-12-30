@@ -35,7 +35,7 @@ tags:
 - prompting
 - image_based
 - powerful
-i18n_source: 19c4b71a9264
+i18n_source: '19c4b71a9264'
 ---
 
 Recraft atende designers. Além de imagens rasterizadas, produz gráficos vetoriais reais, como logotipos, ícones e ilustrações, que permanecem nítidos em qualquer tamanho e podem ser editados em softwares de design. Controles de estilo mantêm os resultados consistentes em todo o projeto.

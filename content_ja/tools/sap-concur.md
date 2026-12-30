@@ -5,6 +5,7 @@ subtitle: '大企業向けの出張・経費管理'
 slug: 'sap-concur'
 description: 'SAP Concurは、出張手配、経費精算、請求書管理を扱うサービスで、大企業でもっとも広く使われている経費システムの一つです。自動化とAIで、領収書の取り込み、ポリシーの適用、問題の検出を行います。'
 website: 'https://www.concur.com'
+company: 'sap-ai'
 logo_url: ''
 category: 'finance'
 category_name: 'ファイナンス'
@@ -19,7 +20,7 @@ alternatives:
   - tipalti-ai
 date: '2026-11-05'
 tags: [finance, business, analytics, accounting, investment, financial_planning, budgeting, fintech, reporting, enterprise, voice_enabled]
-i18n_source: '026397b6f94e'
+i18n_source: '9f06e4ae319d'
 ---
 
 Concurは、企業の経理でおなじみのサービスです。従業員は出張を手配し、スマートフォンで領収書を撮影し、経費精算書を提出します。申請は承認を経て会計システムに流れます。ポリシーは自動で適用され、規定外の支出には印が付きます。クレジットカードのデータ連携で手入力も減ります。経理部門は、コストの管理、従業員への払い戻し、監査対応に使います。

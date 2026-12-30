@@ -29,7 +29,7 @@ tags:
 - proposals
 - workflow
 - voice_enabled
-i18n_source: 1d1070d1c582
+i18n_source: '1d1070d1c582'
 ---
 
 Nory conecta áreas das operações de restaurantes que normalmente usam ferramentas separadas. Seu mecanismo prevê a demanda, e os demais módulos usam essa previsão: o planejamento define os níveis de equipe, as compras sugerem quanto estoque adquirir e as ferramentas de folha de pagamento e faturamento cuidam da documentação relacionada.

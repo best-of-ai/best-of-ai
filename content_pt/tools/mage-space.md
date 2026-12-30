@@ -36,7 +36,7 @@ tags:
 - image_based
 - model_based
 - fast
-i18n_source: 739a6e6c6e96
+i18n_source: '739a6e6c6e96'
 ---
 
 Mage.space oferece uma interface simples para modelos de imagem de código aberto. A pessoa escolhe um modelo em um catálogo, escreve um prompt, ajusta opções como estilo, tamanho e quantidade de imagens e gera o resultado. A plataforma oferece transformações de imagem para imagem, preenchimento e recursos de controle da composição, além de permitir ampliar a resolução. Como os modelos ficam hospedados no serviço, não é preciso ter um computador potente nem instalar nada localmente.

@@ -5,6 +5,7 @@ subtitle: "Questions, résumés et extraction de données par IA pour les fichie
 slug: 'box-ai'
 description: "Box AI ajoute les questions-réponses, les résumés et l'extraction de données aux documents dans Box. Il travaille dans les permissions existantes, prend en charge plusieurs modèles d'IA, et propose des agents pour traiter des contrats, des formulaires et d'autres contenus."
 website: 'https://www.box.com/ai'
+company: 'box'
 logo_url: ''
 category: 'knowledge-management'
 category_name: 'Gestion des connaissances'
@@ -19,7 +20,7 @@ alternatives:
   - adobe-acrobat-ai
 date: '2026-11-05'
 tags: [knowledge_base, productivity, note_taking, organization, information, second_brain, wiki, search, retrieval]
-i18n_source: '801ad5a6a29d'
+i18n_source: '1e9d4fd5dc15'
 ---
 
 Box est une plateforme de gestion de contenu, et Box AI apporte de l'intelligence aux fichiers qui y sont stockés. On peut poser des questions sur un document, comparer plusieurs fichiers, résumer un long rapport, ou générer du texte à partir du contenu d'un dossier. Les réponses viennent des fichiers eux-mêmes, donc on peut remonter à une source.

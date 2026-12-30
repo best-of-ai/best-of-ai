@@ -5,6 +5,7 @@ subtitle: 'AIによるエンドポイントとクラウドのセキュリティ�
 slug: 'sentinelone'
 description: 'SentinelOneは、Singularityプラットフォームを土台に、エンドポイント、クラウド、アイデンティティのセキュリティを提供します。そのAIは脅威を自動で検知して対応します。Purple AIは、アナリストが平易な言葉で攻撃を調べ、探すのを助けます。'
 website: 'https://www.sentinelone.com'
+company: 'sentinelone'
 logo_url: ''
 category: 'cybersecurity'
 category_name: 'サイバーセキュリティ'
@@ -18,7 +19,7 @@ alternatives:
   - wiz
 date: '2026-11-05'
 tags: [cloud_based, secure, ai_powered, intelligent, platform, tool, service, solution]
-i18n_source: '0abb757022a2'
+i18n_source: 'c50a9bc429b5'
 ---
 
 SentinelOneは、自律的なエンドポイント保護で知られるサイバーセキュリティ企業です。コンピュータやサーバーで動くエージェントが、機械学習でデバイス上の悪意ある振る舞いを検知します。マシンの隔離、プロセスの停止、ランサムウェアが行った変更のロールバックといった対応を自動で行えます。この端末側での判断は、デバイスがオフラインでも機能します。

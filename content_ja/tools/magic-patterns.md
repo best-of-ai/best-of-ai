@@ -18,9 +18,12 @@ alternatives:
   - v0
   - lovable
   - claude-design
+  - openpencil
+  - 21st
+  - taste-labs
 date: '2026-06-15'
 tags: [design, image_editing, creative, visual, branding, typography, layouts, ui_design, illustration, fast]
-i18n_source: 'f47ca4cd4d07'
+i18n_source: '553820f2aaf6'
 ---
 
 Magic Patternsは、アイデアを動くインターフェースにします。画面やコンポーネントを説明するか、スクリーンショットやデザインをアップロードすると、Reactのプロトタイプが生成され、プレビューしたり、チャットや直接の操作で編集したりできます。チームのデザインシステムに沿わせられるので、仕上がりは実際のプロダクトに近い見た目になります。

@@ -20,9 +20,10 @@ alternatives:
   - research-rabbit
   - litmaps
   - semantic-scholar
+  - lenz
 date: '2025-09-21'
 tags: [research, education, academic, papers, scholars, literature, citations, peer_review, university]
-i18n_source: 'b73eb2594c8b'
+i18n_source: 'ea2740611e21'
 ---
 
 Elicitは、大量の研究を読み進める人向けに作られています。研究の問いを入れると、関連する論文を見つけ、研究デザイン、サンプル数、結果などの要点を表で示します。気になる項目の列を足すと、Elicitが各論文から答えを抜き出すので、何日もかかるレビューを午後のうちに始められます。抜き出した各項目は、元になった論文の箇所へリンクします。

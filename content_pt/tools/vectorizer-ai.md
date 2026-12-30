@@ -32,7 +32,7 @@ tags:
 - enhancement
 - manipulation
 - image_based
-i18n_source: 1d80e95bef21
+i18n_source: '1d80e95bef21'
 ---
 Vectorizer.ai converte imagens bitmap em vetores, arquivos escaláveis usados em logotipos, impressão e máquinas de corte. Envie um logotipo ou ilustração de baixa resolução, e o serviço traça as formas em caminhos e preenchimentos, retornando um SVG, EPS, PDF ou DXF que pode ser redimensionado sem perder nitidez. A abordagem com IA produz curvas mais limpas e menos pontos soltos do que ferramentas antigas de vetorização, com controles para ajustar o nível de detalhe.
 

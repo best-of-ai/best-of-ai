@@ -22,6 +22,7 @@ alternatives:
 - kommunicate
 - landbot
 - fastbots-ai
+- gleap
 date: '2025-09-21'
 tags:
 - customer_support
@@ -36,7 +37,7 @@ tags:
 - api_available
 - customizable
 - cloud_based
-i18n_source: 'cc85c9c596a4'
+i18n_source: 'da62ba90c41c'
 ---
 
 Chatbase begann als einfache Möglichkeit, anhand eigener Daten einen Chatbot zu erstellen. Du lädst Dateien hoch, gibst eine Website an oder verbindest Quellen wie Notion. Chatbase erstellt daraus einen Agenten, der Fragen mithilfe dieser Informationen beantwortet. Ein kurzer Codeausschnitt bindet das Chatfenster in deine Website ein und bietet rund um die Uhr Unterstützung. Die einfache Einrichtung machte Chatbase bei kleinen Unternehmen und Start-ups beliebt, die einen Support-Bot ohne Entwicklungsaufwand wollten.

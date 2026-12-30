@@ -5,6 +5,7 @@ subtitle: 'AIによる静的解析とコードのセキュリティスキャン'
 slug: 'semgrep-ai'
 description: 'Semgrepは、多くの言語でバグやセキュリティ脆弱性を見つける、高速なオープンソースの静的解析ツールです。AI支援機能がルールの作成と検出結果のトリアージを助けます。'
 website: 'https://semgrep.dev'
+company: 'semgrep'
 logo_url: ''
 category: 'devtools'
 category_name: '開発者向け'
@@ -19,7 +20,7 @@ alternatives:
   - coderabbit
 date: '2025-09-21'
 tags: [developer_tools, code_generation, infrastructure, deployment, development, devops, ci_cd, cloud, api, open_source, customizable, secure]
-i18n_source: '123138cd0631'
+i18n_source: '1ad08c36251f'
 ---
 
 Semgrepは、コードをパターンでスキャンします。ルールは照合する対象のコードに似た形で書くので、従来のアナライザーのクエリより書きやすくなります。チームは、よくある脆弱性にはコミュニティのルールを使い、自社の基準にはカスタムルールを書いて、CIと開発者のマシンでスキャンを走らせます。

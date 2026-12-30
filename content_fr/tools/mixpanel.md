@@ -5,6 +5,7 @@ subtitle: "Analytique produit pour suivre les événements utilisateur et les tu
 slug: 'mixpanel'
 description: "Mixpanel est une plateforme d'analytique produit qui suit ce que les gens font dans une app ou un site et montre tunnels, rétention et cohortes. Elle propose aussi le replay de session, des expériences et un assistant d'IA pour explorer les données."
 website: 'https://mixpanel.com'
+company: 'mixpanel'
 logo_url: ''
 category: 'data'
 category_name: "Données"
@@ -17,9 +18,10 @@ alternatives:
   - heap
   - hotjar-ai
   - glassbox
+  - altertable
 date: '2026-11-05'
 tags: [data_analysis, analytics, business, insights, visualization, data_science, reporting, dashboards, sql]
-i18n_source: '2fdbd7404612'
+i18n_source: '4f718a52eae5'
 ---
 
 Mixpanel aide les équipes produit à comprendre le comportement. Tu envoies des événements depuis ton produit, comme les inscriptions, les recherches et les achats, avec des propriétés sur les utilisateurs, et Mixpanel en fait des rapports. Les tunnels montrent où les gens abandonnent, les graphiques de rétention montrent qui revient, les flux cartographient les chemins empruntés, et les cohortes regroupent les utilisateurs par comportement. Des rapports en libre-service permettent aux product managers et aux marketeurs de répondre à des questions sans écrire de SQL.

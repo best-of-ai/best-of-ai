@@ -12,9 +12,9 @@ install: 'See the repository README for setup instructions.'
 price: 'Free'
 open_source: true
 license: 'Apache-2.0'
-stars: 10411
-stars_this_week: 0
-stars_updated: '2026-11-08'
+stars: 11186
+stars_this_week: 101
+stars_updated: '2026-12-26'
 rank: 7
 date: '2026-11-08'
 tags: [android, mobile, google, official]

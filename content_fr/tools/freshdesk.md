@@ -19,9 +19,10 @@ alternatives:
   - gorgias
   - kustomer-ai
   - tidio
+  - gleap
 date: '2025-09-21'
 tags: [customer_support, chatbot, business, help_desk, support, ticketing, live_chat, service, resolution, collaboration, customizable, cloud_based]
-i18n_source: 'db65f7be6bd7'
+i18n_source: 'ae3963c177c4'
 ---
 Freshdesk donne aux équipes de support un seul endroit pour traiter les demandes clients. Les messages d'e-mail, d'un formulaire web, du chat en direct, du téléphone et de canaux comme WhatsApp, Messenger et Instagram arrivent dans une boîte partagée sous forme de tickets qu'on peut assigner, étiqueter, prioriser et suivre contre des objectifs de niveau de service. Une base de connaissances permet aux clients de trouver des réponses seuls, et un portail client montre le statut de leurs demandes. Il est utilisé par des entreprises, de petites startups à de grandes organisations de support.
 

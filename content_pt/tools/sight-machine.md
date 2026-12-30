@@ -31,7 +31,7 @@ tags:
 - intelligent
 - platform
 - tool
-i18n_source: 02114b0c063c
+i18n_source: '02114b0c063c'
 ---
 
 Sight Machine enfrenta a desorganização dos dados dentro das fábricas. Máquinas, sensores e sistemas produzem dados em muitos formatos, que as unidades nem sempre conseguem combinar. A plataforma coleta dados de equipamentos, sistemas de qualidade e softwares empresariais, padroniza-os em um modelo comum do processo de produção e cria um gêmeo digital que mostra como os produtos percorrem a fábrica.

@@ -8,6 +8,7 @@ description: Attentive é uma plataforma de marketing conversacional para SMS e 
   o que enviar a cada assinante e quando, com base no comportamento e no histórico
   de compras.
 website: https://attentivemobile.com
+company: attentive-ai
 logo_url: ''
 category: marketing
 category_name: Marketing
@@ -32,7 +33,7 @@ tags:
 - digital_marketing
 - roi
 - customizable
-i18n_source: '2ca674280cc0'
+i18n_source: '740ea8175bb5'
 ---
 Attentive ajuda marcas a fazer marketing por mensagens de texto. Consumidores se inscrevem por formulários e pop-ups, e a marca envia campanhas, alertas de produtos e mensagens automáticas, como lembretes de carrinho abandonado e avisos de reposição. Mensagens podem incluir imagens e links, e clientes podem responder para iniciar uma conversa.
 

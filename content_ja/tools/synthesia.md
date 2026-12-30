@@ -21,9 +21,11 @@ alternatives:
   - hedra
   - fliki-ai
   - pictory
+  - wandeo
+  - clueso
 date: '2025-09-21'
 tags: [video, creative, media, content, production, recording, streaming, publishing, video_creation, mobile_app, collaboration, enterprise]
-i18n_source: '4bfa8892ab5d'
+i18n_source: 'ac809253c448'
 ---
 
 Synthesiaを使うと、企業はカメラもスタジオも俳優も使わずに動画を作れます。ユーザーが台本を書くか貼り付け、プレゼンターのライブラリからAIアバターを選ぶか、オリジナルのアバターを作ると、自然な話し方と口の動きの動画がプラットフォームで生成されます。シーン、スライド、画面録画、メディアを組み合わせられ、撮り直しの代わりに台本を編集して再生成します。

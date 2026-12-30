@@ -27,7 +27,7 @@ tags:
 - patient
 - ehr
 - telemedicine
-i18n_source: 5840b9d34baf
+i18n_source: '5840b9d34baf'
 ---
 
 Usuários tiram uma foto, e a IA classifica a área como de risco mais baixo ou mais alto, recomendando consultar um médico quando necessário. Alguns planos de saúde e clínicas o usam para triagem. Há estudos clínicos publicados sobre a precisão da ferramenta.

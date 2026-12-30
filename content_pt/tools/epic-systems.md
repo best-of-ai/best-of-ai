@@ -8,6 +8,7 @@ description: O Epic é uma plataforma de prontuário eletrônico usada por muito
   hospitais e redes de saúde. Abrange registros clínicos, agendamento, faturamento
   e acesso dos pacientes.
 website: https://www.epic.com
+company: epic-systems
 logo_url: ''
 category: healthcare
 category_name: Saúde
@@ -29,7 +30,7 @@ tags:
 - patient
 - ehr
 - telemedicine
-i18n_source: '88b9b4d6ed92'
+i18n_source: '7d0cedf47196'
 ---
 
 Profissionais de saúde registram consultas, solicitam exames e consultam resultados em um único sistema. Pacientes usam o MyChart para visualizar prontuários e agendar consultas. O Epic acrescentou recursos de IA generativa para redigir mensagens e anotações.

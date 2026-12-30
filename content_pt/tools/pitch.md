@@ -36,7 +36,7 @@ tags:
 - templates
 - real_time
 - collaboration
-i18n_source: ae0dd52a6bf4
+i18n_source: 'ae0dd52a6bf4'
 ---
 
 Pitch busca facilitar a criação de apresentações bonitas sem complicações com layouts. Oferece modelos modernos, tipos de slide inteligentes e um sistema de design alinhado à marca que mantém as apresentações da equipe consistentes. A colaboração funciona como em um documento compartilhado: várias pessoas editam ao mesmo tempo, deixam comentários e acompanham versões, algo útil para startups, agências e equipes de vendas que criam apresentações em conjunto.

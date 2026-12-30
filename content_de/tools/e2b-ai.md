@@ -6,6 +6,7 @@ slug: e2b-ai
 description: E2B stellt sichere, isolierte Cloud-Umgebungen bereit, in denen KI-Agenten Code ausführen. Assistenten können
   nicht vertrauenswürdigen Code in abgeschotteten Containern mit schnellem Start ausführen und über SDKs steuern.
 website: https://e2b.dev
+company: e2b
 logo_url: ''
 category: ai-agents
 category_name: KI-Agenten
@@ -17,6 +18,9 @@ alternatives:
 - daytona
 - browserbase
 - cloudflare-kitesurf
+- glasshand
+- volcano-kong
+- createos-sandbox
 date: '2025-09-21'
 tags:
 - ai_agent
@@ -30,7 +34,7 @@ tags:
 - agentic
 - cloud_based
 - secure
-i18n_source: '40ae218774d2'
+i18n_source: '5692d9edc287'
 ---
 
 E2B gibt KI-Agenten einen sicheren Computer. Wenn ein Sprachmodell Code schreibt, ist die direkte Ausführung auf einem Server riskant. E2B startet eine isolierte Cloud-Sandbox, führt den Code aus, gibt Ergebnisse und Dateien zurück und beendet die Umgebung. Der schnelle Start macht sie für Agenten-Schleifen geeignet.

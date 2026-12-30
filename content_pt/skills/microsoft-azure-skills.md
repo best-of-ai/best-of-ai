@@ -12,12 +12,12 @@ install: 'See the repository README for setup instructions.'
 price: 'Free'
 open_source: true
 license: 'MIT'
-stars: 1627
-stars_this_week: 0
-stars_updated: '2026-11-08'
+stars: 1730
+stars_this_week: 10
+stars_updated: '2026-12-26'
 rank: 4
 date: '2026-11-08'
 tags: [azure, cloud, microsoft, mcp]
-i18n_source: 'c4ac562a21a6'
+i18n_source: 'b716fed98f1e'
 ---
 

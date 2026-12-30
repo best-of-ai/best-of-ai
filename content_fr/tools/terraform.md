@@ -5,6 +5,7 @@ subtitle: "Outil d'infrastructure as code pour provisionner des ressources cloud
 slug: 'terraform'
 description: "Terraform est l'outil d'infrastructure as code de HashiCorp. Les ingénieurs décrivent des ressources cloud dans des fichiers de configuration et les appliquent pour créer et mettre à jour l'infrastructure."
 website: 'https://www.terraform.io'
+company: 'hashicorp'
 logo_url: ''
 category: 'devtools'
 category_name: "Outils de développement"
@@ -17,7 +18,7 @@ alternatives:
   - datadog
 date: '2026-11-08'
 tags: [developer_tools, code_generation, infrastructure, deployment, development, devops, ci_cd, cloud, api, cloud_based]
-i18n_source: '99b1b3ca600f'
+i18n_source: '433f48005238'
 ---
 
 Les équipes écrivent des fichiers déclaratifs pour des serveurs, des réseaux et des services gérés, chez de nombreux fournisseurs cloud. Les plans montrent ce qui va changer avant que ça arrive, et l'état suit ce qui existe. Un registre propose des modules partagés.

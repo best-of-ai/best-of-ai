@@ -6,6 +6,7 @@ slug: google-classroom
 description: Google Classroom ist ein Lernmanagementwerkzeug für Schulen. Lehrkräfte stellen Aufgaben bereit, sammeln Arbeiten
   ein und geben an einem Ort Rückmeldungen.
 website: https://classroom.google.com
+company: google
 logo_url: ''
 category: learning-tools
 category_name: Learning Tools
@@ -26,7 +27,7 @@ tags:
 - study
 - assessment
 - e_learning
-i18n_source: '4c883d0b5ffc'
+i18n_source: '977c90698c9f'
 ---
 
 Lehrkräfte erstellen Klassen, teilen Materialien aus Drive und bewerten eingereichte Arbeiten. Lernende sehen Abgabetermine und reichen ihre Aufgaben ein. In Bildungstarifen helfen Gemini-Funktionen Lehrkräften, Unterrichtspläne und Quizfragen zu entwerfen.

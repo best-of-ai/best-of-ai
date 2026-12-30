@@ -19,9 +19,10 @@ alternatives:
   - flexclip
   - descript-video
   - capcut
+  - clueso
 date: '2025-09-21'
 tags: [meme, creative, social_media, humor, content, viral, fun, images, captions, collaboration, easy_to_use]
-i18n_source: '3541f5cbca6f'
+i18n_source: '1b82055347cf'
 ---
 
 Kapwingは、すばやく仕上がりの良いコンテンツを必要とするクリエイターやチーム向けのオンラインエディターです。動画をアップロードするかテンプレートから始め、トリミング、字幕、音楽、エフェクトを加えて、TikTok、Instagram、YouTubeなどのプラットフォームに合う形式で書き出します。ブラウザ上で動くためインストールは不要で、共同作業者は同じプロジェクトで作業してコメントを残せます。

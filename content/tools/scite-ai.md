@@ -19,6 +19,7 @@ alternatives:
   - semantic-scholar
   - connected-papers
   - undermind
+  - lenz
 date: '2025-01-01'
 tags: [research, analytics, academic, studies, investigation, literature_review, citations, discovery, synthesis, fast]
 ---

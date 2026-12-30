@@ -33,7 +33,7 @@ tags:
 - storytelling
 - visual
 - templates
-i18n_source: 08515b521f27
+i18n_source: '08515b521f27'
 ---
 
 SlidesAI funciona dentro do Google Slides. Você cola um texto, como um ensaio, anotações ou artigo, ou informa um tema, e o complemento cria um conjunto de slides com títulos, tópicos e layouts. É possível escolher estilo de apresentação, tema de cores e quantidade de slides, além de adicionar imagens relevantes. O resultado é um rascunho que você edita como qualquer outra apresentação do Google Slides.

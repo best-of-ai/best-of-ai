@@ -12,11 +12,11 @@ install: 'See the repository README for setup instructions.'
 price: 'Free'
 open_source: true
 license: 'MIT'
-stars: 2023
-stars_this_week: 0
-stars_updated: '2026-11-08'
+stars: 3564
+stars_this_week: 65
+stars_updated: '2026-12-26'
 rank: 5
 date: '2026-11-08'
 tags: [workspace, parallel-agents, git, memory]
-i18n_source: '7b475af098bf'
+i18n_source: '556748511c86'
 ---

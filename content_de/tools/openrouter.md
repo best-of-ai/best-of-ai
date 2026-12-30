@@ -5,6 +5,7 @@ subtitle: 'Einheitliche API für mehr als 300 KI-Modelle großer Anbieter'
 slug: 'openrouter'
 description: 'OpenRouter leitet Anfragen über einen OpenAI-kompatiblen Endpunkt an Hunderte Modelle von OpenAI, Anthropic, Google, Meta, Mistral und weiteren Anbietern weiter.'
 website: 'https://openrouter.ai'
+company: 'openrouter'
 logo_url: ''
 category: 'devtools'
 category_name: 'Entwicklerwerkzeuge'
@@ -18,9 +19,10 @@ alternatives:
   - eden-ai
   - together-ai
   - vercel-ai-platform
+  - otari
 date: '2025-09-21'
 tags: [developer_tools, code_generation, infrastructure, deployment, development, devops, ci_cd, cloud, api, api_available, model_based]
-i18n_source: '0fc99a7fd800'
+i18n_source: '52a307d568ee'
 ---
 OpenRouter löst das Problem, Konten bei vielen KI-Anbietern verwalten zu müssen. Entwickler verwenden einen API-Schlüssel und einen Endpunkt und können jedes unterstützte Modell aufrufen, indem sie dessen Namen ändern. Das Anfrageformat entspricht der OpenAI-API. Eine gemeinsame Abrechnung mit Guthaben über mehrere Anbieter erleichtert das Ausprobieren neuer Modelle, auch solcher verschiedener Anbieter, die offene Modelle hosten.
 

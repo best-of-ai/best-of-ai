@@ -5,6 +5,7 @@ subtitle: 'Revisión de código con IA que entiende todo el repositorio'
 slug: 'greptile'
 description: 'Greptile indexa un repositorio completo para que sus revisiones de pull requests señalen cómo afecta un cambio al código de otras partes. Publica comentarios en GitHub y GitLab y aprende del feedback de quienes revisan.'
 website: 'https://www.greptile.com'
+company: 'greptile'
 logo_url: ''
 category: 'code-assistant'
 category_name: 'Asistentes de código'
@@ -17,9 +18,10 @@ alternatives:
   - qodo-ai
   - github-copilot
   - bito-ai
+  - openqodex
 date: '2026-11-05'
 tags: [code_generation, developer_tools, productivity, coding, programming, autocomplete, debugging, refactoring, ide, community_driven]
-i18n_source: '9476168f6b19'
+i18n_source: '9815ca0735b3'
 ---
 
 Greptile es un revisor de código con IA centrado en el contexto del código. En lugar de leer solo el diff, construye una comprensión de todo el repositorio, incluida la relación entre funciones y módulos, de modo que sus comentarios pueden señalar efectos en archivos que el pull request no tocó.

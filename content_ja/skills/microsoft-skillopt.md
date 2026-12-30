@@ -12,11 +12,11 @@ install: 'Clone the repository and follow the README to configure a backend and 
 price: 'Free'
 open_source: true
 license: 'MIT'
-stars: 18942
-stars_this_week: 0
-stars_updated: '2026-11-08'
-rank: 7
+stars: 20332
+stars_this_week: 226
+stars_updated: '2026-12-26'
+rank: 8
 date: '2026-11-08'
 tags: [skill-optimization, research, self-evolving]
-i18n_source: 'e4c7ff763030'
+i18n_source: 'd66a2755b450'
 ---

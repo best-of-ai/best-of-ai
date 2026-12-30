@@ -22,16 +22,16 @@ install: Install via CLI commands for Codex, Claude Code, or Cursor; requires th
 price: Free
 open_source: true
 license: Apache-2.0
-stars: 8672
-stars_this_week: 47
-stars_updated: '2026-11-04'
-rank: 6
+stars: 19054
+stars_this_week: 566
+stars_updated: '2026-12-26'
+rank: 7
 date: '2026-11-04'
 tags:
 - design
 - google
 - code-generation
-i18n_source: '366c39b73723'
+i18n_source: '5f2e23528d98'
 ---
 Este repositório reúne as seguintes skills:
 

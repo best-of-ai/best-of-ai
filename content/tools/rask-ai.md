@@ -17,6 +17,7 @@ alternatives:
   - papercup
   - heygen
   - elevenlabs
+  - dubsync
 date: '2026-11-05'
 tags: [voice_enabled, ai_powered, intelligent, platform, tool, service, solution, saas]
 ---

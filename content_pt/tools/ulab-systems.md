@@ -27,7 +27,7 @@ tags:
 - service
 - solution
 - saas
-i18n_source: 9b0f93de18f8
+i18n_source: '9b0f93de18f8'
 ---
 uLab Systems desenvolve software para planejar tratamentos com alinhadores transparentes. A IA propõe movimentos dentários a partir de um escaneamento, e o profissional ajusta o plano antes de aprová-lo.
 

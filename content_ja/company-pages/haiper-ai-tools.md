@@ -4,4 +4,5 @@ name: 'Haiper'
 company: 'haiper-ai'
 list_kind: 'tools'
 url: '/ja/companies/haiper-ai/tools/'
+i18n_source: '7ad504afe1c2'
 ---

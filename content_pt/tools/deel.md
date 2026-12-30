@@ -5,6 +5,7 @@ subtitle: 'Plataforma global de folha de pagamento e conformidade'
 slug: 'deel'
 description: 'A Deel cuida de folha de pagamento, contratos e conformidade tributária para empresas que pagam funcionários e prestadores de serviços em diferentes países. Atua como empregadora oficial e usa IA para ajudar a revisar contratos e conformidade.'
 website: 'https://www.deel.com'
+company: 'deel'
 logo_url: ''
 category: 'hr'
 category_name: 'RH'
@@ -19,7 +20,7 @@ alternatives:
   - personio-ai
 date: '2026-10-03'
 tags: [hr, business, recruitment, employees, human_resources, onboarding, performance, payroll, talent]
-i18n_source: '156d0ff7b59d'
+i18n_source: 'f625ba1a2b80'
 ---
 
 A Deel é uma plataforma global de contratação e pagamentos. Uma empresa que deseja contratar alguém em outro país pode usar a Deel como empregadora oficial, o que significa que a Deel mantém localmente a relação legal de emprego e cuida de contratos, folha de pagamento, benefícios e impostos. Também gerencia prestadores de serviços, com acordos e pagamentos em várias moedas.

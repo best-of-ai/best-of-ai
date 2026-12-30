@@ -12,12 +12,12 @@ install: 'See the repository README for setup instructions.'
 price: 'Free'
 open_source: true
 license: 'CC-BY-4.0'
-stars: 3790
-stars_this_week: 0
-stars_updated: '2026-11-08'
+stars: 4280
+stars_this_week: 49
+stars_updated: '2026-12-26'
 rank: 5
 date: '2026-11-08'
 tags: [meta-skill, self-improvement, skills]
-i18n_source: '182259bd0966'
+i18n_source: '8ab028e9a5c6'
 ---
 

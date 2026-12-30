@@ -4,4 +4,5 @@ name: 'Moveworks'
 company: 'moveworks'
 list_kind: 'tools'
 url: '/fr/companies/moveworks/tools/'
+i18n_source: '98d0767da034'
 ---

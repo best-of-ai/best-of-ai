@@ -18,6 +18,7 @@ alternatives:
   - reclaim-ai
   - todoist
   - clockwise-ai
+  - bond-ai
 date: '2025-01-01'
 tags: [productivity, ai_assistant, efficiency, workflow, organization, tasks, focus, time_management, collaboration, powerful]
 ---

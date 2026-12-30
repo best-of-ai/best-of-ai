@@ -33,7 +33,7 @@ tags:
 - tasks
 - sync
 - customizable
-i18n_source: 57fda8e22870
+i18n_source: '57fda8e22870'
 ---
 
 Tana combina tópicos hierárquicos com bancos de dados. Tudo é um nó em uma estrutura de tópicos, e marcar um nó com uma Supertag adiciona campos e comportamento; assim, uma nota sobre uma pessoa, livro ou projeto se torna estruturada, pode ser consultada e visualizada de várias maneiras. Backlinks conectam ideias relacionadas.

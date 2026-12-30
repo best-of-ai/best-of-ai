@@ -20,9 +20,10 @@ alternatives:
   - dify
   - coze
   - microsoft-copilot-studio
+  - switch-ai
 date: '2025-06-15'
 tags: [ai_agent, automation, autonomous, ai_assistants, agents, multi_agent, task_automation, orchestration, agentic, collaboration]
-i18n_source: '09925a5bc149'
+i18n_source: '638a51e555d1'
 ---
 
 Relevance AIでは、コードを書かずにエージェントを作れます。エージェントの役割を決め、指示とウェブ検索、メール、CRMなどのツールを与え、ナレッジソースをつなぎます。複数のエージェントをチームにまとめ、1つが別のエージェントに仕事を引き継ぐこともできます。

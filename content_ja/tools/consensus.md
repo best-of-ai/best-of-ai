@@ -20,9 +20,10 @@ alternatives:
   - semantic-scholar
   - research-rabbit
   - litmaps
+  - lenz
 date: '2025-09-21'
 tags: [research, education, academic, papers, scholars, literature, citations, peer_review, university, powerful]
-i18n_source: '1660c1f19f4b'
+i18n_source: '035dfa21d5cf'
 ---
 
 Consensusは、公開ウェブではなく、学術論文の大きなデータベースを検索します。サプリメントが睡眠を改善するか、のように、問いをふつうの言葉で入れると、見つかった研究から組み立てた答えが返り、各主張は出典につながっています。はい・いいえの問いでは、Consensus Meterが、論文が「はい」「いいえ」「結果が混在」のどれに分かれるかを示します。何十本もの抄録を読まずに、証拠が何を言っているかを見る、より速い方法です。

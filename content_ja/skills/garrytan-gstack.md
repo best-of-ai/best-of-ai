@@ -12,13 +12,13 @@ install: 'Clone the repository into ~/.claude/skills/gstack, then run its ./setu
 price: 'Free'
 open_source: true
 license: 'MIT'
-stars: 138992
-stars_this_week: 842
-stars_updated: '2026-11-04'
+stars: 145959
+stars_this_week: 1029
+stars_updated: '2026-12-26'
 rank: 10
 date: '2026-11-04'
 tags: [workflow, engineering-team, productivity]
-i18n_source: '3532bcfdb563'
+i18n_source: 'ab94e9bb61ce'
 ---
 このリポジトリには次のスキルが含まれます。
 

@@ -6,6 +6,7 @@ slug: the-batch
 description: The Batch ist der wöchentliche KI-Newsletter von DeepLearning.AI. Jede Ausgabe beginnt mit einem Beitrag von
   Andrew Ng und enthält anschließend kurze Zusammenfassungen der wichtigsten KI-Nachrichten und Forschung der Woche.
 website: https://www.deeplearning.ai/the-batch/
+company: deeplearning-ai
 logo_url: ''
 category: ai-newsletters
 category_name: KI-Newsletter
@@ -28,7 +29,7 @@ tags:
 - solution
 - saas
 - online
-i18n_source: '0631d0b4fe51'
+i18n_source: '336816fedfdb'
 ---
 
 The Batch ist ein kostenloser Wochennewsletter für Menschen, die KI verfolgen. Jede Ausgabe beginnt mit einem Brief von Andrew Ng, einem führenden KI-Forscher und Pädagogen, der seine Sicht auf ein aktuelles Thema teilt – etwa wie Teams KI einsetzen sollten oder welche Trends wichtig sind. Danach folgen kurze Nachrichten aus Forschung, Produkten, Politik und Branche, jeweils mit klarer Erklärung und Quellenlinks.

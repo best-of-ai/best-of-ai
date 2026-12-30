@@ -31,7 +31,7 @@ tags:
 - platform
 - tool
 - service
-i18n_source: e2100cfe814a
+i18n_source: 'e2100cfe814a'
 ---
 
 Nearmap captura fotos aéreas de aeronaves, cobrindo grandes áreas de regiões povoadas e atualizando as imagens regularmente. Usuários visualizam e medem imagens recentes em um mapa, comparam datas para acompanhar mudanças e baixam dados para análise.

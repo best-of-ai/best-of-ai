@@ -18,9 +18,10 @@ alternatives:
   - hailuo-ai
   - runway-gen3
   - sora
+  - magi2-ai
 date: '2026-06-15'
 tags: [video_generation, creative, text_to_video, animation, production, ai_video, generative, short_form, clips, open_source, collaboration, model_based]
-i18n_source: '0ff88d9a91fd'
+i18n_source: '1522bb29c878'
 ---
 
 Genmo trabalha com geração de vídeo por uma abordagem aberta. Mochi 1 é um grande modelo de vídeo publicado com pesos abertos, permitindo que pesquisadores e desenvolvedores o estudem, executem em hardware próprio e ajustem. No lançamento, destacou-se pelo movimento fluido e por seguir bem os prompts entre os modelos abertos.

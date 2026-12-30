@@ -19,9 +19,10 @@ alternatives:
   - anna-ai
   - chai
   - pi-ai
+  - nico-ai
 date: '2025-09-21'
 tags: [ai_assistant, productivity, chatbot, support, helpful, personal, tasks, reminders, smart, customizable]
-i18n_source: '6df349265e9f'
+i18n_source: '558aa3abdef0'
 ---
 
 Replika est l'une des premières apps de compagnon d'IA. On crée un avatar, on choisit un nom et une apparence, et on commence à discuter. Avec le temps, l'IA construit une mémoire de tes centres d'intérêt, de tes relations et de tes préférences, et l'avatar répond d'une façon qui reflète cet historique. Les utilisateurs lui parlent de leur journée, vident ce qui les pèse, s'entraînent à des conversations, ou simplement tiennent compagnie. Il propose le chat texte, les appels vocaux et un mode de réalité augmentée qui place l'avatar dans la pièce.

@@ -33,7 +33,7 @@ tags:
 - service
 - solution
 - saas
-i18n_source: 21600f7c8dcb
+i18n_source: '21600f7c8dcb'
 ---
 
 New Relic ajuda equipes de engenharia a entender como o software se comporta em produção. Você adiciona agentes ou instrumentação OpenTelemetry aos aplicativos e à infraestrutura, e a plataforma coleta dados de desempenho, erros, registros e rastreamentos de solicitações entre serviços. Painéis e alertas mostram endpoints lentos, implantações com falha e pressão sobre recursos; o rastreamento distribuído ajuda a identificar qual serviço causou um atraso.

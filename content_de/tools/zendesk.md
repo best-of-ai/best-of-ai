@@ -22,6 +22,7 @@ alternatives:
 - gorgias
 - kustomer-ai
 - gladly-ai
+- gleap
 date: '2025-09-21'
 tags:
 - customer_support
@@ -36,7 +37,7 @@ tags:
 - collaboration
 - customizable
 - voice_enabled
-i18n_source: 'b9051d636b82'
+i18n_source: '5b81bc484740'
 ---
 
 Zendesk zählt zu den meistgenutzten Helpdesk-Systemen. Kundennachrichten aus E-Mail, Webchat, Telefon, WhatsApp und sozialen Medien werden zu Tickets in einem gemeinsamen Arbeitsbereich. Dort lassen sie sich zuweisen, priorisieren und anhand von Servicezielen verfolgen. Ein Hilfezentrum und ein Community-Forum ermöglichen es Kunden, selbst Antworten zu finden. Berichte zeigen Reaktionszeiten und Kundenzufriedenheit. Zendesk lässt sich von kleinen Supportteams bis zu großen Kontaktzentren skalieren.

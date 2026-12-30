@@ -14,9 +14,11 @@ rank: 5
 alternatives:
   - semrush
   - ahrefs
+  - rankspot
+  - wellows
 date: '2026-11-08'
 tags: [seo, marketing, analytics, ranking, optimization, keywords, content_seo, backlinks, serp]
-i18n_source: '20014d304b7c'
+i18n_source: 'b31f9f3a593e'
 ---
 
 Peec AI cubre un vacío que dejan las herramientas SEO tradicionales: lo que dicen los asistentes de IA sobre tu marca. Ejecuta prompts en motores de IA como ChatGPT, Perplexity y Gemini, y luego informa con qué frecuencia se menciona la marca, en qué posición y con qué tono.

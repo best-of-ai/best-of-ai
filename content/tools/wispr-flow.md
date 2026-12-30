@@ -5,6 +5,7 @@ subtitle: 'AI voice dictation for quick and clear writing anywhere'
 slug: 'wispr-flow'
 description: 'Wispr Flow is a voice dictation tool designed for quick, clear writing. It types for you in any app with accurate transcription, smart formatting, and the ability to speak naturally without stopping to fix mistakes.'
 website: 'https://wispr.flow'
+company: 'wispr-flow'
 category: 'productivity'
 category_name: 'Productivity'
 price: 'Freemium'
@@ -17,6 +18,7 @@ alternatives:
   - mosmos
   - mumble-ai
   - whisper
+  - styletyper
 date: '2025-01-01'
 tags: [productivity, ai_assistant, efficiency, workflow, organization, tasks, focus, time_management, collaboration, voice_enabled, fast]
 ---

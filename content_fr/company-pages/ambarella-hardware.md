@@ -4,4 +4,5 @@ name: 'Ambarella'
 company: 'ambarella'
 list_kind: 'hardware'
 url: '/fr/companies/ambarella/hardware/'
+i18n_source: '3adfb13f937a'
 ---

@@ -20,6 +20,7 @@ alternatives:
 - new-relic
 - better-stack
 - honeycomb
+- gleap
 date: '2025-10-01'
 tags:
 - mobile_app
@@ -30,7 +31,7 @@ tags:
 - platform
 - tool
 - service
-i18n_source: 'ce18359ba046'
+i18n_source: 'f918722b4734'
 ---
 
 Sentry informiert Entwickler:innen, wenn Code fehlschlägt, und zeigt die Ursache. Durch ein SDK in der App werden Fehler samt Stacktrace, Umgebung, vorherigen Nutzeraktionen und der verursachenden Veröffentlichung gemeldet. Sentry fasst doppelte Fehler zu einzelnen Problemen zusammen, versendet Warnungen und verweist auf den relevanten Commit. So können Teams Fehler schnell beheben, statt erst durch Beschwerden davon zu erfahren.

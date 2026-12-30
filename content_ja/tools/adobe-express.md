@@ -19,9 +19,10 @@ alternatives:
   - picsart-ai
   - fotor
   - pixlr
+  - playyy
 date: '2025-01-01'
 tags: [design, image_editing, creative, visual, branding, typography, layouts, ui_design, illustration, integrations, cloud_based, templates]
-i18n_source: '7d65096cf3a0'
+i18n_source: '7579ab0b5b35'
 ---
 
 Adobe Expressは、Canvaに対するAdobeの答えです。テンプレートから始め、文字と画像を差し替えて書き出す、簡単なエディタです。SNSの投稿、バナー、チラシ、簡単な動画、PDFの手早い修正を扱います。ブラウザとスマホで動き、デザインの経験は要りません。ブランドキット、共有テンプレート、投稿の予約は、少人数のチームが投稿の見た目を揃えるのに役立ちます。

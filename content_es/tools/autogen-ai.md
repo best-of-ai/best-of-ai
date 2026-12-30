@@ -19,9 +19,10 @@ alternatives:
   - smolagents
   - langchain
   - llamaindex
+  - zots
 date: '2025-09-21'
 tags: [ai_agent, automation, autonomous, ai_assistants, agents, multi_agent, task_automation, orchestration, agentic, open_source, enterprise, community_driven]
-i18n_source: '3c52a6abcdc0'
+i18n_source: '69457de02093'
 ---
 
 AutoGen hizo accesibles las aplicaciones multiagente. Los desarrolladores definen agentes con roles, como un programador, un revisor y un proxy de usuario, y los dejan conversar para resolver un problema. Los agentes pueden escribir y ejecutar código, llamar a herramientas y pedir información a las personas, y el framework gestiona el paso de mensajes entre ellos.

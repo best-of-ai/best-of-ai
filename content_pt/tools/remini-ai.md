@@ -32,7 +32,7 @@ tags:
 - enhancement
 - manipulation
 - powerful
-i18n_source: 3e09eb9a438a
+i18n_source: '3e09eb9a438a'
 ---
 
 Remini ganhou popularidade pela restauração de fotos. A pessoa envia uma fotografia antiga de família ou uma imagem borrada, e a IA a deixa mais nítida, repara danos e aprimora rostos. Também pode ampliar imagens e colorizar fotos em preto e branco.

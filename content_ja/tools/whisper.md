@@ -18,9 +18,10 @@ alternatives:
   - speechmatics
   - gladia
   - azure-ai-speech
+  - styletyper
 date: '2026-07-17'
 tags: [transcription, speech_to_text, audio, text, conversion, captions, subtitles, accuracy, real_time, open_source, free_tier, voice_enabled]
-i18n_source: 'bb082e1aec7b'
+i18n_source: '6f4709022e23'
 ---
 
 Whisperは、多言語の非常に大規模で多様な音声データで学習した音声認識モデルです。この学習のおかげで頑健性が高く、アクセント、背景ノイズ、専門用語への対応が従来の多くのシステムより優れ、数十の言語で動きます。話されている言語を自動で判定し、句読点を加え、他の言語の音声を英語のテキストに翻訳することもできます。

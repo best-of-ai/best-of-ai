@@ -12,11 +12,11 @@ install: 'Run npx skills add zenstory-ai/oh-story-claudecode -y -g.'
 price: 'Free'
 open_source: true
 license: 'MIT'
-stars: 8412
-stars_this_week: 0
-stars_updated: '2026-11-08'
+stars: 9927
+stars_this_week: 329
+stars_updated: '2026-12-26'
 rank: 6
 date: '2026-11-08'
 tags: [fiction, web-novel, chinese, writing]
-i18n_source: '1e8bc12fc0e7'
+i18n_source: 'c5821f70c7ee'
 ---

@@ -4,4 +4,5 @@ name: 'Cleanup.pictures'
 company: 'cleanuppictures'
 list_kind: 'tools'
 url: '/ja/companies/cleanuppictures/tools/'
+i18n_source: '03c1c927854a'
 ---

@@ -12,9 +12,9 @@ install: 'Run npx skills add dmmulroy/anti-slop --skill install-anti-slop, then 
 price: 'Free'
 open_source: true
 license: 'MIT'
-stars: 5995
-stars_this_week: 0
-stars_updated: '2026-11-08'
+stars: 6834
+stars_this_week: 46
+stars_updated: '2026-12-26'
 rank: 6
 date: '2026-11-08'
 tags: [oxlint, linting, typescript, javascript]

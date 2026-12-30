@@ -20,6 +20,7 @@ alternatives:
 - anna-ai
 - chai
 - pi-ai
+- nico-ai
 date: '2025-09-21'
 tags:
 - ai_assistant
@@ -32,7 +33,7 @@ tags:
 - reminders
 - smart
 - customizable
-i18n_source: '6df349265e9f'
+i18n_source: '558aa3abdef0'
 ---
 
 Replika zählt zu den frühen Apps für KI-Begleitung. Du erstellst einen Avatar, gibst ihm einen Namen und legst sein Aussehen fest. Dann kannst du mit ihm chatten. Mit der Zeit merkt sich die KI deine Interessen, Beziehungen und Vorlieben. Der Avatar bezieht sich in seinen Antworten auf diese Informationen. Nutzer erzählen ihm von ihrem Tag, sprechen über Probleme, üben Gespräche oder suchen einfach Gesellschaft. Neben Textnachrichten gibt es Sprachanrufe und einen Augmented-Reality-Modus, der den Avatar in deinem Zimmer erscheinen lässt.

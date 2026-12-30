@@ -5,6 +5,7 @@ subtitle: 'Plataforma de detección de fraude y gestión de riesgos con IA'
 slug: 'feedzai'
 description: 'Feedzai es una plataforma de gestión de riesgos que usa aprendizaje automático para detectar fraude y delitos financieros en transacciones bancarias, de tarjeta y de pago a medida que ocurren. Los modelos puntúan cada transacción en milisegundos.'
 website: 'https://www.feedzai.com'
+company: 'feedzai'
 logo_url: ''
 category: 'fintech'
 category_name: 'FinTech'
@@ -18,7 +19,7 @@ alternatives:
   - persona
 date: '2025-09-21'
 tags: [machine_learning, model_based, ai_powered, intelligent, platform, tool, service, solution]
-i18n_source: '28edff0b2509'
+i18n_source: '9fb4994009ce'
 ---
 
 Feedzai ofrece detección de fraude en tiempo real para bancos, emisores de tarjetas y empresas de pagos. Sus modelos examinan cada transacción junto con el comportamiento del cliente y del dispositivo y deciden en milisegundos si la aprueban, la bloquean o la envían a revisión. Detectar rápido la usurpación de cuentas, el fraude con tarjeta y las estafas limita las pérdidas.

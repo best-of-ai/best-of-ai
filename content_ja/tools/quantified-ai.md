@@ -16,9 +16,10 @@ alternatives:
   - highspot
   - showpad
   - jiminny
+  - oraton
 date: '2025-06-15'
 tags: [sales, business, crm, revenue, conversion, pipeline, prospecting, closing, forecasting, collaboration]
-i18n_source: '7656433bd4ae'
+i18n_source: 'fab25ff14737'
 ---
 
 Quantified AIは、営業担当が本物の顧客と話す前に練習できるようにします。担当者は、AIの買い手との模擬の会話に入ります。買い手はリアルタイムで返答し、反論を出し、話の向きを変えます。システムは、ヒアリング、反論への対応、メッセージなどの項目で成績をスコア化します。

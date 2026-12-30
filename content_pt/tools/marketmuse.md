@@ -33,7 +33,7 @@ tags:
 - digital_marketing
 - roi
 - enterprise
-i18n_source: 8286451d6000
+i18n_source: '8286451d6000'
 ---
 
 MarketMuse aborda conteúdo pela perspectiva da autoridade temática. A ferramenta analisa o site e compara os assuntos tratados com o que os mecanismos de busca esperam de um site daquele segmento; depois aponta lacunas que poderiam ser preenchidas com conteúdo novo ou aprimorado. Em vez de se concentrar em palavras-chave isoladas, ajuda a planejar grupos de artigos relacionados que, juntos, demonstram conhecimento.

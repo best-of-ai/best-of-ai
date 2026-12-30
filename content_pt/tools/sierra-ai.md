@@ -7,6 +7,7 @@ description: Sierra desenvolve agentes de IA para atendimento ao cliente. Fundad
   por Bret Taylor e Clay Bavor, oferece a empresas agentes conversacionais que atendem
   por chat e voz, executam ações em sistemas corporativos e são cobrados por resultados.
 website: https://sierra.ai
+company: sierra
 logo_url: ''
 category: customer-support
 category_name: Atendimento ao cliente
@@ -32,7 +33,7 @@ tags:
 - service
 - resolution
 - customizable
-i18n_source: 7a406bdf678c
+i18n_source: '3acb8ba5464f'
 ---
 
 Sierra busca substituir chatbots roteirizados por agentes capazes de resolver problemas dos clientes. Marcas de consumo e serviços por assinatura implantam agentes Sierra para responder perguntas, processar devoluções, alterar planos, marcar horários e executar outras tarefas por meio de conexões com sistemas de back-end. O agente segue as políticas e o tom da empresa e encaminha o caso a uma pessoa quando necessário.

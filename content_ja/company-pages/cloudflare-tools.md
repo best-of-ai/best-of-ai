@@ -4,4 +4,5 @@ name: 'Cloudflare'
 company: 'cloudflare'
 list_kind: 'tools'
 url: '/ja/companies/cloudflare/tools/'
+i18n_source: '13f01168a31d'
 ---

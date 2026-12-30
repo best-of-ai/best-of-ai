@@ -5,6 +5,7 @@ subtitle: 'Service de signature électronique, autrefois HelloSign'
 slug: 'dropbox-sign'
 description: 'Dropbox Sign, autrefois HelloSign, est un service de signature électronique pour envoyer, signer et suivre des documents. Il s''intègre à Dropbox, Google Workspace et Microsoft 365, et propose une API pour intégrer la signature dans d''autres apps.'
 website: 'https://sign.dropbox.com'
+company: 'dropbox'
 logo_url: ''
 category: 'business-tools'
 category_name: 'Outils d''entreprise'
@@ -18,7 +19,7 @@ alternatives:
   - proposify-ai
 date: '2026-11-05'
 tags: [business, productivity, enterprise, operations, management, documents, contracts, proposals, workflow, integrations]
-i18n_source: 'f6480b888740'
+i18n_source: 'a06629726a7d'
 ---
 
 Dropbox Sign permet de signer des documents sans les imprimer. On envoie un fichier, on marque où chaque signataire doit signer ou remplir des champs, et on l'envoie par e-mail. Les signataires l'ouvrent sur n'importe quel appareil, signent, et la copie finale est stockée avec une piste d'audit qui montre qui a signé et quand. Les modèles rendent rapides à envoyer les documents récurrents comme les contrats et les NDA.

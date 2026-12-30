@@ -4,4 +4,5 @@ name: 'SEMrush'
 company: 'semrush'
 list_kind: 'tools'
 url: '/ja/companies/semrush/tools/'
+i18n_source: '2f372d75dae6'
 ---

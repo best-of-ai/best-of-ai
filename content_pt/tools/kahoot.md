@@ -7,6 +7,7 @@ description: O Kahoot! é uma plataforma de jogos de perguntas ao vivo usada em 
   de aula e treinamentos. Professores e instrutores criam quizzes que os alunos respondem
   em seus próprios dispositivos.
 website: https://kahoot.com
+company: kahoot
 logo_url: ''
 category: learning-tools
 category_name: Ferramentas de aprendizagem
@@ -28,7 +29,7 @@ tags:
 - study
 - assessment
 - e_learning
-i18n_source: '82ddc150b899'
+i18n_source: '349e77223ab4'
 ---
 
 Um apresentador inicia um quiz, e os participantes entram com um código e respondem pelo celular ou notebook. As pontuações aparecem após cada pergunta. Recursos de IA podem gerar perguntas a partir de um tema ou documento.

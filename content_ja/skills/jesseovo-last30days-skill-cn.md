@@ -11,12 +11,12 @@ compatible_with: ['Claude Code', 'Codex']
 install: 'Ask your agent to install and configure last30days-cn from the repo, then check the available sources.'
 price: 'Free'
 open_source: true
-stars: 2080
-stars_this_week: 0
-stars_updated: '2026-11-08'
+stars: 2451
+stars_this_week: 37
+stars_updated: '2026-12-26'
 rank: 5
 date: '2026-11-08'
 tags: [research, trends, chinese, reports]
-i18n_source: 'd692787dfb4f'
+i18n_source: 'b522fb22a235'
 ---
 

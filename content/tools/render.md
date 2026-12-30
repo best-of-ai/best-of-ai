@@ -4,6 +4,7 @@ name: 'Render'
 slug: 'render'
 description: 'Render is a cloud platform for deploying web apps, APIs, background workers, and databases with automatic scaling and zero-downtime deploys. Developers use it as a Heroku alternative.'
 website: 'https://render.com'
+company: 'render'
 logo_url: ''
 category: 'devtools'
 category_name: 'DevTools'
@@ -16,6 +17,7 @@ alternatives:
   - heroku
   - vercel-ai-platform
   - netlify-ai
+  - spacefast
 date: '2026-06-15'
 tags: [developer_tools, code_generation, infrastructure, deployment, development, devops, ci_cd, cloud, api, collaboration, cloud_based]
 ---

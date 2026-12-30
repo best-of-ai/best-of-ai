@@ -19,9 +19,10 @@ alternatives:
   - kaspr
   - seamless-ai
   - cognism
+  - hicreator
 date: '2025-09-21'
 tags: [sales, marketing, business, leads, prospecting, outreach, pipeline, b2b, conversion, collaboration, powerful]
-i18n_source: '9bc035df0875'
+i18n_source: '127c239d62c1'
 ---
 Hunter ist ein Werkzeug zum Finden von Kontaktdaten für geschäftliche Kontaktaufnahme. Die Domain Search zeigt E-Mail-Adressen einer Firma samt Fundquellen und dem verwendeten Adressmuster. Der Email Finder nimmt den Namen einer Person und das Unternehmen entgegen und ermittelt die wahrscheinlichste Adresse mit einem Vertrauenswert. Email Verifier prüft, ob eine Adresse gültig ist und Nachrichten voraussichtlich zugestellt werden, wodurch Rückläufer reduziert werden.
 

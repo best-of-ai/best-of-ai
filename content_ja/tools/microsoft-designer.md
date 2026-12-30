@@ -19,9 +19,10 @@ alternatives:
   - visme-ai
   - adobe-firefly
   - picsart-ai
+  - playyy
 date: '2025-09-21'
 tags: [design, image_editing, creative, visual, branding, typography, layouts, ui_design, illustration, collaboration, free_tier, customizable]
-i18n_source: 'b56e4033eea6'
+i18n_source: '7c9154f5a8d7'
 ---
 
 Microsoft Designerは、グラフィックを手早く作る手助けをします。誕生日パーティーの招待状やセールのバナーなど、作りたいものを説明すると、テキスト、画像、スタイルを含むレイアウトの案がいくつか出てきて、それを編集できます。よく使う形式のテンプレート、背景の削除、プラットフォームごとのサイズ変更のツールがあります。

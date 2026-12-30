@@ -17,9 +17,9 @@ install: Run /plugin marketplace add Sahir619/fable-method and /plugin install f
 price: Free
 open_source: true
 license: MIT
-stars: 2313
+stars: 2333
 stars_this_week: 0
-stars_updated: '2026-11-08'
+stars_updated: '2026-12-26'
 rank: 5
 date: '2026-11-08'
 tags:
@@ -27,5 +27,5 @@ tags:
 - evals
 - reasoning
 - method
-i18n_source: '238a45c0a2bf'
+i18n_source: 'bf241150d512'
 ---

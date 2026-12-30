@@ -5,6 +5,7 @@ subtitle: 'Plataforma de evaluación crediticia con IA para entidades de présta
 slug: 'zest-ai'
 description: 'Zest AI construye modelos de machine learning para la evaluación crediticia, para que bancos y cooperativas de crédito decidan préstamos más rápido. Su plataforma explica cada puntuación automática en lenguaje llano, lo que ayuda con los requisitos de los reguladores.'
 website: 'https://www.zest.ai'
+company: 'zest-ai'
 logo_url: ''
 category: 'fintech'
 category_name: 'FinTech'
@@ -18,7 +19,7 @@ alternatives:
   - personetics
 date: '2025-09-21'
 tags: [machine_learning, model_based, fast, ai_powered, intelligent, platform, tool, service]
-i18n_source: '604583a31026'
+i18n_source: '5c5ed3758aae'
 ---
 
 Zest AI ayuda a las entidades a aprobar a más prestatarios sin dejar de controlar el riesgo. Sus modelos usan muchas variables para estimar el riesgo de crédito, con la idea de incluir a personas a las que un historial de crédito escaso dejaría fuera, y a la vez contener las pérdidas. Las entidades despliegan los modelos en sus propios flujos de decisión.

@@ -29,7 +29,7 @@ tags:
 - tool
 - service
 - solution
-i18n_source: 3fea816cc185
+i18n_source: '3fea816cc185'
 ---
 
 TLDR AI é uma leitura diária rápida para quem trabalha com IA ou a acompanha. Cada edição lista algumas das principais notícias, como lançamentos de modelos, artigos de pesquisa, ferramentas e novidades do setor, com um resumo de duas ou três frases e um link para a fonte completa. O formato foi pensado para poucos minutos de leitura, ajudando assinantes a acompanhar as novidades sem vasculhar feeds.

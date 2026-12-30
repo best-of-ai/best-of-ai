@@ -33,7 +33,7 @@ tags:
 - enterprise
 - machine_learning
 - training
-i18n_source: e1b8911390ca
+i18n_source: 'e1b8911390ca'
 ---
 
 Persado se concentra nas palavras específicas de mensagens de marketing. A premissa é que a escolha da linguagem, incluindo emoções, chamadas para ação e formulações, influencia a resposta das pessoas, e que o aprendizado de máquina pode identificar o que funciona. Profissionais de marketing informam o objetivo da campanha e as diretrizes da marca; a plataforma gera variações e prevê quais terão melhor desempenho com base em seu acervo de linguagem e resultados de campanhas anteriores.

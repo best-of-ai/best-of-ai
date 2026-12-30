@@ -30,7 +30,7 @@ tags:
 - market_data
 - real_time
 - customizable
-i18n_source: b6bc054bfb51
+i18n_source: 'b6bc054bfb51'
 ---
 
 Redfin ajudou a modernizar a busca por imóveis. Seu site e aplicativo apresentam anúncios com detalhes, fotos e mapas, além de estimativas de valor, histórico de preços e ferramentas para comparar bairros. Uma diferença em relação às corretoras tradicionais é que seus agentes são funcionários assalariados, em vez de receberem principalmente por comissão. Redfin também competiu com taxas de anúncio menores e um modelo voltado ao cliente.

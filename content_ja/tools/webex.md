@@ -5,6 +5,7 @@ subtitle: 'AI Assistant付きのCisco製ミーティング・通話プラット�
 slug: 'webex'
 description: 'WebexはCiscoのビデオ会議、通話、メッセージ、ウェビナー向けプラットフォームです。AI Assistantがメモを取り、会議やチャットを要約し、ノイズ除去で音声を整えます。企業のセキュリティ要件を満たすように作られています。'
 website: 'https://www.webex.com'
+company: 'cisco'
 logo_url: ''
 category: 'meeting-assistants'
 category_name: '会議アシスタント'
@@ -18,7 +19,7 @@ alternatives:
   - fireflies-ai
 date: '2026-11-05'
 tags: [meeting, productivity, transcription, collaboration, notes, summaries, action_items, video_calls, recap]
-i18n_source: '4396ab054402'
+i18n_source: '7564a71eb4d2'
 ---
 
 Webexはビデオ会議の中でも歴史のある名前で、Ciscoはハードウェア、通話、コラボレーションツールを加えて競争力を保ってきました。企業は会議、ウェビナー、チームのメッセージ、電話システム、会議室の機器に使っています。セキュリティとコンプライアンスの管理機能は、規制の厳しい業界や政府機関にも合います。

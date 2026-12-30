@@ -30,7 +30,7 @@ tags:
 - collaboration
 - secure
 - image_based
-i18n_source: 0eb677b22dc9
+i18n_source: '0eb677b22dc9'
 ---
 
 Maltego é conhecida pela análise visual de vínculos. O investigador começa com uma entidade, como um domínio, endereço de e-mail ou empresa, e executa transformações que buscam dados relacionados em fontes como registros DNS, redes sociais, bancos de dados de vazamentos e cadastros empresariais. Os resultados aparecem em um grafo que mostra as conexões e facilita perceber padrões que seriam difíceis de notar em uma lista.

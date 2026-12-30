@@ -21,9 +21,11 @@ alternatives:
   - dify
   - flowise
   - mastra
+  - switch-ai
+  - zots
 date: '2025-09-21'
 tags: [ai_agent, automation, autonomous, ai_assistants, agents, multi_agent, task_automation, orchestration, agentic, open_source, community_driven]
-i18n_source: '47c7e11a89ea'
+i18n_source: '8f6765d4c684'
 ---
 
 CrewAI usa la metáfora de un equipo. Creas agentes con roles concretos, como investigador, redactor y revisor, das a cada uno un objetivo y un conjunto de herramientas, y asignas tareas. Los agentes trabajan en secuencia o en paralelo, pasándose los resultados, y un gestor puede coordinarlos. Esta estructura va bien con tareas que se dividen de forma natural en pasos a cargo de distintos especialistas, como informes de estudios de mercado o pipelines de contenido.

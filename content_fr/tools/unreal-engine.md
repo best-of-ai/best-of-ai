@@ -5,6 +5,7 @@ subtitle: "Moteur 3D temps réel d'Epic Games pour les jeux, le cinéma et la vi
 slug: 'unreal-engine'
 description: "Unreal Engine est le moteur 3D temps réel d'Epic Games. Les développeurs s'en servent pour faire des jeux, des plateaux de production virtuelle, des visualisations architecturales et des expériences interactives."
 website: 'https://www.unrealengine.com'
+company: 'epic-games'
 logo_url: ''
 category: 'gaming'
 category_name: 'Jeux vidéo'
@@ -14,9 +15,10 @@ rank: 9
 alternatives:
   - metahuman
   - character-creator
+  - wanaka-studio
 date: '2026-11-08'
 tags: [gaming, creative, entertainment, games, interactive, game_development, procedural, npcs, immersive, real_time, image_based]
-i18n_source: '235fcea1fd97'
+i18n_source: '472043907c6d'
 ---
 
 Le moteur inclut un système de scripting visuel appelé Blueprints, pour construire du gameplay sans écrire de C++. Lumen gère l'éclairage dynamique et Nanite la géométrie très détaillée, ce qui convient aux scènes cinématographiques. MetaHuman Creator, qui tourne avec le moteur, produit des personnages numériques réalistes.

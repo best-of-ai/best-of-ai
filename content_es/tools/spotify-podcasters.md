@@ -5,6 +5,7 @@ subtitle: 'Plataforma de creación y distribución de pódcast con IA'
 slug: 'spotify-podcasters'
 description: 'Spotify for Podcasters, ahora parte de Spotify for Creators, ofrece alojamiento, distribución y analíticas de pódcast gratis. Los creadores pueden grabar, publicar vídeo y audio, y ganar dinero con anuncios y suscripciones.'
 website: 'https://podcasters.spotify.com'
+company: 'spotify'
 logo_url: ''
 category: 'podcast'
 category_name: 'Podcast'
@@ -19,7 +20,7 @@ alternatives:
   - podcastle
 date: '2025-09-21'
 tags: [podcast, audio, content_creation, media, broadcasting, episodes, hosting, editing, distribution, free_tier, analytics, easy_to_use]
-i18n_source: 'b5a61cae44c3'
+i18n_source: '54d71b52d45f'
 ---
 
 Spotify for Podcasters surgió de Anchor, una app que hizo el pódcast gratis y fácil. Los creadores pueden grabar desde el móvil o el ordenador, subir episodios y publicarlos en Spotify, Apple Podcasts y otros directorios desde un solo sitio, sin costes de alojamiento. Las herramientas incluyen edición sencilla, música y efectos de sonido, y una forma de traer invitados de forma remota.

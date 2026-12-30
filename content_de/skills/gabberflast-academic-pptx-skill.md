@@ -12,11 +12,11 @@ install: 'Download the repo as a zip, upload it as a skill in Claude, and toggle
 price: 'Free'
 open_source: true
 license: 'MIT'
-stars: 1476
-stars_this_week: 0
-stars_updated: '2026-11-08'
+stars: 1948
+stars_this_week: 40
+stars_updated: '2026-12-26'
 rank: 4
 date: '2026-11-08'
 tags: [academic, presentations, pptx, slides]
-i18n_source: '79015b53fa0b'
+i18n_source: '3a271eaf1a3a'
 ---

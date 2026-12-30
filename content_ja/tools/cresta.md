@@ -5,6 +5,7 @@ subtitle: 'コンタクトセンター向けのリアルタイムのコーチン
 slug: 'cresta'
 description: 'Crestaは、コンタクトセンター向けのAIプラットフォームです。進行中の通話を聞き、担当者が何を言うべきかを提案し、コーチングのために会話を採点し、通話を自ら処理するAIエージェントも出しています。'
 website: 'https://cresta.com'
+company: 'cresta'
 logo_url: ''
 category: 'customer-support'
 category_name: 'カスタマーサポート'
@@ -18,7 +19,7 @@ alternatives:
   - sapling
 date: '2026-11-05'
 tags: [customer_support, chatbot, business, help_desk, support, ticketing, live_chat, service, resolution]
-i18n_source: '56c5daa1c113'
+i18n_source: '39f00937795d'
 ---
 
 Crestaは、カスタマーサービスと営業のチームで使います。通話やチャットの最中に会話を分析し、担当者へリアルタイムの案内を出します。たとえば、次に返すのがよい返答、コンプライアンスの点を押さえるリマインダー、関連する商品を提案するよう促す合図です。新人は立ち上がりが早くなり、経験のある担当者は難しい会話で支援を受けられます。

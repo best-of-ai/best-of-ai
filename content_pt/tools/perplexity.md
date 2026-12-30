@@ -34,7 +34,7 @@ tags:
 - llm
 - general_ai
 - question_answering
-i18n_source: 8b00ad349ceb
+i18n_source: '8b00ad349ceb'
 ---
 
 Perplexity funciona mais como um mecanismo de busca do que como um chatbot. Você faz uma pergunta, a ferramenta pesquisa a web em tempo real e escreve uma resposta curta com citações numeradas que podem ser abertas para conferência. Isso é útil para notícias recentes, comparações de produtos e pesquisas factuais em que é importante saber de onde veio a informação. Perguntas de acompanhamento mantêm o contexto, e as buscas podem ser limitadas a fontes como artigos acadêmicos ou fóruns.

@@ -32,7 +32,7 @@ tags:
 - proposals
 - workflow
 - easy_to_use
-i18n_source: d6e961a7f32e
+i18n_source: 'd6e961a7f32e'
 ---
 
 SimplePractice é amplamente usado por consultórios particulares individuais e pequenos. Clientes marcam consultas on-line, preenchem formulários de admissão em um portal e participam de sessões por vídeo; profissionais mantêm notas, planos de tratamento e faturamento no mesmo sistema. Solicitações de reembolso de seguros podem ser enviadas eletronicamente.

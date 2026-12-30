@@ -28,7 +28,7 @@ tags:
 - solution
 - saas
 - online
-i18n_source: 32e0ef548f6f
+i18n_source: '32e0ef548f6f'
 ---
 
 Equipes de campanha usam VAN para dividir territórios, criar listas de ligações e visitas porta a porta e registrar respostas de eleitores em campo. MiniVAN permite que voluntários registrem resultados pelo celular. NGP cuida da arrecadação de fundos e dos relatórios das campanhas.

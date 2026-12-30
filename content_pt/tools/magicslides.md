@@ -35,7 +35,7 @@ tags:
 - templates
 - fast
 - powerful
-i18n_source: 7992b264a922
+i18n_source: '7992b264a922'
 ---
 
 MagicSlides agiliza a criação de apresentações. A pessoa informa um tema, cola um texto ou envia um documento, e a ferramenta monta slides com títulos, tópicos e imagens. Como funciona como complemento dentro do Google Slides e do PowerPoint, os resultados aparecem em um editor conhecido para serem refinados.

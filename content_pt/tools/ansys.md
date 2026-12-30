@@ -8,6 +8,7 @@ description: A Ansys desenvolve software de simulação para engenheiros testare
   virtualmente antes de construí-los. Abrange análises estruturais, de fluidos, térmicas
   e eletromagnéticas.
 website: https://www.ansys.com
+company: synopsys
 logo_url: ''
 category: manufacturing
 category_name: Manufatura
@@ -27,7 +28,7 @@ tags:
 - solution
 - saas
 - online
-i18n_source: '4bc2abf2d66f'
+i18n_source: 'a6a56c67bce0'
 ---
 Engenheiros configuram um modelo, aplicam cargas e condições de contorno e executam a simulação para observar tensões, fluxo de ar, calor ou comportamento eletromagnético. Recursos de aprendizado de máquina ajudam a acelerar alguns estudos. O software é comum nos setores aeroespacial, automotivo, de energia e eletrônicos.
 

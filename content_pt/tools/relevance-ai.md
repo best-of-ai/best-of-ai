@@ -22,6 +22,7 @@ alternatives:
 - dify
 - coze
 - microsoft-copilot-studio
+- switch-ai
 date: '2025-06-15'
 tags:
 - ai_agent
@@ -34,7 +35,7 @@ tags:
 - orchestration
 - agentic
 - collaboration
-i18n_source: 09925a5bc149
+i18n_source: '638a51e555d1'
 ---
 
 Relevance AI permite que equipes criem agentes sem código. A pessoa define o que o agente deve fazer, fornece instruções e ferramentas, como busca na web, e-mail ou CRM, e conecta fontes de conhecimento. Vários agentes podem formar uma equipe, em que um encaminha tarefas a outro.

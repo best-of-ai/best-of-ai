@@ -12,9 +12,9 @@ install: 'See the repository README for setup instructions.'
 price: 'Free'
 open_source: true
 license: 'Apache-2.0'
-stars: 1893
-stars_this_week: 0
-stars_updated: '2026-11-08'
+stars: 1965
+stars_this_week: 2
+stars_updated: '2026-12-26'
 rank: 4
 date: '2026-11-08'
 tags: [solopreneur, startup, marketing, operations]

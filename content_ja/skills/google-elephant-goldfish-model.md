@@ -12,11 +12,11 @@ install: 'See the repository README for setup instructions.'
 price: 'Free'
 open_source: true
 license: 'Apache-2.0'
-stars: 14205
-stars_this_week: 0
-stars_updated: '2026-11-08'
-rank: 7
+stars: 28390
+stars_this_week: 718
+stars_updated: '2026-12-26'
+rank: 8
 date: '2026-11-08'
 tags: [design, review, plugin, google]
-i18n_source: '2b50531fc0c0'
+i18n_source: '2bd0e7c0a897'
 ---

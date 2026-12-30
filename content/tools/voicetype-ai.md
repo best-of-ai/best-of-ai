@@ -16,6 +16,7 @@ alternatives:
   - echowrite
   - mosmos
   - whisper
+  - styletyper
 date: '2025-01-01'
 tags: [transcription, speech_to_text, audio, text, conversion, captions, subtitles, accuracy, real_time, voice_enabled, training, fast]
 ---

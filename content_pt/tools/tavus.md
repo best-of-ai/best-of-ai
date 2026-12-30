@@ -34,7 +34,7 @@ tags:
 - real_time
 - customizable
 - training
-i18n_source: 4f29421928cf
+i18n_source: '4f29421928cf'
 ---
 
 Tavus cria humanos de IA. Uma pessoa grava uma amostra curta, e a plataforma cria uma réplica digital capaz de falar um roteiro, permitindo transformar uma gravação em milhares de vídeos personalizados com o nome e os dados de cada espectador. Isso atende à prospecção comercial e à comunicação com clientes.

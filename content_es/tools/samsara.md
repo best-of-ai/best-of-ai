@@ -5,6 +5,7 @@ subtitle: 'Plataforma de operaciones conectadas con seguimiento de flotas con IA
 slug: 'samsara'
 description: 'Samsara es una plataforma de operaciones conectadas para flotas y operaciones físicas. Combina telemática de vehículos, cámaras de salpicadero con IA, monitorización de equipos y herramientas de flujo de trabajo para empresas de transporte, construcción, servicios de campo y logística.'
 website: 'https://www.samsara.com'
+company: 'samsara'
 logo_url: ''
 category: 'fleet-management'
 category_name: 'Gestión de flotas'
@@ -17,7 +18,7 @@ alternatives:
   - fleetio
 date: '2025-10-01'
 tags: [cloud_based, ai_powered, intelligent, platform, tool, service, solution, saas]
-i18n_source: 'ca16c3182392'
+i18n_source: 'f8397b441594'
 ---
 
 Samsara recopila datos del mundo físico y los pone a trabajar. Las pasarelas y cámaras instaladas en vehículos, remolques y equipos informan de la ubicación, los datos del motor, el comportamiento de los conductores y las condiciones, y la plataforma en la nube los presenta mediante dashboards y apps. Los gestores de flotas la usan para seguimiento, rutas, mantenimiento, cumplimiento de las normas de horas de conducción y entrenamiento en seguridad.

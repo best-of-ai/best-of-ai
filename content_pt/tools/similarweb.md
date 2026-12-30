@@ -35,7 +35,7 @@ tags:
 - enterprise
 - customizable
 - image_based
-i18n_source: bb1e665fa2a4
+i18n_source: 'bb1e665fa2a4'
 ---
 
 Similarweb permite analisar o desempenho de sites que você não administra. Informe um domínio para ver estimativas de visitas mensais, fontes de tráfego como busca, redes sociais e acesso direto, principais palavras-chave, sites de referência, dados demográficos do público e métricas de engajamento, como tempo no site. Os dados vêm de painéis, parcerias e fontes públicas, combinados em modelos de estimativa. Isso ajuda a comparar concorrentes e encontrar oportunidades de crescimento.

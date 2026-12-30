@@ -19,9 +19,10 @@ alternatives:
   - kaspr
   - seamless-ai
   - cognism
+  - hicreator
 date: '2025-09-21'
 tags: [sales, marketing, business, leads, prospecting, outreach, pipeline, b2b, conversion, collaboration, powerful]
-i18n_source: '9bc035df0875'
+i18n_source: '127c239d62c1'
 ---
 
 Hunterは、ビジネスの連絡先を見つけるツールです。Domain Searchは、企業に紐づくメールアドレスと、それが見つかった出典、その企業が使うメールのパターンを示します。Email Finderは人名と企業名から、最もありそうなアドレスを確信度付きで返します。Email Verifierは、アドレスが有効で届きそうかを確認し、不達を減らします。

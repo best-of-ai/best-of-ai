@@ -19,9 +19,10 @@ alternatives:
   - semantic-scholar
   - connected-papers
   - undermind
+  - lenz
 date: '2025-01-01'
 tags: [research, analytics, academic, studies, investigation, literature_review, citations, discovery, synthesis, fast]
-i18n_source: 'ed1b6cb2e82b'
+i18n_source: '03dec28977d9'
 ---
 
 Sciteは、引用数の読み方を変えます。引用が多い論文でも、十分に裏付けられている場合と激しく反論されている場合があり、件数だけでは区別できません。Sciteは引用の前後の文章を分析し、各引用を支持・反論・言及のいずれかに分類します。引用している文の抜粋も表示されるので、ある研究結果が他の研究者にどう使われてきたかを確かめられます。研究の信頼性を判断したり、議論を呼ぶ主張を見つけたりするのに役立ちます。

@@ -5,6 +5,7 @@ subtitle: '無料のオープンソース3D制作スイート'
 slug: 'blender'
 description: 'Blenderは、無料のオープンソース3D制作スイートです。モデリング、スカルプト、アニメーション、レンダリング、シミュレーション、動画編集を扱い、大きなアドオンの集まりには、テクスチャと生成のためのAIツールも含まれます。'
 website: 'https://www.blender.org'
+company: 'blender-foundation'
 logo_url: ''
 category: '3d'
 category_name: '3D'
@@ -19,7 +20,7 @@ alternatives:
   - masterpiece-studio
 date: '2026-11-05'
 tags: [3d, design, creative, modeling, rendering, visualization, 3d_art, digital_art, sculpting, open_source, free_tier, model_based]
-i18n_source: 'bfc5fc87a992'
+i18n_source: 'e28c9d67ada5'
 ---
 
 Blenderは、費用がかからない一通りの3Dソフトです。モデリングとスカルプト、リギングとアニメーション、物理シミュレーション、レンダリング、コンポジット、基本的な動画編集を一つのアプリケーションで扱います。アニメ映画、ゲームのアセット、製品のビジュアライゼーション、建築のレンダリング、モーショングラフィックスに使われます。ソフトウェアはGPLで公開され、Blender Foundationと世界中のコミュニティが公開の場で開発し、寄付と企業スポンサーが資金を出しています。

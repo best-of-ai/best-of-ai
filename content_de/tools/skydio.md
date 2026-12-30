@@ -7,6 +7,7 @@ description: Skydio entwickelt Drohnen mit KI zur Hindernisvermeidung und autono
   die Inspektion eines Mobilfunkmasts, statt die Drohne manuell zu steuern. Kund:innen sind Rettungsdienste, Versorger und
   Verteidigung.
 website: https://www.skydio.com
+company: skydio
 logo_url: ''
 category: robotics
 category_name: Robotik
@@ -27,7 +28,7 @@ tags:
 - service
 - solution
 - saas
-i18n_source: 'e8bc838372e3'
+i18n_source: 'eb9c750accb4'
 ---
 
 Skydio-Drohnen fliegen selbstständig und sicher. Kameras und Bordcomputer erkennen die Umgebung und vermeiden Hindernisse in Echtzeit, auch an komplexen Orten wie unter Brücken oder nahe Bauwerken. Das senkt Absturzrisiken und den Bedarf an hochqualifizierten Pilot:innen.

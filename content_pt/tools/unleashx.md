@@ -33,7 +33,7 @@ tags:
 - business
 - workflow
 - role_based
-i18n_source: 52b488404503
+i18n_source: '52b488404503'
 ---
 UnleashX oferece automação de voz e de fluxos de trabalho. As equipes configuram agentes de IA que conduzem conversas telefônicas e executam ações em diferentes sistemas, como ligar para leads, qualificá-los, atualizar registros e enviar acompanhamentos. As regras definem o que o agente pode fazer.
 

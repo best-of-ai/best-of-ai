@@ -12,9 +12,9 @@ install: 'Clone the repo and symlink it into ~/.claude/plugins/makerskills. See 
 price: 'Free'
 open_source: true
 license: 'MIT'
-stars: 893
-stars_this_week: 0
-stars_updated: '2026-11-08'
+stars: 1006
+stars_this_week: 12
+stars_updated: '2026-12-26'
 rank: 4
 date: '2026-11-08'
 tags: [personal-productivity, research, decisions]

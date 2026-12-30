@@ -5,6 +5,7 @@ subtitle: 'ラベル付きウォレットを使ったオンチェーン分析'
 slug: 'nansen'
 description: 'Nansenは、ウォレットにラベルを付けて、ファンド、取引所、実績あるトレーダーの動きを見られるブロックチェーン分析プラットフォームです。暗号資産のトレーダーや研究者が、トークンの流れやスマートマネーの動きを追うために使います。'
 website: 'https://www.nansen.ai'
+company: 'nansen'
 logo_url: ''
 category: 'web3'
 category_name: 'Web3'
@@ -17,7 +18,7 @@ alternatives:
   - alchemy-web3
 date: '2026-11-05'
 tags: [ai_powered, intelligent, platform, tool, service, solution, saas, online]
-i18n_source: '1d5b792ca50b'
+i18n_source: '8cf779fb048d'
 ---
 
 Nansenは、生のブロックチェーンデータを読める情報に変えます。パブリックチェーン上のウォレットは、どれも匿名の文字列です。そこでNansenは、取引所、ファンド、プロトコル、実績のあるトレーダーのウォレットにタグを付けたラベルのデータベースを作っています。見知らぬアドレスより、ラベル付きのファンドがトークンを買ったと分かるほうが多くのことが読み取れます。

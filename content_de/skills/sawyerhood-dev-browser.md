@@ -12,13 +12,13 @@ install: 'See the repository README for setup instructions.'
 price: 'Free'
 open_source: true
 license: 'MIT'
-stars: 6726
-stars_this_week: 0
-stars_updated: '2026-11-08'
+stars: 6794
+stars_this_week: 10
+stars_updated: '2026-12-26'
 rank: 6
 date: '2026-11-08'
 tags: [browser, automation, puppeteer, testing]
-i18n_source: '9c8613807626'
+i18n_source: '9de8ccf27086'
 ---
 Dieses Repository bündelt folgende Skills:
 

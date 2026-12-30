@@ -33,7 +33,7 @@ tags:
 - platform
 - tool
 - service
-i18n_source: 7de888e1ff0c
+i18n_source: '7de888e1ff0c'
 ---
 XMind é uma ferramenta tradicional de mapas mentais, conhecida pela variedade de layouts. Comece com uma ideia central e crie ramificações ou escolha outra estrutura, como diagrama lógico, espinha de peixe, matriz, árvore ou linha do tempo, conforme o problema. A interface é refinada, os temas são atraentes e há recursos como marcadores, adesivos, notas e anexos; o aplicativo também funciona offline.
 

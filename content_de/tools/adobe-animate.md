@@ -5,6 +5,7 @@ subtitle: '2D-Animationssoftware für Web, Spiele und Video'
 slug: 'adobe-animate'
 description: 'Adobe Animate bietet Zeitleiste, Vektorzeichnung und Rigging für Cartoons, interaktive Inhalte und Spielgrafiken.'
 website: 'https://www.adobe.com/products/animate.html'
+company: 'adobe'
 logo_url: ''
 category: 'animation'
 category_name: 'Animation'
@@ -17,7 +18,7 @@ alternatives:
   - cartoon-animator
 date: '2026-11-08'
 tags: [animation, video, creative, motion, graphics, motion_design, 2d_animation, 3d_animation, visual_effects]
-i18n_source: '93f3a90bfe6a'
+i18n_source: '5f1482fb642a'
 ---
 Animate unterstützt Einzelbildanimation, Tweening und Figuren-Rigs. Projekte lassen sich als Video, GIF, HTML5 Canvas und Sprite-Sheets exportieren. Die Integration mit anderen Adobe-Apps erleichtert die Übernahme von Grafiken aus Illustrator oder Photoshop.
 

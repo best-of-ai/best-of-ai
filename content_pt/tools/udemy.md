@@ -32,7 +32,7 @@ tags:
 - assessment
 - e_learning
 - customizable
-i18n_source: 0cb37a6f137b
+i18n_source: '0cb37a6f137b'
 ---
 A Udemy abriu o ensino online para qualquer pessoa. Instrutores criam cursos em vídeo sobre uma enorme variedade de temas, de programação em Python e design de UX a fotografia e finanças pessoais; alunos compram os cursos individualmente, muitas vezes com grandes descontos. É possível assistir no próprio ritmo, sem prazo de expiração, e as avaliações e resenhas ajudam na escolha. A qualidade varia bastante, pois há poucos controles de entrada.
 

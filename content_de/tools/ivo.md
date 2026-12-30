@@ -6,6 +6,7 @@ slug: ivo
 description: Ivo prüft und überarbeitet Verträge anhand der Playbooks eines Rechtsteams in Word und Google Docs. Collaborate erweitert das Angebot auf Weiterleitung, Verhandlung und Genehmigung im gesamten
   Unternehmen.
 website: https://www.ivo.ai
+company: ivo-legal
 logo_url: ''
 category: contract-management
 category_name: Vertragsverwaltung
@@ -30,7 +31,7 @@ tags:
 - service
 - solution
 - saas
-i18n_source: '50ce7b87c69a'
+i18n_source: '50810647c18b'
 ---
 
 Ivo ist ein KI-Werkzeug zur Vertragsprüfung für interne Rechtsteams. Anwält:innen öffnen einen eingehenden Vertrag. Ivo vergleicht ihn mit den bevorzugten Positionen des Teams, markiert problematische Stellen und schlägt Änderungen direkt im Dokument vor – in der gewohnten Bearbeitungsumgebung.

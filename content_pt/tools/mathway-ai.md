@@ -30,7 +30,7 @@ tags:
 - study
 - assessment
 - e_learning
-i18n_source: a66adb29ec99
+i18n_source: 'a66adb29ec99'
 ---
 
 Mathway ajuda estudantes a conferir e entender matemática. A pessoa informa um problema ou tira uma foto, e o aplicativo retorna a resposta e, com uma assinatura, as etapas usadas para chegar a ela. A ferramenta abrange álgebra, trigonometria, cálculo, estatística e outros temas.

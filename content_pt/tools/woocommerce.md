@@ -5,6 +5,7 @@ subtitle: 'Plugin de comércio eletrônico para WordPress aprimorado com IA'
 slug: 'woocommerce'
 description: 'O WooCommerce é um plugin gratuito e de código aberto de comércio eletrônico para WordPress. Ele transforma um site em uma loja virtual com produtos, pagamentos, envio e impostos; uma ampla biblioteca de extensões acrescenta recursos e ferramentas de IA.'
 website: 'https://woocommerce.com'
+company: 'automattic'
 logo_url: ''
 category: 'e-commerce'
 category_name: 'Comércio eletrônico'
@@ -18,7 +19,7 @@ alternatives:
   - squarespace
 date: '2025-09-21'
 tags: [ecommerce, business, marketing, retail, shopping, online_store, product_catalog, checkout, conversions, customizable, versatile, extensible]
-i18n_source: '02ed8948a402'
+i18n_source: 'b638613a77e6'
 ---
 
 O WooCommerce é a forma mais usada de administrar uma loja no WordPress. Você instala o plugin, adiciona produtos, configura pagamentos, envio e impostos e gerencia pedidos pelo painel do WordPress. Por ser de código aberto, você é dono da loja e dos dados, pode hospedá-la onde quiser e modificar tudo com código ou extensões.

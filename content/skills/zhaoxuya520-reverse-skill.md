@@ -12,9 +12,9 @@ install: 'Clone the repository, then run the platform-specific tool-indexing scr
 price: 'Free'
 open_source: true
 license: 'MIT (core project); GPLv3 (CTF sandbox component)'
-stars: 44083
-stars_this_week: 1284
-stars_updated: '2026-11-04'
+stars: 46904
+stars_this_week: 299
+stars_updated: '2026-12-26'
 rank: 8
 date: '2026-11-04'
 tags: [security-research, reverse-engineering, authorized-pentesting]

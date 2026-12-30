@@ -12,13 +12,13 @@ install: 'See the repository README for setup instructions.'
 price: 'Free'
 open_source: true
 license: 'Apache-2.0'
-stars: 4428
-stars_this_week: 0
-stars_updated: '2026-11-08'
-rank: 5
+stars: 8339
+stars_this_week: 1097
+stars_updated: '2026-12-26'
+rank: 6
 date: '2026-11-08'
 tags: [gemini, google, api, sdk]
-i18n_source: '5e9b6a115011'
+i18n_source: 'b6a76bbbcc69'
 ---
 Ce dépôt regroupe les skills suivants :
 

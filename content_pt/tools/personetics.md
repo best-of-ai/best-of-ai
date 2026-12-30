@@ -28,7 +28,7 @@ tags:
 - tool
 - service
 - solution
-i18n_source: 7ef1eadf1ae6
+i18n_source: '7ef1eadf1ae6'
 ---
 
 Personetics fornece a inteligência por trás de recursos de gestão financeira em aplicativos bancários. Bancos conectam dados de transações, e a plataforma gera mensagens e sugestões oportunas e personalizadas, como avisar que uma conta pode ficar negativa após o pagamento de uma fatura ou identificar um bom momento para poupar.

@@ -5,6 +5,7 @@ subtitle: 'Software de simulación de ingeniería para estructuras, fluidos, té
 slug: 'ansys'
 description: 'Ansys fabrica software de simulación que los ingenieros usan para probar diseños de forma virtual antes de construirlos. Cubre análisis estructural, de fluidos, térmico y electromagnético.'
 website: 'https://www.ansys.com'
+company: 'synopsys'
 logo_url: ''
 category: 'manufacturing'
 category_name: 'Fabricación'
@@ -16,7 +17,7 @@ alternatives:
   - ntopology
 date: '2026-11-08'
 tags: [ai_powered, intelligent, platform, tool, service, solution, saas, online]
-i18n_source: '4bc2abf2d66f'
+i18n_source: 'a6a56c67bce0'
 ---
 
 Los ingenieros montan un modelo, aplican cargas y condiciones de contorno y resuelven para ver tensiones, flujo de aire, calor o comportamiento electromagnético. Las funciones de aprendizaje automático ayudan a acelerar algunos estudios. Es habitual en los sectores aeroespacial, del automóvil, de la energía y de la electrónica.

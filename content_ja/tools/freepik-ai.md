@@ -20,9 +20,10 @@ alternatives:
   - ideogram
   - flux
   - krea-ai
+  - fetra-ai
 date: '2025-09-21'
 tags: [image_generation, creative, text_to_image, visual, graphics, generative_ai, art, diffusion, prompting, real_time, free_tier, image_based]
-i18n_source: 'a713e4cc0af0'
+i18n_source: '3059c7a1a653'
 ---
 
 Freepikは、ベクター、写真、アイコンのストックサイトとして始まり、多くのデザイナーがすでに知っていました。その上に、一通りのAI機能を足しています。画像生成はテキストのプロンプトから絵を作り、編集、アップスケール、レタッチ、画像を広げるツールで仕上げられます。動画生成とアニメーションは、静止画やプロンプトを短いクリップにします。ワークスペースはプロジェクトを整理し、複数のツールを組み合わせられます。

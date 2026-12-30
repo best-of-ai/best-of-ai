@@ -5,6 +5,7 @@ subtitle: 'AIによるビルド機能を備えたウェブ開発プラットフ�
 slug: 'netlify-ai'
 description: 'Netlifyは、CI/CD、サーバーレス関数、エッジコンピューティング、フォームを使って、モダンなウェブアプリのデプロイを自動化するウェブ開発プラットフォームです。プロンプトからサイトを作って編集するエージェントなど、AI機能もあります。'
 website: 'https://netlify.com'
+company: 'netlify'
 logo_url: ''
 category: 'devtools'
 category_name: '開発者向け'
@@ -17,9 +18,11 @@ alternatives:
   - railway-app
   - heroku
   - fly-io
+  - spacefast
+  - volcano-kong
 date: '2025-09-21'
 tags: [developer_tools, code_generation, infrastructure, deployment, development, devops, ci_cd, cloud, api, integrations]
-i18n_source: '5550d2c4f5f2'
+i18n_source: '8bed00a6120e'
 ---
 
 Netlifyは、コードをGitにプッシュするとサイトが自動でビルドされ、デプロイされるという流れを広めたサービスです。開発者がリポジトリを接続すると、変更のたびにビルドが走り、プルリクエストごとにプレビューURLが発行され、サイトは世界中に分散したネットワークから配信されます。サーバーレス関数とエッジ関数を使えば、サーバーを用意せずに動的な処理を加えられます。

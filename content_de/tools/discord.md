@@ -5,6 +5,7 @@ subtitle: 'Chat-Plattform für Communities mit Servern, Kanälen und Sprachchat'
 slug: 'discord'
 description: 'Discord ist eine Chat-App, die in Server und Kanäle gegliedert ist. Sie begann als Plattform für Gamer:innen und beherbergt inzwischen Communities aller Art.'
 website: 'https://discord.com'
+company: 'discord'
 logo_url: ''
 category: 'social-media-tools'
 category_name: 'Social-Media-Tools'
@@ -17,7 +18,7 @@ alternatives:
   - mighty-networks
 date: '2026-11-08'
 tags: [social_media, marketing, content_creation, engagement, posting, scheduling, analytics, audience, platform]
-i18n_source: '7fe5fb04f0f2'
+i18n_source: '9d35d34c3440'
 ---
 Community-Manager:innen richten Rollen, Kanäle und Regeln ein und nutzen Bots für Moderation und Willkommensnachrichten. Sprachkanäle und Events ermöglichen Live-Sitzungen. AutoMod-Funktionen filtern Spam und schädliche Inhalte.
 

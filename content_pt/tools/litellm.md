@@ -19,9 +19,10 @@ alternatives:
   - helicone
   - eden-ai
   - vercel-ai-platform
+  - otari
 date: '2025-06-15'
 tags: [developer_tools, code_generation, infrastructure, deployment, development, devops, ci_cd, cloud, api, open_source, model_based, community_driven]
-i18n_source: '411b26d69b46'
+i18n_source: '885330b95c29'
 ---
 
 LiteLLM resolve o problema de integrar vários provedores de modelos. Desenvolvedores escrevem o código uma vez usando o formato da OpenAI, e LiteLLM traduz a chamada para o provedor escolhido. Para trocar de modelo, basta mudar um nome, sem reescrever o código.

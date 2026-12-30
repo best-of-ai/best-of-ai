@@ -28,7 +28,7 @@ tags:
 - intelligent
 - platform
 - tool
-i18n_source: 158a1460cf2b
+i18n_source: '158a1460cf2b'
 ---
 
 O modelo processa grandes pastas de fotos e gera caixas delimitadoras e pontuações de confiança. Depois, pesquisadores podem organizar as detecções ou encaminhá-las a classificadores de espécies. A Microsoft AI for Good iniciou o projeto.

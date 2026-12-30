@@ -30,7 +30,7 @@ tags:
 - tool
 - service
 - solution
-i18n_source: e52fd41d221c
+i18n_source: 'e52fd41d221c'
 ---
 
 Readwise resolve uma frustração comum: destacar trechos e nunca mais vê-los. Importa destaques do Kindle, Apple Books, Instapaper, serviços semelhantes ao Pocket, podcasts e PDFs para uma biblioteca única e envia diariamente, por e-mail ou pelo aplicativo, uma seleção deles. A repetição espaçada faz ideias importantes reaparecerem em intervalos.

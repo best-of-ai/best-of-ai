@@ -12,12 +12,12 @@ install: 'See the repository README for setup instructions.'
 price: 'Free'
 open_source: true
 license: 'Apache-2.0'
-stars: 9458
-stars_this_week: 0
-stars_updated: '2026-11-08'
-rank: 6
+stars: 21082
+stars_this_week: 702
+stars_updated: '2026-12-26'
+rank: 8
 date: '2026-11-08'
 tags: [html, decks, posters, editor]
-i18n_source: 'b80eb540ae3a'
+i18n_source: '5a121800ddf6'
 ---
 

@@ -15,6 +15,7 @@ alternatives:
   - predis-ai
   - pencil
   - adcreative-ai
+  - hicreator
 date: '2025-01-01'
 tags: [marketing, business, campaigns, growth, promotion, demand_generation, brand, digital_marketing, roi, collaboration, image_based, model_based]
 ---

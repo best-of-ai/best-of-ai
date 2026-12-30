@@ -12,9 +12,9 @@ install: 'Download from the official download page.'
 price: 'Free'
 open_source: true
 license: 'MIT'
-stars: 1864
-stars_this_week: 0
-stars_updated: '2026-11-08'
+stars: 1945
+stars_this_week: 10
+stars_updated: '2026-12-26'
 rank: 4
 date: '2026-11-08'
 tags: [manager, sync, desktop, skills]

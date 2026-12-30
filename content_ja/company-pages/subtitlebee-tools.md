@@ -4,4 +4,5 @@ name: 'SubtitleBee'
 company: 'subtitlebee'
 list_kind: 'tools'
 url: '/ja/companies/subtitlebee/tools/'
+i18n_source: '152f57189f55'
 ---

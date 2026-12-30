@@ -6,6 +6,7 @@ slug: crusoe-ai
 description: Crusoe ist ein Cloud- und KI-Infrastrukturunternehmen. Es vermietet GPU-Cluster für Training und Inferenz und
   baut große Rechenzentren. Das Unternehmen begann damit, sonst abgefackeltes Erdgas für Rechenleistung zu nutzen.
 website: https://crusoe.ai
+company: crusoe-energy
 logo_url: ''
 category: models
 category_name: Modelle
@@ -30,7 +31,7 @@ tags:
 - api
 - open_source
 - cloud_based
-i18n_source: '7a350b52da80'
+i18n_source: 'e10feae7451a'
 ---
 
 Crusoe begann mit einer besonderen Idee: Erdgas, das an Ölförderstätten sonst abgefackelt worden wäre, zur Stromversorgung von Computern zu verwenden. Aus diesem energieorientierten Ansatz entstand zunächst ein Cloudgeschäft und mit dem wachsenden GPU-Bedarf ein Anbieter von KI-Infrastruktur. Heute baut und betreibt Crusoe Rechenzentren für KI-Arbeitslasten mit hoher Leistungsdichte.

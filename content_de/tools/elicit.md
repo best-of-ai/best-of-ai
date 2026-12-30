@@ -22,6 +22,7 @@ alternatives:
 - research-rabbit
 - litmaps
 - semantic-scholar
+- lenz
 date: '2025-09-21'
 tags:
 - research
@@ -33,7 +34,7 @@ tags:
 - citations
 - peer_review
 - university
-i18n_source: 'b73eb2594c8b'
+i18n_source: 'ea2740611e21'
 ---
 
 Elicit richtet sich an Menschen, die eine große Menge Forschung auswerten müssen. Du stellst eine Forschungsfrage. Elicit findet relevante Arbeiten und zeigt eine Tabelle mit wichtigen Angaben wie Studiendesign, Stichprobengröße und Ergebnissen. Du kannst eigene Spalten für die gewünschten Informationen hinzufügen. Elicit extrahiert die Antworten aus jeder Arbeit, sodass du eine Recherche, die sonst tagelanges Lesen erfordern würde, an einem Nachmittag beginnen kannst. Jeder extrahierte Punkt verweist auf die Textstelle in der Originalarbeit.

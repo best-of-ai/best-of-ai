@@ -5,6 +5,7 @@ subtitle: 'Candidatos a fármacos diseñados con IA sobre ciclos de retroaliment
 slug: 'exscientia'
 description: 'Exscientia era una empresa de descubrimiento de fármacos con IA que diseñaba candidatos de molécula pequeña y los probaba en laboratorios automatizados. Se fusionó con Recursion, y su tecnología continúa dentro de esa empresa.'
 website: 'https://www.exscientia.ai'
+company: 'exscientia'
 logo_url: ''
 category: 'drug-discovery'
 category_name: 'Descubrimiento de fármacos'
@@ -23,7 +24,7 @@ alternatives:
   - benevolentai
 date: '2026-02-10'
 tags: [model_based, fast, ai_powered, intelligent, platform, tool, service, solution]
-i18n_source: '271ebcd6d79a'
+i18n_source: 'ee1d547179a3'
 ---
 
 Exscientia diseñaba candidatos a fármacos de molécula pequeña con modelos de IA y operaba laboratorios automatizados para sintetizar y probar las mejores predicciones. Los resultados volvían a los modelos para mejorar la siguiente ronda, un circuito cerrado que buscaba acortar el tiempo de descubrimiento y reducir el número de compuestos que hay que fabricar.

@@ -26,7 +26,7 @@ tags:
 - service
 - solution
 - saas
-i18n_source: 0596271f6b4f
+i18n_source: '0596271f6b4f'
 ---
 Os autores criam passagens e conectam umas às outras; o Twine monta um mapa da história. O resultado é um arquivo HTML que funciona no navegador. Formatos de história como Harlowe e SugarCube acrescentam variáveis e lógica.
 

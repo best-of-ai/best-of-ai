@@ -27,7 +27,7 @@ tags:
 - contracts
 - proposals
 - workflow
-i18n_source: a58b3734216a
+i18n_source: 'a58b3734216a'
 ---
 
 Os clientes fazem agendamentos e preenchem formulários de anamnese on-line. Os terapeutas registram observações após cada sessão e enviam lembretes. O plano gratuito cobre o básico, e os planos pagos acrescentam ferramentas de marketing.

@@ -36,7 +36,7 @@ tags:
 - export
 - collaboration
 - voice_enabled
-i18n_source: 6b13df450ba5
+i18n_source: '6b13df450ba5'
 ---
 
 Pictory atende profissionais de marketing e criadores de conteúdo que querem fazer vídeos sem conhecimentos de edição. Você cola um roteiro ou URL de um blog, e a IA divide o texto em cenas, escolhe clipes e imagens de banco para cada uma, adiciona legendas e música e gera uma narração. Depois, é possível editar cenas, trocar imagens e ajustar o texto em um editor simples no estilo storyboard.

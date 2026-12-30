@@ -35,7 +35,7 @@ tags:
 - collaboration
 - integrations
 - machine_learning
-i18n_source: a9c053e892fe
+i18n_source: 'a9c053e892fe'
 ---
 
 Smartling conecta sistemas de conteúdo a tradutores. Sites, aplicativos e documentos chegam por integrações; a plataforma aplica memória de tradução e tradução automática e encaminha os textos a linguistas humanos quando a qualidade é mais importante. As traduções retornam ao sistema de origem.

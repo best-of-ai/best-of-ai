@@ -19,6 +19,8 @@ alternatives:
   - arize
   - wandb-weave
   - promptlayer
+  - plurai
+  - switch-ai
 date: '2025-06-15'
 tags: [developer_tools, code_generation, infrastructure, deployment, development, devops, ci_cd, cloud, api, model_based]
 ---

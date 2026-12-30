@@ -5,6 +5,7 @@ subtitle: "Aplicativo de desktop para descobrir e executar modelos de linguagem 
 slug: 'lm-studio'
 description: "LM Studio é um aplicativo de desktop para Mac, Windows e Linux que permite descobrir, baixar e executar localmente modelos de linguagem abertos. Tem uma interface de conversa, servidor de API local compatível com OpenAI e suporte a ferramentas pelo MCP."
 website: 'https://lmstudio.ai'
+company: 'lm-studio'
 logo_url: ''
 category: 'devtools'
 category_name: "Ferramentas para desenvolvedores"
@@ -19,7 +20,7 @@ alternatives:
   - gpt4all
 date: '2025-09-21'
 tags: [developer_tools, code_generation, infrastructure, deployment, development, devops, ci_cd, cloud, api, open_source, api_available, customizable]
-i18n_source: '3e453353fb85'
+i18n_source: '6d3f8bebb2ea'
 ---
 
 LM Studio torna acessível a execução de modelos no próprio computador. Você abre o aplicativo, pesquisa um catálogo de modelos do Hugging Face, baixa um que seja compatível com seu hardware e começa a conversar, sem precisar usar a linha de comando. Tudo funciona localmente, então as conversas permanecem na sua máquina, é possível trabalhar offline e não há cobrança por token. O aplicativo é compatível com modelos abertos populares, como Llama, Qwen, Gemma e gpt-oss.

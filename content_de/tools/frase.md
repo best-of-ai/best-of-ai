@@ -21,6 +21,7 @@ alternatives:
 - scalenut
 - neural-text
 - semrush
+- wellows
 date: '2025-09-21'
 tags:
 - seo
@@ -33,7 +34,7 @@ tags:
 - backlinks
 - serp
 - collaboration
-i18n_source: '8ec5ea2d8d91'
+i18n_source: '38ee1fd0053f'
 ---
 
 Frase hilft Content-Teams, Artikel zu planen und zu schreiben, die in Suchmaschinen gut platziert werden können. Du gibst ein Schlüsselwort ein; Frase analysiert die obersten Suchergebnisse und zeigt abgedeckte Themen, Fragen, Überschriften und Begriffe. Anschließend erstellt es ein Briefing für Autor:innen. Während des Schreibens zeigt eine Bewertung, wie gut der Artikel das Thema im Vergleich zu Wettbewerbern abdeckt. Vorschläge helfen, Lücken zu schließen.

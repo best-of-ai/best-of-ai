@@ -21,6 +21,7 @@ alternatives:
 - miro-ai
 - eraser-io
 - lucidchart-ai
+- openpencil
 date: '2026-11-05'
 tags:
 - collaboration
@@ -31,7 +32,7 @@ tags:
 - tool
 - service
 - solution
-i18n_source: '3194d5381577'
+i18n_source: '665006697fad'
 ---
 
 O Excalidraw tem uma aparência própria: linhas e formas parecem desenhadas à mão, reduzindo a pressão para criar diagramas perfeitos e incentivando esboços rápidos. Funciona no navegador sem exigir uma conta. Você desenha caixas, setas e textos, insere formas de bibliotecas e compartilha um link para que outras pessoas editem em tempo real. É popular entre desenvolvedores para esboços de arquitetura e entre professores e designers para brainstorming.

@@ -34,7 +34,7 @@ tags:
 - collaboration
 - cloud_based
 - fast
-i18n_source: 7d6bc822891b
+i18n_source: '7d6bc822891b'
 ---
 
 Ramp emite cartões corporativos e oferece software para controlar os gastos. Empresas fornecem cartões físicos e virtuais a funcionários, com limites e regras, e os recibos são capturados e associados automaticamente pelo aplicativo. Equipes financeiras acompanham os gastos em tempo real e deixam de cobrar relatórios de despesas dos funcionários. Ramp é conhecida pelo rápido crescimento entre startups e empresas de médio porte.

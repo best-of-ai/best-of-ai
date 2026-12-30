@@ -33,7 +33,7 @@ tags:
 - bots
 - orchestration
 - collaboration
-i18n_source: 64492073afe0
+i18n_source: '64492073afe0'
 ---
 
 Relay.app adota uma abordagem semelhante à do Zapier e acrescenta dois elementos: etapas de IA e participação humana. Um fluxo pode ser acionado por um evento, pedir à IA que resuma ou redija algo e depois aguardar a aprovação de um colega antes de executar a próxima ação. Isso atende tarefas em que a automação completa é arriscada.

@@ -23,6 +23,8 @@ alternatives:
 - google-antigravity
 - zed-ai
 - cline
+- revolte
+- obvious
 date: '2025-01-01'
 tags:
 - code_generation
@@ -35,7 +37,7 @@ tags:
 - refactoring
 - ide
 - autonomous
-i18n_source: 'a6f982a78ab0'
+i18n_source: '0cfb2a2c67f0'
 ---
 
 Windsurf wurde vom Codeium-Team von Anfang an als KI-orientierter Editor entwickelt, statt einen Assistenten nachträglich in eine bestehende IDE einzubauen. Der Agent Cascade versteht das Projekt, bearbeitet mehrere Dateien, führt Terminalbefehle aus und wägt Änderungen ab, während du zusiehst. Eine schnelle Tab-Funktion sagt voraus, was du als Nächstes schreiben möchtest. In Vorschauen kannst du eine laufende Web-App direkt im Editor ansehen und Änderungen per visueller Anweisung anfordern. Windsurf basiert auf VS Code, daher lassen sich Erweiterungen und Einstellungen übernehmen.

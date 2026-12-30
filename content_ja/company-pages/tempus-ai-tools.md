@@ -4,4 +4,5 @@ name: 'Tempus AI'
 company: 'tempus-ai'
 list_kind: 'tools'
 url: '/ja/companies/tempus-ai/tools/'
+i18n_source: 'c0b8c799abe7'
 ---

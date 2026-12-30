@@ -21,6 +21,7 @@ alternatives:
 - chatgpt
 - gemini
 - microsoft-copilot
+- nico-ai
 date: '2025-09-21'
 tags:
 - ai_assistant
@@ -35,7 +36,7 @@ tags:
 - mobile_app
 - integrations
 - secure
-i18n_source: 'cfde862c8aff'
+i18n_source: 'd621032e41f5'
 ---
 
 Siri ist der Assistent, der auf jedem Apple-Gerät mitgeliefert wird. Du sagst „Hey Siri“ oder hältst eine Taste gedrückt und bittest Siri, eine Nachricht zu senden, einen Timer zu stellen, jemanden anzurufen, Musik abzuspielen, eine Einstellung anzupassen oder HomeKit-Geräte zu steuern. Siri funktioniert auf Apples gesamter Hardware: am Handgelenk, im Auto über CarPlay und auf einem Smart Speaker. Der größte Vorteil ist die tiefe Einbindung ins System. So kann Siri ohne zusätzliche Einrichtung auf Nachrichten, Kalender, Erinnerungen und Fotos zugreifen.

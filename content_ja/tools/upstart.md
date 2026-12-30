@@ -5,6 +5,7 @@ subtitle: '個人ローンと銀行パートナー向けのAIレンディング�
 slug: 'upstart'
 description: 'Upstart は、機械学習を使い、信用スコア以外の要素（学歴や職歴など）も含めて借り手を評価するレンディングマーケットプレイスです。銀行や信用組合は、このプラットフォームで個人ローンなどの商品を提供しています。'
 website: 'https://www.upstart.com'
+company: 'upstart'
 logo_url: ''
 category: 'fintech'
 category_name: 'FinTech'
@@ -17,7 +18,7 @@ alternatives:
   - finastra
 date: '2026-11-05'
 tags: [machine_learning, model_based, ai_powered, intelligent, platform, tool, service, solution]
-i18n_source: '782835fbe425'
+i18n_source: '16f5f762699c'
 ---
 
 Upstart は、貸し手が誰に信用を与えるかを決める方法を改善しようとして始まりました。モデルは学歴、職歴、信用データなど多くの変数を使って借り手が返済する可能性を予測します。従来のスコアだけの場合より、多くの人を低い金利で承認することが狙いです。借り手はオンラインで申し込み、多くの場合すぐに結果を受け取ります。融資は提携する銀行や信用組合が実行します。

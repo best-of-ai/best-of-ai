@@ -35,7 +35,7 @@ tags:
 - ehr
 - telemedicine
 - integrations
-i18n_source: 2ab30a178498
+i18n_source: '2ab30a178498'
 ---
 
 Nabla funciona como escriba no consultório. Durante uma consulta, com consentimento, captura a conversa e cria uma nota estruturada no formato preferido pelo profissional, que a revisa e copia para o prontuário. A ferramenta também prepara cartas e instruções para pacientes com base no mesmo atendimento.

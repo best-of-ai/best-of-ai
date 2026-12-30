@@ -20,9 +20,11 @@ alternatives:
   - figma
   - canva
   - claude-design
+  - playyy
+  - openpencil
 date: '2025-01-01'
 tags: [design, image_editing, creative, visual, branding, typography, layouts, ui_design, illustration, image_based]
-i18n_source: 'bb4fb3097815'
+i18n_source: 'eadd3f98d05c'
 ---
 
 Uizard es una herramienta de diseño pensada para la rapidez y la accesibilidad. Puedes subir la foto de un boceto o la captura de una app existente y obtener un diseño editable, o describir una pantalla con texto y dejar que la IA genere una maqueta. Una biblioteca de plantillas, componentes y temas ayuda a quienes no son diseñadores a crear prototipos presentables de productos, sitios web y apps.

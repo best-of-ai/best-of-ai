@@ -30,7 +30,7 @@ tags:
 - assessment
 - e_learning
 - customizable
-i18n_source: 72a2d8b64342
+i18n_source: '72a2d8b64342'
 ---
 
 Thea prioriza a aprendizagem, não apenas a obtenção de respostas. Um estudante envia anotações ou uma seção de livro didático, e Thea cria perguntas, dicas e explicações que percorrem o material passo a passo, incentivando o aluno a pensar em vez de entregar a solução.

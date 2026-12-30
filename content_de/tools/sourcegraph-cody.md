@@ -23,6 +23,7 @@ alternatives:
 - continue-dev
 - jetbrains-ai
 - codeium
+- openqodex
 date: '2025-09-21'
 tags:
 - code_generation
@@ -37,7 +38,7 @@ tags:
 - enterprise
 - integrations
 - model_based
-i18n_source: '0b4f39e13af1'
+i18n_source: '86e469bf5910'
 ---
 
 Cody entstand aus der Codesuche von Sourcegraph, die ganze Repositorys indexiert und Entwicklern hilft, Code über viele Projekte hinweg zu finden und zu verstehen. Dieser Kontext war der größte Vorteil: Statt nur aus der geöffneten Datei zu schließen, konnte Cody die gesamte Codebasis einbeziehen, Fragen beantworten, passenden Code nach bestehenden Mustern schreiben und erklären, wie Teile eines Systems zusammenhängen. Cody funktionierte in VS Code, JetBrains-IDEs und im Web. Es bot Chat, Autovervollständigung und Befehle zum Bearbeiten und Testen von Code.

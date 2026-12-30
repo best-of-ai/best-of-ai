@@ -20,6 +20,7 @@ alternatives:
 - miro-ai
 - eraser-io
 - lucidchart-ai
+- openpencil
 date: '2026-11-05'
 tags:
 - collaboration
@@ -30,7 +31,7 @@ tags:
 - tool
 - service
 - solution
-i18n_source: '3194d5381577'
+i18n_source: '665006697fad'
 ---
 
 Excalidraw hat ein unverwechselbares Erscheinungsbild: Linien und Formen wirken handgezeichnet. Dadurch entsteht weniger Druck, perfekte Diagramme anzufertigen, und schnelles Skizzieren wird gefördert. Das Tool läuft ohne Konto im Browser. Du zeichnest Kästen, Pfeile und Text, fügst Formen aus Bibliotheken ein und teilst einen Link, über den andere gleichzeitig mit dir bearbeiten können. Entwickler:innen nutzen Excalidraw gern für Architektur-Skizzen, Lehrkräfte und Designer:innen für Brainstormings.

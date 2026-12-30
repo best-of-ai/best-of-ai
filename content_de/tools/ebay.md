@@ -6,6 +6,7 @@ slug: ebay
 description: eBay ist ein großer Online-Marktplatz, auf dem Privatpersonen und Unternehmen neue und gebrauchte Waren per Auktion
   oder zum Festpreis verkaufen.
 website: https://www.ebay.com
+company: ebay
 logo_url: ''
 category: e-commerce
 category_name: E-Commerce
@@ -27,7 +28,7 @@ tags:
 - product_catalog
 - checkout
 - conversions
-i18n_source: '85de8ad7ce81'
+i18n_source: 'a6d5305dc2b2'
 ---
 
 Verkäufer bieten dort Antiquitäten, Sammlerstücke, Ersatzteile und allerlei Waren an. Verkäuferwerkzeuge umfassen KI-gestütztes Erstellen von Angeboten anhand von Fotos und beworbene Anzeigen. Abgeschlossene Verkäufe lassen sich durchsuchen und helfen bei der Preisfestlegung.

@@ -28,7 +28,7 @@ tags:
 - ingredients
 - diet
 - culinary
-i18n_source: f976aad15a58
+i18n_source: 'f976aad15a58'
 ---
 Yuka simplifica a leitura de rótulos. Você escaneia com o celular o código de barras de um alimento ou produto de higiene pessoal, e o aplicativo mostra uma pontuação por cores e explica os fatores considerados. Para alimentos, a pontuação avalia qualidade nutricional, aditivos e se o produto é orgânico. Para cosméticos, sinaliza ingredientes considerados de risco.
 

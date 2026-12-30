@@ -5,6 +5,7 @@ subtitle: '炭素会計と気候関連開示のプラットフォーム'
 slug: 'persefoni'
 description: 'Persefoniは、企業のスコープ1、2、3の排出量を測定し、規制当局や投資家向けのレポートを作成する炭素会計プラットフォームです。炭素会計の質問に答えるAIアシスタントも備えています。'
 website: 'https://www.persefoni.com'
+company: 'persefoni'
 logo_url: ''
 category: 'climate'
 category_name: '気候'
@@ -19,7 +20,7 @@ alternatives:
   - climate-trace
 date: '2026-11-05'
 tags: [climate, environment, sustainability, emissions, green, carbon, renewable_energy, esg, net_zero]
-i18n_source: 'e0e1ec573c0a'
+i18n_source: '897eba8fb8b3'
 ---
 
 Persefoniは、企業が温室効果ガスの排出量を算定して報告するのを助けます。エネルギーの請求書、出張、調達、サプライヤーからデータを集めて排出係数を当てはめ、直接排出、購入したエネルギー、バリューチェーンの排出それぞれの合計を計算します。数値を検証できるよう、監査証跡が残ります。

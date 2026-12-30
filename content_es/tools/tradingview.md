@@ -5,6 +5,7 @@ subtitle: 'Plataforma de gráficos y red social para traders'
 slug: 'tradingview'
 description: 'TradingView ofrece gráficos, filtros y un feed social para traders. Cubre acciones, futuros, divisas y criptomonedas.'
 website: 'https://www.tradingview.com'
+company: 'tradingview'
 logo_url: ''
 category: 'finance'
 category_name: 'Finanzas'
@@ -17,7 +18,7 @@ alternatives:
   - morningstar-ai
 date: '2026-11-08'
 tags: [finance, business, analytics, accounting, investment, financial_planning, budgeting, fintech, reporting]
-i18n_source: '214a96a7a452'
+i18n_source: '127e14009e2c'
 ---
 
 Los traders dibujan sobre los gráficos, aplican indicadores y escriben alertas. Pine Script permite crear indicadores y estrategias personalizados. Un filtro encuentra símbolos según criterios, y los planes de pago aumentan los límites.

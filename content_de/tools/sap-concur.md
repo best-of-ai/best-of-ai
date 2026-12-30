@@ -5,6 +5,7 @@ subtitle: 'Reise- und Spesenverwaltung für große Unternehmen'
 slug: 'sap-concur'
 description: 'SAP Concur verwaltet Geschäftsreisen, Spesenabrechnungen und Rechnungen. Automatisierung und KI erfassen Belege, wenden Richtlinien an und erkennen Probleme.'
 website: 'https://www.concur.com'
+company: 'sap-ai'
 logo_url: ''
 category: 'finance'
 category_name: 'Finanzen'
@@ -19,7 +20,7 @@ alternatives:
   - tipalti-ai
 date: '2026-11-05'
 tags: [finance, business, analytics, accounting, investment, financial_planning, budgeting, fintech, reporting, enterprise, voice_enabled]
-i18n_source: '026397b6f94e'
+i18n_source: '9f06e4ae319d'
 ---
 Concur ist ein etabliertes Werkzeug der Unternehmensfinanzverwaltung. Beschäftigte buchen Reisen, erfassen Belege mit dem Smartphone und reichen Spesenabrechnungen ein, die über Freigaben in Buchhaltungssysteme fließen. Richtlinien werden automatisch angewendet und nicht konforme Ausgaben markiert; Kreditkartenfeeds verringern manuelle Eingaben. Finanzteams kontrollieren damit Kosten, erstatten Auslagen und erfüllen Prüfanforderungen.
 

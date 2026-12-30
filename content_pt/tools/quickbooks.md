@@ -5,6 +5,7 @@ subtitle: "Software de contabilidade da Intuit para pequenas empresas"
 slug: 'quickbooks'
 description: "QuickBooks é o software de contabilidade da Intuit para pequenas empresas. Gerencia faturamento, despesas, conexões bancárias, folha de pagamento, relatórios e preparação de impostos, e Intuit Assist acrescenta IA que categoriza transações e responde a perguntas sobre as contas."
 website: 'https://quickbooks.intuit.com'
+company: 'intuit'
 logo_url: ''
 category: 'tax-accounting'
 category_name: "Impostos e contabilidade"
@@ -19,7 +20,7 @@ alternatives:
   - bill-com-ai
 date: '2026-11-05'
 tags: [fast, ai_powered, intelligent, platform, tool, service, solution, saas]
-i18n_source: 'c56a5afdadb5'
+i18n_source: 'f5eba9df6174'
 ---
 
 QuickBooks é o software de contabilidade mais conhecido por pequenas empresas e seus contadores. QuickBooks Online funciona no navegador e em celulares, conecta-se a contas bancárias para importar transações, envia faturas, acompanha contas e despesas e produz demonstrativos de resultados, balanços patrimoniais e relatórios de fluxo de caixa. Também oferece acompanhamento de impostos sobre vendas, estoque nos planos superiores e acesso para vários usuários, incluindo contadores e profissionais de escrituração. Uma edição para desktop continua disponível para empresas que preferem software instalado.

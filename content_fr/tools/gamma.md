@@ -21,9 +21,10 @@ alternatives:
   - canva
   - slidesai
   - claude-slides
+  - playyy
 date: '2025-09-21'
 tags: [presentation, productivity, design, slides, communication, pitch_deck, storytelling, visual, templates, image_based, fast]
-i18n_source: 'd2a1f5bc9b28'
+i18n_source: '87f6a6d39aba'
 ---
 Gamma a repensé la présentation. Au lieu de diapositives parties d'un modèle vide, tu décris ce que tu veux, comme un pitch pour un nouveau produit ou une leçon sur la photosynthèse, et Gamma génère un deck complet et designé, avec texte, mises en page et images. Le format utilise des cartes souples qui s'ouvrent et se referment, donc les présentations peuvent ressembler davantage à des documents interactifs, et il produit aussi des documents et des sites d'une page.
 

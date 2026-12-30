@@ -27,7 +27,7 @@ tags:
 - solution
 - saas
 - online
-i18n_source: 694fc29c84f0
+i18n_source: '694fc29c84f0'
 ---
 Os usuários desenham a estrutura, adicionam os danos e selecionam itens com preços locais. A estimativa é compartilhada com seguradoras e empreiteiros. Ferramentas móveis registram fotos e medidas.
 

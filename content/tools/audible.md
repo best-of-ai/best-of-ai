@@ -5,6 +5,7 @@ subtitle: 'Amazon''s leading audiobook and podcast platform offering an extensiv
 slug: 'audible'
 description: 'Audible is Amazon''s audiobook and spoken audio service. It sells a large library of audiobooks, podcasts, and originals through a membership, and has been adding AI narration and translation.'
 website: 'https://www.audible.com'
+company: 'amazon'
 logo_url: ''
 category: 'reading'
 category_name: 'Reading'

@@ -5,6 +5,7 @@ subtitle: 'No-code Super Agent for multi-step task automation'
 slug: 'genspark'
 description: 'Genspark is an AI workspace built around a Super Agent that breaks a request into a plan and carries it out. It drafts slides, generates images and video, and researches topics across many sources.'
 website: 'https://genspark.ai'
+company: 'genspark'
 logo_url: ''
 category: 'ai-agents'
 category_name: 'AI Agents'
@@ -19,6 +20,7 @@ alternatives:
   - claude-cowork
   - chatgpt-work
   - openclaw
+  - saparo
 date: '2026-07-29'
 tags: [ai_agent, automation, autonomous, ai_assistants, agents, multi_agent, task_automation, orchestration, agentic, image_based, model_based]
 ---

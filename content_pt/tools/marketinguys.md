@@ -27,7 +27,7 @@ tags:
 - marketplace
 - networking
 - recruitment
-i18n_source: b9f57f19b65e
+i18n_source: 'b9f57f19b65e'
 ---
 
 Marketinguys funciona como um diretório de profissionais de marketing. Empresas que procuram freelancers ou agências podem consultar perfis, comparar especialidades como SEO, redes sociais e branding e entrar em contato com candidatos.

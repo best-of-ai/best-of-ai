@@ -5,6 +5,7 @@ subtitle: "DeepMind spinout applying AlphaFold-style AI to drug design"
 slug: 'isomorphic-labs'
 description: 'Isomorphic Labs is Alphabet''s drug discovery company, built on the protein structure prediction work behind AlphaFold and extended to design new molecules against disease targets. It works through partnerships and its own programs.'
 website: 'https://www.isomorphiclabs.com'
+company: 'isomorphic-labs'
 logo_url: ''
 category: 'drug-discovery'
 category_name: 'Drug Discovery'

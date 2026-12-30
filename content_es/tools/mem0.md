@@ -5,6 +5,7 @@ subtitle: "Capa de memoria persistente de código abierto para aplicaciones de I
 slug: 'mem0'
 description: "Mem0 es una capa de memoria de código abierto para aplicaciones y agentes basados en LLM. Guarda y recupera preferencias de usuarios, historiales de conversación y datos entre sesiones para que los asistentes recuerden a las personas con el tiempo."
 website: 'https://mem0.ai'
+company: 'mem0'
 logo_url: ''
 category: 'devtools'
 category_name: "Herramientas para desarrolladores"
@@ -16,9 +17,10 @@ alternatives:
   - langgraph
   - pieces-for-developers
   - beacon-sh
+  - skillbox
 date: '2025-06-15'
 tags: [developer_tools, code_generation, infrastructure, deployment, development, devops, ci_cd, cloud, api, open_source, model_based, community_driven]
-i18n_source: '71c5b3468ed7'
+i18n_source: '84e9585d70d8'
 ---
 
 Mem0 da memoria a largo plazo a las aplicaciones de IA. Los modelos de lenguaje olvidan todo entre conversaciones a menos que la aplicación les proporcione contexto. Mem0 extrae datos importantes de las interacciones, los guarda y recupera los pertinentes cuando hacen falta, de modo que un chatbot puede recordar las preferencias o solicitudes anteriores de un usuario.

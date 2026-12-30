@@ -5,6 +5,7 @@ subtitle: 'Agentes de IA para atención al cliente, pensados para grandes marcas
 slug: 'sierra-ai'
 description: 'Sierra crea agentes de IA para atención al cliente. Fundada por Bret Taylor y Clay Bavor, ofrece a las empresas agentes conversacionales que atienden consultas por chat y voz, actúan en los sistemas de la compañía y se cobran según los resultados.'
 website: 'https://sierra.ai'
+company: 'sierra'
 logo_url: ''
 category: 'customer-support'
 category_name: 'Atención al cliente'
@@ -20,7 +21,7 @@ alternatives:
   - zendesk
 date: '2026-11-05'
 tags: [customer_support, chatbot, business, help_desk, support, ticketing, live_chat, service, resolution, customizable]
-i18n_source: '7a406bdf678c'
+i18n_source: '3acb8ba5464f'
 ---
 
 Sierra busca sustituir los chatbots con guion por agentes que de verdad resuelvan los problemas de los clientes. Empresas como marcas de consumo y servicios por suscripción despliegan agentes de Sierra para responder preguntas, tramitar devoluciones, cambiar planes, concertar citas y encargarse de otras tareas conectándose a sistemas internos. El agente sigue las políticas y el tono de la empresa, y pasa la conversación a una persona cuando hace falta.

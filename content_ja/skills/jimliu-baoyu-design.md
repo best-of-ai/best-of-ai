@@ -11,12 +11,12 @@ compatible_with: ['Claude Code', 'Codex', 'Cursor', 'Gemini CLI', 'GitHub Copilo
 install: 'Run dsh plugin --profile web add dsh-claude-design, or use the plugin index from the project''s site.'
 price: 'Free'
 open_source: true
-stars: 6219
-stars_this_week: 0
-stars_updated: '2026-11-08'
-rank: 6
+stars: 2132
+stars_this_week: 351
+stars_updated: '2026-12-26'
+rank: 5
 date: '2026-11-08'
 tags: [ui, mockups, prototypes, html]
-i18n_source: 'd972a034092d'
+i18n_source: '285623f517f4'
 ---
 

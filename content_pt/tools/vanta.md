@@ -9,6 +9,7 @@ description: Vanta é uma plataforma de automação de conformidade que monitora
   Conecta-se a sistemas de nuvem e de negócios, gerencia políticas e riscos de fornecedores
   e usa IA para acelerar questionários.
 website: https://www.vanta.com
+company: vanta
 logo_url: ''
 category: compliance
 category_name: Conformidade
@@ -30,7 +31,7 @@ tags:
 - ai_powered
 - intelligent
 - platform
-i18n_source: da943ec3da48
+i18n_source: 'dba7f662f2b6'
 ---
 Vanta ajuda empresas a comprovar que operam com segurança. A plataforma se integra a ferramentas como AWS, Google Workspace, GitHub, Okta e sistemas de RH, verifica continuamente se controles como criptografia, revisões de acesso e treinamento de funcionários estão em vigor e reúne as evidências necessárias para auditorias. Isso substitui capturas de tela e planilhas manuais e mantém a empresa pronta para auditorias durante todo o ano.
 

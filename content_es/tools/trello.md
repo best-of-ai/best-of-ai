@@ -5,6 +5,7 @@ subtitle: 'Tableros de proyectos estilo kanban de Atlassian'
 slug: 'trello'
 description: 'Trello es una herramienta de tableros visuales en la que el trabajo se organiza en tarjetas dentro de listas. Es fácil de aprender, admite reglas de automatización y tiene funciones de IA de Atlassian para resumir y crear tarjetas.'
 website: 'https://trello.com'
+company: 'atlassian'
 logo_url: ''
 category: 'project-management'
 category_name: 'Gestión de proyectos'
@@ -20,9 +21,10 @@ alternatives:
   - jira
   - notion
   - taskade
+  - layerpx
 date: '2026-11-05'
 tags: [project_management, productivity, team, collaboration, planning, tasks, milestones, tracking, agile, easy_to_use]
-i18n_source: '3f0dae2c33e7'
+i18n_source: '146367d8f33d'
 ---
 
 Trello organiza el trabajo en un tablero. Las listas representan etapas como Por hacer, En curso y Hecho, y cada tarea es una tarjeta que arrastras de una lista a otra. Las tarjetas pueden incluir descripciones, listas de verificación, fechas límite, archivos adjuntos, comentarios y miembros asignados. La sencillez es el punto clave: casi todo el mundo lo aprende en minutos, por eso es popular en equipos pequeños, proyectos personales, calendarios de contenido y flujos de trabajo simples como la contratación o la organización de eventos.

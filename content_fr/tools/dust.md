@@ -19,9 +19,10 @@ alternatives:
   - stack-ai
   - lindy-ai
   - cohere-north
+  - switch-ai
 date: '2025-06-15'
 tags: [ai_agent, automation, autonomous, ai_assistants, agents, multi_agent, task_automation, orchestration, agentic, collaboration, customizable]
-i18n_source: '049cb6bbe919'
+i18n_source: '38c467501c70'
 ---
 
 Dust aide les entreprises à déployer des assistants d'IA sur leurs propres informations. Les administrateurs connectent des sources comme Notion, Slack, Google Drive, GitHub et Confluence, et créent des assistants pour des fonctions comme le support, les ventes ou l'ingénierie. Chaque assistant a des instructions et un accès à des données choisies, pour que les réponses s'appuient sur le contenu de l'entreprise.

@@ -5,6 +5,7 @@ subtitle: 'KI-Arbeitsbereich für Anwälte, entwickelt in Schweden'
 slug: 'legora'
 description: 'Legora, früher Leya, unterstützt Kanzleien bei Vertragsprüfung, Rechtsrecherche und Entwürfen, unter anderem direkt in Microsoft Word und in gemeinsamen Team-Arbeitsbereichen.'
 website: 'https://legora.com'
+company: 'legora'
 logo_url: ''
 category: 'legal-assistants'
 category_name: 'Rechtsassistenten'
@@ -20,7 +21,7 @@ alternatives:
   - robin-ai
 date: '2026-11-05'
 tags: [legal, document_ai, business, contracts, compliance, law, legal_research, due_diligence, drafting]
-i18n_source: '0175f0811b5d'
+i18n_source: 'c2e72a5b9bca'
 ---
 Legora ist ein schwedisches Legal-Tech-KI-Unternehmen, das international expandiert. Anwälte nutzen den Assistenten, um Verträge zu prüfen, zentrale Bedingungen aus vielen Dokumenten zu extrahieren, Rechtsfragen zu recherchieren, Materialien zusammenzufassen sowie Dokumente zu entwerfen und zu überarbeiten. Ein Word-Add-in bringt die Funktionen in die vertraute Arbeitsumgebung; Vorschläge erscheinen als nachverfolgte Änderungen.
 

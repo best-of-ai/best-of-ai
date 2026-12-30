@@ -20,6 +20,8 @@ alternatives:
 - veo-3
 - hailuo-ai
 - pixverse
+- seedance-io
+- lumier
 date: '2025-09-21'
 tags:
 - video
@@ -34,7 +36,7 @@ tags:
 - image_based
 - model_based
 - fast
-i18n_source: '5acbab9dd8b5'
+i18n_source: '81fa2fd6c80e'
 ---
 
 Pika wurde bekannt, weil es KI-Videos auch ohne Erfahrung im Videoschnitt einfach und unterhaltsam macht. Du gibst einen Prompt ein oder lädst ein Bild hoch, und nach kurzer Zeit entsteht ein kurzer Clip. Zu den typischen Funktionen gehören spielerische Effekte, die Objekte schmelzen, zusammendrücken, aufblasen oder etwa in Kuchen verwandeln. Solche Clips verbreiteten sich schnell in sozialen Medien. Die einfache, mobilfreundliche Oberfläche passte gut zu Kreativen, die Inhalte für TikTok und Instagram erstellen.

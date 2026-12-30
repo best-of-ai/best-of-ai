@@ -5,6 +5,7 @@ subtitle: '旧HelloSignの電子署名サービス'
 slug: 'dropbox-sign'
 description: 'Dropbox Sign（旧HelloSign）は、文書の送信、署名、追跡のための電子署名サービスです。Dropbox、Google Workspace、Microsoft 365と連携し、ほかのアプリに署名を埋め込むAPIもあります。'
 website: 'https://sign.dropbox.com'
+company: 'dropbox'
 logo_url: ''
 category: 'business-tools'
 category_name: 'ビジネス'
@@ -18,7 +19,7 @@ alternatives:
   - proposify-ai
 date: '2026-11-05'
 tags: [business, productivity, enterprise, operations, management, documents, contracts, proposals, workflow, integrations]
-i18n_source: 'f6480b888740'
+i18n_source: 'a06629726a7d'
 ---
 
 Dropbox Signでは、印刷せずに文書へ署名できます。ファイルをアップロードし、署名者ごとに署名や記入が必要な場所を印して、メールで送ります。署名者はどの端末でも開いて署名し、完成版は、誰がいつ署名したかを示す監査証跡とともに保存されます。テンプレートで、契約書やNDAのような繰り返しの文書をすばやく送れます。

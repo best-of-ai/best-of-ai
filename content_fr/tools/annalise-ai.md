@@ -5,6 +5,7 @@ subtitle: "IA multi-constats pour la lecture de radios du thorax et de scanners 
 slug: 'annalise-ai'
 description: "Annalise.ai détecte de nombreux constats sur des radios du thorax et des scanners cérébraux sans injection, à partir d'un seul modèle, et les signale au radiologue. Le produit a plusieurs autorisations de la FDA."
 website: 'https://annalise.ai'
+company: 'harrison-ai'
 logo_url: ''
 category: 'medical-imaging'
 category_name: "Imagerie médicale"
@@ -16,7 +17,7 @@ alternatives:
   - lunit-ai
 date: '2026-11-08'
 tags: [image_based, ai_powered, intelligent, platform, tool, service, solution, saas]
-i18n_source: '8acda82244d3'
+i18n_source: '32088cee8f98'
 ---
 
 Annalise.ai construit une IA de radiologie qui cherche beaucoup de constats à la fois, plutôt qu'une affection par algorithme. Son produit pour la radio du thorax couvre une longue liste d'anomalies, et celui pour le scanner cérébral vise des constats urgents, comme les hémorragies.

@@ -12,9 +12,9 @@ install: 'Install with npx skills@latest add mattpocock/skills for most agents, 
 price: 'Free'
 open_source: true
 license: 'MIT'
-stars: 311987
-stars_this_week: 6858
-stars_updated: '2026-11-04'
+stars: 358158
+stars_this_week: 5144
+stars_updated: '2026-12-26'
 rank: 10
 date: '2026-11-04'
 tags: [development, engineering, planning]

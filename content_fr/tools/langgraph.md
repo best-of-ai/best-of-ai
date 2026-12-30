@@ -5,6 +5,7 @@ subtitle: "Framework en graphe pour des agents à état, qui tournent longtemps"
 slug: 'langgraph'
 description: "LangGraph est un framework open source de l'équipe LangChain pour construire des agents à état sous forme de graphes d'étapes. Il prend en charge les bifurcations, les boucles, la mémoire persistante, les étapes de validation humaine et le streaming, et s'associe à LangSmith pour le déploiement et le suivi."
 website: 'https://www.langchain.com/langgraph'
+company: 'langchain'
 logo_url: ''
 category: 'ai-agents'
 category_name: "Agents d'IA"
@@ -18,9 +19,10 @@ alternatives:
   - llamaindex
   - smolagents
   - mastra
+  - zots
 date: '2026-11-05'
 tags: [ai_agent, automation, autonomous, ai_assistants, agents, multi_agent, task_automation, orchestration, agentic, collaboration, model_based]
-i18n_source: '50181c5f4cd8'
+i18n_source: 'df73d43b1b3d'
 ---
 LangGraph modélise un agent comme un graphe. Chaque nœud est une étape, comme appeler un modèle, lancer un outil ou vérifier une condition, et les arêtes définissent le flux entre les étapes, y compris les boucles et les bifurcations. Un objet d'état partagé fait passer l'information. Cette structure explicite donne aux développeurs le contrôle de ce que l'agent fait et quand, ce qui rend les agents complexes plus lisibles qu'une boucle libre.
 

@@ -6,6 +6,7 @@ slug: twitch
 description: Twitch é um serviço de transmissão ao vivo. Gamers, músicos e criadores
   fazem transmissões para conversar com o público.
 website: https://www.twitch.tv
+company: amazon
 logo_url: ''
 category: video
 category_name: Vídeo
@@ -27,7 +28,7 @@ tags:
 - streaming
 - publishing
 - video_creation
-i18n_source: 884c8adfd3f6
+i18n_source: 'cbc8f33fed27'
 ---
 Quem transmite pode entrar ao vivo, moderar o chat e ganhar dinheiro com assinaturas, anúncios e Bits. O AutoMod e as ferramentas de moderação filtram as mensagens. Os clipes registram os melhores momentos para compartilhar.
 

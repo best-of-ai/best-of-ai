@@ -28,7 +28,7 @@ tags:
 - brand
 - digital_marketing
 - roi
-i18n_source: 17db9ffa49ff
+i18n_source: '17db9ffa49ff'
 ---
 
 THEO ajuda a pensar na estratégia de uma marca. A pessoa fornece informações sobre a empresa e seus concorrentes, e a IA analisa o mercado, identifica espaços de posicionamento disponíveis e propõe ações estratégicas com justificativas. Os resultados podem alimentar workshops e documentos de estratégia.

@@ -29,7 +29,7 @@ tags:
 - sql
 - open_source
 - community_driven
-i18n_source: 0df1b2d6d576
+i18n_source: '0df1b2d6d576'
 ---
 
 Os pipelines são escritos como processos conectados por canais e podem ser executados em laptops, clusters ou serviços na nuvem. Contêineres mantêm consistentes as versões do software. A comunidade nf-core publica pipelines testados para análises comuns.

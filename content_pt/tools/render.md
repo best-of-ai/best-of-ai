@@ -6,6 +6,7 @@ description: Render é uma plataforma na nuvem para implantar aplicativos web, A
   tarefas em segundo plano e bancos de dados com escala automática e implantações
   sem indisponibilidade. Desenvolvedores a usam como alternativa ao Heroku.
 website: https://render.com
+company: render
 logo_url: ''
 category: devtools
 category_name: Ferramentas para desenvolvedores
@@ -18,6 +19,7 @@ alternatives:
 - heroku
 - vercel-ai-platform
 - netlify-ai
+- spacefast
 date: '2026-06-15'
 tags:
 - developer_tools
@@ -31,7 +33,7 @@ tags:
 - api
 - collaboration
 - cloud_based
-i18n_source: 4ea774d795a5
+i18n_source: 'd96a8492011e'
 ---
 
 Render simplifica a hospedagem. Um desenvolvedor conecta um repositório, e Render compila e executa o aplicativo, gerencia certificados TLS e aumenta a capacidade conforme necessário. Oferece serviços web, sites estáticos, tarefas agendadas, serviços privados e Postgres e Redis gerenciados.

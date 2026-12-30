@@ -5,6 +5,7 @@ subtitle: 'Open-source persistent memory layer for AI applications'
 slug: 'mem0'
 description: 'Mem0 is an open-source memory layer for LLM applications and agents. It stores and retrieves user preferences, conversation history, and facts across sessions so assistants remember people over time.'
 website: 'https://mem0.ai'
+company: 'mem0'
 logo_url: ''
 category: 'devtools'
 category_name: 'DevTools'
@@ -16,6 +17,7 @@ alternatives:
   - langgraph
   - pieces-for-developers
   - beacon-sh
+  - skillbox
 date: '2025-06-15'
 tags: [developer_tools, code_generation, infrastructure, deployment, development, devops, ci_cd, cloud, api, open_source, model_based, community_driven]
 ---

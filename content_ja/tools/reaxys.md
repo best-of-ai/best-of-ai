@@ -5,6 +5,7 @@ subtitle: '反応と物質を検索できるAI支援の化学データベース'
 slug: 'reaxys'
 description: 'Reaxysは、学術誌や特許から集めた化学反応、物質、物性のデータベースを検索し、目的の化合物について実現しやすい合成ルートを提案します。化学者や製薬の研究者が使っています。'
 website: 'https://www.reaxys.com'
+company: 'elsevier'
 logo_url: ''
 category: 'research-tools'
 category_name: 'リサーチ'
@@ -18,7 +19,7 @@ alternatives:
   - lens-org
 date: '2026-10-03'
 tags: [research, analytics, academic, studies, investigation, literature_review, citations, discovery, synthesis]
-i18n_source: 'd01a19a448ce'
+i18n_source: '177139e22fc9'
 ---
 
 Reaxysは、Elsevierの化学研究用データベースです。化学者は構造、反応、物性で検索し、化合物の実験データ、その合成に使われた反応、出典を見つけられます。合成の計画に役立ち、すでにわかっている研究のやり直しを避けられます。

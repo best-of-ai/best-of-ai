@@ -31,7 +31,7 @@ tags:
 - service
 - solution
 - saas
-i18n_source: 811b33e2bd57
+i18n_source: '811b33e2bd57'
 ---
 
 Maxar era mais conhecida pelas imagens de satélite de alta resolução. Seus satélites WorldView fotografavam a Terra com grande nível de detalhe, e governos, organizações de notícias, produtores de mapas e empresas usavam as imagens em defesa e inteligência, resposta a desastres, agricultura, monitoramento de infraestrutura e navegação. As imagens da Maxar alimentavam produtos cartográficos e apareciam com frequência em reportagens sobre conflitos e desastres naturais.

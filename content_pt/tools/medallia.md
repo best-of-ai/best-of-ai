@@ -27,7 +27,7 @@ tags:
 - competitive_analysis
 - trends
 - intelligence
-i18n_source: 1b8c6833b23c
+i18n_source: '1b8c6833b23c'
 ---
 
 As equipes analisam comentários com ferramentas de análise de texto para identificar temas e sentimentos. Alertas encaminham clientes insatisfeitos aos funcionários para acompanhamento. Painéis monitoram a satisfação por local, produto ou canal.

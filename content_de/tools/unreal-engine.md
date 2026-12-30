@@ -6,6 +6,7 @@ slug: unreal-engine
 description: Unreal Engine ist Epics 3D-Engine in Echtzeit. Entwickler nutzen sie für Spiele, virtuelle Filmsets, Architekturvisualisierungen
   und interaktive Erlebnisse.
 website: https://www.unrealengine.com
+company: epic-games
 logo_url: ''
 category: gaming
 category_name: Gaming
@@ -15,6 +16,7 @@ rank: 9
 alternatives:
 - metahuman
 - character-creator
+- wanaka-studio
 date: '2026-11-08'
 tags:
 - gaming
@@ -28,7 +30,7 @@ tags:
 - immersive
 - real_time
 - image_based
-i18n_source: '235fcea1fd97'
+i18n_source: '472043907c6d'
 ---
 
 Die Engine enthält ein visuelles Skriptsystem namens Blueprints, mit dem du Spielmechaniken ohne C++ programmieren kannst. Lumen übernimmt dynamische Beleuchtung, Nanite sehr detaillierte Geometrie. Beides eignet sich für filmreife Szenen. MetaHuman Creator, das mit der Engine läuft, erzeugt realistische digitale Figuren.

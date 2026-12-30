@@ -32,7 +32,7 @@ tags:
 - fintech
 - reporting
 - nlp
-i18n_source: 6aa90660e8f8
+i18n_source: '6aa90660e8f8'
 ---
 
 PitchBook acompanha mercados privados. Seu banco de dados cobre empresas, rodadas de financiamento, investidores, fundos, aquisições e avaliações; analistas o usam para encontrar alvos, comparar negócios e pesquisar setores. Relatórios e feeds de dados apoiam decisões de investimento e planejamento estratégico.

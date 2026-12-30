@@ -5,6 +5,7 @@ subtitle: 'La plataforma líder de audiolibros y podcasts de Amazon, con un ampl
 slug: 'audible'
 description: 'Audible es el servicio de audiolibros y audio hablado de Amazon. Vende un amplio catálogo de audiolibros, podcasts y originales mediante una membresía, y ha ido incorporando narración y traducción con IA.'
 website: 'https://www.audible.com'
+company: 'amazon'
 logo_url: ''
 category: 'reading'
 category_name: 'Lectura'
@@ -18,7 +19,7 @@ alternatives:
   - readwise
 date: '2025-10-01'
 tags: [voice_enabled, ai_powered, intelligent, platform, tool, service, solution, saas]
-i18n_source: '72173b98c76b'
+i18n_source: 'ae76f427682e'
 ---
 
 Audible popularizó los audiolibros. Los miembros reciben créditos mensuales para comprar audiolibros que conservan, además de acceso a un catálogo de títulos incluidos, podcasts y originales, y pueden escuchar desde la app en móviles, tabletas y altavoces inteligentes. Funciones como la velocidad variable, los marcadores, los temporizadores de sueño y la sincronización entre escucha y lectura con libros de Kindle lo hacen práctico para los trayectos y las tareas del hogar.

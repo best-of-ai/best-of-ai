@@ -12,10 +12,10 @@ install: 'See the repository README for setup instructions.'
 price: 'Free'
 open_source: true
 license: 'MIT'
-stars: 1771
-stars_this_week: 0
-stars_updated: '2026-11-08'
-rank: 4
+stars: 2818
+stars_this_week: 119
+stars_updated: '2026-12-26'
+rank: 5
 date: '2026-11-08'
 tags: [writing, editing, academic-writing]
 ---

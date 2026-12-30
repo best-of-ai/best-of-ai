@@ -37,7 +37,7 @@ tags:
 - api_available
 - mobile_app
 - real_time
-i18n_source: 928d5c8e0fab
+i18n_source: '928d5c8e0fab'
 ---
 
 Replica Studios era uma startup australiana que criava vozes de IA para produções criativas. Sua biblioteca oferecia vozes de atores profissionais que haviam concordado em licenciar suas interpretações, e suas ferramentas permitiam que desenvolvedores de jogos e cineastas gerassem diálogos com emoção e estilo. Integrações com mecanismos de jogos como Unreal e Unity facilitavam incluir vozes provisórias ou finais em um projeto; a plataforma também oferecia conversão de voz.

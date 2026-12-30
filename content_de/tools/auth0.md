@@ -6,6 +6,7 @@ slug: auth0
 description: Auth0 gehört zu Okta und ist eine Plattform für Identitätsverwaltung. Sie ergänzt Apps um Anmeldung, Single Sign-on,
   Mehr-Faktor-Authentifizierung und Nutzerverwaltung. Auth0 bietet auch Authentifizierung für KI-Agenten und Werkzeuge.
 website: https://auth0.com
+company: okta
 logo_url: ''
 category: identity
 category_name: Identity
@@ -25,7 +26,7 @@ tags:
 - solution
 - saas
 - online
-i18n_source: '9bfa6bde89a2'
+i18n_source: '344c27203444'
 ---
 
 Auth0 erspart Entwicklern den Eigenbau von Anmeldesystemen, bei denen Fehler teuer werden können. Du bindest das SDK in eine App ein. Auth0 übernimmt Registrierung, Anmeldung, Zurücksetzen von Passwörtern, Anmeldungen über Google oder Apple sowie passwortlose Optionen wie Einmalcodes und Passkeys. Der Dienst kann mit den Identitätsanbietern eines Unternehmens für Single Sign-on verbunden werden, Mehr-Faktor- und adaptive Authentifizierung anwenden sowie Rollen und Berechtigungen verwalten. Eine gehostete Anmeldeseite lässt sich an die eigene Marke anpassen.

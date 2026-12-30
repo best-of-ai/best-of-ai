@@ -12,13 +12,13 @@ install: 'See the repository README for setup instructions.'
 price: 'Free'
 open_source: true
 license: 'MIT'
-stars: 32070
-stars_this_week: 0
-stars_updated: '2026-11-08'
+stars: 35160
+stars_this_week: 385
+stars_updated: '2026-12-26'
 rank: 8
 date: '2026-11-08'
 tags: [slides, presentations, html, powerpoint]
-i18n_source: '3cf74bbf5482'
+i18n_source: '35e5c6347492'
 ---
 Este repositorio agrupa los siguientes skills:
 

@@ -5,6 +5,7 @@ subtitle: 'AIモデルを1対1で比べる、投票で決まるランキング'
 slug: 'lmarena'
 description: 'LMArena（現Arena）は、ブラインドの1対1投票でAIモデルを順位付けする公開ランキングです。同じプロンプトに対する匿名の2つの回答を比べて良いほうを選び、その票が順位になります。'
 website: 'https://arena.ai'
+company: 'lmarena'
 logo_url: ''
 category: 'ai-directories'
 category_name: 'AIディレクトリ'
@@ -22,7 +23,7 @@ alternatives:
   - topai-tools
 date: '2026-11-05'
 tags: [leaderboard, benchmarks, models, llm, ranking, comparison, evaluation, community, reference, free, directory]
-i18n_source: '7bee3dd6b0bb'
+i18n_source: '32980105268d'
 ---
 
 LMArenaは、UCバークレーの研究者によるLMSYS Chatbot Arenaという研究プロジェクトから始まりました。プロンプトを入力すると匿名の2つのモデルから回答が返り、好みのほうに投票します。モデル名が明かされるのは投票のあとです。非常に多くの人の票を、チェスのEloレーティングに似た統計手法でレーティングに変換します。固定のテスト問題ではなく、実際の好みを反映した順位になります。

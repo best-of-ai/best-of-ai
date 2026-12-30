@@ -5,6 +5,7 @@ subtitle: 'Atlassianのカンバン式プロジェクトボード'
 slug: 'trello'
 description: 'Trelloは、リストの中のカードとして作業を整理する視覚的なプロジェクトボードのツールです。覚えやすく、自動化ルールに対応し、カードの要約や作成のためのAtlassianのAI機能があります。'
 website: 'https://trello.com'
+company: 'atlassian'
 logo_url: ''
 category: 'project-management'
 category_name: 'プロジェクト管理'
@@ -20,9 +21,10 @@ alternatives:
   - jira
   - notion
   - taskade
+  - layerpx
 date: '2026-11-05'
 tags: [project_management, productivity, team, collaboration, planning, tasks, milestones, tracking, agile, easy_to_use]
-i18n_source: '3f0dae2c33e7'
+i18n_source: '146367d8f33d'
 ---
 
 Trelloはボードの上で作業を整理します。リストは「To Do」「Doing」「Done」のような段階を表し、各タスクはカードで、リストからリストへドラッグして動かします。カードには、説明、チェックリスト、期限、添付ファイル、コメント、担当メンバーを持たせられます。シンプルさが最大の特徴で、ほとんどの人が数分で使い方を覚えるため、小さなチーム、個人のプロジェクト、コンテンツカレンダー、採用やイベント計画のような単純なワークフローで人気があります。

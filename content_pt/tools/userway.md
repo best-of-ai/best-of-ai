@@ -26,7 +26,7 @@ tags:
 - solution
 - saas
 - online
-i18n_source: ebac7b2c1f0c
+i18n_source: 'ebac7b2c1f0c'
 ---
 UserWay é um serviço de acessibilidade para a web. Seu widget permite que visitantes ajustem o tamanho do texto, o contraste, o espaçamento e as animações, além de aplicar correções automáticas, como adicionar rótulos ausentes. Um scanner verifica páginas com base nas Diretrizes de Acessibilidade para Conteúdo Web (WCAG) e relata problemas, ajudando responsáveis pelos sites a identificá-los e priorizá-los.
 

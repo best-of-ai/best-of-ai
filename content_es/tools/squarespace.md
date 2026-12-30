@@ -5,6 +5,7 @@ subtitle: 'Creador de sitios web con plantillas, comercio y herramientas de dise
 slug: 'squarespace'
 description: 'Squarespace es un creador de sitios web conocido por sus plantillas cuidadas. Cubre sitios, blogs, tiendas online y reserva de citas, con herramientas de IA que ayudan a generar un sitio, redactar textos y diseñar maquetaciones. Pertenece a una firma de capital riesgo.'
 website: 'https://www.squarespace.com'
+company: 'squarespace'
 logo_url: ''
 category: 'website-builders'
 category_name: 'Creadores de sitios web'
@@ -20,7 +21,7 @@ alternatives:
   - shopify
 date: '2026-11-05'
 tags: [website_builder, no_code, design, web, creation, cms, hosting, templates, publishing]
-i18n_source: '15dea374981c'
+i18n_source: '14c70404b50d'
 ---
 
 Squarespace atrae a quienes quieren un sitio atractivo sin necesidad de un desarrollador. Eliges una plantilla, cambias el contenido con un editor visual y publicas, con alojamiento, seguridad y dominio incluidos. Sus diseños son conocidos por las maquetaciones limpias y la buena tipografía, lo que lo hace popular entre creativos, pequeños negocios, restaurantes y sitios de portfolio.

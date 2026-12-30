@@ -4,4 +4,5 @@ name: 'Arterys'
 company: 'arterys'
 list_kind: 'tools'
 url: '/ja/companies/arterys/tools/'
+i18n_source: '6fe98c714038'
 ---

@@ -6,6 +6,7 @@ slug: openevidence
 description: OpenEvidence lässt Ärzt:innen klinische Fragen in Alltagssprache stellen und liefert Antworten mit Quellenangaben aus begutachteten Fachzeitschriften. Das Tool ist für den klinischen Einsatz
   gedacht und für verifizierte Fachkräfte kostenlos.
 website: https://www.openevidence.com
+company: openevidence
 logo_url: ''
 category: healthcare
 category_name: Gesundheitswesen
@@ -28,7 +29,7 @@ tags:
 - ehr
 - telemedicine
 - free_tier
-i18n_source: '8ced322ccd09'
+i18n_source: '644e1d9b5925'
 ---
 
 OpenEvidence funktioniert wie eine medizinische Suchmaschine, die Antworten formuliert. Ärzt:innen fragen beispielsweise nach einer Erstlinientherapie oder dem Umgang mit einer Wechselwirkung. Das System durchsucht die medizinische Literatur und erstellt eine Zusammenfassung mit Verweisen auf zugrunde liegende Studien und Leitlinien.

@@ -33,7 +33,7 @@ tags:
 - drafting
 - voice_enabled
 - model_based
-i18n_source: 62360bf42609
+i18n_source: '62360bf42609'
 ---
 
 Shortly AI foi uma das primeiras ferramentas de redação baseadas em GPT, criada para ficção e textos longos. O escritor digita e, com um atalho, o assistente continua o texto na mesma voz ou oferece reescritas e alternativas. A proposta era manter o escritor no controle da direção.

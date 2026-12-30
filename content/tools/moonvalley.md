@@ -18,6 +18,7 @@ alternatives:
   - pika-video
   - sora
   - veo-3
+  - magi2-ai
 date: '2026-06-15'
 tags: [video_generation, creative, text_to_video, animation, production, ai_video, generative, short_form, clips, mobile_app, image_based, fast]
 ---

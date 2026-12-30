@@ -22,9 +22,12 @@ alternatives:
   - google-jules
   - openhandss
   - replit-agent-4
+  - revolte
+  - obvious
+  - paradev
 date: '2025-01-01'
 tags: [code_generation, developer_tools, productivity, coding, programming, autocomplete, debugging, refactoring, ide, collaboration, autonomous]
-i18n_source: '98a65981c7e3'
+i18n_source: '06dc99777e5c'
 ---
 
 Devinは、チケットを受け取って自分で進めるジュニアエンジニアのように動くよう作られています。ターミナル、コードエディタ、ブラウザを備えた自分のクラウド環境があり、リポジトリのクローン、依存関係のインストール、コードの作成、テストの実行、ドキュメントの参照ができ、失敗しても試し続けます。終わると、変更と要約を付けたpull requestを開きます。作業中にもやり取りでき、別々の作業で複数のDevinセッションを並行して回せます。

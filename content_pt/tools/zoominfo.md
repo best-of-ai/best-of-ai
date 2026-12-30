@@ -37,7 +37,7 @@ tags:
 - collaboration
 - enterprise
 - powerful
-i18n_source: af29b6eea6ab
+i18n_source: 'af29b6eea6ab'
 ---
 ZoomInfo oferece um dos maiores bancos de dados de contatos e empresas. Equipes de vendas e marketing pesquisam por cargo, setor, porte da empresa, localização e tecnologia para criar listas e consultar e-mails verificados, telefones diretos, organogramas e dados firmográficos. Dados de intenção mostram quais empresas estão pesquisando assuntos relacionados a um produto, ajudando as equipes a entrar em contato quando o interesse está alto.
 

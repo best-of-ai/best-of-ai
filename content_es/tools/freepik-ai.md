@@ -20,9 +20,10 @@ alternatives:
   - ideogram
   - flux
   - krea-ai
+  - fetra-ai
 date: '2025-09-21'
 tags: [image_generation, creative, text_to_image, visual, graphics, generative_ai, art, diffusion, prompting, real_time, free_tier, image_based]
-i18n_source: 'a713e4cc0af0'
+i18n_source: '3059c7a1a653'
 ---
 
 Freepik empezó como un sitio de stock de vectores, fotos e iconos, y muchos diseñadores ya lo conocían. Sobre eso ha añadido una suite completa de IA. El generador de imágenes crea imágenes a partir de prompts de texto, y las herramientas para editar, ampliar, retocar y expandir imágenes permiten pulirlas. Las funciones de generación de vídeo y animación convierten imágenes fijas o prompts en clips cortos, y un espacio de trabajo organiza los proyectos y permite combinar distintas herramientas.

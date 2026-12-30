@@ -7,6 +7,7 @@ description: Rasa é um framework de código aberto para criar assistentes de ch
   voz executados em infraestrutura sob seu controle. Empresas maiores o escolhem quando
   precisam manter os dados internamente e controlar a lógica de diálogo.
 website: https://rasa.com
+company: rasa
 logo_url: ''
 category: chatbot-builders
 category_name: Criadores de chatbots
@@ -28,7 +29,7 @@ tags:
 - platform
 - tool
 - service
-i18n_source: 9de91e8a57d6
+i18n_source: 'b1d0fa311d73'
 ---
 
 Rasa é um conjunto de ferramentas para desenvolvedores que criam assistentes conversacionais. Começou com componentes de aprendizado de máquina para compreender mensagens e gerenciar diálogos e evoluiu para combinar modelos de linguagem com lógica empresarial estruturada. As equipes definem fluxos para tarefas como atualizar um endereço ou marcar um horário, enquanto o modelo interpreta a linguagem.

@@ -21,6 +21,7 @@ alternatives:
 - picsart-ai
 - fotor
 - pixlr
+- playyy
 date: '2025-01-01'
 tags:
 - design
@@ -35,7 +36,7 @@ tags:
 - integrations
 - cloud_based
 - templates
-i18n_source: '7d65096cf3a0'
+i18n_source: '7579ab0b5b35'
 ---
 
 Adobe Express ist Adobes Antwort auf Canva: ein einfacher Editor, in dem du mit einer Vorlage startest, Text und Bilder anpasst und das Ergebnis exportierst. Er eignet sich für Social-Media-Beiträge, Banner, Flyer, einfache Videos und schnelle PDF-Bearbeitung. Express läuft im Browser und auf Smartphones; Designkenntnisse sind nicht nötig. Brand Kits, gemeinsame Vorlagen und ein Redaktionskalender helfen kleinen Teams, ihre Beiträge einheitlich zu gestalten.

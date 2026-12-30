@@ -5,6 +5,7 @@ subtitle: 'AI search engine over peer-reviewed medical literature for clinicians
 slug: 'openevidence'
 description: 'OpenEvidence lets doctors ask a clinical question in plain language and get an answer sourced from peer-reviewed journals, with citations on every claim. It is built for clinical use and is free to verified professionals.'
 website: 'https://www.openevidence.com'
+company: 'openevidence'
 logo_url: ''
 category: 'healthcare'
 category_name: 'Healthcare'

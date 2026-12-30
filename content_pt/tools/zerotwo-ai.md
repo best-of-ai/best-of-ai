@@ -32,7 +32,7 @@ tags:
 - collaboration
 - model_based
 - powerful
-i18n_source: f46d372f2adb
+i18n_source: 'f46d372f2adb'
 ---
 ZeroTwo é um espaço de trabalho de chat com vários modelos. O usuário escolhe um modelo para cada conversa ou compara vários e mantém histórico, arquivos e prompts em um só lugar. A plataforma oferece busca na web, geração de imagens e análise de documentos.
 

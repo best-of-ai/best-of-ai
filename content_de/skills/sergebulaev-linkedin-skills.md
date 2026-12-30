@@ -12,11 +12,11 @@ install: 'In claude.ai open Customize, add a marketplace from a repository, and 
 price: 'Free'
 open_source: true
 license: 'MIT'
-stars: 5727
-stars_this_week: 0
-stars_updated: '2026-11-08'
+stars: 7389
+stars_this_week: 569
+stars_updated: '2026-12-26'
 rank: 6
 date: '2026-11-08'
 tags: [linkedin, social-media, content, marketing]
-i18n_source: '4ab0cd9fbf8c'
+i18n_source: 'b097281c3dc5'
 ---

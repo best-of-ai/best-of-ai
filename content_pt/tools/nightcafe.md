@@ -34,7 +34,7 @@ tags:
 - diffusion
 - prompting
 - model_based
-i18n_source: 288f69f47927
+i18n_source: '288f69f47927'
 ---
 
 NightCafe foi uma das primeiras comunidades de arte com IA. Dá acesso a vários modelos, incluindo variantes do Stable Diffusion, outros geradores importantes e opções próprias, permitindo experimentar diferentes estilos sem criar contas separadas. Você escreve um prompt, escolhe um modelo e estilo e recebe imagens em segundos; depois pode ampliá-las, preencher partes ou gerar variações.

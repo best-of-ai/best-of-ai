@@ -5,6 +5,7 @@ subtitle: '小売向けの、SMSとメールのAIマーケティング'
 slug: 'attentive-ai'
 description: 'Attentiveは、一人ひとりに合わせたSMSとメールの会話型マーケティング基盤で、主にEコマースと小売ブランド向けです。AIは行動と購入履歴に基づき、各購読者へ何をいつ送るかを決めます。'
 website: 'https://attentivemobile.com'
+company: 'attentive-ai'
 logo_url: ''
 category: 'marketing'
 category_name: 'マーケティング'
@@ -19,7 +20,7 @@ alternatives:
   - clevertap
 date: '2025-09-21'
 tags: [marketing, business, campaigns, growth, promotion, demand_generation, brand, digital_marketing, roi, customizable]
-i18n_source: '2ca674280cc0'
+i18n_source: '740ea8175bb5'
 ---
 
 Attentiveは、ブランドがテキストメッセージで販売促進するのを助けます。買い物客は登録フォームやポップアップでオプトインし、ブランドはキャンペーン、商品の通知、カート放棄のリマインダーや再入荷のお知らせなどの自動メッセージを送ります。メッセージには画像とリンクを含められ、顧客は返信して会話を始められます。

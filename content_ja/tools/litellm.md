@@ -19,9 +19,10 @@ alternatives:
   - helicone
   - eden-ai
   - vercel-ai-platform
+  - otari
 date: '2025-06-15'
 tags: [developer_tools, code_generation, infrastructure, deployment, development, devops, ci_cd, cloud, api, open_source, model_based, community_driven]
-i18n_source: '411b26d69b46'
+i18n_source: '885330b95c29'
 ---
 
 LiteLLMは、多数のモデル提供元をつなぐ手間をなくすためのツールです。開発者はOpenAI形式でコードを一度書くだけで、選んだ提供元への呼び出しはLiteLLMが変換します。モデルを替えるときも、書き換えるのは名前だけで済みます。

@@ -5,6 +5,7 @@ subtitle: 'Automated security and compliance platform that helps companies achie
 slug: 'vanta'
 description: 'Vanta is a compliance automation platform that monitors security controls and collects evidence for audits such as SOC 2, ISO 27001, and HIPAA. It connects to cloud and business systems, manages policies and vendor risk, and uses AI to speed up questionnaires.'
 website: 'https://www.vanta.com'
+company: 'vanta'
 logo_url: ''
 category: 'compliance'
 category_name: 'Compliance'

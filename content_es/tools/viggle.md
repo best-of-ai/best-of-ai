@@ -17,9 +17,10 @@ alternatives:
   - runway-gen3
   - hailuo-ai
   - vidu
+  - aisma
 date: '2026-06-15'
 tags: [video_generation, creative, text_to_video, animation, production, ai_video, generative, short_form, clips, image_based]
-i18n_source: '46fab9af49a1'
+i18n_source: '7c3d79bb1359'
 ---
 
 Viggle facilitó probar la animación de personajes. El usuario sube la imagen de un personaje, una persona o una figura de meme, elige un movimiento de una plantilla o sube un vídeo de referencia y la herramienta produce un vídeo en el que el personaje lo ejecuta. Su enfoque basado en la física da movimientos creíbles.

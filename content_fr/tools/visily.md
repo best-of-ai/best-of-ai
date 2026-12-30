@@ -18,9 +18,10 @@ alternatives:
   - google-stitch
   - figma
   - canva
+  - 21st
 date: '2025-09-21'
 tags: [design, image_editing, creative, visual, branding, typography, layouts, ui_design, illustration, collaboration, templates]
-i18n_source: '6cbadc46f2d9'
+i18n_source: '22a5fc7a1bbc'
 ---
 
 Visily est conçu pour les gens qui doivent maquetter des interfaces vite sans apprendre un outil de design complet. Tu peux envoyer une capture d'une app, un croquis à la main ou une description d'un écran, et l'IA crée un wireframe modifiable fait de vrais composants. Une bibliothèque de modèles, de kits d'interface et de composants intelligents aide à assembler des écrans pour des produits web et mobiles.

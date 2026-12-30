@@ -31,7 +31,7 @@ tags:
 - performance
 - payroll
 - talent
-i18n_source: 8497810bc662
+i18n_source: '8497810bc662'
 ---
 
 Remote é uma plataforma global de emprego. Em geral, uma empresa que deseja contratar alguém em outro país precisa abrir uma entidade legal local, um processo lento e caro. Com Remote como empregador de registro, o trabalhador é contratado legalmente pela Remote no país, enquanto a empresa dirige o trabalho diário. Remote cuida de contratos, folha de pagamento, impostos, benefícios e obrigações legais.

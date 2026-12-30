@@ -12,11 +12,11 @@ install: 'Run npx skills add <owner>/<repo> from your project.'
 price: 'Free'
 open_source: true
 license: 'MIT'
-stars: 38024
-stars_this_week: 0
-stars_updated: '2026-11-04'
+stars: 45254
+stars_this_week: 949
+stars_updated: '2026-12-26'
 rank: 8
 date: '2026-11-04'
 tags: [cli, package-manager, tooling]
-i18n_source: '77681f3efa91'
+i18n_source: '323613ef73a7'
 ---

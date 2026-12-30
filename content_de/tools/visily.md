@@ -19,6 +19,7 @@ alternatives:
 - google-stitch
 - figma
 - canva
+- 21st
 date: '2025-09-21'
 tags:
 - design
@@ -32,7 +33,7 @@ tags:
 - illustration
 - collaboration
 - templates
-i18n_source: '6cbadc46f2d9'
+i18n_source: '22a5fc7a1bbc'
 ---
 
 Visily richtet sich an alle, die Oberflächen schnell skizzieren möchten, ohne ein umfassendes Designwerkzeug zu erlernen. Du kannst einen Screenshot einer App, eine handgezeichnete Skizze oder eine Beschreibung des Bildschirms hochladen. Die KI erstellt daraus ein bearbeitbares Wireframe mit echten Komponenten. Vorlagen, UI-Kits und intelligente Komponenten helfen beim Aufbau von Oberflächen für Web- und Mobilprodukte.

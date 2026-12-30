@@ -35,7 +35,7 @@ tags:
 - deployment
 - customizable
 - analytics
-i18n_source: 8eb0652aded8
+i18n_source: '8eb0652aded8'
 ---
 
 Softr transforma dados em software. A pessoa conecta Airtable, Google Sheets ou o banco de dados próprio da ferramenta e monta páginas com blocos como listas, formulários, painéis e gráficos. Logins e permissões controlam quais registros cada usuário pode ver.

@@ -32,7 +32,7 @@ tags:
 - drafting
 - collaboration
 - fast
-i18n_source: a0cf4af3c55a
+i18n_source: 'a0cf4af3c55a'
 ---
 
 Relativity é uma plataforma líder de e-discovery. Equipes jurídicas carregam documentos reunidos em um caso; o sistema os processa, torna pesquisáveis e permite que revisores os classifiquem quanto à relevância, privilégio e confidencialidade. RelativityOne funciona na nuvem.

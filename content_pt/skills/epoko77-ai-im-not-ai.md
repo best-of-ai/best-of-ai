@@ -18,9 +18,9 @@ install: Run /plugin marketplace add epoko77-ai/im-not-ai, then /plugin install 
 price: Free
 open_source: true
 license: MIT
-stars: 6444
-stars_this_week: 0
-stars_updated: '2026-11-08'
+stars: 7195
+stars_this_week: 66
+stars_updated: '2026-12-26'
 rank: 6
 date: '2026-11-08'
 tags:
@@ -28,5 +28,5 @@ tags:
 - korean
 - rewriting
 - ai-detection
-i18n_source: '65d344a20cb6'
+i18n_source: 'a8447d42a6c4'
 ---

@@ -5,6 +5,7 @@ subtitle: 'サーバー、チャンネル、音声のあるコミュニティ向
 slug: 'discord'
 description: 'Discordは、サーバーとチャンネルで整理されたチャットアプリです。ゲーマーから始まり、今はさまざまな種類のコミュニティが集まっています。'
 website: 'https://discord.com'
+company: 'discord'
 logo_url: ''
 category: 'social-media-tools'
 category_name: 'SNS'
@@ -17,7 +18,7 @@ alternatives:
   - mighty-networks
 date: '2026-11-08'
 tags: [social_media, marketing, content_creation, engagement, posting, scheduling, analytics, audience, platform]
-i18n_source: '7fe5fb04f0f2'
+i18n_source: '9d35d34c3440'
 ---
 
 コミュニティの運営者はロール、チャンネル、ルールを設定し、モデレーションや歓迎メッセージにボットを使います。ボイスチャンネルとイベントは、ライブの場を支えます。AutoModの機能は、スパムと有害な内容を除きます。

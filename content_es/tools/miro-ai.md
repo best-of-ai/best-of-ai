@@ -5,6 +5,7 @@ subtitle: 'Pizarra colaborativa con IA para equipos'
 slug: 'miro-ai'
 description: 'Miro es una pizarra colaborativa en línea para lluvias de ideas, planificación y talleres. Sus funciones de IA convierten prompts en diagramas, resumen notas adhesivas, crean prototipos y usan Sidekicks para ayudar con las tareas.'
 website: 'https://miro.com'
+company: 'miro'
 logo_url: ''
 category: 'productivity'
 category_name: 'Productividad'
@@ -20,7 +21,7 @@ alternatives:
   - creately
 date: '2025-09-21'
 tags: [productivity, ai_assistant, efficiency, workflow, organization, tasks, focus, time_management, collaboration, image_based]
-i18n_source: 'c5ad6b0d61c1'
+i18n_source: '3be313914f3b'
 ---
 
 Miro ofrece un lienzo compartido infinito donde los equipos colocan notas adhesivas, diagramas, documentos e imágenes, y trabajan juntos en directo o de forma asíncrona. Se usa para lluvias de ideas, retrospectivas, mapas de recorrido del usuario, hojas de ruta y talleres, sobre todo en equipos distribuidos. Una gran biblioteca de plantillas, integraciones con herramientas como Jira, Slack y Google Drive, y funciones de facilitación como temporizadores y votaciones lo hacen versátil.

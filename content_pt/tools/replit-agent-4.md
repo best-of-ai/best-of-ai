@@ -31,7 +31,7 @@ tags:
 - productivity
 - enterprise
 - agent
-i18n_source: 4a65145e7aee
+i18n_source: '4a65145e7aee'
 ---
 
 Replit Agent 4 dá continuidade à ideia de descrever um software e deixar que um agente o crie. No espaço de trabalho da Replit, você explica o que quer, e o agente escreve o código, configura o ambiente e o banco de dados, testa o resultado e o implanta. Você acompanha o progresso, dá instruções em linguagem simples e solicita alterações. A Replit afirma que esta versão é bem mais rápida que a anterior, algo importante porque criar um aplicativo envolve muitas etapas.

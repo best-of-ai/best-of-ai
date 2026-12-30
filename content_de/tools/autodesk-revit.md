@@ -6,6 +6,7 @@ slug: autodesk-revit
 description: Revit ist Autodesks Programm für Gebäudedatenmodellierung. Architekten und Ingenieure modellieren damit Gebäude
   als datenreiche Objekte statt als flache Zeichnungen.
 website: https://www.autodesk.com/products/revit
+company: autodesk
 logo_url: ''
 category: architecture
 category_name: Architecture
@@ -26,7 +27,7 @@ tags:
 - service
 - solution
 - saas
-i18n_source: 'd34c3a747b6d'
+i18n_source: '46ccfd84613b'
 ---
 
 Änderungen in einer Ansicht aktualisieren Pläne, Schnitte, Listen und Mengenangaben. Teams koordinieren Architektur, Tragwerk und Gebäudetechnik in einem gemeinsamen Modell. Dynamo unterstützt skriptbasierte Automatisierung. Werkzeuge für generatives Design können verschiedene Grundrissvarianten testen.

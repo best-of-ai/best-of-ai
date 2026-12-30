@@ -5,6 +5,7 @@ subtitle: 'Simple cloud deployment platform for any app'
 slug: 'railway-app'
 description: 'Railway is a deployment platform designed for simplicity. Developers deploy web apps, databases, and workers from a repository without DevOps work, and an AI assistant helps with configuration.'
 website: 'https://railway.app'
+company: 'railway'
 logo_url: ''
 category: 'devtools'
 category_name: 'DevTools'
@@ -17,6 +18,8 @@ alternatives:
   - heroku
   - vercel-ai-platform
   - netlify-ai
+  - spacefast
+  - volcano-kong
 date: '2025-09-21'
 tags: [developer_tools, code_generation, infrastructure, deployment, development, devops, ci_cd, cloud, api, machine_learning, nlp, model_based]
 ---

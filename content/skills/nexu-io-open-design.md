@@ -12,9 +12,9 @@ install: 'See the README for local setup, or use OpenDesign Cloud.'
 price: 'Free'
 open_source: true
 license: 'Apache-2.0'
-stars: 106528
-stars_this_week: 0
-stars_updated: '2026-11-08'
+stars: 113660
+stars_this_week: 927
+stars_updated: '2026-12-26'
 rank: 10
 date: '2026-11-08'
 tags: [design, prototypes, byok, workspace]

@@ -7,6 +7,7 @@ description: 'GitLab Duo ergänzt GitLab um KI-Funktionen: Codevorschläge, Chat
   fehlgeschlagener Pipelines und Erläuterungen zu Sicherheitslücken. Es eignet sich für Teams, die Code bereits mit GitLab
   entwickeln und absichern.'
 website: https://about.gitlab.com/gitlab-duo/
+company: gitlab
 logo_url: ''
 category: code-assistant
 category_name: Programmierassistenten
@@ -32,7 +33,7 @@ tags:
 - refactoring
 - ide
 - collaboration
-i18n_source: 'fb8b42fda513'
+i18n_source: '304f98d230d3'
 ---
 
 GitLab Duo integriert KI in die Arbeitsbereiche, die Entwickler:innen bereits in GitLab verwenden. Im Editor schlägt es Code vor und erstellt Tests. In Merge Requests fasst es Änderungen zusammen und unterstützt Code-Reviews. Ein Chat-Assistent beantwortet Fragen zu Code, Issues und GitLab selbst. Für DevSecOps erklärt es Sicherheitslücken, schlägt Korrekturen vor und hilft, die Ursache fehlgeschlagener CI/CD-Pipelines zu finden.

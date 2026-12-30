@@ -11,11 +11,11 @@ compatible_with: ['Claude Code', 'Codex']
 install: 'See the repository README for setup instructions.'
 price: 'Free'
 open_source: true
-stars: 2218
-stars_this_week: 0
-stars_updated: '2026-11-08'
+stars: 2329
+stars_this_week: 6
+stars_updated: '2026-12-26'
 rank: 5
 date: '2026-11-08'
 tags: [ui, design-system, cli, frontend]
-i18n_source: '46c839f8ceb7'
+i18n_source: '477d5e807eca'
 ---

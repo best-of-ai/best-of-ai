@@ -5,6 +5,7 @@ subtitle: 'AI code review that understands the whole repository'
 slug: 'greptile'
 description: 'Greptile indexes an entire repository so its pull request reviews can flag how a change affects code elsewhere. It posts comments on GitHub and GitLab and learns from the feedback reviewers give.'
 website: 'https://www.greptile.com'
+company: 'greptile'
 logo_url: ''
 category: 'code-assistant'
 category_name: 'Code Assistant'
@@ -17,6 +18,7 @@ alternatives:
   - qodo-ai
   - github-copilot
   - bito-ai
+  - openqodex
 date: '2026-11-05'
 tags: [code_generation, developer_tools, productivity, coding, programming, autocomplete, debugging, refactoring, ide, community_driven]
 ---

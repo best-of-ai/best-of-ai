@@ -20,6 +20,8 @@ alternatives:
   - claude-design
   - builder-io
   - base44
+  - 21st
+  - taste-labs
 date: '2026-07-17'
 tags: [code_generation, developer_tools, productivity, coding, programming, autocomplete, debugging, refactoring, ide, collaboration, image_based]
 ---

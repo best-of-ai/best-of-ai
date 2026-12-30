@@ -5,6 +5,7 @@ subtitle: 'Plataforma de agentes de voz para llamadas telefónicas'
 slug: 'retell-ai'
 description: 'Retell permite a los desarrolladores crear agentes telefónicos de IA que atienden llamadas entrantes y salientes con baja latencia. Las empresas la usan para líneas de soporte, reserva de citas y calificación de posibles clientes.'
 website: 'https://www.retellai.com'
+company: 'retell-ai'
 logo_url: ''
 category: 'customer-support'
 category_name: 'Atención al cliente'
@@ -16,9 +17,11 @@ alternatives:
   - bland-ai
   - synthflow
   - openai-realtime-api
+  - call-e
+  - agentcall
 date: '2026-11-05'
 tags: [customer_support, chatbot, business, help_desk, support, ticketing, live_chat, service, resolution]
-i18n_source: 'cf1b06cae3a2'
+i18n_source: 'a452726f1dc2'
 ---
 
 Retell proporciona la infraestructura para agentes de voz. Un desarrollador define el prompt y las herramientas de un agente, conecta un número de teléfono y la plataforma se encarga del reconocimiento de voz, el modelo de lenguaje, la síntesis de voz y el control de la llamada, con turnos de conversación naturales y gestión de interrupciones.

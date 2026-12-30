@@ -17,9 +17,10 @@ alternatives:
   - copyleaks-ai
   - turnitin-ai
   - ai-aware
+  - lenz
 date: '2025-09-21'
 tags: [writing, text_generation, productivity, content, editing, grammar, paraphrasing, ai_writing, drafting, model_based]
-i18n_source: '30a930fd378a'
+i18n_source: 'bc64042ccc77'
 ---
 
 Originality.aiは、文章を発注または公開していて、それがAIによるものかどうか知りたい人のために作られました。テキストを貼るかURLをスキャンすると、ChatGPT、Claude、Geminiなどのモデルが生成した可能性を示すスコアが返り、ウェブ上の情報源に対する盗用チェックも並んで出ます。コンテンツチーム、SEO代理店、ウェブサイトの買い手が、外注先の仕事を確かめるのに使っています。

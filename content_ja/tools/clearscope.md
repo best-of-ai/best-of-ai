@@ -19,9 +19,10 @@ alternatives:
   - semrush
   - scalenut
   - neural-text
+  - wellows
 date: '2025-01-01'
 tags: [seo, marketing, analytics, ranking, optimization, keywords, content_seo, backlinks, serp, real_time, collaboration, enterprise]
-i18n_source: '101f33a1b927'
+i18n_source: 'abf72904cfee'
 ---
 
 Clearscopeは、検索で順位を取れるくらい内容の揃った記事を、ライターが書けるようにします。キーワードを入れると、上位の結果を分析し、強いページが含めがちな用語、トピック、質問を示します。エディタで下書きを書くとグレードが更新されるので、検索する人が期待する内容をページがカバーしているか分かります。Google Docs、Word、WordPress向けのプラグインがあるので、別のアプリに移らず、普段のツールで書けます。

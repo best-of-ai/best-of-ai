@@ -5,6 +5,7 @@ slug: 'the-batch'
 subtitle: 'DeepLearning.AIの週刊AIニュースレター'
 description: 'The Batchは、DeepLearning.AIが出している週刊のAIニュースレターです。各号はAndrew Ngの手紙で始まり、その週の重要なAIニュースと研究の短い要約が続きます。'
 website: 'https://www.deeplearning.ai/the-batch/'
+company: 'deeplearning-ai'
 logo_url: ''
 category: 'ai-newsletters'
 category_name: 'AIニュースレター'
@@ -19,7 +20,7 @@ alternatives:
   - superhuman-ai
 date: '2026-11-05'
 tags: [ai_powered, intelligent, platform, tool, service, solution, saas, online]
-i18n_source: '0631d0b4fe51'
+i18n_source: '336816fedfdb'
 ---
 
 The Batchは、AIを追っている人向けの無料の週刊ニュースレターです。各号は、AI研究者で教育者のAndrew Ngの手紙で始まります。チームはAIでどう作るべきか、どんな動向が重要かといった、今のテーマについての考えが書かれています。そのあとに、研究、製品、政策、業界の動きを扱う簡潔なニュースがいくつか続き、それぞれに明快な説明と情報源へのリンクが付きます。

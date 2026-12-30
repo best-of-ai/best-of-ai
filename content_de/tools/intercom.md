@@ -23,6 +23,7 @@ alternatives:
 - ada
 - sierra-ai
 - decagon
+- gleap
 date: '2025-09-21'
 tags:
 - customer_support
@@ -36,7 +37,7 @@ tags:
 - resolution
 - customizable
 - autonomous
-i18n_source: '65ad18d6f793'
+i18n_source: 'a0935eb8431a'
 ---
 
 Intercom begann als Live-Chat-Widget für Websites und deckt inzwischen die gesamte Kundenkommunikation ab. Die Plattform vereint einen Messenger für Website oder App, einen gemeinsamen Support-Posteingang, ein durchsuchbares Help Center, E-Mail und Produkttouren. Unternehmen nutzen sie, um Fragen zu beantworten, neue Nutzer:innen einzuarbeiten und Gespräche über Kanäle hinweg in einem Thread zu bündeln. Besonders häufig wird Intercom in Software- und Abo-Unternehmen eingesetzt.

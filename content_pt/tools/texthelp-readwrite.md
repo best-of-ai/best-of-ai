@@ -27,7 +27,7 @@ tags:
 - solution
 - saas
 - online
-i18n_source: 65937363a280
+i18n_source: '65937363a280'
 ---
 
 Estudantes a usam em navegadores, Google Docs e Word para ouvir textos, destacar trechos e verificar ortografia. Professores podem criar notas de voz e guias de estudo. A ferramenta ajuda alunos com dislexia e outras pessoas que enfrentam dificuldades com textos.

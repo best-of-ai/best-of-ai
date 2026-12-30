@@ -5,6 +5,7 @@ subtitle: 'Base de datos de química asistida por IA para buscar reacciones y su
 slug: 'reaxys'
 description: 'Reaxys busca reacciones, sustancias y propiedades químicas en una base de datos procedente de revistas y patentes. También propone posibles rutas de síntesis para compuestos objetivo. La usan químicos e investigadores farmacéuticos.'
 website: 'https://www.reaxys.com'
+company: 'elsevier'
 logo_url: ''
 category: 'research-tools'
 category_name: 'Herramientas de investigación'
@@ -18,7 +19,7 @@ alternatives:
   - lens-org
 date: '2026-10-03'
 tags: [research, analytics, academic, studies, investigation, literature_review, citations, discovery, synthesis]
-i18n_source: 'd01a19a448ce'
+i18n_source: '177139e22fc9'
 ---
 
 Reaxys es una base de datos para investigar química creada por Elsevier. Un químico puede buscar por estructura, reacción o propiedad y encontrar datos experimentales sobre compuestos, además de las reacciones empleadas para obtenerlos y sus fuentes. Esto ayuda a planificar síntesis y a evitar repetir trabajos conocidos.

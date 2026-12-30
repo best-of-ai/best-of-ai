@@ -17,9 +17,10 @@ alternatives:
   - dataiku
   - datarobot
   - amazon-sagemaker
+  - altertable
 date: '2026-06-15'
 tags: [data_analysis, analytics, business, insights, visualization, data_science, reporting, dashboards, sql, collaboration, integrations, cloud_based]
-i18n_source: '6aa9ef38b2fc'
+i18n_source: '2272acd60521'
 ---
 
 Databricks entstand rund um Apache Spark und wurde zu einer einheitlichen Plattform für Datenarbeit. Unternehmen speichern Daten in offenen Formaten in ihrer Cloud und verwenden Databricks für Pipelines, SQL-Analysen, Notebooks und maschinelles Lernen. Unity Catalog kontrolliert Zugriffe und verfolgt Datenherkunft über die Plattform hinweg.

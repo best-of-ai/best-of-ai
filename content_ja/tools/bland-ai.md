@@ -5,6 +5,7 @@ subtitle: '受電と架電のためのAI電話エージェント'
 slug: 'bland-ai'
 description: 'Blandは、サポート、営業、アポイント設定の電話を受けたりかけたりする、企業向けのAI電話エージェントを作ります。開発者はConversational Pathwaysで通話の流れを設計し、必要なら人へ転送できます。'
 website: 'https://www.bland.ai'
+company: 'bland-ai'
 logo_url: ''
 category: 'customer-support'
 category_name: 'カスタマーサポート'
@@ -17,9 +18,10 @@ alternatives:
   - yellow-ai
   - kore-ai
   - sierra-ai
+  - call-e
 date: '2026-11-05'
 tags: [customer_support, chatbot, business, help_desk, support, ticketing, live_chat, service, resolution, enterprise]
-i18n_source: 'c6aac2fd2e02'
+i18n_source: 'c8e3cf80920b'
 ---
 
 Blandは、実際の電話で話す音声エージェントを提供します。企業は、受電への応答、見込み客への架電、予約の確認、調査の実施に使い、コールセンターの人員を置き換えたり補ったりします。エージェントは自然に話し、途中の割り込みに対応し、昼夜を問わず働けます。

@@ -28,7 +28,7 @@ tags:
 - interview
 - hiring
 - free_tier
-i18n_source: 7da6fafebd0e
+i18n_source: '7da6fafebd0e'
 ---
 Profissionais autônomos criam perfis, enviam propostas para projetos e recebem pagamentos pela plataforma. Clientes publicam vagas e analisam propostas. Ferramentas de IA ajudam os freelancers a escrever propostas e os clientes a redigir descrições de vagas.
 

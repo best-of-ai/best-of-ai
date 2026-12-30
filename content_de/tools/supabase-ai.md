@@ -7,6 +7,7 @@ description: Supabase ist eine Open-Source-Backendplattform auf Postgres-Basis m
   Zu den KI-Werkzeugen gehören pgvector für Embeddings, Edge Functions und ein Dashboard-Assistent. Supabase ist ein verbreitetes
   Backend für KI-Apps.
 website: https://supabase.com/ai
+company: supabase
 logo_url: ''
 category: devtools
 category_name: Entwicklertools
@@ -18,6 +19,7 @@ alternatives:
 - neon
 - planetscale
 - mongodb-atlas
+- volcano-kong
 date: '2025-09-21'
 tags:
 - developer_tools
@@ -32,7 +34,7 @@ tags:
 - open_source
 - integrations
 - analytics
-i18n_source: '4abda2153225'
+i18n_source: '624771700c48'
 ---
 
 Supabase bietet die Backend-Bausteine für Anwendungen. Entwickler:innen erhalten eine gehostete Postgres-Datenbank mit automatisch erzeugten APIs, Nutzerauthentifizierung, Dateispeicher, Echtzeitaktualisierungen und serverlosen Edge Functions. Alles wird über ein Web-Dashboard verwaltet. Supabase gilt oft als quelloffene Alternative zu Firebase und bietet dabei Standard-SQL und eine portable Datenbank.

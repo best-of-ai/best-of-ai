@@ -5,6 +5,7 @@ subtitle: 'KI-Übersetzungsdienst mit natürlich klingenden Ergebnissen'
 slug: 'deepl'
 description: 'DeepL bietet Text-, Sprach- und Dokumentübersetzung, den Schreibassistenten DeepL Write sowie eine API, Glossare und Unternehmensfunktionen.'
 website: 'https://deepl.com'
+company: 'deepl'
 logo_url: ''
 category: 'translator'
 category_name: 'Übersetzer'
@@ -20,7 +21,7 @@ alternatives:
   - phrase-ai
 date: '2025-09-21'
 tags: [translation, language, multilingual, communication, localization, globalization, language_ai, interpretation, text, voice_enabled]
-i18n_source: 'd80be0b64e07'
+i18n_source: 'df97ad650a4f'
 ---
 DeepL hat sich mit Übersetzungen einen Namen gemacht, die besonders bei europäischen Sprachen oft natürlicher klingen als die Ergebnisse vieler Wettbewerber. Nutzer fügen Text ein oder laden Dokumente wie Word-Dateien, PDFs und PowerPoint-Präsentationen hoch und erhalten eine Übersetzung unter Beibehaltung der Formatierung. Einstellungen ermöglichen formelle oder informelle Ansprache, Glossare für bestimmte Begriffe und alternative Formulierungen.
 

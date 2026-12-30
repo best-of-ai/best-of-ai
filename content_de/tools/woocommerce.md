@@ -5,6 +5,7 @@ subtitle: 'KI-erweiterbares WordPress-Plugin für E-Commerce'
 slug: 'woocommerce'
 description: 'WooCommerce ist ein kostenloses Open-Source-E-Commerce-Plugin für WordPress. Es verwandelt Websites in Online-Shops und bietet Erweiterungen für Funktionen und KI-Werkzeuge.'
 website: 'https://woocommerce.com'
+company: 'automattic'
 logo_url: ''
 category: 'e-commerce'
 category_name: 'E-Commerce'
@@ -18,7 +19,7 @@ alternatives:
   - squarespace
 date: '2025-09-21'
 tags: [ecommerce, business, marketing, retail, shopping, online_store, product_catalog, checkout, conversions, customizable, versatile, extensible]
-i18n_source: '02ed8948a402'
+i18n_source: 'b638613a77e6'
 ---
 WooCommerce ist die verbreitetste Möglichkeit, einen Shop mit WordPress zu betreiben. Nutzer installieren das Plugin, fügen Produkte hinzu, richten Zahlungen, Versand und Steuern ein und verwalten Bestellungen im WordPress-Dashboard. Da es quelloffen ist, bleiben Shop und Daten im eigenen Besitz, können beliebig gehostet und mit Code oder Erweiterungen angepasst werden.
 

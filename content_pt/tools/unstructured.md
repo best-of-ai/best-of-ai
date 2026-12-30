@@ -33,7 +33,7 @@ tags:
 - open_source
 - cloud_based
 - machine_learning
-i18n_source: e5c50a194d3a
+i18n_source: 'e5c50a194d3a'
 ---
 Unstructured resolve a etapa de pré-processamento em pipelines de IA. O desenvolvedor fornece documentos, e a biblioteca os divide em elementos como títulos, parágrafos, tabelas e imagens, com metadados, gerando blocos limpos para embeddings e recuperação.
 

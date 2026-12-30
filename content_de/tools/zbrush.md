@@ -6,6 +6,7 @@ slug: zbrush
 description: ZBrush ist ein digitales Sculpting-Werkzeug, mit dem Künstler:innen 3D-Modelle wie Ton formen – bis hin zu Hautporen
   und Stofffalten. In Film, Spielen und Sammlerfiguren ist es ein etablierter Standard.
 website: https://www.maxon.net/en/zbrush
+company: maxon
 logo_url: ''
 category: 3d
 category_name: 3D
@@ -28,7 +29,7 @@ tags:
 - digital_art
 - sculpting
 - model_based
-i18n_source: 'ba7d6a9046d4'
+i18n_source: '13f4c04675ba'
 ---
 
 ZBrush verarbeitet Millionen Polygone gleichzeitig. Künstler:innen können ein Modell von einem groben Blockout bis zu feinen Oberflächendetails ausarbeiten, ohne das Programm zu wechseln. Das Pinselsystem reicht von großflächigen Formänderungen bis zu kleinen Falten und Schuppen. DynaMesh und ZRemesher helfen dabei, die Geometrie während des Modellierens sauber zu halten.

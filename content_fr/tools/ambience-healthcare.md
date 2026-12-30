@@ -5,6 +5,7 @@ subtitle: 'Scribe ambiant et assistant de codage par IA pour les systèmes de sa
 slug: 'ambience-healthcare'
 description: 'Ambience Healthcare est une entreprise de documentation ambiante par IA. Elle écoute les consultations, rédige la note clinique et suggère des codes de facturation, et elle s''intègre aux dossiers de santé électroniques comme Epic pour les systèmes de santé.'
 website: 'https://www.ambiencehealthcare.com'
+company: 'ambience-healthcare'
 logo_url: ''
 category: 'healthcare'
 category_name: 'Santé'
@@ -20,7 +21,7 @@ alternatives:
   - nabla
 date: '2026-11-05'
 tags: [healthcare, medical, health, wellness, clinical, diagnosis, patient, ehr, telemedicine, integrations]
-i18n_source: '68cd1fb0a0b1'
+i18n_source: '88c1cba24de1'
 ---
 
 Ambience construit de l'IA pour la paperasse autour des soins. Avec le consentement du patient, son système capture la conversation entre le clinicien et le patient, puis génère une note structurée dans le format préféré du clinicien. Le clinicien la relit et la signe, ce qui coupe le temps passé à documenter après les heures.

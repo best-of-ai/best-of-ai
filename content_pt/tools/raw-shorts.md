@@ -31,7 +31,7 @@ tags:
 - generative
 - short_form
 - clips
-i18n_source: 9f7f2f34b4ad
+i18n_source: '9f7f2f34b4ad'
 ---
 
 Raw Shorts busca tornar vídeos explicativos animados acessíveis a quem não é designer. Você cola um roteiro, artigo ou ideia, e a IA divide o conteúdo em cenas, escolhe modelos animados, personagens e ícones e adiciona narração e música. Depois, é possível editar cenas, trocar imagens, ajustar o tempo e aplicar as cores e o logotipo da marca antes de exportar.

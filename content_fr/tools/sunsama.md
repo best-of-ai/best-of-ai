@@ -19,9 +19,10 @@ alternatives:
   - reclaim-ai
   - todoist
   - clockwise-ai
+  - bond-ai
 date: '2025-09-21'
 tags: [productivity, ai_assistant, efficiency, workflow, organization, tasks, focus, time_management, collaboration, community_driven]
-i18n_source: 'e104ed8f38fa'
+i18n_source: '549c3e716a64'
 ---
 
 Sunsama part de l'idée qu'une planification délibérée de la journée réduit la surcharge. Chaque matin, un rituel guidé te fait rassembler les tâches de différentes sources, choisir ce que tu peux vraiment faire, estimer le temps de chacune et les placer sur l'agenda. L'app montre tes heures planifiées face au temps disponible du jour, ce qui décourage de trop s'engager.

@@ -5,6 +5,7 @@ subtitle: 'Extensión de Git con IA para VS Code'
 slug: 'gitlens-ai'
 description: 'GitLens es una popular extensión de Git para VS Code que muestra quién cambió cada línea y por qué. Sus funciones de IA generan mensajes de commit, explican commits y ramas y resumen cambios. Es de GitKraken.'
 website: 'https://gitkraken.com/gitlens'
+company: 'gitkraken'
 logo_url: ''
 category: 'devtools'
 category_name: 'Herramientas para desarrolladores'
@@ -18,7 +19,7 @@ alternatives:
   - swimm-ai
 date: '2025-09-21'
 tags: [developer_tools, code_generation, infrastructure, deployment, development, devops, ci_cd, cloud, api, nlp, extensible]
-i18n_source: '25c5707535c5'
+i18n_source: '865100345151'
 ---
 
 GitLens enriquece VS Code con el historial de Git. Muestra anotaciones de blame en línea que indican quién cambió una línea por última vez, cuándo y en qué commit, y permite explorar el historial de un archivo, una línea o una rama sin salir del editor. Entre sus funciones hay un gráfico de commits, comparaciones entre ramas y un Launchpad que reúne pull requests e issues. Es una de las extensiones más descargadas de VS Code.

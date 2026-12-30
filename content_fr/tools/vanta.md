@@ -5,6 +5,7 @@ subtitle: 'Plateforme automatisée de sécurité et de conformité qui aide les 
 slug: 'vanta'
 description: "Vanta est une plateforme d'automatisation de la conformité qui surveille les contrôles de sécurité et collecte les preuves pour des audits comme SOC 2, ISO 27001 et HIPAA. Elle se connecte aux systèmes cloud et métier, gère les politiques et le risque fournisseurs, et utilise l'IA pour accélérer les questionnaires."
 website: 'https://www.vanta.com'
+company: 'vanta'
 logo_url: ''
 category: 'compliance'
 category_name: 'Conformité'
@@ -18,7 +19,7 @@ alternatives:
   - navex
 date: '2025-10-01'
 tags: [collaboration, customizable, cloud_based, secure, fast, ai_powered, intelligent, platform]
-i18n_source: 'da943ec3da48'
+i18n_source: 'dba7f662f2b6'
 ---
 
 Vanta aide les entreprises à prouver qu'elles font tourner des opérations sûres. Elle s'intègre à des outils comme AWS, Google Workspace, GitHub, Okta et les systèmes RH, vérifie en continu si des contrôles comme le chiffrement, les revues d'accès et la formation des employés sont en place, et collecte les preuves dont les auditeurs ont besoin. Cela remplace les captures et les tableurs manuels et garde une entreprise prête pour l'audit toute l'année.

@@ -6,6 +6,7 @@ slug: blender
 description: Blender ist eine kostenlose Open-Source-Suite für 3D-Erstellung. Sie umfasst Modellierung, Sculpting, Animation,
   Rendering, Simulation und Videoschnitt. Ein großes Erweiterungsökosystem bietet KI-Tools für Texturierung und Generierung.
 website: https://www.blender.org
+company: blender-foundation
 logo_url: ''
 category: 3d
 category_name: 3D
@@ -32,7 +33,7 @@ tags:
 - open_source
 - free_tier
 - model_based
-i18n_source: 'bfc5fc87a992'
+i18n_source: 'e28c9d67ada5'
 ---
 
 Blender ist ein vollständiges 3D-Programm, das nichts kostet. In einer Anwendung bietet es Modellierung und Sculpting, Rigging und Animation, Physiksimulation, Rendering, Compositing und grundlegenden Videoschnitt. Es wird für Animationsfilme, Spielelemente, Produktvisualisierungen, Architektur-Renderings und Motion Graphics eingesetzt. Die Software steht unter der GPL und wird öffentlich von der Blender Foundation und einer weltweiten Community entwickelt. Finanziert wird sie durch Spenden und Unternehmenssponsoring.

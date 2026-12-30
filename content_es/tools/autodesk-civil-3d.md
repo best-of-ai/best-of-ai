@@ -5,6 +5,7 @@ subtitle: 'Software de diseño de ingeniería civil para carreteras, explanacion
 slug: 'autodesk-civil-3d'
 description: 'Civil 3D es el software de Autodesk para el diseño de infraestructuras civiles. Los ingenieros lo usan para carreteras, explanaciones, drenaje y urbanización de terrenos.'
 website: 'https://www.autodesk.com/products/civil-3d'
+company: 'autodesk'
 logo_url: ''
 category: 'construction'
 category_name: 'Construcción'
@@ -17,7 +18,7 @@ alternatives:
   - procore
 date: '2026-11-08'
 tags: [ai_powered, intelligent, platform, tool, service, solution, saas, online]
-i18n_source: 'f7c553adb3b1'
+i18n_source: 'e766d6191610'
 ---
 
 Se basa en AutoCAD y mantiene dinámicos los objetos de diseño, de modo que al cambiar un trazado se actualizan los perfiles y las secciones. Sus herramientas cubren el modelado de superficies, las redes de tuberías y el diseño de corredores. Funciona con Revit e InfraWorks para la coordinación.

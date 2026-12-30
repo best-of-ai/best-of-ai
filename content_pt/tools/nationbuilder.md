@@ -30,7 +30,7 @@ tags:
 - digital_marketing
 - roi
 - collaboration
-i18n_source: 7fa44c72cdb4
+i18n_source: '7fa44c72cdb4'
 ---
 
 NationBuilder foi criada para quem mobiliza comunidades. Uma campanha ou organização mantém apoiadores, voluntários e doadores em um banco de dados, administra um site, envia e-mails e mensagens, organiza eventos e recebe doações. Reunir tudo em um só lugar ajuda equipes pequenas a gerenciar uma rede ampla.

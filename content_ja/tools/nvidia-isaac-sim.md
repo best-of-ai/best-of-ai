@@ -5,6 +5,7 @@ subtitle: 'Omniverse上に作られたロボットシミュレーションプラ
 slug: 'nvidia-isaac-sim'
 description: 'Isaac Simは、NVIDIAのロボティクス向けシミュレータです。エンジニアが、リアルな仮想環境でロボットをテストし、合成データを生成するために使います。'
 website: 'https://developer.nvidia.com/isaac/sim'
+company: 'nvidia'
 logo_url: ''
 category: 'robotics'
 category_name: 'ロボティクス'
@@ -17,7 +18,7 @@ alternatives:
   - nvidia-cuda
 date: '2026-11-08'
 tags: [ai_powered, intelligent, platform, tool, service, solution, saas, online]
-i18n_source: 'f7feabf76d81'
+i18n_source: '0dedd7fc7931'
 ---
 
 ロボットのモデルを取り込み、物理演算とセンサーを備えたシーンを作って、テストを実行します。視覚モデルの学習用に、ラベル付きの画像も生成できます。ROSと連携できるので、チームはコードを再利用できます。

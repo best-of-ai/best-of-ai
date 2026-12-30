@@ -4,4 +4,5 @@ name: 'Craiyon'
 company: 'craiyon'
 list_kind: 'tools'
 url: '/fr/companies/craiyon/tools/'
+i18n_source: '55583dd406d9'
 ---

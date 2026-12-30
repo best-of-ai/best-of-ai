@@ -18,6 +18,7 @@ alternatives:
   - speechmatics
   - gladia
   - azure-ai-speech
+  - styletyper
 date: '2026-07-17'
 tags: [transcription, speech_to_text, audio, text, conversion, captions, subtitles, accuracy, real_time, open_source, free_tier, voice_enabled]
 ---

@@ -5,6 +5,7 @@ subtitle: 'ジェネレーティブデザイン付きのクラウドCAD、CAM、
 slug: 'autodesk-fusion'
 description: 'Autodesk Fusion（旧Fusion 360）は、3DのCAD、CAM、シミュレーション向けのクラウド連携ツールです。製品設計と製造に対応し、荷重と製造上の制約を満たす形状を提案するジェネレーティブデザインを含みます。'
 website: 'https://www.autodesk.com/products/fusion-360/overview'
+company: 'autodesk'
 logo_url: ''
 category: '3d'
 category_name: '3D'
@@ -17,7 +18,7 @@ alternatives:
   - sketchup
 date: '2026-11-05'
 tags: [3d, design, creative, modeling, rendering, visualization, 3d_art, digital_art, sculpting, cloud_based, training]
-i18n_source: 'c445621f84dc'
+i18n_source: 'd3eae6bee296'
 ---
 
 Fusionは、実物の製品を作る工程を一つのアプリケーションにまとめます。部品とアセンブリを3Dでモデリングし、応力と熱を試すシミュレーションを走らせ、CNCマシンと3Dプリンタ向けのツールパスを生成します。電子設計と図面のツールも含みます。データはクラウドにつながっているので、チームは設計を共有して共同作業でき、WindowsとmacOSの両方で動きます。プロダクトデザイナー、エンジニア、機械加工者、趣味の制作者が使っています。

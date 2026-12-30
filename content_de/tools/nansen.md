@@ -6,6 +6,7 @@ slug: nansen
 description: Nansen ist eine Blockchain-Analyseplattform, die Wallets kennzeichnet und zeigt, was Fonds, Börsen und bekannte
   Trader:innen tun. Krypto-Trader:innen und Forschende verfolgen damit Token-Flüsse und Aktivitäten erfahrener Marktteilnehmer:innen.
 website: https://www.nansen.ai
+company: nansen
 logo_url: ''
 category: web3
 category_name: Web3
@@ -26,7 +27,7 @@ tags:
 - solution
 - saas
 - online
-i18n_source: '1d5b792ca50b'
+i18n_source: '8cf779fb048d'
 ---
 
 Nansen macht Rohdaten der Blockchain verständlicher. Jede Wallet auf einer öffentlichen Blockchain besteht aus einer anonymen Zeichenfolge. Nansen baut eine Datenbank mit Kennzeichnungen auf, etwa für Wallets von Börsen, Fonds, Protokollen und Trader:innen mit guter Erfolgsbilanz. Zu sehen, dass ein gekennzeichneter Fonds einen Token gekauft hat, ist aussagekräftiger als eine unbekannte Adresse.

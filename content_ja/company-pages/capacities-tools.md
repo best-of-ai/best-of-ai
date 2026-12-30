@@ -4,4 +4,5 @@ name: 'Capacities'
 company: 'capacities'
 list_kind: 'tools'
 url: '/ja/companies/capacities/tools/'
+i18n_source: '3b46dec673ff'
 ---

@@ -5,6 +5,7 @@ subtitle: 'Video platform for sales and marketing teams'
 slug: 'vidyard'
 description: 'Vidyard records and hosts video for sales outreach and marketing, with viewer analytics and CRM integrations. It offers AI avatars and AI-written scripts for personalized messages.'
 website: 'https://www.vidyard.com'
+company: 'vidyard'
 logo_url: ''
 category: 'video'
 category_name: 'Video'
@@ -15,6 +16,7 @@ alternatives:
   - loom
   - vimeo
   - claap
+  - videco
 date: '2026-11-05'
 tags: [video, creative, media, content, production, recording, streaming, publishing, video_creation, customizable, integrations, analytics]
 ---

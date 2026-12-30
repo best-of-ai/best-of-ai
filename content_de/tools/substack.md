@@ -5,6 +5,7 @@ subtitle: 'Newsletter-Veröffentlichung mit integrierten kostenpflichtigen Abos'
 slug: 'substack'
 description: 'Substack ist eine Plattform zum Veröffentlichen von Newslettern und Podcasts mit integrierten Abos und Zahlungen. Autoren behalten ihre E-Mail-Listen und können Lesern Inhalte kostenpflichtig anbieten. Zur Plattform gehören eine Lese-App und der soziale Feed Notes.'
 website: 'https://substack.com'
+company: 'substack'
 logo_url: ''
 category: 'writing-assistants'
 category_name: 'Schreibassistenten'
@@ -19,7 +20,7 @@ alternatives:
   - mailchimp
 date: '2026-11-05'
 tags: [writing, text_generation, productivity, content, editing, grammar, paraphrasing, ai_writing, drafting]
-i18n_source: 'ab267dd8100b'
+i18n_source: 'cc2230a9d31b'
 ---
 Mit Substack lässt sich einfach ein kostenpflichtiger Newsletter starten. Autoren erstellen eine Publikation, schreiben Beiträge in einem Editor und versenden sie per E-Mail und im Web an Abonnenten. Die Plattform übernimmt Hosting, E-Mail-Zustellung und Zahlungen; technische Einrichtung ist nicht nötig. Autoren können kostenlose und kostenpflichtige Stufen anbieten. Abonnenten zahlen monatlich oder jährlich. Substack erhält einen prozentualen Anteil der kostenpflichtigen Abos sowie Zahlungsgebühren.
 

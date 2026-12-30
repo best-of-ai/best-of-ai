@@ -5,6 +5,7 @@ subtitle: "Painéis de código aberto e pilha de observabilidade"
 slug: 'grafana'
 description: "Grafana é uma plataforma de código aberto para criar painéis a partir de métricas, registros e rastreamentos de várias fontes. A Grafana Labs também oferece Grafana Cloud, serviço hospedado de observabilidade, e um assistente de IA."
 website: 'https://grafana.com'
+company: 'grafana-labs'
 logo_url: ''
 category: 'observability'
 category_name: "Observabilidade"
@@ -19,7 +20,7 @@ alternatives:
   - better-stack
 date: '2026-11-05'
 tags: [open_source, cloud_based, analytics, community_driven, ai_powered, intelligent, platform, tool]
-i18n_source: 'dacb6f8df9d4'
+i18n_source: '42b55f3e0c3d'
 ---
 
 Grafana é a ferramenta de painéis que muitas equipes de engenharia escolhem primeiro. Conecta-se a fontes de dados como Prometheus, Loki, Elasticsearch, PostgreSQL e serviços de monitoramento em nuvem e permite criar painéis que visualizam dados de séries temporais, com alertas que notificam equipes quando algo dá errado. Como não armazena os dados, pode operar sobre aquilo que você já coleta, uma das principais razões de sua ampla adoção.

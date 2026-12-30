@@ -5,6 +5,7 @@ subtitle: 'Sistema de historia clínica electrónica que usan los grandes hospit
 slug: 'epic-systems'
 description: 'Epic es una plataforma de historia clínica electrónica que usan muchos grandes hospitales y sistemas de salud. Abarca los registros clínicos, la programación de citas, la facturación y el acceso de los pacientes.'
 website: 'https://www.epic.com'
+company: 'epic-systems'
 logo_url: ''
 category: 'healthcare'
 category_name: 'Salud'
@@ -17,7 +18,7 @@ alternatives:
   - pointclickcare
 date: '2026-11-08'
 tags: [healthcare, medical, health, wellness, clinical, diagnosis, patient, ehr, telemedicine]
-i18n_source: '88b9b4d6ed92'
+i18n_source: '7d0cedf47196'
 ---
 
 El personal clínico registra datos, pide pruebas y revisa resultados en un único sistema. Los pacientes usan MyChart para consultar su historia y reservar visitas. Epic ha incorporado funciones de IA generativa para redactar mensajes y notas.

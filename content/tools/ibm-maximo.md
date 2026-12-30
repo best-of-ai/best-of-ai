@@ -5,6 +5,7 @@ subtitle: 'Asset management and maintenance software for industrial and aviation
 slug: 'ibm-maximo'
 description: 'IBM Maximo is enterprise asset management software. Maintenance teams use it to schedule work, track assets, manage parts, and keep compliance records.'
 website: 'https://www.ibm.com/products/maximo'
+company: 'ibm'
 logo_url: ''
 category: 'manufacturing'
 category_name: 'Manufacturing'

@@ -5,6 +5,7 @@ subtitle: 'Aplicativo de namoro em que mulheres tomam a iniciativa'
 slug: 'bumble'
 description: 'Bumble é um aplicativo de namoro em que, em combinações entre homens e mulheres, as mulheres enviam a primeira mensagem. Também oferece modos para fazer amizades e contatos profissionais e usa IA para sinalizar perfis falsos e conteúdo impróprio.'
 website: 'https://bumble.com'
+company: 'bumble'
 logo_url: ''
 category: 'dating'
 category_name: 'Relacionamentos'
@@ -18,7 +19,7 @@ alternatives:
   - wingman
 date: '2026-11-05'
 tags: [ai_powered, intelligent, platform, tool, service, solution, saas, online]
-i18n_source: 'e73076098042'
+i18n_source: '6e225284c6c6'
 ---
 Bumble se diferenciou ao mudar quem inicia a conversa. Quando um homem e uma mulher dão match, a mulher precisa enviar a primeira mensagem dentro de um prazo, o que, segundo a empresa, reduz mensagens indesejadas e dá mais controle às mulheres. Em matches entre pessoas do mesmo sexo, qualquer uma pode começar. O aplicativo usa o formato de deslizar e oferece filtros por interesses, intenções e distância.
 

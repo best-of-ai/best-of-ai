@@ -5,6 +5,7 @@ subtitle: 'Gestão de viagens e despesas para grandes empresas'
 slug: 'sap-concur'
 description: 'O SAP Concur gerencia reservas de viagens corporativas, relatórios de despesas e faturas e é um dos sistemas de despesas mais usados em grandes empresas. Usa automação e IA para capturar recibos, aplicar políticas e detectar problemas.'
 website: 'https://www.concur.com'
+company: 'sap-ai'
 logo_url: ''
 category: 'finance'
 category_name: 'Finanças'
@@ -19,7 +20,7 @@ alternatives:
   - tipalti-ai
 date: '2026-11-05'
 tags: [finance, business, analytics, accounting, investment, financial_planning, budgeting, fintech, reporting, enterprise, voice_enabled]
-i18n_source: '026397b6f94e'
+i18n_source: '9f06e4ae319d'
 ---
 
 O Concur é um dos pilares das finanças corporativas. Funcionários reservam viagens, fotografam recibos com o celular e enviam relatórios de despesas, que passam por aprovações e chegam aos sistemas de contabilidade. Políticas são aplicadas automaticamente, sinalizando gastos fora das regras, e a integração com cartões de crédito reduz a entrada manual de dados. Equipes financeiras o usam para controlar custos, reembolsar funcionários e cumprir requisitos de auditoria.

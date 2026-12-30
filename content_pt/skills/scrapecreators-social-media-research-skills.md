@@ -18,15 +18,15 @@ install: Run npx skills add ScrapeCreators/social-media-research-skills.
 price: Free
 open_source: true
 license: MIT
-stars: 5953
-stars_this_week: 0
-stars_updated: '2026-11-08'
-rank: 6
+stars: 10199
+stars_this_week: 429
+stars_updated: '2026-12-26'
+rank: 7
 date: '2026-11-08'
 tags:
 - social-media
 - research
 - competitor-analysis
 - content
-i18n_source: 'b6dcfa6c1665'
+i18n_source: 'ec4173115045'
 ---

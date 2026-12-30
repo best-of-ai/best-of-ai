@@ -12,9 +12,9 @@ install: 'See the repository README for setup instructions.'
 price: 'Free'
 open_source: false
 license: 'CC BY-NC-SA 4.0'
-stars: 12022
-stars_this_week: 0
-stars_updated: '2026-11-08'
+stars: 15575
+stars_this_week: 380
+stars_updated: '2026-12-26'
 rank: 7
 date: '2026-11-08'
 tags: [academic, research, paper-writing, chinese]

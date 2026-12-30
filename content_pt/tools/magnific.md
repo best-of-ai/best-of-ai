@@ -31,7 +31,7 @@ tags:
 - enhancement
 - manipulation
 - image_based
-i18n_source: e738080611f2
+i18n_source: 'e738080611f2'
 ---
 
 Magnific é conhecida como uma ferramenta criativa de ampliação de imagens. Enquanto um ampliador convencional deixa mais nítidos os pixels existentes, Magnific usa IA generativa para inventar detalhes plausíveis, como textura de pele, tecido, folhagem e elementos arquitetônicos. O resultado é orientado por um prompt e controles que definem o quanto a imagem deve mudar. Os resultados podem impressionar, especialmente em arte gerada por IA.

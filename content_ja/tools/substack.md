@@ -5,6 +5,7 @@ subtitle: '有料購読機能を内蔵したニュースレター配信'
 slug: 'substack'
 description: 'Substackは、購読と決済の機能を内蔵した、ニュースレターとポッドキャストの配信プラットフォームです。書き手は自分のメールリストを所有して読者に課金でき、読むためのアプリとNotesというソーシャルフィードがあります。'
 website: 'https://substack.com'
+company: 'substack'
 logo_url: ''
 category: 'writing-assistants'
 category_name: '執筆アシスタント'
@@ -19,7 +20,7 @@ alternatives:
   - mailchimp
 date: '2026-11-05'
 tags: [writing, text_generation, productivity, content, editing, grammar, paraphrasing, ai_writing, drafting]
-i18n_source: 'ab267dd8100b'
+i18n_source: 'cc2230a9d31b'
 ---
 
 Substackを使うと、有料のニュースレターを簡単に始められます。書き手はパブリケーションを作り、エディターで投稿を書き、購読者にメールとWebで送ります。ホスティング、メール配信、決済はプラットフォームが担当するため、技術的な設定は要りません。書き手は無料と有料のティアを用意でき、購読者は月払いか年払いで支払い、Substackは決済手数料とは別に、有料購読の一定の割合を受け取ります。

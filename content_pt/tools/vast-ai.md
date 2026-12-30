@@ -34,7 +34,7 @@ tags:
 - open_source
 - training
 - model_based
-i18n_source: 6e55333415d5
+i18n_source: '6e55333415d5'
 ---
 Vast.ai conecta quem precisa de computação com GPU a quem tem capacidade ociosa. Anfitriões, desde pessoas com computadores para jogos até centros de dados, anunciam máquinas com especificações e preços. Os usuários pesquisam por tipo de GPU, memória, localização e confiabilidade e então iniciam contêineres. A concorrência entre anfitriões mantém os preços abaixo das tarifas sob demanda de grandes provedores de nuvem.
 

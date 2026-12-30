@@ -12,13 +12,13 @@ install: 'Install a skill directly from its GitHub folder URL, or download the S
 price: 'Free'
 open_source: true
 license: 'MIT'
-stars: 21930
-stars_this_week: 170
-stars_updated: '2026-11-04'
+stars: 24753
+stars_this_week: 517
+stars_updated: '2026-12-26'
 rank: 8
 date: '2026-11-04'
 tags: [personal, productivity]
-i18n_source: '622c4e3357dc'
+i18n_source: 'c59ac505edac'
 ---
 Este repositorio agrupa los siguientes skills:
 

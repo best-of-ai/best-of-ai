@@ -18,6 +18,8 @@ alternatives:
 - supademo
 - descript-video
 - kapwing
+- wandeo
+- clueso
 date: '2025-09-21'
 tags:
 - video
@@ -31,7 +33,7 @@ tags:
 - video_creation
 - collaboration
 - fast
-i18n_source: 'a984ea543eb9'
+i18n_source: '19d036646e8c'
 ---
 
 Loom ersetzt viele Besprechungen und lange E-Mails durch kurze Videos. Du startest die Aufnahme, zeigst deinen Bildschirm und sprichst dazu. Loom lädt das Video sofort hoch und stellt einen Link bereit. Zuschauende sehen es in ihrem Tempo, reagieren mit Emojis, kommentieren Zeitmarken und erhalten automatisch ein Transkript. Loom wird häufig für Produktvorstellungen, Fehlerberichte, Onboarding, Feedback und Updates verteilter Teams genutzt.

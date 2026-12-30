@@ -5,6 +5,7 @@ subtitle: 'Espacio de trabajo con IA para abogados, creado en Suecia'
 slug: 'legora'
 description: 'Legora, antes Leya, es una plataforma de IA para bufetes que se encarga de la revisión de contratos, la investigación jurídica y la redacción. Funciona dentro de Microsoft Word, ofrece un espacio de trabajo colaborativo para equipos legales y ha crecido rápidamente en Europa y Estados Unidos.'
 website: 'https://legora.com'
+company: 'legora'
 logo_url: ''
 category: 'legal-assistants'
 category_name: 'Asistentes legales'
@@ -20,7 +21,7 @@ alternatives:
   - robin-ai
 date: '2026-11-05'
 tags: [legal, document_ai, business, contracts, compliance, law, legal_research, due_diligence, drafting]
-i18n_source: '0175f0811b5d'
+i18n_source: 'c2e72a5b9bca'
 ---
 
 Legora es una empresa sueca de IA jurídica que se ha expandido por todo el mundo. Los abogados usan su asistente para tareas como revisar contratos y extraer las condiciones clave de muchos documentos, investigar cuestiones legales, resumir materiales, y redactar y revisar documentos. Un complemento para Word lleva estas capacidades al editor donde los abogados ya trabajan, de modo que las sugerencias aparecen como cambios con control de cambios.

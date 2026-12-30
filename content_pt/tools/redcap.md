@@ -27,7 +27,7 @@ tags:
 - patient
 - ehr
 - telemedicine
-i18n_source: 0ad40f69c3cc
+i18n_source: '0ad40f69c3cc'
 ---
 
 Pesquisadores criam formulários, programam eventos para estudos longitudinais e registram dados com trilhas de auditoria. A plataforma oferece pesquisas, lógica condicional e exportação de dados para softwares estatísticos. As instituições hospedam o serviço em sua própria infraestrutura.

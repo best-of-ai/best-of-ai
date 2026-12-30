@@ -13,6 +13,6 @@ founders:
   - 'Clay Bavor'
 ai_native: true
 date: '2026-07-16'
-rank: 5
-i18n_source: 'dde7ece1aaec'
+rank: 7
+i18n_source: 'df24cfaf150f'
 ---

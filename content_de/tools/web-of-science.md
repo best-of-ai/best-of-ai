@@ -7,6 +7,7 @@ description: Web of Science ist Clarivates Zitationsdatenbank für Forschungslit
   Sozial- und Geisteswissenschaften ab, unterstützt Literatursuche und Zitationsanalysen und umfasst einen KI-Rechercheassistenten.
   Der Zugang erfolgt meist über institutionelle Abos.
 website: https://clarivate.com/academia-government/scientific-and-academic-research/research-discovery-and-referencing/web-of-science/
+company: clarivate
 logo_url: ''
 category: research-tools
 category_name: Forschung
@@ -30,7 +31,7 @@ tags:
 - citations
 - discovery
 - synthesis
-i18n_source: '1a558521c39c'
+i18n_source: 'cb205867eb75'
 ---
 
 Web of Science ist einer der ältesten und einflussreichsten Indizes für wissenschaftliche Literatur. Die kuratierte Datenbank umfasst Zeitschriften, Konferenzbeiträge und Bücher und dokumentiert, welche Arbeiten andere zitieren. So lassen sich Ideen in der Literatur vorwärts und rückwärts verfolgen. Forschende suchen darin relevante Artikel, verfolgen Zitate und analysieren Trends in einem Fachgebiet.

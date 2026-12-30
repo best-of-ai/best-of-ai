@@ -12,13 +12,13 @@ install: 'Install from your agent''s skill marketplace by searching for anysearc
 price: 'Free'
 open_source: true
 license: 'Apache-2.0'
-stars: 6851
-stars_this_week: 0
-stars_updated: '2026-11-08'
+stars: 6967
+stars_this_week: 2
+stars_updated: '2026-12-26'
 rank: 6
 date: '2026-11-08'
 tags: [search, web-search, research, api]
-i18n_source: 'b0146073e4e5'
+i18n_source: '1dc90d667482'
 ---
 このリポジトリには次のスキルが含まれます。
 

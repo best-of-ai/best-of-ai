@@ -32,7 +32,7 @@ tags:
 - npcs
 - immersive
 - mobile_app
-i18n_source: 526fb67a856b
+i18n_source: '526fb67a856b'
 ---
 Unakin atende estúdios de jogos. Seus agentes recebem solicitações em linguagem natural e ajudam a criar partes de um jogo, como ambientes, itens, interfaces e lógica de jogo, além de auxiliar na localização e correção de bugs. A proposta é permitir que equipes menores façam mais em menos tempo.
 

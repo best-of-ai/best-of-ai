@@ -6,6 +6,7 @@ slug: logic-pro
 description: Logic Pro ist Apples digitale Audio-Workstation für Mac und iPad. Musiker und Produzenten nutzen sie zum Aufnehmen,
   Mischen und Komponieren.
 website: https://www.apple.com/logic-pro/
+company: apple
 logo_url: ''
 category: audio
 category_name: Audio
@@ -28,7 +29,7 @@ tags:
 - mixing
 - production
 - voice_enabled
-i18n_source: '36b72425d48d'
+i18n_source: '95ae1f6bf73d'
 ---
 
 Logic Pro enthält eine umfangreiche Bibliothek mit Instrumenten und Loops sowie Werkzeuge wie Session Players, die Schlagzeug-, Bass- und Keyboardparts erzeugen. Stem Splitter trennt einzelne Tonspuren aus gemischtem Audio. Dolby-Atmos-Mischungen werden unterstützt.

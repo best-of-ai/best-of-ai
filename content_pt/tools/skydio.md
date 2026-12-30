@@ -8,6 +8,7 @@ description: Skydio desenvolve drones com IA integrada para evitar obstáculos e
   torre de celular, em vez de pilotar manualmente. Órgãos de segurança pública, serviços
   públicos e clientes de defesa os utilizam.
 website: https://www.skydio.com
+company: skydio
 logo_url: ''
 category: robotics
 category_name: Robótica
@@ -28,7 +29,7 @@ tags:
 - service
 - solution
 - saas
-i18n_source: e8bc838372e3
+i18n_source: 'eb9c750accb4'
 ---
 
 Drones Skydio voam de forma autônoma e segura. Câmeras e processamento a bordo permitem que o aparelho compreenda o ambiente e evite obstáculos em tempo real, mesmo em locais complexos como sob pontes ou ao redor de estruturas, reduzindo colisões e exigências de habilidade do operador.

@@ -5,6 +5,7 @@ subtitle: 'Relationship-focused dating app using AI-powered compatibility recomm
 slug: 'hinge'
 description: 'Hinge is a dating app built around detailed profile prompts and voice notes, with AI features that suggest compatible matches. Match Group owns it, and it markets itself as designed to be deleted.'
 website: 'https://hinge.co'
+company: 'match-group'
 logo_url: ''
 category: 'dating'
 category_name: 'Dating'

@@ -23,6 +23,7 @@ alternatives:
 - devv-ai
 - chatgpt
 - gemini
+- ateve
 date: '2025-09-21'
 tags:
 - search
@@ -37,7 +38,7 @@ tags:
 - real_time
 - nlp
 - model_based
-i18n_source: bdf882946143
+i18n_source: '9cdfb8699c5c'
 ---
 
 Perplexity se apresenta como alternativa à lista de links. Você faz uma pergunta em linguagem natural, a ferramenta pesquisa a web em tempo real, lê as páginas e escreve uma resposta concisa com citações de cada fonte. Esse formato ajuda em perguntas para as quais você quer uma visão geral rápida e meios de conferir as evidências, como comparações de produtos, notícias, instruções e pesquisas básicas.

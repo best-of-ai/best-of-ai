@@ -5,6 +5,7 @@ subtitle: '精度の高いAI翻訳サービス'
 slug: 'deepl'
 description: 'DeepLは、自然な訳文で知られるAI翻訳サービスです。ウェブの翻訳、アプリ、DeepL Writeという文章アシスタント、音声翻訳、文書翻訳、APIがあり、用語集と企業向けの管理もあります。'
 website: 'https://deepl.com'
+company: 'deepl'
 logo_url: ''
 category: 'translator'
 category_name: '翻訳'
@@ -20,7 +21,7 @@ alternatives:
   - phrase-ai
 date: '2025-09-21'
 tags: [translation, language, multilingual, communication, localization, globalization, language_ai, interpretation, text, voice_enabled]
-i18n_source: 'd80be0b64e07'
+i18n_source: 'df97ad650a4f'
 ---
 
 DeepLは、多くの競合より自然に読める翻訳、とくにヨーロッパの言語で評判を作りました。テキストを貼るか、Word、PDF、PowerPointなどの文書を上げると、書式を保った翻訳が返ります。丁寧か、くだけた調子かを選べ、特定の用語の用語集を足せ、語句の別の言い回しも見られます。

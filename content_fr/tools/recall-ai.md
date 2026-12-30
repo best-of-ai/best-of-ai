@@ -18,9 +18,10 @@ alternatives:
   - notion-ai
   - obsidian-ai
   - capacities
+  - agentcall
 date: '2025-01-01'
 tags: [knowledge_base, productivity, note_taking, organization, information, second_brain, wiki, search, retrieval, nlp, fast]
-i18n_source: '5de2f3a10909'
+i18n_source: '9d68d4368f0a'
 ---
 
 Recall agit comme une archive personnelle qui s'organise toute seule. On enregistre une page web, une vidéo YouTube, un podcast ou un document avec une extension de navigateur ou une app, et Recall produit un résumé, extrait les points clés et relie l'élément au contenu déjà dans la bibliothèque via un graphe de connaissances.

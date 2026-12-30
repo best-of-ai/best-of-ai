@@ -5,6 +5,7 @@ subtitle: "API de recherche d'IA, taillée pour les agents LLM et le RAG"
 slug: 'tavily'
 description: "Tavily est une API de recherche conçue pour les agents d'IA et la génération augmentée par récupération. Elle renvoie des résultats propres et pertinents, mis en forme pour les modèles de langage, avec des options d'extraction et de crawl."
 website: 'https://tavily.com'
+company: 'tavily'
 logo_url: ''
 category: 'devtools'
 category_name: "Outils de développement"
@@ -17,9 +18,11 @@ alternatives:
   - jina-ai
   - firecrawl
   - apify
+  - tabstack
+  - ateve
 date: '2025-06-15'
 tags: [developer_tools, code_generation, infrastructure, deployment, development, devops, ci_cd, cloud, api, api_available, model_based]
-i18n_source: 'ad24e95a3794'
+i18n_source: '86bcc4bd1cd9'
 ---
 
 Tavily fournit une recherche web pour les machines. Un développeur envoie une requête et reçoit des résultats classés, avec un contenu nettoyé et des sources, réduit à ce dont un modèle de langage a besoin, pour que les agents puissent ancrer leurs réponses dans l'information du moment. D'autres points d'accès extraient le texte des pages, parcourent des sites et lancent une recherche plus profonde.

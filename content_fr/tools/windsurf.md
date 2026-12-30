@@ -21,9 +21,11 @@ alternatives:
   - google-antigravity
   - zed-ai
   - cline
+  - revolte
+  - obvious
 date: '2025-01-01'
 tags: [code_generation, developer_tools, productivity, coding, programming, autocomplete, debugging, refactoring, ide, autonomous]
-i18n_source: 'a6f982a78ab0'
+i18n_source: '0cfb2a2c67f0'
 ---
 
 Windsurf a été construit par l'équipe Codeium comme un éditeur conçu autour de l'IA dès le départ, contrairement à l'ajout d'assistants à un IDE existant. Son agent Cascade comprend le projet, modifie plusieurs fichiers, lance des commandes du terminal et raisonne sur les changements pendant que tu regardes. Une complétion Tab rapide prédit ce que tu vas écrire ensuite, et des aperçus permettent de voir une app web qui tourne dans l'éditeur et de demander des changements visuellement. Il est parti de VS Code, donc extensions et réglages se transfèrent.

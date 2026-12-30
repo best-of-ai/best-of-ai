@@ -34,7 +34,7 @@ tags:
 - collaboration
 - training
 - powerful
-i18n_source: eb86f92f8498
+i18n_source: 'eb86f92f8498'
 ---
 X-Pilot AI é voltada a conteúdo didático. O usuário envia um documento ou apresentação, e a ferramenta cria um vídeo com cenas, narração e animações. Avatares podem apresentar o material, e editores podem ajustar texto e elementos visuais.
 

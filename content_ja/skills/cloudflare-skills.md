@@ -12,13 +12,13 @@ install: 'In Codex, run codex plugin marketplace add cloudflare/skills, then cod
 price: 'Free'
 open_source: true
 license: 'Apache-2.0'
-stars: 3309
-stars_this_week: 0
-stars_updated: '2026-11-08'
+stars: 3793
+stars_this_week: 55
+stars_updated: '2026-12-26'
 rank: 5
 date: '2026-11-08'
 tags: [cloudflare, workers, cloud, official]
-i18n_source: '0e34ac8f09c3'
+i18n_source: '0938975557ac'
 ---
 このリポジトリには次のスキルが含まれます。
 

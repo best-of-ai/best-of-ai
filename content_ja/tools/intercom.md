@@ -22,9 +22,10 @@ alternatives:
   - ada
   - sierra-ai
   - decagon
+  - gleap
 date: '2025-09-21'
 tags: [customer_support, chatbot, business, help_desk, support, ticketing, live_chat, service, resolution, customizable, autonomous]
-i18n_source: '65ad18d6f793'
+i18n_source: 'a0935eb8431a'
 ---
 
 Intercomはウェブサイト向けのライブチャットのウィジェットから始まり、今は顧客とのやりとり全体をカバーします。サイトやアプリ上のメッセンジャー、サポートチームの共有受信箱、検索できるヘルプセンター、メール、プロダクトツアーを組み合わせます。企業は質問への回答、新規ユーザーのオンボーディング、チャネルをまたいだ一つのスレッドでの会話の保持に使います。ソフトウェアとサブスクリプションの事業でよく使われています。

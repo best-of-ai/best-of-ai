@@ -5,6 +5,7 @@ subtitle: "Plateforme d'évaluation et de tests de sécurité de l'IA pour les a
 slug: 'patronus-ai'
 description: "Patronus AI est une plateforme d'évaluation automatisée qui teste, fait du red teaming et surveille les applications de modèles de langage pour l'exactitude, l'hallucination, la toxicité et la conformité. Elle propose des évaluateurs prêts à l'emploi et sur mesure."
 website: 'https://patronus.ai'
+company: 'patronus-ai'
 logo_url: ''
 category: 'devtools'
 category_name: 'Outils de développement'
@@ -19,9 +20,10 @@ alternatives:
   - langfuse
   - arize
   - evidently-ai
+  - plurai
 date: '2025-06-15'
 tags: [developer_tools, code_generation, infrastructure, deployment, development, devops, ci_cd, cloud, api, collaboration, customizable, model_based]
-i18n_source: '95e670be7fe4'
+i18n_source: '7eb88e62d126'
 ---
 
 Patronus AI aide les équipes à trouver des problèmes dans les applications d'IA. Les développeurs font passer des jeux de tests dans leurs systèmes, et Patronus note les sorties avec des évaluateurs qui vérifient les hallucinations, le contenu dangereux, les fuites de données sensibles et les violations de politique. Des outils de red teaming sondent les faiblesses avec des entrées adverses.

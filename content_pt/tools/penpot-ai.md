@@ -17,9 +17,10 @@ alternatives:
   - framer
   - uizard
   - canva
+  - openpencil
 date: '2025-09-21'
 tags: [design, image_editing, creative, visual, branding, typography, layouts, ui_design, illustration, open_source, collaboration, cloud_based]
-i18n_source: '7025de9b3d89'
+i18n_source: '44094ded15a6'
 ---
 
 Penpot foi criado para a colaboração entre designers e desenvolvedores. Usa padrões abertos da web, então os designs correspondem a código real, e oferece layouts flexíveis baseados em CSS Grid e Flexbox. Equipes criam protótipos, sistemas de design e componentes compartilhados no navegador.

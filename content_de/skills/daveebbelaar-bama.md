@@ -12,11 +12,11 @@ install: 'Run npx skills@latest add daveebbelaar/bama.'
 price: 'Free'
 open_source: true
 license: 'MIT'
-stars: 1677
-stars_this_week: 0
-stars_updated: '2026-11-08'
-rank: 4
+stars: 2373
+stars_this_week: 65
+stars_updated: '2026-12-26'
+rank: 5
 date: '2026-11-08'
 tags: [macos, swift, swiftui, app-clone]
-i18n_source: '0fa003896e5c'
+i18n_source: '797460b38d6c'
 ---

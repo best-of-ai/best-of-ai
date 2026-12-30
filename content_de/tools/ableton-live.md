@@ -6,6 +6,7 @@ slug: ableton-live
 description: Ableton Live ist eine digitale Audio-Workstation, bekannt für die loopbasierte Session-Ansicht und die flexible
   Arrangement-Ansicht. Musikproduzenten nutzen sie zum Komponieren und Performen.
 website: https://www.ableton.com/en/live/
+company: ableton
 logo_url: ''
 category: audio
 category_name: Audio
@@ -29,7 +30,7 @@ tags:
 - production
 - voice_enabled
 - versatile
-i18n_source: 'f602b6cfe7aa'
+i18n_source: '365b384ada4b'
 ---
 
 Ableton Live umfasst Instrumente, Effekte und MIDI-Werkzeuge sowie Max for Live zum Erstellen eigener Geräte. Neuere Versionen bieten die Trennung von Tonspuren und weitere unterstützte Funktionen. Live läuft unter Windows und macOS.

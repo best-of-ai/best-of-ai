@@ -34,7 +34,7 @@ tags:
 - platform
 - training
 - powerful
-i18n_source: 224410ef8df1
+i18n_source: '224410ef8df1'
 ---
 
 Taplio se concentra no LinkedIn, onde ocorrem a construção de marca pessoal e a prospecção B2B. Usuários podem gerar ideias e rascunhos de publicações em sua própria voz, encontrar publicações de alto desempenho como inspiração, agendar conteúdo e usar carrosséis e modelos. A IA aprende com publicações bem-sucedidas e tenta reproduzir seu tom, economizando tempo de fundadores, consultores e profissionais de vendas ocupados.

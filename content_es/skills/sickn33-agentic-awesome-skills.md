@@ -12,13 +12,13 @@ install: 'Install a chosen set of skills by running npx agentic-awesome-skills w
 price: 'Free'
 open_source: true
 license: 'MIT'
-stars: 49121
-stars_this_week: 306
-stars_updated: '2026-11-04'
-rank: 8
+stars: 55247
+stars_this_week: 2979
+stars_updated: '2026-12-26'
+rank: 9
 date: '2026-11-04'
 tags: [catalog, development]
-i18n_source: '7e65ed75e2dc'
+i18n_source: 'ea749cc5cfda'
 ---
 Este repositorio agrupa los siguientes skills:
 

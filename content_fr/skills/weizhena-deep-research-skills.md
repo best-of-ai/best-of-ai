@@ -12,11 +12,11 @@ install: 'Clone the repo and copy skills/research-en/* into ~/.claude/skills/. O
 price: 'Free'
 open_source: true
 license: 'MIT'
-stars: 2516
-stars_this_week: 0
-stars_updated: '2026-11-08'
+stars: 2776
+stars_this_week: 38
+stars_updated: '2026-12-26'
 rank: 5
 date: '2026-11-08'
 tags: [deep-research, research, human-in-the-loop]
-i18n_source: 'bafd7c67e605'
+i18n_source: '71f5d71af928'
 ---

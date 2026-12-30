@@ -7,6 +7,7 @@ description: Redis é um armazenamento de dados em memória usado para cache, fi
   sessões e recursos em tempo real. Também oferece busca vetorial, JSON e cache semântico,
   por isso equipes o utilizam em aplicativos de IA que precisam de consultas rápidas.
 website: https://redis.io
+company: redis-inc
 logo_url: ''
 category: devtools
 category_name: Ferramentas para desenvolvedores
@@ -32,7 +33,7 @@ tags:
 - api
 - collaboration
 - fast
-i18n_source: 294da6bd62ae
+i18n_source: 'f843ce475d87'
 ---
 
 Redis armazena dados em memória, o que torna a leitura e a gravação extremamente rápidas. Desenvolvedores o usam como cache diante de um banco de dados mais lento, armazenamento de sessão para usuários conectados, fila de mensagens e para placares, limitação de taxa e contadores. Tipos de dados como listas, conjuntos, conjuntos ordenados, hashes e streams facilitam esses padrões com comandos simples. É uma das infraestruturas mais amplamente implantadas na web.

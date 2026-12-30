@@ -30,7 +30,7 @@ tags:
 - reporting
 - mobile_app
 - real_time
-i18n_source: e44cd1732b78
+i18n_source: 'e44cd1732b78'
 ---
 
 MarketAlerts.ai acompanha o mercado em nome de seus usuários. Investidores informam seus ativos, e o serviço monitora notícias, documentos regulatórios, variações de preços e outros eventos. Quando algo relevante acontece, envia alertas e resume por que aquilo pode importar. Alguns alertas incluem sinais gerados por IA sobre possíveis ações.

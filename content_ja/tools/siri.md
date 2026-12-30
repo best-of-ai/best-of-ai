@@ -19,9 +19,10 @@ alternatives:
   - chatgpt
   - gemini
   - microsoft-copilot
+  - nico-ai
 date: '2025-09-21'
 tags: [ai_assistant, productivity, chatbot, support, helpful, personal, tasks, reminders, smart, mobile_app, integrations, secure]
-i18n_source: 'cfde862c8aff'
+i18n_source: 'd621032e41f5'
 ---
 
 SiriはすべてのAppleデバイスに付属するアシスタントです。「Hey Siri」と話しかけるかボタンを長押しして、メッセージの送信、タイマーの設定、電話、音楽の再生、設定の変更、HomeKitデバイスの操作などを頼みます。Appleのハードウェア全体で動くため、手首の上でも、CarPlay経由の車内でも、スマートスピーカーでも同じアシスタントが使えます。最大の利点は、システムとの結びつきの深さです。追加の設定なしで、メッセージ、カレンダー、リマインダー、写真に対して操作できます。

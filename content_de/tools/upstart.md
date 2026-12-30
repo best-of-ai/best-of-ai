@@ -7,6 +7,7 @@ description: Upstart ist ein Kreditmarktplatz, der maschinelles Lernen zur Einsc
   Bonitätswerten auch Faktoren wie Ausbildung und Berufserfahrung berücksichtigt. Banken und Kreditgenossenschaften nutzen
   die Plattform für Privatkredite und weitere Produkte.
 website: https://www.upstart.com
+company: upstart
 logo_url: ''
 category: fintech
 category_name: FinTech
@@ -27,7 +28,7 @@ tags:
 - tool
 - service
 - solution
-i18n_source: '782835fbe425'
+i18n_source: '16f5f762699c'
 ---
 
 Upstart wollte verbessern, wie Kreditgeber:innen über Kredite entscheiden. Die Modelle nutzen zahlreiche Merkmale, darunter Ausbildung, Berufserfahrung und Bonitätsdaten, um die Rückzahlungswahrscheinlichkeit einzuschätzen. Ziel ist es, mehr Menschen zu günstigeren Konditionen zuzulassen, als es allein mit traditionellen Bonitätswerten möglich wäre. Antragsteller:innen beantragen online einen Kredit, erhalten häufig schnell eine Entscheidung, und Partnerbanken oder Kreditgenossenschaften stellen die Mittel bereit.

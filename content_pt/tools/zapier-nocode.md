@@ -34,7 +34,7 @@ tags:
 - citizen_developer
 - model_based
 - easy_to_use
-i18n_source: 5323c9064ec5
+i18n_source: '5323c9064ec5'
 ---
 Zapier permite automatizar tarefas entre aplicativos sem programar. Um Zap começa com um gatilho, como o envio de um formulário, e executa ações em outros aplicativos, por exemplo, adicionar uma linha a uma planilha e enviar uma mensagem no Slack. A plataforma conecta milhares de produtos.
 

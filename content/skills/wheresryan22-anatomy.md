@@ -12,9 +12,9 @@ install: 'Run npx skills add wheresryan22/anatomy -g, then try /anatomy explain 
 price: 'Free'
 open_source: true
 license: 'MIT'
-stars: 25835
-stars_this_week: 0
-stars_updated: '2026-11-08'
+stars: 33213
+stars_this_week: 1266
+stars_updated: '2026-12-26'
 rank: 8
 date: '2026-11-08'
 tags: [svg, illustration, isometric, visualization]

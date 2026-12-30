@@ -5,6 +5,7 @@ subtitle: 'Avaliação de danos com IA para sinistros de automóveis e imóveis'
 slug: 'tractable'
 description: 'O Tractable analisa fotos de um carro ou imóvel danificado e estima o custo e a gravidade do reparo como faria um avaliador experiente, sinalizando perdas totais e casos que precisam de uma análise mais detalhada.'
 website: 'https://tractable.ai'
+company: 'tractable-ai'
 logo_url: ''
 category: 'insurance'
 category_name: 'Seguros'
@@ -18,7 +19,7 @@ alternatives:
   - next-insurance
 date: '2026-10-03'
 tags: [easy_to_use, ai_powered, intelligent, platform, tool, service, solution, saas]
-i18n_source: '6beeaa6c1aa8'
+i18n_source: 'f2d8a4e97cbc'
 ---
 
 O Tractable aplica visão computacional a sinistros de seguros. Após um acidente, o segurado ou a oficina envia fotos, e a IA identifica peças danificadas e estima custos de reparo, acelerando decisões que antes aguardavam uma inspeção.

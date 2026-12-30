@@ -5,6 +5,7 @@ subtitle: 'Base de datos de resúmenes y citas de Elsevier'
 slug: 'scopus'
 description: 'Scopus es la gran base de datos de resúmenes y citas de Elsevier para literatura revisada por pares. Permite buscar bibliografía, consultar métricas de autores y revistas, y evaluar la investigación, e incluye Scopus AI para resúmenes y respuestas.'
 website: 'https://www.scopus.com'
+company: 'elsevier'
 logo_url: ''
 category: 'research-tools'
 category_name: 'Herramientas de investigación'
@@ -19,7 +20,7 @@ alternatives:
   - scite-ai
 date: '2026-11-05'
 tags: [research, analytics, academic, studies, investigation, literature_review, citations, discovery, synthesis]
-i18n_source: '161806cb2609'
+i18n_source: '990aed1ca82d'
 ---
 
 Scopus indexa revistas científicas, libros y artículos de congresos de ciencia, tecnología, medicina, ciencias sociales, artes y humanidades, y registra las citas entre ellos. Los investigadores lo usan para buscar bibliografía, seguir rastros de citas y encontrar trabajos relacionados. Está seleccionado: el contenido tiene que cumplir criterios de calidad para entrar, lo que da a la base de datos fama de fiable.

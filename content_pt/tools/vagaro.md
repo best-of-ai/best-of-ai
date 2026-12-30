@@ -31,7 +31,7 @@ tags:
 - workflow
 - mobile_app
 - analytics
-i18n_source: fa8a8b5fe8f3
+i18n_source: 'fa8a8b5fe8f3'
 ---
 Vagaro funciona como recepção para empresas de beleza e bem-estar. Clientes fazem reservas online ou por um aplicativo de marketplace; a equipe gerencia calendários, recebe pagamentos e acompanha o estoque. Lembretes e proteção contra faltas reduzem a perda de horários.
 

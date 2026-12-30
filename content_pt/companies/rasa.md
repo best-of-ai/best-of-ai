@@ -16,7 +16,7 @@ founders:
 - Tom Bocklisch
 ai_native: true
 date: '2026-07-16'
-rank: 5
-i18n_source: '94f6dc165b91'
+rank: 6
+i18n_source: '100943762d9d'
 ---
 

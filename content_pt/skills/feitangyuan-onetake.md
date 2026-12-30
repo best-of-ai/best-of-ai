@@ -18,15 +18,15 @@ compatible_with:
 install: See the repository README for setup instructions.
 price: Free
 open_source: true
-stars: 3934
-stars_this_week: 0
-stars_updated: '2026-11-08'
-rank: 5
+stars: 5370
+stars_this_week: 103
+stars_updated: '2026-12-26'
+rank: 6
 date: '2026-11-08'
 tags:
 - video
 - motion
 - launch
 - demo
-i18n_source: '609d018fd692'
+i18n_source: '60c06867fb21'
 ---

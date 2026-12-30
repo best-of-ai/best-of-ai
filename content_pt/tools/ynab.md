@@ -27,7 +27,7 @@ tags:
 - budgeting
 - fintech
 - reporting
-i18n_source: cfb06852ce77
+i18n_source: 'cfb06852ce77'
 ---
 YNAB é tanto um método quanto um aplicativo. Os usuários atribuem cada real de renda a uma categoria, como aluguel, mercado ou poupança, e atualizam o plano conforme os gastos acontecem. Quando o dinheiro é transferido entre categorias, o aplicativo mostra a compensação envolvida. A ideia é trabalhar com o dinheiro que você já tem, e não com o que espera receber, algo que muitas pessoas consideram útil para reduzir o estresse financeiro.
 

@@ -7,6 +7,7 @@ description: Tavily é uma API de busca criada para agentes de IA e geração au
   por recuperação. Retorna resultados limpos e relevantes, formatados para modelos
   de linguagem, com opções de extração e rastreamento de sites.
 website: https://tavily.com
+company: tavily
 logo_url: ''
 category: devtools
 category_name: Ferramentas para desenvolvedores
@@ -19,6 +20,8 @@ alternatives:
 - jina-ai
 - firecrawl
 - apify
+- tabstack
+- ateve
 date: '2025-06-15'
 tags:
 - developer_tools
@@ -32,7 +35,7 @@ tags:
 - api
 - api_available
 - model_based
-i18n_source: ad24e95a3794
+i18n_source: '86bcc4bd1cd9'
 ---
 
 Tavily oferece busca na web para máquinas. Um desenvolvedor envia uma consulta e recebe resultados ordenados, com conteúdo limpo e fontes resumidas ao que um modelo de linguagem precisa; assim, agentes podem fundamentar respostas em informações atuais. Endpoints adicionais extraem texto de páginas, percorrem sites e executam pesquisas aprofundadas.

@@ -12,11 +12,11 @@ install: 'In Claude Code run /plugin marketplace add agricidaniel/claude-ads, th
 price: 'Free'
 open_source: true
 license: 'MIT'
-stars: 10820
-stars_this_week: 0
-stars_updated: '2026-11-08'
+stars: 12090
+stars_this_week: 182
+stars_updated: '2026-12-26'
 rank: 7
 date: '2026-11-08'
 tags: [advertising, ppc, marketing, audits]
-i18n_source: '41a393758a0a'
+i18n_source: 'c472ae1e831b'
 ---

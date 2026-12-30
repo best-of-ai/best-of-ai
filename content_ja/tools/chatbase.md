@@ -20,9 +20,10 @@ alternatives:
   - kommunicate
   - landbot
   - fastbots-ai
+  - gleap
 date: '2025-09-21'
 tags: [customer_support, chatbot, business, help_desk, support, ticketing, live_chat, service, resolution, api_available, customizable, cloud_based]
-i18n_source: 'cc85c9c596a4'
+i18n_source: 'da62ba90c41c'
 ---
 
 Chatbaseは、自分のデータからチャットボットを作る簡単な方法として始まりました。ファイルをアップロードするか、ウェブサイトを指定するか、Notionなどのソースをつなぐと、その情報で質問に答えるエージェントができます。短いコードでサイトにチャットウィジェットを埋め込めば、サポートを24時間置けます。この手軽さから、エンジニアリングの作業なしでサポートボットがほしい中小企業やスタートアップに広まりました。

@@ -29,7 +29,7 @@ tags:
 - platform
 - tool
 - service
-i18n_source: 1be30351b5a8
+i18n_source: '1be30351b5a8'
 ---
 Unit21 é uma plataforma de risco e conformidade. Ela ingere dados de transações e clientes, sinaliza atividades suspeitas usando regras e aprendizado de máquina e encaminha alertas a analistas por meio de um sistema de gestão de casos. As equipes criam e ajustam regras em uma interface sem código.
 

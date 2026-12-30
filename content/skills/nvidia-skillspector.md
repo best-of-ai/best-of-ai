@@ -12,9 +12,9 @@ install: 'Create a Python virtual environment, then install with uv or pip as de
 price: 'Free'
 open_source: true
 license: 'Apache-2.0'
-stars: 24827
-stars_this_week: 0
-stars_updated: '2026-11-08'
+stars: 30783
+stars_this_week: 656
+stars_updated: '2026-12-26'
 rank: 8
 date: '2026-11-08'
 tags: [security, scanner, prompt-injection, supply-chain]

@@ -5,6 +5,7 @@ subtitle: 'リスク、ポリシー、コンプライアンスの追跡に使う
 slug: 'credo-ai'
 description: 'Credo AIは、組織がAIシステムを把握し、リスクを評価し、コンプライアンスを記録するためのガバナンスのプラットフォームです。プロジェクトをEU AI ActやNIST AI RMFなどの枠組みに対応づけます。'
 website: 'https://www.credo.ai'
+company: 'credo-ai'
 logo_url: ''
 category: 'compliance'
 category_name: 'コンプライアンス'
@@ -17,7 +18,7 @@ alternatives:
   - giskard
 date: '2026-11-08'
 tags: [ai_powered, intelligent, platform, tool, service, solution, saas, online]
-i18n_source: '16e904c801c8'
+i18n_source: 'f757eb92b725'
 ---
 
 チームはAIのユースケースを登録し、評価を実行し、レビューと監査のための証拠を集めます。ポリシーパックは規制を、製品チームと法務チームがたどれるチェックに落とし込みます。レポートは、何を確認し、何を承認したかの記録を責任者に残します。

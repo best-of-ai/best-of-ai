@@ -21,6 +21,7 @@ alternatives:
 - semrush
 - scalenut
 - neural-text
+- wellows
 date: '2025-01-01'
 tags:
 - seo
@@ -35,7 +36,7 @@ tags:
 - real_time
 - collaboration
 - enterprise
-i18n_source: '101f33a1b927'
+i18n_source: 'abf72904cfee'
 ---
 
 Clearscope hilft Autor:innen, ausreichend umfassende Inhalte für gute Suchplatzierungen zu erstellen. Du gibst ein Keyword ein. Clearscope analysiert die obersten Suchergebnisse und zeigt Begriffe, Themen und Fragen, die erfolgreiche Seiten häufig abdecken. Während du im Editor schreibst, aktualisiert sich eine Bewertung. So siehst du, ob dein Text die Erwartungen der Suchenden erfüllt. Erweiterungen für Google Docs, Word und WordPress lassen Autor:innen in gewohnten Werkzeugen arbeiten, statt in eine separate App zu wechseln.

@@ -29,7 +29,7 @@ tags:
 - community_driven
 - extensible
 - ai_powered
-i18n_source: 30ab091341b2
+i18n_source: '30ab091341b2'
 ---
 Cura converte modelos 3D em instruções para a impressora. O usuário carrega um modelo, posiciona-o, escolhe um material e um perfil de qualidade, e o software o divide em camadas; uma prévia mostra como a peça será construída. As configurações controlam suportes, preenchimento, velocidade, temperatura e outros parâmetros. O modo simples oculta a complexidade para iniciantes, enquanto o modo personalizado expõe centenas de opções.
 

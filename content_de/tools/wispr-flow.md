@@ -6,6 +6,7 @@ slug: wispr-flow
 description: Wispr Flow ist ein Sprachdiktierwerkzeug für schnelle, klare Texte. Es schreibt in jeder App mit genauer Transkription,
   intelligenter Formatierung und natürlicher Sprache ohne ständige Korrekturen.
 website: https://wispr.flow
+company: wispr-flow
 category: productivity
 category_name: Produktivität
 price: Freemium
@@ -18,6 +19,7 @@ alternatives:
 - mosmos
 - mumble-ai
 - whisper
+- styletyper
 date: '2025-01-01'
 tags:
 - productivity
@@ -31,7 +33,7 @@ tags:
 - collaboration
 - voice_enabled
 - fast
-i18n_source: '3d38709a4b9d'
+i18n_source: '08c1af65d957'
 ---
 
 Wispr Flow wandelt Sprache in ausgefeilte Texte um. Du drückst eine Taste und sprichst; der bereinigte Text erscheint an der Cursorposition. KI entfernt Füllwörter, korrigiert abgebrochene Sätze, setzt Satzzeichen und passt den Ton an die App an.

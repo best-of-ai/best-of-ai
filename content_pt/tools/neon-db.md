@@ -29,7 +29,7 @@ tags:
 - platform
 - tool
 - service
-i18n_source: c4e0f3856856
+i18n_source: 'c4e0f3856856'
 ---
 
 Neon adaptou o Postgres para a nuvem separando o armazenamento da capacidade de processamento. Essa arquitetura permite que o banco de dados aumente sua capacidade sob carga e volte a zero quando ocioso, fazendo com que você pague pelo uso em vez de manter um servidor ligado. Desenvolvedores têm acesso ao Postgres padrão, então ferramentas, drivers e extensões existentes funcionam, inclusive pgvector, usado para armazenar embeddings em aplicativos de IA.

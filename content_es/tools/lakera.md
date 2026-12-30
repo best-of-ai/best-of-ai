@@ -5,6 +5,7 @@ subtitle: 'Plataforma de seguridad de IA para proteger aplicaciones LLM frente a
 slug: 'lakera'
 description: 'Lakera es una empresa de seguridad de IA que protege en tiempo de ejecución las aplicaciones basadas en modelos de lenguaje frente a prompt injection, jailbreaks y contenido dañino. Su API Lakera Guard filtra entradas y salidas. Check Point la adquirió.'
 website: 'https://lakera.ai'
+company: 'lakera'
 logo_url: ''
 category: 'devtools'
 category_name: 'Herramientas para desarrolladores'
@@ -18,7 +19,7 @@ alternatives:
   - nightfall
 date: '2025-06-15'
 tags: [developer_tools, code_generation, infrastructure, deployment, development, devops, ci_cd, cloud, api, api_available, secure, model_based]
-i18n_source: '5eee77717926'
+i18n_source: '4459c39b5827'
 ---
 
 Lakera defiende las aplicaciones construidas sobre modelos de lenguaje. Su producto Guard se sitúa entre los usuarios y el modelo: analiza los prompts en busca de intentos de anular las instrucciones, extraer secretos o inyectar contenido malicioso, y revisa las respuestas para detectar filtraciones y material dañino. Los desarrolladores lo añaden con una llamada a la API.

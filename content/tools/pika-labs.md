@@ -19,6 +19,8 @@ alternatives:
   - veo-3
   - hailuo-ai
   - pixverse
+  - seedance-io
+  - lumier
 date: '2025-09-21'
 tags: [video, creative, media, content, production, recording, streaming, publishing, video_creation, image_based, model_based, fast]
 ---

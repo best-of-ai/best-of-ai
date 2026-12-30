@@ -19,6 +19,7 @@ alternatives:
 - base44
 - bubble
 - flutterflow
+- pwr
 date: '2025-01-01'
 tags:
 - no_code
@@ -31,7 +32,7 @@ tags:
 - web_apps
 - deployment
 - collaboration
-i18n_source: '71470fb9f975'
+i18n_source: '99b62d9d9614'
 ---
 
 Floot gehört zur Gruppe der Prompt-zu-App-Baukästen. Du beschreibst, was du erstellen möchtest, etwa ein Buchungstool oder einen einfachen Marktplatz. Die Plattform generiert eine funktionsfähige Anwendung mit Oberfläche, Logik und Datenspeicherung, hostet sie und lässt dich sie im Chat weiterentwickeln.

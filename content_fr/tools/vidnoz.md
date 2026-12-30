@@ -20,9 +20,10 @@ alternatives:
   - hour-one
   - hedra
   - tavus
+  - vlogme
 date: '2025-06-15'
 tags: [avatar, video_generation, creative, video, animation, digital_human, lip_sync, presenter, synthetic_media, voice_enabled, training, powerful]
-i18n_source: '5113a14305d3'
+i18n_source: '67420205b336'
 ---
 
 Vidnoz propose de la vidéo basée sur des avatars. Un utilisateur choisit dans une bibliothèque de présentateurs, colle un script, sélectionne une voix et une langue, et génère un clip. Une bibliothèque de modèles, un éditeur vidéo et des outils comme le face swap et le clonage de voix élargissent la boîte à outils.

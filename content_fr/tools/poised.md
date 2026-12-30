@@ -14,9 +14,10 @@ rank: 5
 alternatives:
   - yoodli
   - quantified-ai
+  - oraton
 date: '2026-11-05'
 tags: [career, hr, recruitment, jobs, employment, job_search, resume, interview, hiring]
-i18n_source: 'ca00f38e825e'
+i18n_source: '68606a4282b9'
 ---
 
 Poised est un coach de communication pour les réunions en ligne. Pendant un appel, l'app tourne en privé sur l'appareil de l'utilisateur, suit sa façon de parler et montre des invites en temps réel, comme ralentir ou réduire les mots de remplissage. Après l'appel, elle fournit un résumé et des tendances dans le temps.

@@ -5,6 +5,7 @@ subtitle: 'AI搭載の作図・ビジュアルインテリジェンスのプラ�
 slug: 'lucidchart-ai'
 description: 'Lucidchartは、フローチャート、組織図、ネットワーク図、UMLを描く作図ツールです。AI機能でテキストのプロンプトやデータから図を生成でき、Google Workspace、Microsoft 365、Atlassian、Slackと連携します。'
 website: 'https://lucidchart.com'
+company: 'lucid-software'
 logo_url: ''
 category: 'graphic-design'
 category_name: 'グラフィックデザイン'
@@ -20,7 +21,7 @@ alternatives:
   - excalidraw
 date: '2025-09-21'
 tags: [design, image_editing, creative, visual, branding, typography, layouts, ui_design, illustration, collaboration, machine_learning, image_based]
-i18n_source: 'b1ca79c4318c'
+i18n_source: 'ae62fef8ff04'
 ---
 
 Lucidchartは、Lucid Softwareが提供する、実績のあるオンライン作図ツールです。豊富な図形とテンプレートで、フローチャート、プロセスマップ、組織図、ワイヤーフレーム、ネットワーク図、技術図面を作成でき、コメントやバージョン履歴を使ってリアルタイムに共同作業できます。ブラウザで動き、チームがすでに使っているツールと連携するので、ビジネスやITの現場で人気があります。

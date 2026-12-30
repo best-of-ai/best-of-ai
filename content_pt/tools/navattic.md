@@ -29,7 +29,7 @@ tags:
 - roi
 - collaboration
 - integrations
-i18n_source: 9050d293cd02
+i18n_source: '9050d293cd02'
 ---
 
 Navattic ajuda empresas a apresentar software sem uma demonstração ao vivo. Um profissional de marketing captura as telas ou páginas do produto, adiciona chamadas e etapas e publica um tour interativo. Com ou sem formulário de acesso, essas demonstrações permitem que possíveis clientes conheçam o produto antes de falar com a equipe de vendas.

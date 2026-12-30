@@ -5,6 +5,7 @@ subtitle: 'Software profesional de modelado 3D, animación y efectos'
 slug: 'autodesk-maya'
 description: 'Autodesk Maya es una aplicación 3D profesional para modelado, rigging, animación, simulación y renderizado. Lleva mucho tiempo siendo un estándar en estudios de cine, televisión y videojuegos.'
 website: 'https://www.autodesk.com/products/maya/overview'
+company: 'autodesk'
 logo_url: ''
 category: '3d'
 category_name: '3D'
@@ -18,7 +19,7 @@ alternatives:
   - masterpiece-studio
 date: '2026-11-05'
 tags: [3d, design, creative, modeling, rendering, visualization, 3d_art, digital_art, sculpting, mobile_app, model_based]
-i18n_source: '9ca1e5e11c61'
+i18n_source: '99a7bc1eed76'
 ---
 
 Maya es una de las herramientas 3D más antiguas y consolidadas del entretenimiento. Los artistas la usan para modelar personajes y entornos, dotarlos de esqueletos y controles, animarlos, simular tela, pelo, fluidos y efectos, y renderizar el resultado. Sus herramientas de animación, entre ellas un potente editor de gráficas y un sistema de rigging, son la razón por la que se convirtió en la opción por defecto de los estudios de animación. Los plug-ins y la programación con Python y MEL permiten a los estudios adaptarla a sus pipelines.

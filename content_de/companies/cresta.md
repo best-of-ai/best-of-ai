@@ -14,6 +14,6 @@ founders:
   - 'Tim Shi'
 ai_native: true
 date: '2026-07-16'
-rank: 5
-i18n_source: '95a62e746d1a'
+rank: 6
+i18n_source: '842084a7ec08'
 ---

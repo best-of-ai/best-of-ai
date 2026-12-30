@@ -7,6 +7,7 @@ description: Recorded Future coleta dados de fontes abertas, da dark web e de fe
   técnicos. Oferece inteligência contra ameaças que equipes de segurança podem pesquisar
   e usar.
 website: https://www.recordedfuture.com
+company: recorded-future
 logo_url: ''
 category: cybersecurity
 category_name: Cibersegurança
@@ -27,7 +28,7 @@ tags:
 - intelligent
 - platform
 - tool
-i18n_source: 133ec40ceeb2
+i18n_source: '35c05e63d0d1'
 ---
 
 Analistas pesquisam indicadores como domínios e hashes, consultam pontuações de risco e identificam campanhas relacionadas. Alertas sinalizam credenciais vazadas e uso indevido de marcas. Um assistente de IA responde a perguntas sobre relatórios e ameaças.

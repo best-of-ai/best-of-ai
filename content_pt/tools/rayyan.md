@@ -30,7 +30,7 @@ tags:
 - discovery
 - synthesis
 - collaboration
-i18n_source: 382176cbbb75
+i18n_source: '382176cbbb75'
 ---
 
 Rayyan agiliza uma etapa trabalhosa da síntese de evidências. Pesquisadores importam resultados de bases de dados, e vários revisores examinam títulos e resumos, marcando artigos para inclusão ou exclusão, muitas vezes sem ver as decisões uns dos outros. A ferramenta acompanha divergências e ajuda a resolvê-las.

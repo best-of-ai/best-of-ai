@@ -5,6 +5,7 @@ subtitle: 'Plataforma de reuniões e chamadas da Cisco com assistente de IA'
 slug: 'webex'
 description: 'O Webex é a plataforma da Cisco para reuniões por vídeo, chamadas, mensagens e webinars. Seu AI Assistant registra notas, resume reuniões e chats e limpa o áudio removendo ruído; a plataforma foi desenvolvida para atender às necessidades de segurança empresarial.'
 website: 'https://www.webex.com'
+company: 'cisco'
 logo_url: ''
 category: 'meeting-assistants'
 category_name: 'Assistentes de reunião'
@@ -18,7 +19,7 @@ alternatives:
   - fireflies-ai
 date: '2026-11-05'
 tags: [meeting, productivity, transcription, collaboration, notes, summaries, action_items, video_calls, recap]
-i18n_source: '4396ab054402'
+i18n_source: '7564a71eb4d2'
 ---
 
 O Webex é um dos nomes mais antigos em videoconferência, e a Cisco manteve sua competitividade ao acrescentar hardware, chamadas e ferramentas de colaboração. Empresas o usam para reuniões, webinars, mensagens de equipe, telefonia e dispositivos de sala de conferência, com controles de segurança e conformidade adequados a setores regulamentados e ao governo.

@@ -5,6 +5,7 @@ subtitle: 'AI search API optimized for LLM agents and RAG'
 slug: 'tavily'
 description: 'Tavily is a search API designed for AI agents and retrieval-augmented generation. It returns clean, relevant results formatted for language models, with options for extraction and crawling.'
 website: 'https://tavily.com'
+company: 'tavily'
 logo_url: ''
 category: 'devtools'
 category_name: 'DevTools'
@@ -17,6 +18,8 @@ alternatives:
   - jina-ai
   - firecrawl
   - apify
+  - tabstack
+  - ateve
 date: '2025-06-15'
 tags: [developer_tools, code_generation, infrastructure, deployment, development, devops, ci_cd, cloud, api, api_available, model_based]
 ---

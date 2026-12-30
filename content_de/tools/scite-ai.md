@@ -20,6 +20,7 @@ alternatives:
 - semantic-scholar
 - connected-papers
 - undermind
+- lenz
 date: '2025-01-01'
 tags:
 - research
@@ -32,7 +33,7 @@ tags:
 - discovery
 - synthesis
 - fast
-i18n_source: 'ed1b6cb2e82b'
+i18n_source: '03dec28977d9'
 ---
 
 Scite verändert die Interpretation von Zitationszahlen. Ein häufig zitierter Artikel kann gut bestätigt oder stark umstritten sein; die reine Zahl zeigt das nicht. Scite analysiert den Text rund um jede Zitierung und markiert sie als unterstützend, widersprechend oder erwähnend. Ein Ausschnitt des zitierenden Satzes zeigt, wie andere eine Aussage tatsächlich verwenden. Das hilft Forschenden, die Zuverlässigkeit einzuschätzen und umstrittene Behauptungen zu erkennen.

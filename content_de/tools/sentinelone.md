@@ -7,6 +7,7 @@ description: SentinelOne bietet Sicherheitslösungen für Endgeräte, Cloud und 
   KI erkennt Bedrohungen und reagiert automatisch. Purple AI unterstützt Analyst:innen dabei, Angriffe in natürlicher Sprache
   zu untersuchen und aufzuspüren.
 website: https://www.sentinelone.com
+company: sentinelone
 logo_url: ''
 category: cybersecurity
 category_name: Cybersicherheit
@@ -28,7 +29,7 @@ tags:
 - tool
 - service
 - solution
-i18n_source: '0abb757022a2'
+i18n_source: 'c50a9bc429b5'
 ---
 
 SentinelOne ist ein Cybersicherheitsunternehmen, das für autonomen Endgeräteschutz bekannt ist. Sein Agent läuft auf Computern und Servern und erkennt mithilfe maschinellen Lernens schädliches Verhalten direkt auf dem Gerät. Er kann automatisch reagieren, indem er ein Gerät isoliert, einen Prozess beendet oder Änderungen durch Ransomware rückgängig macht. Diese Entscheidungen vor Ort funktionieren auch dann, wenn ein Gerät offline ist.

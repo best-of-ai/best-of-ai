@@ -14,6 +14,7 @@ rank: 5
 alternatives:
   - yoodli
   - quantified-ai
+  - oraton
 date: '2026-11-05'
 tags: [career, hr, recruitment, jobs, employment, job_search, resume, interview, hiring]
 ---

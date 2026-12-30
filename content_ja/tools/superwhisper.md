@@ -16,9 +16,10 @@ alternatives:
   - echowrite
   - voicetype-ai
   - whisper
+  - styletyper
 date: '2026-11-05'
 tags: [audio, creative, sound, music, recording, audio_editing, sound_design, mixing, production, customizable, voice_enabled, model_based]
-i18n_source: '7b54019d675b'
+i18n_source: '7e0d53d0014c'
 ---
 
 Superwhisperは音声入力ツールです。ショートカットを押して話すと、カーソルのある場所にテキストが入ります。メールでも、文書でも、コードエディタでも同じです。音声認識モデルを自分のマシンで動かせるため、クラウドに何も送らずに済みます。プライバシーの面で意味があり、インターネットがなくても使えます。

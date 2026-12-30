@@ -5,6 +5,7 @@ subtitle: 'Agente Super sem código para automação de tarefas em várias etapa
 slug: 'genspark'
 description: 'Genspark é um espaço de trabalho de IA centrado em um Super Agent que divide uma solicitação em um plano e a executa. Cria apresentações, gera imagens e vídeos e pesquisa temas em muitas fontes.'
 website: 'https://genspark.ai'
+company: 'genspark'
 logo_url: ''
 category: 'ai-agents'
 category_name: 'Agentes de IA'
@@ -19,9 +20,10 @@ alternatives:
   - claude-cowork
   - chatgpt-work
   - openclaw
+  - saparo
 date: '2026-07-29'
 tags: [ai_agent, automation, autonomous, ai_assistants, agents, multi_agent, task_automation, orchestration, agentic, image_based, model_based]
-i18n_source: '94b0e5384436'
+i18n_source: '24d3d27b8bb7'
 ---
 
 Genspark começou como um mecanismo de busca com IA e se expandiu para um espaço de trabalho com agentes. O usuário define um objetivo, como pesquisar um mercado e preparar uma apresentação, e o Super Agent planeja as etapas, pesquisa na web, usa ferramentas e produz materiais como apresentações, documentos, planilhas e mídia.

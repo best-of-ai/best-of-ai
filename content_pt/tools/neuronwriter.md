@@ -30,7 +30,7 @@ tags:
 - content_seo
 - backlinks
 - serp
-i18n_source: 408e0f179774
+i18n_source: '408e0f179774'
 ---
 
 NeuronWriter é uma ferramenta de otimização de conteúdo. A pessoa informa uma palavra-chave, a ferramenta analisa as páginas bem posicionadas e gera uma lista de termos, perguntas e títulos recomendados, além de uma extensão-alvo. Enquanto o redator escreve no editor, uma pontuação indica o quanto o texto aborda o tema.

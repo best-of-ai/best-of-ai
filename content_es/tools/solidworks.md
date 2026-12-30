@@ -5,6 +5,7 @@ subtitle: 'Software de CAD 3D para diseño mecánico y desarrollo de productos'
 slug: 'solidworks'
 description: 'SolidWorks es el software de CAD de Dassault Systèmes para diseñar piezas y ensamblajes mecánicos. Los ingenieros lo usan para modelar, simular y documentar productos para su fabricación.'
 website: 'https://www.solidworks.com'
+company: 'dassault-systemes'
 logo_url: ''
 category: 'manufacturing'
 category_name: 'Fabricación'
@@ -17,7 +18,7 @@ alternatives:
   - autodesk-maya
 date: '2026-11-08'
 tags: [model_based, ai_powered, intelligent, platform, tool, service, solution, saas]
-i18n_source: '0f025c9ba7b8'
+i18n_source: '0c49f849b6b3'
 ---
 
 Los usuarios dibujan operaciones, construyen piezas en 3D, las ensamblan y generan planos. Los complementos cubren simulación, chapa metálica, soldaduras y gestión de datos de producto. Las versiones recientes añaden funciones asistidas por IA para tareas como la creación de planos.

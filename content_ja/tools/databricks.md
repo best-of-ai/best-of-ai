@@ -17,9 +17,10 @@ alternatives:
   - dataiku
   - datarobot
   - amazon-sagemaker
+  - altertable
 date: '2026-06-15'
 tags: [data_analysis, analytics, business, insights, visualization, data_science, reporting, dashboards, sql, collaboration, integrations, cloud_based]
-i18n_source: '6aa9ef38b2fc'
+i18n_source: '2272acd60521'
 ---
 
 DatabricksはApache Sparkから始まり、データ作業のための統合プラットフォームに広がりました。企業は自社のクラウドにオープンな形式でデータを置き、Databricksでパイプライン、SQL分析、ノートブック、機械学習を行います。その全体のアクセスを制御し、リネージを追跡するガバナンスの層がUnity Catalogです。

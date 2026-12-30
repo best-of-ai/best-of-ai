@@ -5,6 +5,7 @@ subtitle: 'ERP y contabilidad en la nube para empresas en crecimiento'
 slug: 'netsuite'
 description: 'Oracle NetSuite es un sistema ERP en la nube para contabilidad, inventario, gestión de pedidos, facturación y CRM, pensado para empresas en crecimiento y medianas. Incluye funciones de IA generativa que resumen datos, redactan texto y ayudan en el análisis.'
 website: 'https://www.netsuite.com'
+company: 'oracle-ai'
 logo_url: ''
 category: 'finance'
 category_name: 'Finanzas'
@@ -18,7 +19,7 @@ alternatives:
   - sap-concur
 date: '2026-11-05'
 tags: [finance, business, analytics, accounting, investment, financial_planning, budgeting, fintech, reporting, cloud_based]
-i18n_source: '4c84f56045f7'
+i18n_source: '9a002052c988'
 ---
 
 NetSuite fue uno de los primeros sistemas ERP en la nube y lo usan mucho las empresas en crecimiento. Un único sistema gestiona la contabilidad, el inventario, las compras, los pedidos, la facturación y la relación con los clientes, de modo que los departamentos trabajan con los mismos datos en vez de cuadrar hojas de cálculo. Hay ediciones por sector que lo adaptan a áreas como la distribución mayorista, la fabricación, el comercio minorista y el software, y admite varias filiales, monedas y normas fiscales, lo que conviene a empresas que se expanden a otros países.

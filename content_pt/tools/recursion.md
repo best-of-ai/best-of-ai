@@ -32,7 +32,7 @@ tags:
 - platform
 - tool
 - service
-i18n_source: 0fe145a1d5f6
+i18n_source: '0fe145a1d5f6'
 ---
 
 Recursion trata a descoberta de medicamentos como um problema de dados. Seus laboratórios executam um enorme número de experimentos em que células recebem alterações genéticas ou compostos e são fotografadas em microscópios. O aprendizado de máquina analisa as imagens para identificar como doenças alteram a aparência das células e quais compostos revertem essas alterações, construindo um amplo mapa da biologia chamado Recursion OS. A ideia é encontrar alvos e moléculas promissores mais rapidamente que na triagem tradicional por tentativa e erro.

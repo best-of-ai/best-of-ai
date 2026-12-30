@@ -17,9 +17,10 @@ alternatives:
   - dataiku
   - datarobot
   - amazon-sagemaker
+  - altertable
 date: '2026-06-15'
 tags: [data_analysis, analytics, business, insights, visualization, data_science, reporting, dashboards, sql, collaboration, integrations, cloud_based]
-i18n_source: '6aa9ef38b2fc'
+i18n_source: '2272acd60521'
 ---
 
 Databricks nació con Apache Spark y acabó convirtiéndose en una plataforma unificada para trabajar con datos. Las empresas guardan sus datos en formatos abiertos en su propia nube y usan Databricks para pipelines, analítica SQL, notebooks y aprendizaje automático, con una capa de gobernanza llamada Unity Catalog que controla los accesos y sigue el linaje de todo ello.

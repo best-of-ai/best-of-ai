@@ -35,7 +35,7 @@ tags:
 - collaboration
 - image_based
 - voice_enabled
-i18n_source: 248a355385a1
+i18n_source: '248a355385a1'
 ---
 
 MagicLight foi criada para vídeos narrativos. A pessoa escreve ou cola uma história ou roteiro, escolhe um estilo, e a plataforma produz cenas com personagens, cenários, narração e música. A proposta é permitir que pessoas sem experiência em animação criem histórias curtas e vídeos explicativos animados.

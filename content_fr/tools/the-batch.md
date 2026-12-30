@@ -5,6 +5,7 @@ subtitle: "Newsletter hebdomadaire sur l'IA, de DeepLearning.AI"
 slug: 'the-batch'
 description: "The Batch est la newsletter hebdomadaire sur l'IA de DeepLearning.AI. Chaque numéro s'ouvre sur une lettre d'Andrew Ng, suivie de courts résumés de l'actualité et de la recherche importantes de la semaine."
 website: 'https://www.deeplearning.ai/the-batch/'
+company: 'deeplearning-ai'
 logo_url: ''
 category: 'ai-newsletters'
 category_name: "Newsletters d'IA"
@@ -19,7 +20,7 @@ alternatives:
   - superhuman-ai
 date: '2026-11-05'
 tags: [ai_powered, intelligent, platform, tool, service, solution, saas, online]
-i18n_source: '0631d0b4fe51'
+i18n_source: '336816fedfdb'
 ---
 
 The Batch est une newsletter hebdomadaire gratuite pour ceux qui suivent l'IA. Chaque numéro commence par une lettre d'Andrew Ng, chercheur et enseignant reconnu en IA, qui donne son point de vue sur un sujet du moment, par exemple comment les équipes devraient construire avec l'IA ou quelles tendances comptent. Suivent plusieurs brèves sur la recherche, les produits, la politique et l'industrie, chacune avec une explication claire et des liens vers les sources.

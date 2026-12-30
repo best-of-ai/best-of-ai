@@ -4,6 +4,7 @@ name: 'Letta'
 slug: 'letta'
 description: 'Letta ist ein quelloffenes Framework zum Erstellen zustandsbehafteter KI-Agenten mit Langzeitgedächtnis. Entwickler erstellen damit Agenten, die sich über längere Interaktionen hinweg an Nutzer und Kontext erinnern und externe Werkzeuge einsetzen.'
 website: 'https://letta.com'
+company: 'letta'
 logo_url: ''
 category: 'ai-agents'
 category_name: 'AI Agents'
@@ -18,7 +19,7 @@ alternatives:
   - smolagents
 date: '2026-06-15'
 tags: [ai_agent, automation, autonomous, ai_assistants, agents, multi_agent, task_automation, orchestration, agentic, open_source, integrations, community_driven]
-i18n_source: '23191feaf5d9'
+i18n_source: 'ae2faace979b'
 ---
 
 Letta entstand aus dem Forschungsprojekt MemGPT, das vorschlug, den Speicher eines Agenten ähnlich wie ein Betriebssystem zu verwalten. Ein Agent in Letta verfügt über einen stets verfügbaren Kernspeicher und externe Speicher, die er lesen und beschreiben kann. So behält er Informationen über Gespräche hinweg, die weit über das Kontextfenster eines Modells hinausgehen.

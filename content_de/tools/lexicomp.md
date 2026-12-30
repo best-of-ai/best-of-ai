@@ -6,6 +6,7 @@ slug: lexicomp
 description: Lexicomp ist eine Arzneimitteldatenbank von Wolters Kluwer. Apotheker:innen und medizinisches Fachpersonal nutzen
   sie zur Prüfung von Dosierungen, Wechselwirkungen und Nebenwirkungen.
 website: https://www.wolterskluwer.com/en/solutions/lexicomp
+company: wolters-kluwer
 logo_url: ''
 category: healthcare
 category_name: Gesundheitswesen
@@ -27,7 +28,7 @@ tags:
 - patient
 - ehr
 - telemedicine
-i18n_source: '6012fc49b5ba'
+i18n_source: '648152e8c821'
 ---
 
 Nutzer:innen suchen nach einem Medikament und sehen Dosierungen nach Alter und Erkrankung, den Schweregrad von Wechselwirkungen sowie Hinweise zur Beratung von Patient:innen. Apotheker:innen prüfen die Inhalte und aktualisieren sie häufig. Lexicomp ist als App und in elektronischen Patientenakten verfügbar.

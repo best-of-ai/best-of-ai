@@ -20,6 +20,7 @@ alternatives:
 - stack-ai
 - lindy-ai
 - cohere-north
+- switch-ai
 date: '2025-06-15'
 tags:
 - ai_agent
@@ -33,7 +34,7 @@ tags:
 - agentic
 - collaboration
 - customizable
-i18n_source: '049cb6bbe919'
+i18n_source: '38c467501c70'
 ---
 
 Dust hilft Unternehmen, KI-Assistenten mit eigenen Informationen bereitzustellen. Administrator:innen verbinden etwa Notion, Slack, Google Drive, GitHub und Confluence und erstellen Assistenten für Support, Vertrieb oder Technik. Jeder Assistent hat eigene Anweisungen und Zugriff auf ausgewählte Daten, damit Antworten auf Unternehmensinhalten beruhen.

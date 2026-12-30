@@ -5,6 +5,7 @@ subtitle: 'Criador de sites com modelos, comércio eletrônico e ferramentas de 
 slug: 'squarespace'
 description: 'O Squarespace é um criador de sites conhecido por seus modelos refinados. Abrange sites, blogs, lojas online e agendamentos, com ferramentas de IA para gerar sites, escrever textos e criar layouts. A empresa pertence a um fundo de private equity.'
 website: 'https://www.squarespace.com'
+company: 'squarespace'
 logo_url: ''
 category: 'website-builders'
 category_name: 'Criadores de sites'
@@ -20,7 +21,7 @@ alternatives:
   - shopify
 date: '2026-11-05'
 tags: [website_builder, no_code, design, web, creation, cms, hosting, templates, publishing]
-i18n_source: '15dea374981c'
+i18n_source: '14c70404b50d'
 ---
 
 O Squarespace atrai pessoas que querem um site atraente sem contratar um desenvolvedor. Você escolhe um modelo, altera o conteúdo com um editor visual e publica com hospedagem, segurança e domínio incluídos. Seus designs são conhecidos por layouts limpos e boa tipografia, o que o torna popular entre criativos, pequenas empresas, restaurantes e sites de portfólio.

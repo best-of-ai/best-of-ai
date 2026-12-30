@@ -4,4 +4,5 @@ name: 'Khan Academy'
 company: 'khanmigo'
 list_kind: 'tools'
 url: '/ja/companies/khanmigo/tools/'
+i18n_source: '7841d2760e5c'
 ---

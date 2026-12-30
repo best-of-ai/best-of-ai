@@ -30,7 +30,7 @@ tags:
 - roi
 - collaboration
 - customizable
-i18n_source: a695abbd42fd
+i18n_source: 'a695abbd42fd'
 ---
 O Typeform mudou a experiência dos formulários online. Em vez de exibir uma página longa com vários campos, ele apresenta uma pergunta por vez, com letras grandes e transições suaves. Isso costuma deixar o preenchimento mais agradável e muitas vezes aumenta a taxa de conclusão. É usado em pesquisas, quizzes, captação de leads, inscrições, feedback e integração de novos usuários. As opções de design e os modelos facilitam a adaptação à identidade visual de uma marca.
 

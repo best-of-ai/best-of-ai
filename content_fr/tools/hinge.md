@@ -5,6 +5,7 @@ subtitle: 'App de rencontres centrée sur la relation, avec des recommandations 
 slug: 'hinge'
 description: 'Hinge est une app de rencontres construite autour de prompts de profil détaillés et de notes vocales, avec des fonctions d''IA qui suggèrent des matchs compatibles. Match Group en est propriétaire, et elle se présente comme conçue pour être supprimée.'
 website: 'https://hinge.co'
+company: 'match-group'
 logo_url: ''
 category: 'dating'
 category_name: 'Rencontres'
@@ -18,7 +19,7 @@ alternatives:
   - wingman
 date: '2025-10-01'
 tags: [voice_enabled, ai_powered, intelligent, platform, tool, service, solution, saas]
-i18n_source: '502d680dc586'
+i18n_source: '7ccc1f059d52'
 ---
 Hinge prend une approche différente des apps de rencontres fondées d'abord sur le swipe. Les profils sont faits de photos plus des réponses écrites ou vocales à des prompts, ce qui donne aux gens quelque chose de précis à quoi répondre. Les utilisateurs likent ou commentent une partie précise d'un profil, ce qui démarre une conversation avec du contexte.
 

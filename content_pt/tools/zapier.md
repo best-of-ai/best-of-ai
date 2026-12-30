@@ -36,7 +36,7 @@ tags:
 - bots
 - model_based
 - easy_to_use
-i18n_source: ea32532798e8
+i18n_source: 'ea32532798e8'
 ---
 Zapier conecta os aplicativos que uma empresa já usa e permite que troquem dados sem código. Você cria um Zap com um gatilho, como o envio de um novo formulário, e uma ou mais ações, como adicionar uma linha a uma planilha, publicar no Slack e criar um contato no CRM. A plataforma oferece suporte a milhares de aplicativos, do Gmail e Salesforce a ferramentas de nicho; esse é o principal motivo para escolhê-la em vez de criar integrações manualmente. Filtros, caminhos e atrasos permitem ramificações e esperas, e um fluxo com várias etapas pode lidar com processos surpreendentemente complexos.
 

@@ -21,6 +21,7 @@ alternatives:
 - guru
 - confluence-ai
 - claude-docs
+- layerpx
 date: '2025-01-01'
 tags:
 - knowledge_base
@@ -33,7 +34,7 @@ tags:
 - search
 - retrieval
 - collaboration
-i18n_source: 'ead5cd08622a'
+i18n_source: '406c644fb490'
 ---
 
 Notion ist ein Workspace für Notizen, Dokumente, Wikis und Datenbanken. Notion AI ist darin eingebaut und öffnet kein separates Chatfenster. Markiere einen Absatz und bitte die KI, den Text zu straffen, eine lange Seite zusammenzufassen, einen Abschnitt zu übersetzen oder aus Rohnotizen ein übersichtliches Dokument zu machen. Sie kann auch Datenbankfelder ausfüllen, etwa jede Zeile einer Kategorie zuordnen oder Aufgaben aus Besprechungsnotizen herausziehen. Das erspart in umfangreichen Workspaces viel manuelle Nacharbeit.

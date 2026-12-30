@@ -18,9 +18,10 @@ alternatives:
   - rask-ai
   - heygen
   - elevenlabs
+  - dubsync
 date: '2025-10-01'
 tags: [voice_enabled, ai_powered, intelligent, platform, tool, service, solution, saas]
-i18n_source: '9ea49d0225db'
+i18n_source: 'c82a3d881ca1'
 ---
 
 Dubverseは、ほかの言語を話す視聴者に届けたい制作者を助けます。動画をアップロードするかリンクを貼ると、プラットフォームが発話を文字起こし、台本を翻訳し、対象言語で元のタイミングに合わせた吹き替え音声を生成します。インドの言語を多く含む幅広い言語に対応し、音声を作る前に文字起こしと翻訳を編集できます。正確さのために、この点が大事です。

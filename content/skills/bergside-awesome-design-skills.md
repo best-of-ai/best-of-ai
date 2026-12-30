@@ -12,9 +12,9 @@ install: 'Run npx typeui.sh pull to browse, or npx typeui.sh pull glassmorphism 
 price: 'Free'
 open_source: true
 license: 'MIT'
-stars: 3559
-stars_this_week: 0
-stars_updated: '2026-11-08'
+stars: 4198
+stars_this_week: 79
+stars_updated: '2026-12-26'
 rank: 5
 date: '2026-11-08'
 tags: [design, awesome-list, design-md]

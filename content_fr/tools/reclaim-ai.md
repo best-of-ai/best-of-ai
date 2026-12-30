@@ -18,9 +18,10 @@ alternatives:
   - sunsama
   - morgen
   - calendly
+  - bond-ai
 date: '2025-01-01'
 tags: [productivity, ai_assistant, efficiency, workflow, organization, tasks, focus, time_management, collaboration, fast]
-i18n_source: '70d050b190ea'
+i18n_source: 'd7cfa935ab97'
 ---
 
 Reclaim est un assistant de planification. On lui indique ses priorités, des tâches avec échéances, des habitudes récurrentes comme le déjeuner ou le sport, et les heures de réunion préférées, et il les place dans l'agenda. Quand une nouvelle réunion apparaît, Reclaim déplace tout seul les éléments souples, pour que l'agenda reste tenable sans replanification manuelle constante.

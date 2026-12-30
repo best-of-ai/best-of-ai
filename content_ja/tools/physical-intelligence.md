@@ -5,6 +5,7 @@ subtitle: '汎用ロボット向けの基盤モデル'
 slug: 'physical-intelligence'
 description: 'Physical Intelligenceは、ロボットが多くの作業をこなせる汎用モデルを開発するロボティクス企業です。pi-zeroモデルを公開し、コードはGitHubで公開しています。ロボットの種類を問わず動く単一のモデルを目指しています。'
 website: 'https://www.physicalintelligence.company'
+company: 'physical-intelligence'
 logo_url: ''
 category: 'robotics'
 category_name: 'ロボティクス'
@@ -17,7 +18,7 @@ alternatives:
   - formant
 date: '2026-11-05'
 tags: [model_based, community_driven, ai_powered, intelligent, platform, tool, service, solution]
-i18n_source: '5cb70d9ee8c8'
+i18n_source: '613120b27390'
 ---
 
 Physical Intelligenceは、ロボット向けの基盤モデルに取り組んでいます。ほとんどのロボットは1つの仕事のためにプログラムされていますが、この会社は大量のロボットのデータから学習して、さまざまな種類のロボットを制御し、洗濯物をたたむ、テーブルを片付ける、商品を梱包するといった多くの作業をこなせる汎用モデルの訓練を目指しています。

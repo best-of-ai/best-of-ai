@@ -4,4 +4,5 @@ name: 'Adobe'
 company: 'adobe'
 list_kind: 'tools'
 url: '/ja/companies/adobe/tools/'
+i18n_source: '681e7fa01417'
 ---

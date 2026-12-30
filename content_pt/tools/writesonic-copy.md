@@ -37,7 +37,7 @@ tags:
 - real_time
 - collaboration
 - templates
-i18n_source: 8127613df2a1
+i18n_source: '8127613df2a1'
 ---
 Writesonic começou como uma ferramenta de redação baseada em modelos e se expandiu para uma suíte de conteúdo e marketing. Os usuários escolhem uma ferramenta para artigos de blog, textos de anúncios, descrições de produtos, e-mails ou publicações sociais, fornecem um briefing e recebem um rascunho. Um redator de artigos longos pode criar publicações otimizadas para SEO a partir de uma palavra-chave, com estrutura e fontes, e um assistente de chat responde a perguntas e redige textos sob demanda.
 

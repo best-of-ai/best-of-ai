@@ -5,6 +5,7 @@ subtitle: 'Suite de création 3D gratuite et open source'
 slug: 'blender'
 description: "Blender est une suite de création 3D gratuite et open source. Elle couvre la modélisation, le sculpting, l'animation, le rendu, la simulation et le montage vidéo, et un large écosystème d'add-ons inclut des outils d'IA pour le texturage et la génération."
 website: 'https://www.blender.org'
+company: 'blender-foundation'
 logo_url: ''
 category: '3d'
 category_name: '3D'
@@ -19,7 +20,7 @@ alternatives:
   - masterpiece-studio
 date: '2026-11-05'
 tags: [3d, design, creative, modeling, rendering, visualization, 3d_art, digital_art, sculpting, open_source, free_tier, model_based]
-i18n_source: 'bfc5fc87a992'
+i18n_source: 'e28c9d67ada5'
 ---
 
 Blender est un programme 3D complet qui ne coûte rien. Il gère la modélisation et le sculpting, le rigging et l'animation, la simulation physique, le rendu, le compositing et le montage vidéo de base dans une seule application. On s'en sert pour des films d'animation, des assets de jeu, la visualisation de produits, des rendus d'architecture et du motion design. Le logiciel est publié sous GPL et développé en public par la Blender Foundation et une communauté mondiale, financé par des dons et des sponsors d'entreprise.

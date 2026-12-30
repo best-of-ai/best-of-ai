@@ -19,9 +19,10 @@ alternatives:
   - scalenut
   - neural-text
   - semrush
+  - wellows
 date: '2025-09-21'
 tags: [seo, marketing, analytics, ranking, optimization, keywords, content_seo, backlinks, serp, collaboration]
-i18n_source: '8ec5ea2d8d91'
+i18n_source: '38ee1fd0053f'
 ---
 
 Frase ayuda a los equipos de contenido a planificar y escribir artículos con opciones de posicionar. Introduces una palabra clave y Frase analiza los primeros resultados de búsqueda para mostrar los temas, preguntas y encabezados que cubren y los términos que usan; después crea un brief que guía a quien escribe. Mientras redactas, una puntuación indica cuánto cubre tu artículo el tema en comparación con la competencia, y las sugerencias ayudan a rellenar huecos.

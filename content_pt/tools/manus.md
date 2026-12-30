@@ -23,6 +23,7 @@ alternatives:
 - perplexity-computer
 - openclaw
 - multion
+- mira-ai
 date: '2025-09-21'
 tags:
 - ai_agent
@@ -35,7 +36,7 @@ tags:
 - orchestration
 - agentic
 - cloud_based
-i18n_source: b3e59e6e8321
+i18n_source: '1b0073198ced'
 ---
 
 Manus chamou atenção como agente que conclui tarefas inteiras em vez de apenas responder a perguntas. A pessoa descreve um objetivo, como pesquisar um mercado, comparar produtos, criar um site simples ou analisar uma planilha; Manus planeja o trabalho, abre um navegador, escreve e executa código em seu próprio ambiente na nuvem e produz entregáveis como relatórios, apresentações e arquivos. É possível acompanhar o que ele faz e intervir, enquanto o agente continua trabalhando em segundo plano.

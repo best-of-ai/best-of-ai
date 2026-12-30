@@ -8,6 +8,7 @@ description: Oracle NetSuite é um sistema ERP na nuvem para contabilidade, esto
   Inclui recursos de IA generativa que resumem dados, redigem textos e ajudam nas
   análises.
 website: https://www.netsuite.com
+company: oracle-ai
 logo_url: ''
 category: finance
 category_name: Finanças
@@ -31,7 +32,7 @@ tags:
 - fintech
 - reporting
 - cloud_based
-i18n_source: 4c84f56045f7
+i18n_source: '9a002052c988'
 ---
 
 NetSuite foi um dos primeiros sistemas ERP na nuvem e é amplamente usado por empresas em crescimento. Um único sistema gerencia finanças, estoque, compras, pedidos, faturamento e relacionamento com clientes, permitindo que os departamentos trabalhem com os mesmos dados em vez de conciliar planilhas. Edições específicas atendem setores como distribuição por atacado, manufatura, varejo e software. A plataforma também oferece suporte a várias subsidiárias, moedas e regras tributárias, o que atende empresas em expansão internacional.

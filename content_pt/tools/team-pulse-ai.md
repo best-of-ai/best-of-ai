@@ -31,7 +31,7 @@ tags:
 - milestones
 - tracking
 - agile
-i18n_source: 62366bddb681
+i18n_source: '62366bddb681'
 ---
 
 Team Pulse oferece tarefas, quadros e visualizações de status para equipes pequenas. A IA ajuda a resumir o progresso, sinalizar riscos e manter todos informados, buscando reduzir reuniões de status e acompanhamentos que consomem tempo.

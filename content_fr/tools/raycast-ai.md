@@ -5,6 +5,7 @@ subtitle: 'Lanceur de productivité Mac, avec des commandes IA intégrées'
 slug: 'raycast-ai'
 description: 'Raycast est un lanceur pour Mac et Windows qui remplace Spotlight, avec des extensions, des snippets, la gestion de fenêtres et une couche IA qui amène le chat et les commandes sur un raccourci clavier. L''IA utilise des modèles de plusieurs fournisseurs.'
 website: 'https://raycast.com/ai'
+company: 'raycast'
 logo_url: ''
 category: 'productivity'
 category_name: 'Productivité'
@@ -17,9 +18,11 @@ alternatives:
   - slashspace
   - warp
   - wispr-flow
+  - inflow-ai
+  - nico-ai
 date: '2025-09-21'
 tags: [productivity, ai_assistant, efficiency, workflow, organization, tasks, focus, time_management, collaboration, customizable, model_based, extensible]
-i18n_source: '13352abf00f1'
+i18n_source: '19d2b6449052'
 ---
 
 Raycast met une barre de commandes sur le clavier. On appuie sur un raccourci, on tape quelques lettres, et on peut lancer des apps, chercher des fichiers, faire des calculs, gérer les fenêtres, coller des snippets, contrôler la musique et utiliser des centaines d'extensions reliées à des outils comme GitHub, Linear, Notion et Slack. Les utilisateurs avancés apprécient à quel point cela réduit la souris et les changements de contexte.

@@ -5,6 +5,7 @@ subtitle: 'Modelos fundacionales para robots de propósito general'
 slug: 'physical-intelligence'
 description: 'Physical Intelligence es una empresa de robótica que desarrolla modelos de propósito general para que los robots realicen muchas tareas. Ha publicado sus modelos pi-zero, con código abierto en GitHub, y aspira a un único modelo que funcione con distintos tipos de robot.'
 website: 'https://www.physicalintelligence.company'
+company: 'physical-intelligence'
 logo_url: ''
 category: 'robotics'
 category_name: 'Robótica'
@@ -17,7 +18,7 @@ alternatives:
   - formant
 date: '2026-11-05'
 tags: [model_based, community_driven, ai_powered, intelligent, platform, tool, service, solution]
-i18n_source: '5cb70d9ee8c8'
+i18n_source: '613120b27390'
 ---
 
 Physical Intelligence trabaja en modelos fundacionales para robots. La mayoría de los robots se programan para una sola tarea, pero la empresa pretende entrenar un modelo general que pueda controlar muchos tipos de robots para hacer muchas tareas, como doblar la ropa, recoger mesas y empaquetar artículos, aprendiendo de grandes cantidades de datos de robots.

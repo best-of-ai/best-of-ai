@@ -5,6 +5,7 @@ subtitle: "Plataforma de integração de ferramentas para agentes de IA"
 slug: 'composio-ai'
 description: "Composio oferece centenas de integrações prontas, como GitHub, Slack, Notion e HubSpot, para agentes de IA e aplicações com LLM. Desenvolvedores conectam agentes a essas ferramentas sem criar cada integração do zero."
 website: 'https://composio.dev'
+company: 'composio'
 logo_url: ''
 category: 'ai-agents'
 category_name: "Agentes de IA"
@@ -17,9 +18,10 @@ alternatives:
   - langchain
   - e2b-ai
   - mastra
+  - scalekit
 date: '2025-09-21'
 tags: [ai_agent, automation, autonomous, ai_assistants, agents, multi_agent, task_automation, orchestration, agentic, integrations, model_based, community_driven]
-i18n_source: 'a6cbde9a87c9'
+i18n_source: 'b88007eff163'
 ---
 
 Composio é uma camada de integração para agentes de IA. Agentes precisam executar ações em outros softwares, o que exige lidar com autenticação e detalhes de API de cada serviço. Composio fornece um catálogo de conectores que cuidam dos fluxos de login e expõem ações em um formato que os modelos podem chamar; assim, um desenvolvedor dá acesso do agente a muitos aplicativos com poucas linhas de código.

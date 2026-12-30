@@ -5,6 +5,7 @@ subtitle: "Logiciel de montage vidéo professionnel, longtemps utilisé au ciné
 slug: 'avid-media-composer'
 description: "Media Composer est l'éditeur vidéo non linéaire d'Avid. Longs métrages, émissions de télé et rédactions d'info s'en servent, surtout pour de grands projets d'équipe."
 website: 'https://www.avid.com/media-composer'
+company: 'avid-technology'
 logo_url: ''
 category: 'video-editor'
 category_name: "Éditeurs vidéo"
@@ -17,7 +18,7 @@ alternatives:
   - final-cut-pro
 date: '2026-11-08'
 tags: [video_editing, creative, video, production, media, cutting, transitions, effects, export, collaboration]
-i18n_source: 'ad89e9c56eb8'
+i18n_source: '30fd2db9e297'
 ---
 
 Les monteurs travaillent avec de grandes structures de bins, du stockage partagé et des outils de timeline détaillés. Des fonctions de collaboration permettent à plusieurs monteurs de travailler sur un projet. Les versions récentes ajoutent une transcription et une recherche de script fondées sur l'IA (PhraseFind et ScriptSync).

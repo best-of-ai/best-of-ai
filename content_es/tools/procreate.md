@@ -5,6 +5,7 @@ subtitle: 'App de pintura digital e ilustración para iPad'
 slug: 'procreate'
 description: 'Procreate es una app de dibujo para iPad con pinceles, capas y herramientas de animación. Ilustradores, artistas conceptuales y aficionados la usan con el Apple Pencil.'
 website: 'https://procreate.com'
+company: 'procreate'
 logo_url: ''
 category: 'graphic-design'
 category_name: 'Diseño gráfico'
@@ -17,7 +18,7 @@ alternatives:
   - inkscape
 date: '2026-11-08'
 tags: [design, image_editing, creative, visual, branding, typography, layouts, ui_design, illustration]
-i18n_source: 'fe117c4cf6a2'
+i18n_source: '5d5ddcb749b4'
 ---
 
 Tiene cientos de pinceles, un motor de pinceles personalizable, modos de fusión y un manejo del lienzo muy ágil. Procreate Dreams añade animación fotograma a fotograma. Los archivos se exportan a PSD y a los formatos de imagen habituales.

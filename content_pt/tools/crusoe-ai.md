@@ -7,6 +7,7 @@ description: A Crusoe é uma empresa de infraestrutura de nuvem e IA. Aluga clus
   de GPUs para treinamento e inferência e constrói grandes centros de dados; começou
   usando gás natural que seria desperdiçado para gerar energia computacional.
 website: https://crusoe.ai
+company: crusoe-energy
 logo_url: ''
 category: models
 category_name: Modelos
@@ -31,7 +32,7 @@ tags:
 - api
 - open_source
 - cloud_based
-i18n_source: '7a350b52da80'
+i18n_source: 'e10feae7451a'
 ---
 
 A Crusoe começou com uma ideia específica: usar gás natural que seria queimado em poços de petróleo para alimentar computadores. Essa abordagem, que priorizava a energia, tornou-se um negócio de computação em nuvem e depois de infraestrutura para IA, à medida que a demanda por GPUs cresceu. Hoje, a empresa constrói e opera centros de dados projetados para cargas de trabalho de IA de alta densidade.

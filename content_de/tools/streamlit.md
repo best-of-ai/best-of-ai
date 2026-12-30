@@ -5,6 +5,7 @@ subtitle: 'Open-Source-Python-Framework zum Erstellen von Daten-Apps'
 slug: 'streamlit'
 description: 'Streamlit ist ein quelloffenes Python-Framework, das Skripte mit wenigen Codezeilen in interaktive Web-Apps umwandelt. Es ist beliebt für Daten-Dashboards, Machine-Learning-Demos und Chatoberflächen und gehört Snowflake.'
 website: 'https://streamlit.io'
+company: 'snowflake-ai'
 logo_url: ''
 category: 'data'
 category_name: 'Daten'
@@ -18,7 +19,7 @@ alternatives:
   - deepnote
 date: '2026-11-05'
 tags: [data_analysis, analytics, business, insights, visualization, data_science, reporting, dashboards, sql, machine_learning]
-i18n_source: '7240e65f1de9'
+i18n_source: 'f239379d964c'
 ---
 Streamlit wurde für Data Scientists entwickelt, die ihre Arbeit teilen möchten, ohne Webentwicklung zu lernen. Du schreibst ein Python-Skript und ergänzt Aufrufe für Texteingaben, Schieberegler, Diagramme und Schaltflächen. Streamlit erstellt daraus eine interaktive Web-App und führt das Skript erneut aus, wenn Nutzer etwas ändern. Das Prinzip ist so einfach, dass in wenigen Minuten eine App entstehen kann. Es hat sich als Standard für interne Werkzeuge und Demos etabliert.
 

@@ -20,9 +20,10 @@ alternatives:
   - perplexity-computer
   - openclaw
   - multion
+  - mira-ai
 date: '2025-09-21'
 tags: [ai_agent, automation, autonomous, ai_assistants, agents, multi_agent, task_automation, orchestration, agentic, cloud_based]
-i18n_source: 'b3e59e6e8321'
+i18n_source: '1b0073198ced'
 ---
 
 Manus s'est fait remarquer comme un agent qui termine des tâches entières au lieu de répondre à des questions. Tu décris un objectif, comme étudier un marché, comparer des produits, construire un petit site ou analyser un tableur, et Manus planifie le travail, ouvre un navigateur, écrit et lance du code dans son propre environnement cloud, et produit des livrables comme des rapports, des diapositives et des fichiers. Tu peux regarder ce qu'il fait et intervenir, et il continue de tourner en arrière-plan.

@@ -32,7 +32,7 @@ tags:
 - checkout
 - conversions
 - customizable
-i18n_source: 38acc2c22840
+i18n_source: '38acc2c22840'
 ---
 
 Nosto ajuda lojas virtuais a oferecer experiências diferentes a cada visitante. A plataforma acompanha hábitos de navegação e compra e usa esses dados para recomendar produtos, ordenar páginas de categorias, personalizar buscas e exibir mensagens direcionadas. Os lojistas configuram essas experiências com ferramentas visuais e regras, e o sistema aprende o que funciona.

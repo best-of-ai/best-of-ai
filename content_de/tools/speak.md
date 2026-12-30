@@ -6,6 +6,7 @@ slug: speak
 description: Speak ist eine Sprachlern-App, in der du mit einem KI-Coach sprichst. Lektionen führen durch Alltagssituationen
   und geben Korrekturen. Für Englisch, Spanisch und weitere Sprachen gibt es Rollenspiele und dialogbasierte Übung.
 website: https://www.speak.com
+company: speak-language
 logo_url: ''
 category: language-learning
 category_name: Sprachenlernen
@@ -31,7 +32,7 @@ tags:
 - speaking
 - immersion
 - mobile_app
-i18n_source: 'aaeca96d70af'
+i18n_source: '350a5f658150'
 ---
 
 Bei Speak steht das Sprechen an erster Stelle. Statt Vokabelübungen anzutippen, sprichst du in Lektionen laut und übst reale Situationen wie Essen bestellen, dich vorstellen oder ein Vorstellungsgespräch. Die App hört zu, korrigiert Aussprache und Grammatik und lässt dich es erneut versuchen. So wächst die Sprechsicherheit – ein Bereich, den viele Apps vernachlässigen.

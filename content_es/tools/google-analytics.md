@@ -5,6 +5,7 @@ subtitle: 'Analítica web y de apps de Google'
 slug: 'google-analytics'
 description: 'Google Analytics mide cómo se usan los sitios web y las apps. Los profesionales del marketing lo usan para ver las fuentes de tráfico, el comportamiento y las conversiones.'
 website: 'https://marketingplatform.google.com/about/analytics/'
+company: 'google'
 logo_url: ''
 category: 'data'
 category_name: 'Datos'
@@ -17,7 +18,7 @@ alternatives:
   - mixpanel
 date: '2026-11-08'
 tags: [data_analysis, analytics, business, insights, visualization, data_science, reporting, dashboards, sql]
-i18n_source: 'fc797188ee21'
+i18n_source: 'd02531909866'
 ---
 
 GA4 usa un modelo basado en eventos y ofrece informes de adquisición, interacción e ingresos. Se vincula con Google Ads y BigQuery. El aprendizaje automático predice audiencias y señala anomalías.

@@ -18,9 +18,10 @@ alternatives:
   - base44
   - bubble
   - flutterflow
+  - pwr
 date: '2025-01-01'
 tags: [no_code, app_builder, developer_tools, app_development, lowcode, rapid_prototyping, mobile_apps, web_apps, deployment, collaboration]
-i18n_source: '71470fb9f975'
+i18n_source: '99b62d9d9614'
 ---
 
 Flootは、プロンプトからアプリを作る系統のツールです。予約ツールや簡単なマーケットプレイスのように欲しいものを説明すると、画面、ロジック、データ保存を備えた動くアプリを生成し、ホストし、チャットで直し続けられます。

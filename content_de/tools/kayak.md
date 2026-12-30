@@ -6,6 +6,7 @@ slug: kayak
 description: KAYAK ist eine Reisesuchmaschine, die Preise für Flüge, Hotels, Mietwagen und Pakete auf vielen Buchungsseiten
   vergleicht. Sie bietet Preisbenachrichtigungen, Tarifprognosen und KI-gestützte Suche und gehört zu Booking Holdings.
 website: https://www.kayak.com
+company: kayak
 logo_url: ''
 category: travel
 category_name: Travel
@@ -16,6 +17,7 @@ alternatives:
 - hopper
 - tripadvisor
 - wanderlog
+- tripmojo
 date: '2026-11-05'
 tags:
 - ai_powered
@@ -26,7 +28,7 @@ tags:
 - solution
 - saas
 - online
-i18n_source: '35133227b6d0'
+i18n_source: 'db027abd3c1f'
 ---
 
 KAYAK verkauft selbst keine Reisen. Die Suchmaschine durchsucht gleichzeitig Fluggesellschaften, Online-Reisebüros und Hotelseiten und zeigt Optionen an einem Ort. Filter helfen dir, Preis, Zwischenstopps, Anbieter und Zeiten einzugrenzen. Wenn du dich entschieden hast, wirst du zur Buchungsseite des Anbieters weitergeleitet. Das spart Zeit gegenüber der Suche auf vielen einzelnen Websites. Flexible Kalender und die Suche nach Flughäfen in der Nähe zeigen günstigere Möglichkeiten.

@@ -7,6 +7,7 @@ description: Taranis fornece imagens aéreas de alta resolução de campos e usa
   sinalizar pragas, doenças e problemas de estande. Agrônomos a usam para inspecionar
   mais hectares.
 website: https://www.taranis.com
+company: taranis
 logo_url: ''
 category: farming
 category_name: Agricultura
@@ -29,7 +30,7 @@ tags:
 - yield
 - irrigation
 - image_based
-i18n_source: 956a1af76e29
+i18n_source: 'fb492ed9d518'
 ---
 
 Imagens de aviões ou drones são analisadas para identificar problemas nas folhas. Relatórios orientam agrônomos até as áreas afetadas. Os insights se integram a ferramentas de gestão agrícola.

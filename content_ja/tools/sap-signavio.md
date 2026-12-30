@@ -5,6 +5,7 @@ subtitle: 'プロセスマイニングと業務プロセス管理'
 slug: 'sap-signavio'
 description: 'SAP Signavioは、業務プロセスを図にして分析するツールで、システムのイベントログを使ったプロセスマイニングも含みます。Celonisに対するSAPの答えで、すでにSAPを使っている企業にとくに役立ちます。'
 website: 'https://www.signavio.com'
+company: 'sap-ai'
 logo_url: ''
 category: 'automation'
 category_name: '自動化'
@@ -18,7 +19,7 @@ alternatives:
   - workato-ai
 date: '2026-11-05'
 tags: [automation, workflow, productivity, repetitive_tasks, efficiency, process_automation, triggers, scheduling, bots]
-i18n_source: 'eb8695909e50'
+i18n_source: 'dafac6b8c773'
 ---
 
 Signavioは、自社のプロセスが実際にどう動いているかを理解する助けになります。チームはビジュアルな表記でプロセスをモデル化し、想定している手順、担当者、ルールを全員が見られるようにして、共有のリポジトリに保管します。部門をまたいだ業務の文書化、改善、標準化がしやすくなります。

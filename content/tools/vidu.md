@@ -19,6 +19,9 @@ alternatives:
   - runway-gen3
   - veo-3
   - wan-video
+  - gemini-omni
+  - seedance-io
+  - magi2-ai
 date: '2025-06-15'
 tags: [video_generation, creative, text_to_video, animation, production, ai_video, generative, short_form, clips, image_based]
 ---

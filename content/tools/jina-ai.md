@@ -5,6 +5,7 @@ subtitle: 'Multimodal AI infrastructure for search and embedding'
 slug: 'jina-ai'
 description: 'Jina AI built open models and APIs for multimodal search, including embeddings, rerankers, and a reader that converts web pages to LLM-friendly text. Elastic acquired it, and the tools remain widely used.'
 website: 'https://jina.ai'
+company: 'jina-ai'
 logo_url: ''
 category: 'devtools'
 category_name: 'DevTools'
@@ -17,6 +18,8 @@ alternatives:
   - firecrawl
   - apify
   - pinecone
+  - tabstack
+  - ateve
 date: '2025-06-15'
 tags: [developer_tools, code_generation, infrastructure, deployment, development, devops, ci_cd, cloud, api, open_source, api_available, multimodal]
 ---

@@ -5,6 +5,7 @@ subtitle: 'Engineering simulation software for structures, fluids, thermal, and 
 slug: 'ansys'
 description: 'Ansys makes simulation software that engineers use to test designs virtually before building them. It covers structural, fluid, thermal, and electromagnetic analysis.'
 website: 'https://www.ansys.com'
+company: 'synopsys'
 logo_url: ''
 category: 'manufacturing'
 category_name: 'Manufacturing'

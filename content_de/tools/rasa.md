@@ -5,6 +5,7 @@ subtitle: 'Open-Source-Framework für dialogbasierte Assistenten'
 slug: 'rasa'
 description: 'Rasa erstellt Chat- und Sprachassistenten auf selbst kontrollierter Infrastruktur und bietet großen Unternehmen Kontrolle über Dialoglogik und Daten.'
 website: 'https://rasa.com'
+company: 'rasa'
 logo_url: ''
 category: 'chatbot-builders'
 category_name: 'Chatbot-Builder'
@@ -18,7 +19,7 @@ alternatives:
   - kore-ai
 date: '2026-11-05'
 tags: [open_source, voice_enabled, community_driven, ai_powered, intelligent, platform, tool, service]
-i18n_source: '9de91e8a57d6'
+i18n_source: 'b1d0fa311d73'
 ---
 Rasa ist ein Werkzeugkasten für Entwickler dialogbasierter Assistenten. Zunächst bot es Machine-Learning-Komponenten zum Verstehen von Nachrichten und Verwalten von Dialogen; heute verbindet es Sprachmodelle mit strukturierter Geschäftslogik. Teams definieren Abläufe für Aufgaben wie Adressänderungen oder Terminbuchungen, während das Modell die Sprache verarbeitet.
 

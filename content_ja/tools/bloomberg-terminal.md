@@ -5,6 +5,7 @@ subtitle: '金融の専門家向けの、市場データとニュースのター
 slug: 'bloomberg-terminal'
 description: 'Bloomberg Terminalは、金融の専門家向けのサブスクリプション型デスクトッププラットフォームです。ライブの市場データ、ニュース、分析、取引ツール、メッセージをまとめ、文書の検索と、決算説明会やニュースの要約にAI機能を使います。'
 website: 'https://www.bloomberg.com/professional/products/bloomberg-terminal/'
+company: 'bloomberg'
 logo_url: ''
 category: 'finance'
 category_name: 'ファイナンス'
@@ -19,7 +20,7 @@ alternatives:
   - kensho
 date: '2026-11-05'
 tags: [finance, business, analytics, accounting, investment, financial_planning, budgeting, fintech, reporting]
-i18n_source: '70e1fcf129d1'
+i18n_source: 'ddda423cbb3e'
 ---
 
 Bloomberg Terminalは、トレーダー、ポートフォリオマネージャー、アナリスト、バンカーの主な作業端末です。株式、債券、通貨、コモディティのリアルタイム価格と過去の価格に加え、ニュース、リサーチ、企業データ、分析を届けます。コマンドベースの画面では短いコードで機能を呼び出せるので、毎日使う人はメニューをほとんど触りません。メッセージの仕組みであるBloomberg Chatは、市場での取引の多くが行われる場でもあります。

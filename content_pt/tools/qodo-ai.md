@@ -20,9 +20,11 @@ alternatives:
   - bito-ai
   - sonarqube
   - codacy
+  - revolte
+  - openqodex
 date: '2025-09-21'
 tags: [code_generation, developer_tools, productivity, coding, programming, autocomplete, debugging, refactoring, ide, integrations]
-i18n_source: 'b8ba2b9a37a4'
+i18n_source: '59d7d4d19f9b'
 ---
 
 Qodo começou como CodiumAI, com foco em testes, e expandiu para a qualidade em todo o processo de desenvolvimento. No IDE, analisa uma função, entende seu comportamento e gera testes unitários que abrangem casos normais, casos extremos e modos de falha, ajudando desenvolvedores a aumentar a cobertura sem escrever tudo manualmente. Também oferece chat e sugestões de código que consideram o contexto do projeto.

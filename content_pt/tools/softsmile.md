@@ -26,7 +26,7 @@ tags:
 - service
 - solution
 - saas
-i18n_source: e25ae23730ce
+i18n_source: 'e25ae23730ce'
 ---
 
 SoftSmile desenvolve VISION, um software de planejamento ortodôntico que reúne em um só lugar segmentação de escaneamentos, diagnósticos, configuração dos dentes e gestão de casos. A IA propõe uma configuração, e o ortodontista a ajusta.

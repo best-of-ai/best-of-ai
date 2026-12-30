@@ -29,7 +29,7 @@ tags:
 - tool
 - service
 - solution
-i18n_source: dc53265d54aa
+i18n_source: 'dc53265d54aa'
 ---
 
 Lightship começou como um conjunto de ferramentas para criar experiências de realidade aumentada baseadas em localização. O SDK ARDK para Unity oferecia recursos como percepção de profundidade, oclusão e criação de malhas; o Visual Positioning System permitia que aplicativos determinassem a localização e orientação precisas de um dispositivo ao comparar imagens da câmera com um mapa do mundo real. A tecnologia veio da infraestrutura por trás do Pokémon GO e usou escaneamentos coletados por jogadores.

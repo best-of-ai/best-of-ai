@@ -12,13 +12,13 @@ install: 'See the Supabase AI Skills documentation for installation steps.'
 price: 'Free'
 open_source: true
 license: 'MIT'
-stars: 3030
-stars_this_week: 0
-stars_updated: '2026-11-08'
+stars: 3296
+stars_this_week: 37
+stars_updated: '2026-12-26'
 rank: 5
 date: '2026-11-08'
 tags: [supabase, postgres, database, official]
-i18n_source: 'b14798cda2c5'
+i18n_source: 'ff1c5316c0a3'
 ---
 Dieses Repository bündelt folgende Skills:
 

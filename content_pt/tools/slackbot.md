@@ -29,7 +29,7 @@ tags:
 - productivity
 - enterprise
 - agent
-i18n_source: cac41c944fbf
+i18n_source: 'cac41c944fbf'
 ---
 
 Slackbot costumava ser um assistente simples que respondia a perguntas predefinidas. Foi reconstruído como um agente que trabalha em todo o espaço do Slack. Você pode pedir que encontre uma decisão tomada em um canal, resuma uma conversa, redija uma mensagem ou documento, agende uma reunião conforme a disponibilidade do calendário ou reúna informações de várias conversas; ele responde usando conteúdo que você já tem permissão para ver.

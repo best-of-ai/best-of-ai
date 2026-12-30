@@ -33,7 +33,7 @@ tags:
 - search
 - retrieval
 - collaboration
-i18n_source: f6cd80b5764a
+i18n_source: 'f6cd80b5764a'
 ---
 
 Slab oferece às equipes um espaço organizado para escrever e estruturar a documentação interna. O conteúdo é dividido em temas, e o editor prioriza a legibilidade. Equipes de engenharia, suporte e operações a usam para runbooks, manuais e políticas.

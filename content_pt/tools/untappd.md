@@ -26,7 +26,7 @@ tags:
 - ingredients
 - diet
 - culinary
-i18n_source: a0bd2ed9539b
+i18n_source: 'a0bd2ed9539b'
 ---
 Os usuários registram o que bebem e descobrem cervejas novas. As cervejarias gerenciam seus perfis e acompanham as avaliações. Untappd for Business oferece cardápios digitais para bares e cervejarias.
 

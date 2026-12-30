@@ -5,6 +5,7 @@ subtitle: '自動車・財物保険の請求向けAI損害査定'
 slug: 'tractable'
 description: 'Tractableは、損傷した車や建物の写真から、経験豊富な査定士のように修理費用と損傷の程度を見積もります。全損や、詳しく確認が必要なケースにも印を付けます。'
 website: 'https://tractable.ai'
+company: 'tractable-ai'
 logo_url: ''
 category: 'insurance'
 category_name: '保険'
@@ -18,7 +19,7 @@ alternatives:
   - next-insurance
 date: '2026-10-03'
 tags: [easy_to_use, ai_powered, intelligent, platform, tool, service, solution, saas]
-i18n_source: '6beeaa6c1aa8'
+i18n_source: 'f2d8a4e97cbc'
 ---
 
 Tractableは、保険金請求にコンピュータビジョンを使います。事故のあとで契約者や修理業者が写真をアップロードすると、AIが損傷した部品を特定して修理費用を見積もります。これまで検査を待っていた判断が早くなります。

@@ -32,7 +32,7 @@ tags:
 - api
 - cloud_based
 - community_driven
-i18n_source: 3c3160d46966
+i18n_source: '3c3160d46966'
 ---
 
 Nightfall protege os dados nas ferramentas usadas diariamente pelas empresas. Conecta-se a aplicativos como Slack, Google Drive, GitHub e Salesforce, examina conteúdos em busca de dados pessoais, informações de pagamento e chaves de API e emite alertas ou age quando os encontra. A detecção usa aprendizado de máquina, em vez de depender apenas da correspondência de padrões.

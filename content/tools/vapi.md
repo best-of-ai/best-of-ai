@@ -5,6 +5,7 @@ subtitle: 'Voice AI platform for building phone and voice agent applications'
 slug: 'vapi'
 description: 'Vapi is a developer platform for building voice AI agents that make and receive phone calls. It manages telephony, speech recognition, language models, and speech synthesis with low latency.'
 website: 'https://vapi.ai'
+company: 'vapi'
 logo_url: ''
 category: 'devtools'
 category_name: 'DevTools'
@@ -17,6 +18,8 @@ alternatives:
   - synthflow
   - livekit
   - openai-realtime-api
+  - call-e
+  - agentcall
 date: '2025-09-21'
 tags: [developer_tools, code_generation, infrastructure, deployment, development, devops, ci_cd, cloud, api, customizable, integrations, voice_enabled]
 ---

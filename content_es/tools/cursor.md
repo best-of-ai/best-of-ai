@@ -21,9 +21,12 @@ alternatives:
   - kiro
   - cline
   - google-antigravity
+  - revolte
+  - obvious
+  - paradev
 date: '2025-09-21'
 tags: [developer_tools, code_generation, infrastructure, deployment, development, devops, ci_cd, cloud, api]
-i18n_source: '41a689d44242'
+i18n_source: 'f5d1864dba85'
 ---
 
 Cursor nació como una bifurcación de Visual Studio Code, así que la interfaz, las extensiones y los atajos de teclado resultan familiares a cualquiera que haya usado VS Code. La diferencia es que la IA forma parte del editor en lugar de ser un añadido. Predice tu siguiente edición, no solo el siguiente token, de modo que un cambio de nombre o una modificación repetida suele poder aplicarse con una sola pulsación de tabulador. También puedes seleccionar código y pedir que lo reescriba, o chatear con un modelo que ha indexado todo el repositorio y puede responder sobre archivos que no has abierto.

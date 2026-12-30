@@ -5,6 +5,7 @@ subtitle: "Análise de blockchain para conformidade e investigações"
 slug: 'chainalysis'
 description: "Chainalysis oferece software de análise de blockchain que rastreia transações de criptomoedas. Corretoras, bancos e órgãos governamentais o usam para conformidade, investigações e detecção de fraudes."
 website: 'https://www.chainalysis.com'
+company: 'chainalysis'
 logo_url: ''
 category: 'web3'
 category_name: "Web3"
@@ -17,7 +18,7 @@ alternatives:
   - certik
 date: '2026-11-05'
 tags: [ai_powered, intelligent, platform, tool, service, solution, saas, online]
-i18n_source: 'f69fd596df73'
+i18n_source: '313685fb5340'
 ---
 
 Chainalysis ajuda a interpretar blockchains públicas. Transações de criptomoedas são visíveis, mas pseudônimas, o que dificulta identificar quem está por trás de um endereço. Chainalysis agrupa endereços, identifica serviços como corretoras e mixers e associa atividades a entidades conhecidas com base em grandes volumes de dados e heurísticas. Investigadores podem seguir fundos por uma cadeia de transferências, e equipes de conformidade podem verificar se uma transação envolve contrapartes de risco ou sancionadas.

@@ -5,6 +5,7 @@ subtitle: 'Minería de procesos y gestión de procesos de negocio'
 slug: 'sap-signavio'
 description: 'SAP Signavio mapea y analiza procesos de negocio, incluida la minería de procesos sobre los registros de eventos de los sistemas. Es la respuesta de SAP a Celonis y resulta más útil para empresas que ya usan SAP.'
 website: 'https://www.signavio.com'
+company: 'sap-ai'
 logo_url: ''
 category: 'automation'
 category_name: 'Automatización'
@@ -18,7 +19,7 @@ alternatives:
   - workato-ai
 date: '2026-11-05'
 tags: [automation, workflow, productivity, repetitive_tasks, efficiency, process_automation, triggers, scheduling, bots]
-i18n_source: 'eb8695909e50'
+i18n_source: 'dafac6b8c773'
 ---
 
 Signavio ayuda a las empresas a entender cómo funcionan de verdad sus procesos. Los equipos modelan los procesos en una notación visual para que todos vean los pasos previstos, los responsables y las reglas, y los guardan en un repositorio compartido. Así es más fácil documentar, mejorar y estandarizar el trabajo entre departamentos.

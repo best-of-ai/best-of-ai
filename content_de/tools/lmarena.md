@@ -7,6 +7,7 @@ description: LMArena heißt inzwischen Arena und ist eine öffentliche Rangliste
   und Abstimmungen bewertet. Nutzer vergleichen zwei Antworten auf denselben Prompt und wählen die bessere. Daraus werden
   Ranglisten erstellt.
 website: https://arena.ai
+company: lmarena
 logo_url: ''
 category: ai-directories
 category_name: AI Directories
@@ -35,7 +36,7 @@ tags:
 - reference
 - free
 - directory
-i18n_source: '7bee3dd6b0bb'
+i18n_source: '32980105268d'
 ---
 
 LMArena begann als LMSYS Chatbot Arena, ein Forschungsprojekt von Forschenden der UC Berkeley. Du gibst einen Prompt ein, erhältst Antworten von zwei anonymen Modellen und stimmst für deine bevorzugte Antwort ab. Erst danach werden die Modellnamen gezeigt. Stimmen sehr vieler Menschen werden mit einem statistischen Verfahren ähnlich den Elo-Wertungen im Schach in Ranglisten umgerechnet. So spiegeln sie echte Vorlieben wider, statt Antworten auf feste Testfragen zu bewerten.

@@ -5,6 +5,7 @@ subtitle: 'Mac productivity launcher with AI commands built in'
 slug: 'raycast-ai'
 description: 'Raycast is a launcher for Mac and Windows that replaces Spotlight, with extensions, snippets, window management, and an AI layer that brings chat and commands to a keyboard shortcut. AI uses models from multiple providers.'
 website: 'https://raycast.com/ai'
+company: 'raycast'
 logo_url: ''
 category: 'productivity'
 category_name: 'Productivity'
@@ -17,6 +18,8 @@ alternatives:
   - slashspace
   - warp
   - wispr-flow
+  - inflow-ai
+  - nico-ai
 date: '2025-09-21'
 tags: [productivity, ai_assistant, efficiency, workflow, organization, tasks, focus, time_management, collaboration, customizable, model_based, extensible]
 ---

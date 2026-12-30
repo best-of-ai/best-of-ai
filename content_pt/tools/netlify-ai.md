@@ -7,6 +7,7 @@ description: Netlify é uma plataforma de desenvolvimento web que automatiza a i
   de aplicativos modernos com CI/CD, funções sem servidor, computação de borda e formulários.
   Os recursos de IA incluem um agente que cria e edita sites a partir de prompts.
 website: https://netlify.com
+company: netlify
 logo_url: ''
 category: devtools
 category_name: Ferramentas para desenvolvedores
@@ -19,6 +20,8 @@ alternatives:
 - railway-app
 - heroku
 - fly-io
+- spacefast
+- volcano-kong
 date: '2025-09-21'
 tags:
 - developer_tools
@@ -31,7 +34,7 @@ tags:
 - cloud
 - api
 - integrations
-i18n_source: 5550d2c4f5f2
+i18n_source: '8bed00a6120e'
 ---
 
 Netlify popularizou a ideia de enviar código ao Git e deixar que um site seja compilado e implantado automaticamente. Desenvolvedores conectam um repositório, e Netlify compila a cada mudança, fornece uma URL de pré-visualização para cada pull request e disponibiliza o site em uma rede global. Funções sem servidor e funções de borda acrescentam comportamento dinâmico sem servidores próprios.

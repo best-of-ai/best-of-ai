@@ -30,7 +30,7 @@ tags:
 - productivity
 - enterprise
 - agent
-i18n_source: 3082e5e398b6
+i18n_source: '3082e5e398b6'
 ---
 
 OpenClaw é um projeto de agentes de código aberto capaz de executar tarefas no computador e nas contas de um usuário; isso o tornou popular e também gerou preocupações de segurança. NemoClaw é a resposta da NVIDIA para organizações: instala o OpenClaw em um ambiente de execução isolado, chamado OpenShell, com permissões restritas por padrão, para que o agente só acesse o que os administradores autorizarem. Um roteador de privacidade ajuda a decidir quais solicitações podem usar modelos externos e quais devem permanecer locais.

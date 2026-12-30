@@ -22,6 +22,7 @@ alternatives:
 - narrato
 - peppertype-ai
 - ai-writer
+- dfirst
 date: '2025-09-21'
 tags:
 - writing
@@ -36,7 +37,7 @@ tags:
 - collaboration
 - templates
 - fast
-i18n_source: '862a303095fc'
+i18n_source: '53e8a48e00dc'
 ---
 
 Copy.ai gehörte zur ersten Welle von KI-Schreibwerkzeugen. Du wähltest eine Vorlage, etwa für Produktbeschreibungen, E-Mails oder Social-Media-Beiträge, beantwortetest einige Fragen und erhieltst mehrere Entwürfe zur Bearbeitung. Das Tool war bei Marketingteams und kleinen Unternehmen beliebt, die schnell viele Texte brauchten. Mit der Zeit verlagerte sich der Schwerpunkt von einzelnen Texten auf die Automatisierung von Vertriebs- und Marketingabläufen.

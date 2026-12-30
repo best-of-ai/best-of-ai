@@ -5,6 +5,7 @@ subtitle: 'Conjunto de herramientas para probar la seguridad de aplicaciones web
 slug: 'burp-suite'
 description: 'Burp Suite es el conjunto de herramientas de PortSwigger para probar aplicaciones web. Los pentesters interceptan y modifican el tráfico para encontrar vulnerabilidades.'
 website: 'https://portswigger.net/burp'
+company: 'portswigger'
 logo_url: ''
 category: 'cybersecurity'
 category_name: 'Ciberseguridad'
@@ -17,7 +18,7 @@ alternatives:
   - wiz
 date: '2026-11-08'
 tags: [ai_powered, intelligent, platform, tool, service, solution, saas, online]
-i18n_source: 'd44b53f22819'
+i18n_source: 'b4eefcd433e8'
 ---
 
 Un proxy se sitúa entre el navegador y el sitio, de modo que quienes hacen las pruebas pueden inspeccionar y cambiar las solicitudes. Las herramientas de escáner, repeater e intruder buscan problemas como inyecciones y control de acceso defectuoso. Las extensiones añaden funciones, incluidas algunas con ayuda de IA.

@@ -19,9 +19,10 @@ alternatives:
   - sunsama
   - morgen
   - calendly
+  - bond-ai
 date: '2025-09-21'
 tags: [scheduling, productivity, calendar, time_management, meetings, appointments, booking, availability, planning, powerful]
-i18n_source: '46d27cae6061'
+i18n_source: '97f9d7a9688b'
 ---
 
 Motionは、計画の手間を引き受けようとします。締め切り、所要時間、優先度を付けてタスクを追加し、カレンダーをつなぐと、Motionが各タスクをカレンダーの空き時間に配置します。会議が加わったりタスクが長引いたりすると、スケジュールを自動で組み直すので、その日の現実的な計画がいつも見られます。目標は、集中する時間を守り、頻繁に手動で並べ替えなくても締め切りに間に合わせることです。

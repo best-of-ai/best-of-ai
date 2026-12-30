@@ -18,9 +18,10 @@ alternatives:
   - new-relic
   - better-stack
   - honeycomb
+  - gleap
 date: '2025-10-01'
 tags: [mobile_app, real_time, collaboration, ai_powered, intelligent, platform, tool, service]
-i18n_source: 'ce18359ba046'
+i18n_source: 'f918722b4734'
 ---
 
 Sentryは、コードがいつ壊れたか、なぜ壊れたかを開発者に伝えます。アプリにSDKを追加すると、エラーがスタックトレース、実行環境、問題の直前のユーザーの操作、問題を持ち込んだリリースと一緒に報告されます。Sentryは重複するエラーを一つの課題にまとめ、アラートを送り、関連するコミットへリンクします。チームはユーザーからの苦情で気づくのではなく、素早くバグを直せます。

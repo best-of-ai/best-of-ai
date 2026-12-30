@@ -14,6 +14,7 @@ rank: 5
 alternatives:
   - poised
   - quantified-ai
+  - oraton
 date: '2026-10-03'
 tags: [career, hr, recruitment, jobs, employment, job_search, resume, interview, hiring, collaboration]
 ---

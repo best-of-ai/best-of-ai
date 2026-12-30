@@ -31,7 +31,7 @@ tags:
 - ai_writing
 - drafting
 - training
-i18n_source: 2863a708f4b2
+i18n_source: '2863a708f4b2'
 ---
 
 Textio se concentra no impacto das palavras no ambiente de trabalho. Seu modelo, treinado com grandes volumes de textos associados a resultados como taxas de candidatura, sinaliza termos em anúncios de emprego que podem afastar determinados candidatos — como expressões marcadas por gênero ou jargão — e sugere alternativas que atraiam um público mais amplo. Recrutadores recebem uma pontuação e edições específicas enquanto escrevem.

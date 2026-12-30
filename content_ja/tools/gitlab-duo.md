@@ -5,6 +5,7 @@ subtitle: 'GitLabに組み込まれたAIアシスタント'
 slug: 'gitlab-duo'
 description: 'GitLab Duoは、GitLabのプラットフォームにAIを加えます。コードの提案、チャット、マージリクエストの要約、失敗したパイプラインの根本原因の分析、脆弱性の説明があります。すでにGitLabでコードを作り、守っているチームには自然な選択です。'
 website: 'https://about.gitlab.com/gitlab-duo/'
+company: 'gitlab'
 logo_url: ''
 category: 'code-assistant'
 category_name: 'コードアシスタント'
@@ -20,7 +21,7 @@ alternatives:
   - sourcegraph-cody
 date: '2026-11-05'
 tags: [code_generation, developer_tools, productivity, coding, programming, autocomplete, debugging, refactoring, ide, collaboration]
-i18n_source: 'fb8b42fda513'
+i18n_source: '304f98d230d3'
 ---
 
 GitLab Duoは、開発者がGitLabですでに作業している場所へAIを組み込みます。エディタではコードを提案し、テストを生成します。マージリクエストでは変更を要約し、コードレビューを助けます。チャットのアシスタントは、コード、issue、GitLab自体についての質問に答えます。DevSecOpsでは、セキュリティの脆弱性を説明して修正案を出し、CI/CDパイプラインが失敗したときの根本原因を探すのを助けます。

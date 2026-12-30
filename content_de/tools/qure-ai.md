@@ -5,6 +5,7 @@ subtitle: 'KI zur Auswertung von Thorax-Röntgenbildern und Kopf-CTs'
 slug: 'qure-ai'
 description: 'Qure.ai markiert Befunde wie Tuberkulose, Lungenknötchen und Hirnblutungen in Röntgen- und CT-Aufnahmen und wird in Krankenhäusern und Screeningprogrammen eingesetzt.'
 website: 'https://www.qure.ai'
+company: 'qure-ai'
 logo_url: ''
 category: 'medical-imaging'
 category_name: 'Medizinische Bildgebung'
@@ -19,7 +20,7 @@ alternatives:
   - arterys
 date: '2026-11-05'
 tags: [machine_learning, ai_powered, intelligent, platform, tool, service, solution, saas]
-i18n_source: '0b9d1cd0591f'
+i18n_source: '82105dc823e7'
 ---
 Qure.ai entwickelt KI-Werkzeuge für die Radiologie. Die Software analysiert medizinische Bilder und hebt mögliche Auffälligkeiten hervor, etwa Anzeichen von Tuberkulose oder Lungenentzündung auf Thorax-Röntgenbildern und Blutungen in Kopf-CTs. Sie liefert ein markiertes Bild und eine kurze Zusammenfassung, damit Radiologen und Kliniker dringende Fälle priorisieren können.
 

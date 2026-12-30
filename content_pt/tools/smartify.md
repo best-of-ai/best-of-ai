@@ -26,7 +26,7 @@ tags:
 - platform
 - tool
 - service
-i18n_source: 825277f50763
+i18n_source: '825277f50763'
 ---
 
 Smartify é um aplicativo para espaços culturais. Em um museu parceiro, o visitante abre o aplicativo, escaneia uma obra com a câmera e recebe sua identificação, informações de contexto e do artista e comentários em áudio. Coleções podem ser salvas para consulta posterior.

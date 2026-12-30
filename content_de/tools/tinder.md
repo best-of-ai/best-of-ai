@@ -7,6 +7,7 @@ description: Tinder ist eine Dating-App mit Wischgesten und gehört zur Match Gr
   für ein Like oder nach links zum Überspringen und kannst chatten, wenn beide Personen einander liken. Zu den KI-Funktionen
   gehört eine Fotoauswahl, die deine besten Profilbilder auswählt.
 website: https://tinder.com
+company: match-group
 logo_url: ''
 category: dating
 category_name: Dating
@@ -28,7 +29,7 @@ tags:
 - solution
 - saas
 - online
-i18n_source: '636631eee486'
+i18n_source: '68ee8898e979'
 ---
 
 Tinder machte das Wischen bekannt. Du siehst ein Profil mit Fotos und einer kurzen Beschreibung, wischst nach rechts für ein Like oder nach links zum Überspringen. Wenn die andere Person dich ebenfalls liked, entsteht ein Match und ihr könnt euch Nachrichten schreiben. Das schnelle, ungezwungene Format passt zur großen, jungen Nutzerschaft in vielen Ländern. Menschen nutzen Tinder für Dating, Beziehungen und neue Kontakte. In den Einstellungen kannst du Entfernung, Alter und Geschlechterpräferenzen filtern.

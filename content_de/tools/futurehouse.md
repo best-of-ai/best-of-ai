@@ -6,6 +6,7 @@ slug: futurehouse
 description: FutureHouse ist ein gemeinnütziges Forschungslabor, das KI-Agenten für die Wissenschaft entwickelt. Crow, Falcon und Owl unterstützen bei der Literaturrecherche. Mit Robin verkettete das Team
   Agenten, um einen Behandlungskandidaten vorzuschlagen, den es im Labor testete.
 website: https://www.futurehouse.org
+company: futurehouse
 logo_url: ''
 category: research-tools
 category_name: Forschung
@@ -29,7 +30,7 @@ tags:
 - citations
 - discovery
 - synthesis
-i18n_source: 'f88c4612afa4'
+i18n_source: '12089858244f'
 ---
 
 FutureHouse arbeitet daran, wissenschaftliche Forschung zu automatisieren. Das Labor entwickelt Sprachmodell-Agenten, die Forschungsliteratur lesen und auswerten, und stellt einige davon Forschenden über eine Plattform bereit. Crow beantwortet Fragen mit Quellenangaben aus Fachartikeln, Falcon führt umfassendere Literaturübersichten durch und Owl hilft zu prüfen, ob ein Thema bereits untersucht wurde.

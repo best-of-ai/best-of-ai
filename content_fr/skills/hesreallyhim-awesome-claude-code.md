@@ -11,11 +11,11 @@ compatible_with: ['Claude Code']
 install: 'Browse the README and follow the install steps in each linked project.'
 price: 'Free'
 open_source: true
-stars: 57216
-stars_this_week: 0
-stars_updated: '2026-11-04'
+stars: 60843
+stars_this_week: 491
+stars_updated: '2026-12-26'
 rank: 9
 date: '2026-11-04'
 tags: [awesome-list, directory, plugins, claude-code]
-i18n_source: 'db5d21acbafc'
+i18n_source: 'b86d0e848e8a'
 ---

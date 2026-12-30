@@ -33,7 +33,7 @@ tags:
 - service
 - resolution
 - customizable
-i18n_source: 4487adcc23fd
+i18n_source: '4487adcc23fd'
 ---
 Zowie se concentra no suporte ao varejo online. Seu agente de IA se conecta ao sistema de pedidos da loja, responde a perguntas sobre entregas e devoluções, executa ações simples e encaminha casos difíceis à equipe. Funciona em canais de chat, e-mail e mensagens.
 

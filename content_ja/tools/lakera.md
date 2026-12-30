@@ -5,6 +5,7 @@ subtitle: 'LLMアプリケーションを攻撃から守るAIセキュリティ�
 slug: 'lakera'
 description: 'Lakeraは、言語モデルを使ったアプリケーションを、実行時にプロンプトインジェクション、ジェイルブレイク、有害なコンテンツから守るAIセキュリティ企業です。Lakera Guard APIが入力と出力を検査します。Check Pointが買収しました。'
 website: 'https://lakera.ai'
+company: 'lakera'
 logo_url: ''
 category: 'devtools'
 category_name: '開発者向け'
@@ -18,7 +19,7 @@ alternatives:
   - nightfall
 date: '2025-06-15'
 tags: [developer_tools, code_generation, infrastructure, deployment, development, devops, ci_cd, cloud, api, api_available, secure, model_based]
-i18n_source: '5eee77717926'
+i18n_source: '4459c39b5827'
 ---
 
 Lakeraは、言語モデルで作られたアプリケーションを守ります。Guardという製品はユーザーとモデルの間に入り、指示の上書き、機密の抜き取り、悪意あるコンテンツの注入を狙うプロンプトを調べ、出力に漏えいや有害な内容がないかも確認します。開発者はAPI呼び出しで組み込めます。

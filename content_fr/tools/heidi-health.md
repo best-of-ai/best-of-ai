@@ -5,6 +5,7 @@ subtitle: 'Scribe médical par IA qui transforme les consultations en notes clin
 slug: 'heidi-health'
 description: 'Heidi Health écoute une consultation clinique et rédige la note ensuite, mise en forme pour coller aux modèles et à la spécialité du clinicien. Il produit aussi des lettres d''adressage, des résumés patient et des documents de suivi.'
 website: 'https://www.heidihealth.com'
+company: 'heidi-health'
 logo_url: ''
 category: 'healthcare'
 category_name: 'Santé'
@@ -21,7 +22,7 @@ alternatives:
   - ambience-healthcare
 date: '2026-02-10'
 tags: [healthcare, medical, health, wellness, clinical, diagnosis, patient, ehr, telemedicine, templates]
-i18n_source: '6055803154d3'
+i18n_source: '3ebf1e1df412'
 ---
 Heidi est un scribe IA pour les cliniciens. Pendant une visite, avec le consentement du patient, il enregistre et transcrit la conversation, puis génère une note dans la structure que le clinicien préfère, comme SOAP ou un modèle de spécialité. Le clinicien relit et édite avant de l'enregistrer dans le dossier.
 

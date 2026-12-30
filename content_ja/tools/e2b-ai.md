@@ -5,6 +5,7 @@ subtitle: 'AIエージェント向けの、オープンソースのサンドボ�
 slug: 'e2b-ai'
 description: 'E2Bは、AIエージェントがコードを動かすための、安全なサンドボックス型クラウド環境です。AIアシスタントはSDKで制御し、信頼できないコードを起動の速い隔離コンテナで実行します。'
 website: 'https://e2b.dev'
+company: 'e2b'
 logo_url: ''
 category: 'ai-agents'
 category_name: 'AIエージェント'
@@ -16,9 +17,12 @@ alternatives:
   - daytona
   - browserbase
   - cloudflare-kitesurf
+  - glasshand
+  - volcano-kong
+  - createos-sandbox
 date: '2025-09-21'
 tags: [ai_agent, automation, autonomous, ai_assistants, agents, multi_agent, task_automation, orchestration, agentic, cloud_based, secure]
-i18n_source: '40ae218774d2'
+i18n_source: '5692d9edc287'
 ---
 
 E2Bは、AIエージェントに安全なコンピュータを渡します。言語モデルがコードを書いたとき、それをサーバー上で直接動かすのは危険です。E2Bはクラウドに隔離されたサンドボックスを作り、コードを実行し、出力とファイルを返して終了します。起動は、エージェントのループの中で使えるほど速いです。

@@ -12,10 +12,10 @@ install: 'See the repository README for setup instructions.'
 price: 'Free'
 open_source: true
 license: 'MIT'
-stars: 1688
-stars_this_week: 0
-stars_updated: '2026-11-08'
-rank: 4
+stars: 2025
+stars_this_week: 50
+stars_updated: '2026-12-26'
+rank: 5
 date: '2026-11-08'
 tags: [website, reverse-engineering, rebuild, verification]
 ---

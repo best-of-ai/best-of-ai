@@ -5,6 +5,7 @@ subtitle: '投資家、バンカー、ディールチーム向けのAIリサー�
 slug: 'hebbia'
 description: 'Hebbiaは、金融の専門家向けのAIプラットフォームです。Matrixは提出書類と金融データにまたがり、多くの文書と企業を一度に分析し、MaxはディールチームのAIアナリストとして動きます。'
 website: 'https://www.hebbia.com'
+company: 'hebbia-ai'
 logo_url: ''
 category: 'finance'
 category_name: 'ファイナンス'
@@ -16,7 +17,7 @@ alternatives:
   - rogo-ai
 date: '2026-11-08'
 tags: [finance, business, analytics, accounting, investment, financial_planning, budgeting, fintech, reporting, collaboration, powerful]
-i18n_source: '95f3ff10acea'
+i18n_source: 'ef588c39f2d5'
 ---
 
 Hebbiaは、答えが何百もの文書の中にある仕事向けです。投資家、バンカー、弁護士、コンサルタントが、各ファイルを手で読む代わりに、提出書類、契約、金融データから情報を抜き出して比べます。

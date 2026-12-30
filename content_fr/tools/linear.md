@@ -20,9 +20,10 @@ alternatives:
   - monday
   - trello
   - notion
+  - layerpx
 date: '2025-09-21'
 tags: [project_management, productivity, team, collaboration, planning, tasks, milestones, tracking, agile, fast]
-i18n_source: '855f139214f0'
+i18n_source: '7e0f8972fecc'
 ---
 Linear est un outil de gestion de projet visé vers les équipes produit et ingénierie. Son idée est que l'outil doit s'effacer : les pages se chargent tout de suite, presque tout se fait au clavier, et le modèle de données a un avis sur la façon dont le logiciel se construit. Le travail est suivi en issues, regroupées en cycles (des sprints bornés dans le temps), projets et initiatives, avec des feuilles de route par-dessus pour la vue longue. Beaucoup d'équipes y passent depuis Jira parce qu'il y a bien moins de configuration à maintenir.
 

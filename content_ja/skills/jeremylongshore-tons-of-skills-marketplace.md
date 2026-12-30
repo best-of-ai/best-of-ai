@@ -12,12 +12,12 @@ install: 'Run /plugin marketplace add jeremylongshore/claude-code-plugins, or pn
 price: 'Free'
 open_source: true
 license: 'MIT'
-stars: 2907
-stars_this_week: 0
-stars_updated: '2026-11-08'
+stars: 3011
+stars_this_week: 12
+stars_updated: '2026-12-26'
 rank: 5
 date: '2026-11-08'
 tags: [marketplace, package-manager, ccpi, catalog]
-i18n_source: '6d0b03b67411'
+i18n_source: 'd1487b44e6c9'
 ---
 

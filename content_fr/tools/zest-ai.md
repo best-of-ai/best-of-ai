@@ -5,6 +5,7 @@ subtitle: 'Plateforme de souscription de crédit avec IA pour les prêteurs'
 slug: 'zest-ai'
 description: "Zest AI construit des modèles de souscription en machine learning pour que banques et coopératives de crédit décident plus vite des prêts. Sa plateforme explique chaque score automatisé en langage clair, ce qui aide face aux exigences réglementaires."
 website: 'https://www.zest.ai'
+company: 'zest-ai'
 logo_url: ''
 category: 'fintech'
 category_name: 'FinTech'
@@ -18,7 +19,7 @@ alternatives:
   - personetics
 date: '2025-09-21'
 tags: [machine_learning, model_based, fast, ai_powered, intelligent, platform, tool, service]
-i18n_source: '604583a31026'
+i18n_source: '5c5ed3758aae'
 ---
 
 Zest AI aide les prêteurs à accepter plus d'emprunteurs en sécurité. Ses modèles utilisent de nombreuses variables pour estimer le risque de crédit, avec l'objectif d'inclure des personnes que des dossiers de crédit minces excluraient, tout en tenant les pertes. Les prêteurs déploient les modèles dans leurs propres flux de décision.

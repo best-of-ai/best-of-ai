@@ -5,6 +5,7 @@ subtitle: 'In-Memory-Datenbank für Caching und Vektorsuche'
 slug: 'redis'
 description: 'Redis ist ein In-Memory-Datenspeicher für Caching, Warteschlangen, Sitzungen und Echtzeitfunktionen. Er unterstützt außerdem Vektorsuche, JSON und semantisches Caching und wird deshalb in KI-Anwendungen für schnelle Abfragen eingesetzt.'
 website: 'https://redis.io'
+company: 'redis-inc'
 logo_url: ''
 category: 'devtools'
 category_name: 'Entwicklerwerkzeuge'
@@ -19,7 +20,7 @@ alternatives:
   - elasticsearch
 date: '2026-11-05'
 tags: [developer_tools, code_generation, infrastructure, deployment, development, devops, ci_cd, cloud, api, collaboration, fast]
-i18n_source: '294da6bd62ae'
+i18n_source: 'f843ce475d87'
 ---
 Redis speichert Daten im Arbeitsspeicher und ermöglicht dadurch sehr schnelle Lese- und Schreibzugriffe. Entwickler nutzen es als Cache vor einer langsameren Datenbank, als Sitzungsspeicher für angemeldete Nutzer, als Nachrichtenwarteschlange sowie für Ranglisten, Ratenbegrenzungen und Zähler. Datentypen wie Listen, Mengen, sortierte Mengen, Hashes und Streams erleichtern die Umsetzung dieser Muster mit einfachen Befehlen. Redis ist eine der am häufigsten eingesetzten Infrastrukturkomponenten im Web.
 

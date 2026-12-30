@@ -6,6 +6,7 @@ slug: railway-app
 description: Railway ist eine auf einfache Bedienung ausgelegte Bereitstellungsplattform. Entwickler:innen veröffentlichen Web-Apps, Datenbanken und Worker aus einem Repository ohne DevOps-Aufwand; ein
   KI-Assistent hilft bei der Konfiguration.
 website: https://railway.app
+company: railway
 logo_url: ''
 category: devtools
 category_name: Entwicklertools
@@ -18,6 +19,8 @@ alternatives:
 - heroku
 - vercel-ai-platform
 - netlify-ai
+- spacefast
+- volcano-kong
 date: '2025-09-21'
 tags:
 - developer_tools
@@ -32,7 +35,7 @@ tags:
 - machine_learning
 - nlp
 - model_based
-i18n_source: '786d62415cca'
+i18n_source: 'a5a176000c6a'
 ---
 
 Railway macht Hosting einfach. Entwickler:innen verbinden ein GitHub-Repository; Railway erkennt die Programmiersprache, erstellt die App und führt sie aus. Datenbanken wie Postgres, Redis und MySQL lassen sich mit einem Klick hinzufügen. Umgebungen, Variablen und Netzwerk werden auf einer visuellen Leinwand verwaltet.

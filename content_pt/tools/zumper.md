@@ -28,7 +28,7 @@ tags:
 - mortgage
 - valuation
 - market_data
-i18n_source: 91f57c36d3b5
+i18n_source: '91f57c36d3b5'
 ---
 Zumper lista imóveis para alugar com fotos, preços e informações sobre os bairros. Locatários filtram por preço, número de quartos, aceitação de animais de estimação e tempo de deslocamento, salvam pesquisas e enviam mensagens a proprietários. Uma candidatura universal e ferramentas de triagem aceleram o processo.
 

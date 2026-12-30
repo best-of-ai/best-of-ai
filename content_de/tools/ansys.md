@@ -6,6 +6,7 @@ slug: ansys
 description: Ansys entwickelt Simulationssoftware, mit der Ingenieure Entwürfe virtuell testen, bevor sie gebaut werden. Das
   Angebot umfasst Struktur-, Strömungs-, Wärme- und elektromagnetische Analysen.
 website: https://www.ansys.com
+company: synopsys
 logo_url: ''
 category: manufacturing
 category_name: Manufacturing
@@ -25,7 +26,7 @@ tags:
 - solution
 - saas
 - online
-i18n_source: '4bc2abf2d66f'
+i18n_source: 'a6a56c67bce0'
 ---
 
 Ingenieure richten ein Modell ein, legen Belastungen und Randbedingungen fest und führen die Berechnung aus, um Spannung, Luftströmung, Wärme oder elektromagnetisches Verhalten zu untersuchen. Funktionen für maschinelles Lernen beschleunigen manche Analysen. Ansys wird häufig in Luft- und Raumfahrt, Automobilindustrie, Energiewirtschaft und Elektronik eingesetzt.

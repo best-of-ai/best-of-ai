@@ -19,9 +19,10 @@ alternatives:
   - github-copilot
   - bito-ai
   - codiga
+  - openqodex
 date: '2025-09-21'
 tags: [code_generation, developer_tools, productivity, coding, programming, autocomplete, debugging, refactoring, ide, collaboration, integrations, secure]
-i18n_source: '9600597ac0f1'
+i18n_source: '4b5cd1981276'
 ---
 
 CodeRabbit atua como primeiro revisor. Quando um desenvolvedor abre um pull request, a ferramenta lê o diff e o código ao redor, redige um resumo das alterações e comenta possíveis bugs, testes ausentes, questões de segurança e estilo. Desenvolvedores podem responder aos comentários e pedir explicações ou correções, transformando a revisão em uma conversa.

@@ -33,7 +33,7 @@ tags:
 - mobile_app
 - image_based
 - model_based
-i18n_source: e21e10855f40
+i18n_source: 'e21e10855f40'
 ---
 
 SketchUp é conhecido por ser fácil de aprender. Sua ideia central é empurrar e puxar formas planas para criar objetos tridimensionais, permitindo esboçar rapidamente um edifício, cômodo ou móvel. Arquitetos o usam em projetos iniciais, designers de interiores em layouts e profissionais de construção e marcenaria em planejamento e desenhos de oficina. 3D Warehouse oferece uma enorme biblioteca de modelos gratuitos de móveis, acessórios e componentes de construção.

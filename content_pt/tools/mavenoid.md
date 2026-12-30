@@ -31,7 +31,7 @@ tags:
 - live_chat
 - service
 - resolution
-i18n_source: 2c0146cd2f00
+i18n_source: '2c0146cd2f00'
 ---
 
 Mavenoid se concentra em produtos cuja instalação ou conserto costuma ser difícil. Em vez de consultar um manual extenso ou esperar na linha telefônica, clientes usam um guia interativo que faz perguntas, identifica o problema e apresenta instruções com imagens e vídeos. Se o guia não resolver, encaminha o caso ao suporte com as informações já coletadas.

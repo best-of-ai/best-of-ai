@@ -5,6 +5,7 @@ subtitle: "Place de marché de crédit avec IA pour les prêts personnels et les
 slug: 'upstart'
 description: "Upstart est une place de marché de crédit qui utilise le machine learning pour évaluer les emprunteurs avec des facteurs au-delà du score de crédit, comme les études et l'historique d'emploi. Des banques et des credit unions utilisent sa plateforme pour proposer des prêts personnels et d'autres produits."
 website: 'https://www.upstart.com'
+company: 'upstart'
 logo_url: ''
 category: 'fintech'
 category_name: 'FinTech'
@@ -17,7 +18,7 @@ alternatives:
   - finastra
 date: '2026-11-05'
 tags: [machine_learning, model_based, ai_powered, intelligent, platform, tool, service, solution]
-i18n_source: '782835fbe425'
+i18n_source: '16f5f762699c'
 ---
 
 Upstart s'est donné pour but d'améliorer la façon dont les prêteurs décident qui obtient du crédit. Ses modèles utilisent beaucoup de variables, dont les études, l'historique d'emploi et les données de crédit, pour prédire la probabilité qu'un emprunteur rembourse, dans le but d'accepter plus de personnes à des taux plus bas que les scores traditionnels seuls. Les emprunteurs candidatent en ligne, reçoivent souvent une décision rapidement, et les prêts sont financés par des banques et des credit unions partenaires.

@@ -19,6 +19,7 @@ alternatives:
   - smolagents
   - langchain
   - llamaindex
+  - zots
 date: '2025-09-21'
 tags: [ai_agent, automation, autonomous, ai_assistants, agents, multi_agent, task_automation, orchestration, agentic, open_source, enterprise, community_driven]
 ---

@@ -19,6 +19,7 @@ alternatives:
 - bigquery
 - motherduck
 - dbt-cloud
+- altertable
 date: '2026-06-15'
 tags:
 - data_analysis
@@ -33,7 +34,7 @@ tags:
 - collaboration
 - cloud_based
 - machine_learning
-i18n_source: 46b5b0110825
+i18n_source: 'ede12351c734'
 ---
 
 Snowflake foi pioneira no data warehouse em nuvem baseado nessa separação. Empresas carregam dados, executam consultas SQL com capacidade de computação elástica e compartilham conjuntos de dados com parceiros com segurança. Funciona nas principais nuvens, e equipes de analistas e engenheiros a usam como base central de dados.

@@ -4,6 +4,7 @@ name: 'Letta'
 slug: 'letta'
 description: 'Lettaは、長期記憶を持つステートフルなAIエージェントを作るためのオープンソースのフレームワークです。開発者は、長いやり取りの中でユーザーや文脈を覚え、外部ツールを使うエージェントを作るのに使います。'
 website: 'https://letta.com'
+company: 'letta'
 logo_url: ''
 category: 'ai-agents'
 category_name: 'AIエージェント'
@@ -18,7 +19,7 @@ alternatives:
   - smolagents
 date: '2026-06-15'
 tags: [ai_agent, automation, autonomous, ai_assistants, agents, multi_agent, task_automation, orchestration, agentic, open_source, integrations, community_driven]
-i18n_source: '23191feaf5d9'
+i18n_source: 'ae2faace979b'
 ---
 
 Lettaは、OSがメモリを管理するようにエージェントの記憶を管理することを提案した研究プロジェクトMemGPTから生まれました。Lettaのエージェントは、常に見えているコアメモリと、読み書きできる外部ストアを持ちます。そのため、モデルのコンテキスト長をはるかに超える会話をまたいで、情報を保てます。

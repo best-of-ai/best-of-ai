@@ -14,9 +14,10 @@ rank: 5
 alternatives:
   - yoodli
   - quantified-ai
+  - oraton
 date: '2026-11-05'
 tags: [career, hr, recruitment, jobs, employment, job_search, resume, interview, hiring]
-i18n_source: 'ca00f38e825e'
+i18n_source: '68606a4282b9'
 ---
 Poisedは、オンライン会議向けのコミュニケーションコーチです。通話中、アプリは利用者の端末の上で非公開に動き、話し方を追いかけて、ゆっくり話す、フィラーワードを減らすといった案内をリアルタイムで出します。通話の後は、要約と時間の経過による変化を見られます。
 

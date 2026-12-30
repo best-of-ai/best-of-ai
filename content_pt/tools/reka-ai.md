@@ -34,7 +34,7 @@ tags:
 - multimodal
 - enterprise
 - image_based
-i18n_source: f174d0eb04f7
+i18n_source: 'f174d0eb04f7'
 ---
 
 Reka é um laboratório de pesquisa e empresa fundado por pesquisadores da DeepMind, Google e Meta. Treina modelos do zero que recebem entradas variadas, permitindo fazer perguntas sobre um vídeo ou combinar áudio e texto. Os modelos Flash e Edge são menores e mais rápidos; Core é o maior.

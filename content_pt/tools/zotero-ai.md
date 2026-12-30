@@ -34,7 +34,7 @@ tags:
 - open_source
 - free_tier
 - community_driven
-i18n_source: 33ef878a8799
+i18n_source: '33ef878a8799'
 ---
 Zotero salva referências com um clique. Uma extensão do navegador captura artigos e páginas web junto com os dados de citação e o PDF, e a biblioteca organiza os itens em coleções com etiquetas e notas. Plugins para Word e Google Docs inserem citações em milhares de estilos.
 

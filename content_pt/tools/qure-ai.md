@@ -5,6 +5,7 @@ subtitle: "IA para interpretação de radiografias de tórax e tomografias da ca
 slug: 'qure-ai'
 description: "Qure.ai desenvolve software de aprendizagem profunda que sinaliza achados em radiografias de tórax e tomografias da cabeça, incluindo tuberculose, nódulos pulmonares e hemorragias cerebrais. É implantado em hospitais e programas de rastreamento em muitos países."
 website: 'https://www.qure.ai'
+company: 'qure-ai'
 logo_url: ''
 category: 'medical-imaging'
 category_name: "Diagnóstico por imagem"
@@ -19,7 +20,7 @@ alternatives:
   - arterys
 date: '2026-11-05'
 tags: [machine_learning, ai_powered, intelligent, platform, tool, service, solution, saas]
-i18n_source: '0b9d1cd0591f'
+i18n_source: '82105dc823e7'
 ---
 
 Qure.ai cria ferramentas de IA para radiologia. Seu software analisa imagens médicas e destaca anomalias suspeitas, como sinais de tuberculose ou pneumonia em radiografias de tórax ou hemorragias em tomografias da cabeça. O software retorna uma imagem anotada e um breve resumo para que radiologistas e profissionais clínicos possam priorizar casos urgentes.

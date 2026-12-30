@@ -5,6 +5,7 @@ subtitle: 'Product analytics for tracking user events and funnels'
 slug: 'mixpanel'
 description: 'Mixpanel is a product analytics platform that tracks what people do in an app or website and shows funnels, retention, and cohorts. It also offers session replay, experiments, and an AI assistant for exploring data.'
 website: 'https://mixpanel.com'
+company: 'mixpanel'
 logo_url: ''
 category: 'data'
 category_name: 'Data'
@@ -17,6 +18,7 @@ alternatives:
   - heap
   - hotjar-ai
   - glassbox
+  - altertable
 date: '2026-11-05'
 tags: [data_analysis, analytics, business, insights, visualization, data_science, reporting, dashboards, sql]
 ---

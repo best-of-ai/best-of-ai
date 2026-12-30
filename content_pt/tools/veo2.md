@@ -35,7 +35,7 @@ tags:
 - integrations
 - voice_enabled
 - model_based
-i18n_source: 5d81a5a85b92
+i18n_source: '5d81a5a85b92'
 ---
 Veo 2 gerava clipes curtos em alta resolução a partir de instruções de texto ou imagem. Destacava-se por compreender a linguagem cinematográfica, como escolhas de lentes e movimentos de câmera, e por produzir uma física plausível, com menos distorções estranhas.
 

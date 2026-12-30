@@ -17,9 +17,10 @@ alternatives:
   - copyleaks-ai
   - turnitin-ai
   - ai-aware
+  - lenz
 date: '2025-09-21'
 tags: [writing, text_generation, productivity, content, editing, grammar, paraphrasing, ai_writing, drafting, model_based]
-i18n_source: '30a930fd378a'
+i18n_source: 'bc64042ccc77'
 ---
 Originality.ai richtet sich an Auftraggeber und Verlage, die prüfen möchten, ob ein Text von KI geschrieben wurde. Nutzer fügen Text ein oder prüfen eine URL. Das Werkzeug gibt einen Wert zur geschätzten Wahrscheinlichkeit aus, dass Modelle wie ChatGPT, Claude oder Gemini den Text erstellt haben, und gleicht ihn auf Plagiate mit Webquellen ab. Content-Teams, SEO-Agenturen und Käufer von Websites prüfen damit eingereichte Arbeit.
 

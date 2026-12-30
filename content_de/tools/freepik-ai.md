@@ -21,6 +21,7 @@ alternatives:
 - ideogram
 - flux
 - krea-ai
+- fetra-ai
 date: '2025-09-21'
 tags:
 - image_generation
@@ -35,7 +36,7 @@ tags:
 - real_time
 - free_tier
 - image_based
-i18n_source: 'a713e4cc0af0'
+i18n_source: '3059c7a1a653'
 ---
 
 Freepik begann als Stockbibliothek für Vektorgrafiken, Fotos und Symbole und war vielen Designern bereits bekannt. Inzwischen wurde eine vollständige KI-Suite ergänzt. Der Bildgenerator erstellt Bilder anhand von Text-Prompts. Werkzeuge zum Bearbeiten, Hochskalieren, Retuschieren und Erweitern ermöglichen die Weiterbearbeitung. Funktionen für Videoerstellung und Animation verwandeln Standbilder oder Prompts in kurze Clips. Ein Arbeitsbereich organisiert Projekte und verbindet verschiedene Werkzeuge.

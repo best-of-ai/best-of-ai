@@ -35,7 +35,7 @@ tags:
 - real_time
 - collaboration
 - integrations
-i18n_source: 238e46607211
+i18n_source: '238e46607211'
 ---
 Zed foi criado para ser rápido. Seu editor, escrito em Rust, inicia rapidamente e continua responsivo em projetos grandes; a edição multiplayer permite que várias pessoas trabalhem no mesmo arquivo com voz e chat.
 

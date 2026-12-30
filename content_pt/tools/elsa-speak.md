@@ -7,6 +7,7 @@ description: O ELSA Speak ajuda falantes não nativos a melhorar a pronúncia, a
   e a confiança em inglês. Oferece feedback instantâneo sobre a pronúncia das palavras,
   além de um tutor de IA bilíngue e cenários de simulação.
 website: https://elsaspeak.com
+company: elsa-speak
 logo_url: ''
 category: language-learning
 category_name: Aprendizado de idiomas
@@ -29,7 +30,7 @@ tags:
 - immersion
 - mobile_app
 - fast
-i18n_source: 'f89f5cf5da05'
+i18n_source: '6f528917cea5'
 ---
 
 O ELSA Speak se concentra na fala em inglês. Você fala no aplicativo, que analisa sua pronúncia e indica quais sons precisam de atenção. Uma trilha de aprendizagem personalizada define lições com base nas suas dificuldades, e o acompanhamento de progresso mostra sua evolução ao longo do tempo.

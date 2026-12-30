@@ -35,7 +35,7 @@ tags:
 - dashboards
 - sql
 - cloud_based
-i18n_source: 1a2731c4b944
+i18n_source: '1a2731c4b944'
 ---
 
 ThoughtSpot desenvolveu seu produto em torno da busca. Em vez de montar relatórios arrastando campos, usuários empresariais digitam uma pergunta, como vendas por região no último trimestre, e ThoughtSpot gera o gráfico adequado a partir do data warehouse conectado. Também é possível detalhar os dados e refinar a consulta. Isso facilita o uso por pessoas sem função de analista e reduz a fila de solicitações às equipes de dados.

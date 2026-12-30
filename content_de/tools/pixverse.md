@@ -18,9 +18,10 @@ alternatives:
   - runway-gen3
   - vidu
   - wan-video
+  - seedance-io
 date: '2025-01-01'
 tags: [video_generation, creative, text_to_video, animation, production, ai_video, generative, short_form, clips, collaboration, image_based]
-i18n_source: '1e3091ace510'
+i18n_source: '38d9eabe8bbc'
 ---
 
 PixVerse verwandelt Prompts und Bilder in Videos. Nutzer beschreiben eine Szene oder laden ein Bild hoch, wählen einen Stil und erhalten einen Clip. Vorlagen und Effekte unterstützen Social-Media-Inhalte; Figurenkonsistenz und Lippensynchronisierung helfen beim Erzählen.

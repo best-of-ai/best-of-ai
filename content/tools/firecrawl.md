@@ -4,6 +4,7 @@ name: 'Firecrawl'
 slug: 'firecrawl'
 description: 'Firecrawl is a web scraping API that crawls entire websites and converts the content to clean Markdown or structured data for use in AI applications. Developers use it to feed web content into retrieval pipelines and agents.'
 website: 'https://firecrawl.dev'
+company: 'firecrawl'
 logo_url: ''
 category: 'devtools'
 category_name: 'DevTools'
@@ -17,6 +18,9 @@ alternatives:
   - diffbot
   - tavily
   - browserbase
+  - glasshand
+  - tabstack
+  - ateve
 date: '2026-06-15'
 tags: [developer_tools, code_generation, infrastructure, deployment, development, devops, ci_cd, cloud, api, api_available, model_based]
 ---

@@ -22,6 +22,7 @@ alternatives:
 - guru
 - confluence-ai
 - claude-docs
+- layerpx
 date: '2025-01-01'
 tags:
 - knowledge_base
@@ -34,7 +35,7 @@ tags:
 - search
 - retrieval
 - collaboration
-i18n_source: ead5cd08622a
+i18n_source: '406c644fb490'
 ---
 
 Notion é um espaço de trabalho para anotações, documentos, wikis e bancos de dados; Notion AI funciona dentro dele, em vez de ficar em uma janela de chat separada. Selecione um parágrafo e peça para deixar a redação mais concisa, resumir uma página longa, traduzir uma seção ou transformar anotações preliminares em um documento bem organizado. A ferramenta também pode preencher propriedades de bancos de dados, como marcar cada linha com uma categoria ou extrair tarefas de atas de reunião, reduzindo bastante o trabalho manual em espaços movimentados.

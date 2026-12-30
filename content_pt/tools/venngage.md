@@ -35,7 +35,7 @@ tags:
 - collaboration
 - image_based
 - powerful
-i18n_source: ba418a40c894
+i18n_source: 'ba418a40c894'
 ---
 Venngage atende quem precisa comunicar informações visualmente. Os usuários começam com milhares de modelos de infográficos, relatórios, panfletos, apresentações e peças para redes sociais, substituem o conteúdo e personalizam cores, ícones e gráficos. É possível importar dados para gerar gráficos, e a ferramenta inclui mapas e diagramas para explicar processos e comparações.
 

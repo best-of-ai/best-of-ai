@@ -12,12 +12,12 @@ install: 'Install as a Claude Code plugin, or copy the files into your agent''s 
 price: 'Free'
 open_source: true
 license: 'GPL-3.0'
-stars: 2099
-stars_this_week: 0
-stars_updated: '2026-11-08'
+stars: 3755
+stars_this_week: 247
+stars_updated: '2026-12-26'
 rank: 5
 date: '2026-11-08'
 tags: [kotlin, compose, android, jvm]
-i18n_source: 'a9b1dbc43fec'
+i18n_source: 'ce0aaca427c3'
 ---
 

@@ -5,6 +5,7 @@ subtitle: '科学文献と発見のためのAI研究エージェント'
 slug: 'futurehouse'
 description: 'FutureHouseは、科学向けのAIエージェントを作る非営利の研究所です。Crow、Falcon、Owlなどのエージェントが文献の検索とレビューを支え、Robinという仕組みはエージェントをつないで治療候補を提案し、研究所で検証しました。'
 website: 'https://www.futurehouse.org'
+company: 'futurehouse'
 logo_url: ''
 category: 'research-tools'
 category_name: 'リサーチ'
@@ -19,7 +20,7 @@ alternatives:
   - clawsgo-science
 date: '2026-11-05'
 tags: [research, analytics, academic, studies, investigation, literature_review, citations, discovery, synthesis]
-i18n_source: 'f88c4612afa4'
+i18n_source: '12089858244f'
 ---
 
 FutureHouseは科学研究の自動化に取り組んでいます。研究所は、研究文献を読み、その内容について推論する言語モデルのエージェントを作り、一部を科学者が使えるプラットフォームで公開しています。Crowは論文の出典付きで質問に答え、Falconはより深い文献レビューを行い、Owlはそのテーマがすでに研究されているかの確認を助けます。

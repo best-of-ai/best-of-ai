@@ -5,6 +5,7 @@ subtitle: 'Software 3D de Maxon, muy usado en motion graphics'
 slug: 'cinema-4d'
 description: 'Cinema 4D es el software de modelado, animación y renderizado 3D de Maxon, popular entre diseñadores de movimiento y artistas de efectos visuales. Se conoce por una interfaz accesible y por su estrecha integración con After Effects y otras herramientas.'
 website: 'https://www.maxon.net/en/cinema-4d'
+company: 'maxon'
 logo_url: ''
 category: '3d'
 category_name: '3D'
@@ -18,7 +19,7 @@ alternatives:
   - after-effects
 date: '2026-11-05'
 tags: [3d, design, creative, modeling, rendering, visualization, 3d_art, digital_art, sculpting, model_based]
-i18n_source: '32860dcaf48a'
+i18n_source: 'c58ab8da95dc'
 ---
 
 Cinema 4D es un pilar de los motion graphics. Los artistas lo usan para modelar objetos, animarlos y renderizar imágenes y vídeo para secuencias de títulos, imágenes de producto, gráficos de televisión y publicidad. Se valora porque es más fácil de aprender que muchos programas 3D, con una interfaz lógica, herramientas procedurales sólidas y un rendimiento fiable, lo que lo ha hecho popular entre diseñadores que necesitan 3D sin una larga curva de aprendizaje.

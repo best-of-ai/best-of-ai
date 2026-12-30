@@ -34,7 +34,7 @@ tags:
 - customizable
 - cloud_based
 - image_based
-i18n_source: df69109f5e96
+i18n_source: 'df69109f5e96'
 ---
 
 Tensor.Art permite criar imagens sem ter uma GPU. Usuários escolhem modelos e LoRAs treinados pela comunidade, escrevem um prompt e geram imagens, muitas vezes em estilos que vão de anime a realismo. Fluxos de trabalho podem ser remixados, e resultados compartilhados em uma galeria.

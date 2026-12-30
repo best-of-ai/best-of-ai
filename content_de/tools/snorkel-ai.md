@@ -5,6 +5,7 @@ subtitle: 'Programmierbare Datenbeschriftung und Entwicklungsplattform'
 slug: 'snorkel-ai'
 description: 'Snorkel AI erstellt Trainings- und Bewertungsdaten mit Labeling-Funktionen und Expertenprüfung, statt jedes Beispiel manuell zu kennzeichnen.'
 website: 'https://snorkel.ai'
+company: 'snorkel-ai'
 logo_url: ''
 category: 'data-labeling'
 category_name: 'Datenbeschriftung'
@@ -19,7 +20,7 @@ alternatives:
   - surge-ai
 date: '2026-11-05'
 tags: [collaboration, training, ai_powered, intelligent, platform, tool, service, solution]
-i18n_source: '93f405d26ce6'
+i18n_source: '755279b9bfa1'
 ---
 Snorkel entstand aus einem akademischen Projekt mit der Frage, ob Menschen Daten programmatisch beschriften können. Statt Tausende Beispiele einzeln zu markieren, verfasst ein Fachexperte Labeling-Funktionen – Regeln, Muster oder Modellaufrufe, die über eine Kennzeichnung abstimmen. Snorkel kombiniert die unvollkommenen Ergebnisse zu Trainingslabels. Diese Technik heißt Weak Supervision.
 

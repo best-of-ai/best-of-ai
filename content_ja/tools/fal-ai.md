@@ -5,6 +5,7 @@ subtitle: '画像と動画の生成向けの、速いAI推論API'
 slug: 'fal-ai'
 description: 'fal.aiは、生成メディアのモデル、特に画像と動画を、サーバーレスGPU上のAPIで動かす推論プラットフォームです。FluxやStable Diffusionのようなモデルの低遅延に重点を置いています。'
 website: 'https://fal.ai'
+company: 'fal-ai'
 logo_url: ''
 category: 'devtools'
 category_name: '開発者向け'
@@ -20,7 +21,7 @@ alternatives:
   - cloudflare-workers-ai
 date: '2025-06-15'
 tags: [developer_tools, code_generation, infrastructure, deployment, development, devops, ci_cd, cloud, api, open_source, api_available, image_based]
-i18n_source: '8e2cde5a5a53'
+i18n_source: '9f759573bfe7'
 ---
 
 fal.aiを使うと、開発者はGPUを自分で管理せずに、生成メディアのモデルを速く使えます。チームは、画像、動画、音声、3D素材を作るモデルのAPIを呼び出し、インフラ、スケール、最適化はfalが担当します。速さがいちばんの売りで、生成のたびに利用者が待つアプリではそれが重要です。

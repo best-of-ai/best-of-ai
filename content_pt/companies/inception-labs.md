@@ -12,6 +12,6 @@ founders:
   - 'Stefano Ermon'
 ai_native: true
 date: '2026-09-18'
-rank: 4
-i18n_source: 'cb38ec14f5d3'
+rank: 5
+i18n_source: '7d8495ddb781'
 ---

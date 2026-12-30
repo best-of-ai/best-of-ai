@@ -5,6 +5,7 @@ subtitle: 'データの選別とラベル品質のAIプラットフォーム'
 slug: 'cleanlab'
 description: 'Cleanlabは、学習用データセットのラベル誤り、外れ値、データ品質の問題を見つける、データ中心のAIプラットフォームです。チームがより良いデータを選べるようにし、言語モデルの応答の信頼性を上げるツールもあります。'
 website: 'https://cleanlab.ai'
+company: 'cleanlab'
 logo_url: ''
 category: 'data'
 category_name: 'データ'
@@ -18,9 +19,10 @@ alternatives:
   - cvat
   - evidently-ai
   - giskard
+  - kalanos-grader
 date: '2025-06-15'
 tags: [data_analysis, analytics, business, insights, visualization, data_science, reporting, dashboards, sql, collaboration, training, model_based]
-i18n_source: '9ccef5f52a04'
+i18n_source: '9a732cfad54e'
 ---
 
 Cleanlabは、モデルの質はデータの質による、という考えから始まります。実際のデータセットには誤りがあります。ラベルの違う画像、重複した例、外れ値です。Cleanlabのオープンソースのライブラリは、統計的な手法とモデルの予測で、間違っている可能性が高い例を見つけるので、チームは全部を見直さずにそれらを直せます。

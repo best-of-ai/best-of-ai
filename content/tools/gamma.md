@@ -21,6 +21,7 @@ alternatives:
   - canva
   - slidesai
   - claude-slides
+  - playyy
 date: '2025-09-21'
 tags: [presentation, productivity, design, slides, communication, pitch_deck, storytelling, visual, templates, image_based, fast]
 ---

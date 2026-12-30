@@ -37,7 +37,7 @@ tags:
 - knowledge
 - retrieval
 - fast
-i18n_source: 6507e15a5337
+i18n_source: '6507e15a5337'
 ---
 
 Phind foi criado para programadores com perguntas que mecanismos de busca comuns não respondiam bem. Um desenvolvedor podia perguntar como corrigir um erro, comparar bibliotecas ou escrever uma função; Phind pesquisava a web e a documentação e então redigia uma resposta com trechos de código e links para as fontes. Usava modelos próprios voltados a programação e, mais tarde, ofereceu uma extensão para IDE e uma interface de chat para perguntas de acompanhamento. Era popular como alternativa gratuita a chatbots gerais.

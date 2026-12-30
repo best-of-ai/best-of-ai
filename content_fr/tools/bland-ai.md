@@ -5,6 +5,7 @@ subtitle: "Agents téléphoniques IA pour les appels entrants et sortants"
 slug: 'bland-ai'
 description: "Bland construit des agents téléphoniques IA pour les entreprises qui prennent et passent des appels de support, de vente et de prise de rendez-vous. Les développeurs conçoivent les parcours d'appel avec Conversational Pathways, et l'agent peut transférer vers un humain si besoin."
 website: 'https://www.bland.ai'
+company: 'bland-ai'
 logo_url: ''
 category: 'customer-support'
 category_name: 'Support client'
@@ -17,9 +18,10 @@ alternatives:
   - yellow-ai
   - kore-ai
   - sierra-ai
+  - call-e
 date: '2026-11-05'
 tags: [customer_support, chatbot, business, help_desk, support, ticketing, live_chat, service, resolution, enterprise]
-i18n_source: 'c6aac2fd2e02'
+i18n_source: 'c8e3cf80920b'
 ---
 
 Bland fournit des agents vocaux qui parlent sur de vrais appels téléphoniques. Les entreprises s'en servent pour répondre aux appels entrants, appeler des leads, confirmer des rendez-vous et mener des enquêtes, en remplaçant ou en complétant le personnel des centres d'appels. Les agents parlent naturellement, gèrent les interruptions et peuvent travailler en continu.

@@ -31,7 +31,7 @@ tags:
 - study
 - assessment
 - e_learning
-i18n_source: 9fbce3831cc2
+i18n_source: '9fbce3831cc2'
 ---
 
 Photomath facilita superar dificuldades em matemática. Você aponta a câmera do celular para um problema impresso ou escrito à mão, e o aplicativo o reconhece e mostra a resposta com as etapas de resolução. Abrange aritmética, álgebra, geometria, trigonometria e cálculo e explica o raciocínio de cada etapa, para que estudantes aprendam o método em vez de apenas copiar a resposta.

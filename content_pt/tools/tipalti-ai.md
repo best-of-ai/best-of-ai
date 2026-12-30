@@ -31,7 +31,7 @@ tags:
 - budgeting
 - fintech
 - reporting
-i18n_source: e9a7040187b2
+i18n_source: 'e9a7040187b2'
 ---
 
 Tipalti automatiza contas a pagar em empresas em crescimento. Fornecedores e parceiros se cadastram em um portal que coleta formulários fiscais e dados de pagamento; faturas são capturadas e aprovadas; e Tipalti paga em moeda e método locais em vários países.

@@ -17,9 +17,10 @@ alternatives:
   - papercup
   - heygen
   - elevenlabs
+  - dubsync
 date: '2026-11-05'
 tags: [voice_enabled, ai_powered, intelligent, platform, tool, service, solution, saas]
-i18n_source: '4a623daf2199'
+i18n_source: '2630dc4b0ffa'
 ---
 
 Rask AI simplifie la localisation vidéo. On envoie une vidéo ou un lien, et l'outil transcrit la parole, la traduit dans l'une de nombreuses langues, et produit une nouvelle piste audio avec une voix synthétique. Des outils d'édition permettent de corriger la transcription et la traduction avant de générer la version finale.

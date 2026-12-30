@@ -35,7 +35,7 @@ tags:
 - collaboration
 - enterprise
 - customizable
-i18n_source: 55ad47498d35
+i18n_source: '55ad47498d35'
 ---
 Writerly é voltada a equipes que querem que o conteúdo escrito por IA tenha a própria voz. Em vez de gerar textos genéricos, permite que os usuários forneçam exemplos de textos existentes e diretrizes de estilo; em seguida, redige artigos, e-mails e publicações sociais seguindo esse padrão. Essa abordagem é comum em ferramentas de escrita voltadas a marcas e é especialmente útil para empresas com vários redatores.
 

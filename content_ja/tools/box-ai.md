@@ -5,6 +5,7 @@ subtitle: 'Boxに保存したファイルへのAIの質問、要約、データ�
 slug: 'box-ai'
 description: 'Box AIは、Box内の文書に質問への回答、要約、データ抽出を加えます。既存の権限の範囲で動き、複数のAIモデルに対応し、契約、フォーム、その他のコンテンツを処理するエージェントがあります。'
 website: 'https://www.box.com/ai'
+company: 'box'
 logo_url: ''
 category: 'knowledge-management'
 category_name: 'ナレッジ管理'
@@ -19,7 +20,7 @@ alternatives:
   - adobe-acrobat-ai
 date: '2026-11-05'
 tags: [knowledge_base, productivity, note_taking, organization, information, second_brain, wiki, search, retrieval]
-i18n_source: '801ad5a6a29d'
+i18n_source: '1e9d4fd5dc15'
 ---
 
 Boxはコンテンツ管理のプラットフォームで、Box AIはそこに保存されたファイルをAIで扱えるようにします。利用者は文書について質問し、複数のファイルを比べ、長い報告書を要約し、フォルダ内の内容をもとに文章を作れます。答えはファイル自体から出るので、出典までさかのぼれます。

@@ -12,11 +12,11 @@ install: 'Clone the repo and copy skills/li-* into ~/.claude/skills/, then confi
 price: 'Free'
 open_source: true
 license: 'MIT'
-stars: 3325
-stars_this_week: 0
-stars_updated: '2026-11-08'
+stars: 4949
+stars_this_week: 266
+stars_updated: '2026-12-26'
 rank: 5
 date: '2026-11-08'
 tags: [linkedin, social-media, content, humanizer]
-i18n_source: '6e68908c5493'
+i18n_source: '11257fad36d6'
 ---

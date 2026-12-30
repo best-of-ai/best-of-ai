@@ -20,9 +20,9 @@ install: See the repository README for setup instructions.
 price: Free
 open_source: true
 license: MIT
-stars: 7148
-stars_this_week: 0
-stars_updated: '2026-11-08'
+stars: 7317
+stars_this_week: 19
+stars_updated: '2026-12-26'
 rank: 6
 date: '2026-11-08'
 tags:
@@ -30,7 +30,7 @@ tags:
 - ddd
 - registry
 - security
-i18n_source: '728514cba1d4'
+i18n_source: '6168d9e1a155'
 ---
 Este repositório reúne as seguintes skills:
 

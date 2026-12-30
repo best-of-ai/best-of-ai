@@ -17,9 +17,10 @@ alternatives:
   - papercup
   - heygen
   - elevenlabs
+  - dubsync
 date: '2026-11-05'
 tags: [voice_enabled, ai_powered, intelligent, platform, tool, service, solution, saas]
-i18n_source: '4a623daf2199'
+i18n_source: '2630dc4b0ffa'
 ---
 
 Rask AIは、動画のローカライズを簡単にします。動画をアップロードするかリンクを渡すと、ツールが音声を文字起こしして、多数ある言語のどれかに翻訳し、合成音声の新しい音声トラックを作ります。編集ツールで、最終版を生成する前に文字起こしと翻訳を修正できます。

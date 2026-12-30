@@ -14,6 +14,7 @@ rank: 5
 alternatives:
   - final-round-ai
   - teal
+  - oraton
 date: '2026-11-08'
 tags: [career, hr, recruitment, jobs, employment, job_search, resume, interview, hiring, free_tier]
 ---

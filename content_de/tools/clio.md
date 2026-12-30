@@ -7,6 +7,7 @@ description: Clio ist eine Cloud-Software für Kanzleien mit Fallverwaltung, Zei
   Zahlungen. Clio Duo ist der KI-Assistent. Das Unternehmen hat sein Angebot um juristische Recherche und Dokumentenerstellung
   erweitert.
 website: https://www.clio.com
+company: clio
 logo_url: ''
 category: legal-assistants
 category_name: Legal Assistants
@@ -29,7 +30,7 @@ tags:
 - legal_research
 - due_diligence
 - drafting
-i18n_source: 'b878a5627aae'
+i18n_source: '0c877e4d0eb2'
 ---
 
 Clio ist ein Praxisverwaltungssystem für kleine und mittelgroße Anwaltskanzleien. Es führt Fälle, Kontakte, Dokumente, Kalender und Kommunikation an einem Ort zusammen, erfasst abrechenbare Zeiten, erstellt Rechnungen und nimmt Zahlungen über Anderkonten und Online-Abrechnung an. Werkzeuge zur Mandantenaufnahme erfassen neue Anfragen und prüfen Interessenkonflikte. Über ein Mandantenportal können Mandanten Dokumente und Nachrichten sicher einsehen. Bei vielen Kanzleien ersetzt Clio eine Mischung aus Tabellen und einzelnen Apps.

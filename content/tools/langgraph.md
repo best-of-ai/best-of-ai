@@ -5,6 +5,7 @@ subtitle: 'Graph-based framework for stateful, long-running agents'
 slug: 'langgraph'
 description: 'LangGraph is an open-source framework from the LangChain team for building stateful agents as graphs of steps. It supports branching, loops, persistent memory, human approval steps, and streaming, and pairs with LangSmith for deployment and monitoring.'
 website: 'https://www.langchain.com/langgraph'
+company: 'langchain'
 logo_url: ''
 category: 'ai-agents'
 category_name: 'AI Agents'
@@ -18,6 +19,7 @@ alternatives:
   - llamaindex
   - smolagents
   - mastra
+  - zots
 date: '2026-11-05'
 tags: [ai_agent, automation, autonomous, ai_assistants, agents, multi_agent, task_automation, orchestration, agentic, collaboration, model_based]
 ---

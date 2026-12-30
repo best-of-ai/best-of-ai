@@ -32,7 +32,7 @@ tags:
 - wiki
 - search
 - retrieval
-i18n_source: 5c7a4f42fac6
+i18n_source: '5c7a4f42fac6'
 ---
 
 Reader é uma caixa de entrada única para o que você quer ler. É possível salvar páginas da web, assinar newsletters por um endereço de e-mail dedicado, acompanhar feeds RSS, enviar PDFs e e-books e importar vídeos com transcrições. Tudo aparece em uma interface de leitura organizada, com ferramentas para destacar, etiquetar e fazer anotações. O serviço funciona na web, em dispositivos móveis e por extensões de navegador.

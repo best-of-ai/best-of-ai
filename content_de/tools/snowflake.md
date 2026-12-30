@@ -17,6 +17,7 @@ alternatives:
 - bigquery
 - motherduck
 - dbt-cloud
+- altertable
 date: '2026-06-15'
 tags:
 - data_analysis
@@ -31,7 +32,7 @@ tags:
 - collaboration
 - cloud_based
 - machine_learning
-i18n_source: '46b5b0110825'
+i18n_source: 'ede12351c734'
 ---
 
 Snowflake etablierte das Cloud-Data-Warehouse mit getrennter Rechenleistung und Speicherung. Unternehmen laden Daten, führen SQL-Abfragen mit elastischer Rechenkapazität aus und teilen Datensätze sicher mit Partnern. Die Plattform läuft in den großen Clouds und dient Analyst:innen und Entwickler:innen als zentrale Datenbasis.

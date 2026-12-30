@@ -5,6 +5,7 @@ subtitle: '業界標準のカラーグレーディングを備えた動画編集
 slug: 'davinci-resolve'
 description: 'DaVinci Resolveは、Blackmagic Designの動画編集ソフトで、カラーグレーディング、視覚効果、モーショングラフィックス、音声のポストプロダクションを内蔵しています。できることの多い無料版があり、有料のStudio版ではAIを使ったツールがさらに加わります。'
 website: 'https://www.blackmagicdesign.com/products/davinciresolve'
+company: 'blackmagic-design'
 logo_url: ''
 category: 'video-editor'
 category_name: '動画編集'
@@ -20,7 +21,7 @@ alternatives:
   - after-effects
 date: '2026-11-05'
 tags: [video_editing, creative, video, production, media, cutting, transitions, effects, export, collaboration, free_tier, image_based]
-i18n_source: '421d977752d5'
+i18n_source: '5b8134d91661'
 ---
 
 DaVinci Resolveは、ハリウッド映画で使われるカラーグレーディングのシステムとして始まり、ポストプロダクション一式へと広がりました。動画編集、グレーディング用のColorページ、視覚効果とモーショングラフィックス用のFusion、音声ミックス用のFairlight、書き出し用のデリバリーページを一つにまとめています。すべてが一つのアプリケーションにあるので、編集から色、音へと、書き出したりリンクし直したりせずに進められます。Windows、macOS、Linuxで動きます。

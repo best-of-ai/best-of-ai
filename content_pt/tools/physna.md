@@ -30,7 +30,7 @@ tags:
 - sculpting
 - collaboration
 - model_based
-i18n_source: 1884df2273cc
+i18n_source: '1884df2273cc'
 ---
 
 Physna é um mecanismo de busca geométrica. Em vez de pesquisar uma peça pelo nome, a pessoa envia um modelo, e o sistema encontra outros com formatos semelhantes, mesmo que tenham nomes diferentes ou venham de programas CAD distintos. Isso ajuda a localizar peças existentes para reutilização e detectar duplicatas.

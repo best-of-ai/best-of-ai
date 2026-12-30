@@ -12,13 +12,13 @@ install: 'Install with npx skills add coreyhaines31/marketingskills, through the
 price: 'Free'
 open_source: true
 license: 'MIT'
-stars: 58390
-stars_this_week: 1278
-stars_updated: '2026-11-04'
+stars: 68694
+stars_this_week: 1419
+stars_updated: '2026-12-26'
 rank: 9
 date: '2026-11-04'
 tags: [marketing, growth, seo]
-i18n_source: 'dd53130f4666'
+i18n_source: '00a3eee54286'
 ---
 このリポジトリには次のスキルが含まれます。
 

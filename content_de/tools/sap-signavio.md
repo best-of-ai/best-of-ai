@@ -5,6 +5,7 @@ subtitle: 'Process Mining und Management von Geschäftsprozessen'
 slug: 'sap-signavio'
 description: 'SAP Signavio modelliert und analysiert Geschäftsprozesse und gewinnt Process-Mining-Erkenntnisse aus Ereignisprotokollen. Es richtet sich besonders an SAP-Kunden.'
 website: 'https://www.signavio.com'
+company: 'sap-ai'
 logo_url: ''
 category: 'automation'
 category_name: 'Automatisierung'
@@ -18,7 +19,7 @@ alternatives:
   - workato-ai
 date: '2026-11-05'
 tags: [automation, workflow, productivity, repetitive_tasks, efficiency, process_automation, triggers, scheduling, bots]
-i18n_source: 'eb8695909e50'
+i18n_source: 'dafac6b8c773'
 ---
 Signavio hilft Unternehmen, ihre tatsächlichen Abläufe zu verstehen. Teams modellieren Prozesse in einer visuellen Notation, damit Schritte, Verantwortlichkeiten und Regeln sichtbar sind, und speichern sie in einem gemeinsamen Repository. So lassen sich Arbeit dokumentieren, verbessern und über Abteilungen hinweg vereinheitlichen.
 

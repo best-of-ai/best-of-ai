@@ -11,5 +11,5 @@ headquarters: ''
 founders: []
 ai_native: true
 date: '2026-09-02'
-rank: 4
+rank: 5
 ---

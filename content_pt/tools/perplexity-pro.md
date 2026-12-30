@@ -35,7 +35,7 @@ tags:
 - model_based
 - fast
 - powerful
-i18n_source: 4a95f24d09ef
+i18n_source: '4a95f24d09ef'
 ---
 
 Perplexity é um mecanismo de respostas que pesquisa na web e produz respostas com citações. O plano Pro aumenta os limites de buscas avançadas e permite escolher entre modelos, incluindo modelos próprios da Perplexity e modelos importantes de outros laboratórios, para perguntas mais difíceis.

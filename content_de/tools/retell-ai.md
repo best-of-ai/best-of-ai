@@ -5,6 +5,7 @@ subtitle: Plattform für Sprachagenten und Telefonanrufe
 slug: retell-ai
 description: Retell ermöglicht Entwickler:innen, KI-Telefonagenten mit geringer Latenz für eingehende und ausgehende Anrufe zu erstellen. Unternehmen nutzen sie für Support, Terminbuchungen und Lead-Qualifizierung.
 website: https://www.retellai.com
+company: retell-ai
 logo_url: ''
 category: customer-support
 category_name: Kundenservice
@@ -16,6 +17,8 @@ alternatives:
 - bland-ai
 - synthflow
 - openai-realtime-api
+- call-e
+- agentcall
 date: '2026-11-05'
 tags:
 - customer_support
@@ -27,7 +30,7 @@ tags:
 - live_chat
 - service
 - resolution
-i18n_source: 'cf1b06cae3a2'
+i18n_source: 'a452726f1dc2'
 ---
 
 Retell stellt die Infrastruktur für Sprachagenten bereit. Entwickler:innen definieren Prompt und Werkzeuge eines Agenten, verbinden eine Telefonnummer und überlassen der Plattform Spracherkennung, Sprachmodell, Sprachsynthese und Anrufsteuerung – einschließlich natürlicher Gesprächswechsel und Unterbrechungen.

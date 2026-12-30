@@ -5,6 +5,7 @@ subtitle: "App de bureau pour découvrir et faire tourner des LLM en local"
 slug: 'lm-studio'
 description: "LM Studio est une app de bureau pour Mac, Windows et Linux qui permet de découvrir, télécharger et faire tourner des modèles de langage ouverts en local. Elle a une interface de chat, un serveur API local compatible OpenAI, et la prise en charge d'outils via MCP."
 website: 'https://lmstudio.ai'
+company: 'lm-studio'
 logo_url: ''
 category: 'devtools'
 category_name: "Outils de développement"
@@ -19,7 +20,7 @@ alternatives:
   - gpt4all
 date: '2025-09-21'
 tags: [developer_tools, code_generation, infrastructure, deployment, development, devops, ci_cd, cloud, api, open_source, api_available, customizable]
-i18n_source: '3e453353fb85'
+i18n_source: '6d3f8bebb2ea'
 ---
 LM Studio rend accessible le fait de faire tourner des modèles sur ton propre ordinateur. Tu ouvres l'app, tu cherches un catalogue de modèles sur Hugging Face, tu en télécharges un qui tient sur ton matériel, et tu commences à discuter, sans ligne de commande. Tout tourne en local, donc les conversations restent sur ta machine, tu peux travailler hors ligne, et il n'y a pas de frais au token. Il prend en charge des modèles ouverts courants comme Llama, Qwen, Gemma et gpt-oss.
 

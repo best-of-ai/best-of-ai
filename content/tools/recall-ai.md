@@ -18,6 +18,7 @@ alternatives:
   - notion-ai
   - obsidian-ai
   - capacities
+  - agentcall
 date: '2025-01-01'
 tags: [knowledge_base, productivity, note_taking, organization, information, second_brain, wiki, search, retrieval, nlp, fast]
 ---

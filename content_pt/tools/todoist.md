@@ -20,9 +20,10 @@ alternatives:
   - notion
   - trello
   - reclaim-ai
+  - bond-ai
 date: '2025-09-21'
 tags: [productivity, ai_assistant, efficiency, workflow, organization, tasks, focus, time_management, collaboration, integrations, powerful]
-i18n_source: '42ce4b330839'
+i18n_source: '091758441f34'
 ---
 
 O Todoist é um gerenciador de tarefas simples e rápido. Você adiciona tarefas digitando em linguagem natural, por exemplo, “enviar relatório toda sexta às 15h”, e ele transforma a frase em um prazo recorrente. Tarefas podem ser organizadas em projetos e seções, receber prioridades e etiquetas e ser visualizadas como lista, quadro ou calendário. Filtros permitem criar visualizações, como todas as tarefas de hoje em todos os projetos. O aplicativo sincroniza celulares, computadores, navegadores e clientes de e-mail.

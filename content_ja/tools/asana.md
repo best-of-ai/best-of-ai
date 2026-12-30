@@ -20,9 +20,10 @@ alternatives:
   - notion
   - jira
   - linear
+  - layerpx
 date: '2025-09-21'
 tags: [productivity, ai_assistant, efficiency, workflow, organization, tasks, focus, time_management, collaboration]
-i18n_source: '60e11b643328'
+i18n_source: 'bdc0bc1d6a06'
 ---
 
 Asanaは作業を、プロジェクトの中のタスクとして整理します。各タスクには担当者、期限、より大きな計画の中での位置があり、同じプロジェクトをリスト、カンバンボード、タイムライン、カレンダーで見られます。チームは、キャンペーンの計画、製品の発売、顧客の仕事、業務の依頼など、複数の人が誰がいつまでに何をするかを見る必要がある場面で使います。PortfoliosとGoalsは、個別のプロジェクトをまとめ、管理者が一つずつ開かなくても読める見方にします。

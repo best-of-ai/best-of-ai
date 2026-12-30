@@ -20,9 +20,10 @@ alternatives:
   - notion
   - jira
   - linear
+  - layerpx
 date: '2025-09-21'
 tags: [productivity, ai_assistant, efficiency, workflow, organization, tasks, focus, time_management, collaboration]
-i18n_source: '60e11b643328'
+i18n_source: 'bdc0bc1d6a06'
 ---
 
 Asana organise le travail en tâches à l'intérieur de projets. Chaque tâche a un responsable, une échéance et une place dans un plan plus large, et le même projet peut se voir en liste, en tableau kanban, en timeline ou en calendrier. Les équipes s'en servent pour planifier des campagnes, des lancements produit, du travail client et des demandes d'opérations, partout où plusieurs personnes doivent voir qui fait quoi et pour quand. Portfolios et Goals remontent les projets individuels dans une vue que les managers lisent sans ouvrir chacun.

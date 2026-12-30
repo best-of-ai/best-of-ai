@@ -17,6 +17,7 @@ alternatives:
 - highspot
 - showpad
 - jiminny
+- oraton
 date: '2025-06-15'
 tags:
 - sales
@@ -29,7 +30,7 @@ tags:
 - closing
 - forecasting
 - collaboration
-i18n_source: '7656433bd4ae'
+i18n_source: 'fab25ff14737'
 ---
 
 Quantified AI ermöglicht Vertriebsteams, vor Gesprächen mit echten Kund:innen zu üben. Mitarbeitende führen simulierte Gespräche mit einem KI-Käufer, der in Echtzeit reagiert, Einwände vorbringt und den Gesprächsverlauf ändert. Das System bewertet etwa Bedarfsermittlung, Umgang mit Widerstand und Botschaften.

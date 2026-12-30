@@ -8,6 +8,7 @@ description: Zest AI desenvolve modelos de análise de crédito com aprendizado 
   Sua plataforma explica cada pontuação automatizada em linguagem simples, ajudando
   a cumprir exigências regulatórias.
 website: https://www.zest.ai
+company: zest-ai
 logo_url: ''
 category: fintech
 category_name: Fintech
@@ -29,7 +30,7 @@ tags:
 - platform
 - tool
 - service
-i18n_source: 604583a31026
+i18n_source: '5c5ed3758aae'
 ---
 Zest AI ajuda credores a aprovar mais pessoas com segurança. Seus modelos usam muitas variáveis para estimar o risco de crédito e buscam incluir pessoas que seriam excluídas por terem pouco histórico de crédito, sem deixar de controlar as perdas. Os credores implantam os modelos em seus próprios fluxos de decisão.
 

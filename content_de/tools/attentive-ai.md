@@ -6,6 +6,7 @@ slug: attentive-ai
 description: Attentive ist eine Plattform für personalisiertes SMS- und E-Mail-Marketing, vor allem für E-Commerce- und Einzelhandelsmarken.
   KI entscheidet anhand von Verhalten und Kaufhistorie, welche Nachricht Abonnent:innen wann erhalten.
 website: https://attentivemobile.com
+company: attentive-ai
 logo_url: ''
 category: marketing
 category_name: Marketing
@@ -30,7 +31,7 @@ tags:
 - digital_marketing
 - roi
 - customizable
-i18n_source: '2ca674280cc0'
+i18n_source: '740ea8175bb5'
 ---
 
 Attentive unterstützt Marken beim Marketing per Textnachricht. Kund:innen melden sich über Registrierungsformulare und Pop-ups an; anschließend versendet die Marke Kampagnen, Produktmeldungen und automatisierte Nachrichten, etwa zu abgebrochenen Warenkörben oder wieder verfügbaren Artikeln. Nachrichten können Bilder und Links enthalten, und Kund:innen können antworten, um ein Gespräch zu beginnen.

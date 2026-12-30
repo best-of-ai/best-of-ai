@@ -19,9 +19,10 @@ alternatives:
   - grok
   - google-assistant
   - siri
+  - nico-ai
 date: '2025-09-21'
 tags: [ai_assistant, productivity, chatbot, support, helpful, personal, tasks, reminders, smart, image_based, model_based]
-i18n_source: '1df620935923'
+i18n_source: '39f1ddbd1745'
 ---
 
 Meta AIは、ユーザーがすでに使っている場所にMetaが置いたアシスタントです。WhatsApp、Instagram、Messenger、Facebookでは、チャットで呼び出すか、検索バーから開いて、質問したりおすすめを聞いたり、画像を生成したりできます。専用のアプリとウェブサイトもあり、自然な音声会話、画像の作成と編集、作ったものを共有するフィードなど、より多くの機能があります。

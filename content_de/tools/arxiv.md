@@ -6,6 +6,7 @@ slug: arxiv
 description: arXiv ist ein frei zugängliches Archiv für Preprints aus Physik, Mathematik, Informatik und verwandten Fachgebieten.
   Forschende veröffentlichen dort Arbeiten vor oder parallel zur Zeitschriftenpublikation.
 website: https://arxiv.org
+company: arxiv
 logo_url: ''
 category: research-tools
 category_name: Forschung
@@ -27,7 +28,7 @@ tags:
 - citations
 - discovery
 - synthesis
-i18n_source: '2a8f44c06195'
+i18n_source: 'f093d210d847'
 ---
 
 Autor:innen laden Arbeiten hoch. Leser:innen können sie durchsuchen und herunterladen sowie Benachrichtigungen einrichten. Betrieben wird arXiv von der Cornell University. Die meisten Arbeiten aus Physik und Mathematik erscheinen zuerst dort.

@@ -5,6 +5,7 @@ subtitle: 'リポジトリ全体を理解するAIコードレビュー'
 slug: 'greptile'
 description: 'Greptileはリポジトリ全体に索引を作り、pull requestのレビューで、変更がほかのコードにどう影響するかを指摘できます。GitHubとGitLabにコメントを投稿し、レビュアーからのフィードバックで学びます。'
 website: 'https://www.greptile.com'
+company: 'greptile'
 logo_url: ''
 category: 'code-assistant'
 category_name: 'コードアシスタント'
@@ -17,9 +18,10 @@ alternatives:
   - qodo-ai
   - github-copilot
   - bito-ai
+  - openqodex
 date: '2026-11-05'
 tags: [code_generation, developer_tools, productivity, coding, programming, autocomplete, debugging, refactoring, ide, community_driven]
-i18n_source: '9476168f6b19'
+i18n_source: '9815ca0735b3'
 ---
 
 Greptileは、コードベースの文脈に重点を置いたAIコードレビュアーです。差分だけを読むのではなく、関数やモジュールの関係を含め、リポジトリ全体の理解を組み立てます。そのため、pull requestが触れていないファイルへの影響も、コメントで指摘できます。

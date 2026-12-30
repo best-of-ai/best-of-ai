@@ -12,9 +12,9 @@ install: 'Install as a plugin following the steps in the repo''s INSTALL.md; the
 price: 'Free'
 open_source: true
 license: 'MIT'
-stars: 60009
-stars_this_week: 5040
-stars_updated: '2026-11-04'
+stars: 67885
+stars_this_week: 788
+stars_updated: '2026-12-26'
 rank: 9
 date: '2026-11-04'
 tags: [productivity, output-style]

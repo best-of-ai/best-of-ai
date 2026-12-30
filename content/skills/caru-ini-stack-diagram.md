@@ -12,9 +12,9 @@ install: 'See the repository README for setup instructions.'
 price: 'Free'
 open_source: true
 license: 'MIT'
-stars: 2084
-stars_this_week: 0
-stars_updated: '2026-11-08'
+stars: 3396
+stars_this_week: 63
+stars_updated: '2026-12-26'
 rank: 5
 date: '2026-11-08'
 tags: [architecture, diagrams, tech-stack]

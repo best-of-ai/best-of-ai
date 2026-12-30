@@ -31,7 +31,7 @@ tags:
 - web_apps
 - deployment
 - mobile_app
-i18n_source: 614320399c19
+i18n_source: '614320399c19'
 ---
 
 Thunkable permite criar aplicativos móveis sem escrever código. No designer, você posiciona botões, listas, mapas e outros componentes em uma tela; um editor visual de blocos, semelhante ao Scratch, define a lógica. Um aplicativo de teste ao vivo no celular mostra mudanças enquanto você trabalha, facilitando a aprendizagem.

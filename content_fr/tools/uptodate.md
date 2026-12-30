@@ -5,6 +5,7 @@ subtitle: "Aide à la décision clinique avec des sujets médicaux fondés sur l
 slug: 'uptodate'
 description: "UpToDate est une référence clinique de Wolters Kluwer. Les médecins s'en servent pour trouver des réponses fondées sur les preuves au moment des soins."
 website: 'https://www.wolterskluwer.com/en/solutions/uptodate'
+company: 'wolters-kluwer'
 logo_url: ''
 category: 'healthcare'
 category_name: 'Santé'
@@ -17,7 +18,7 @@ alternatives:
   - doximity
 date: '2026-11-08'
 tags: [healthcare, medical, health, wellness, clinical, diagnosis, patient, ehr, telemedicine]
-i18n_source: '33de45b3b597'
+i18n_source: 'e8159c129002'
 ---
 
 Les sujets sont rédigés et relus par des médecins auteurs et résument des recommandations avec un niveau de preuve. Les informations sur les médicaments et les calculateurs sont à côté. Les abonnements sont vendus aux particuliers et aux institutions, et des fonctions de recherche par IA aident à trouver des réponses.

@@ -16,9 +16,10 @@ alternatives:
   - lyra-health
   - spring-health
   - headspace
+  - oraton
 date: '2026-11-05'
 tags: [ai_powered, intelligent, platform, tool, service, solution, saas, online]
-i18n_source: '42d9f3f9a4c0'
+i18n_source: '4b7cce0132d0'
 ---
 
 CoachHubは、雇用主に販売するデジタルコーチングのプラットフォームです。従業員は、リーダーシップ、コミュニケーション、キャリアの成長といったテーマの一対一のセッションで、認定コーチとマッチします。セッションはビデオで行われ、同社は多くの国と言語のコーチを用意しています。

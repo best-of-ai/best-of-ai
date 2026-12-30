@@ -35,7 +35,7 @@ tags:
 - enterprise
 - customizable
 - voice_enabled
-i18n_source: 764fc8bcf445
+i18n_source: '764fc8bcf445'
 ---
 Yellow.ai cria agentes de IA para atendimento a clientes e funcionários. Uma empresa conecta a plataforma a sistemas como CRM e gestão de chamados, treina os agentes com seu conteúdo e os implanta em sites, aplicativos de mensagens e linhas telefônicas. Eles respondem a perguntas e concluem tarefas em vários idiomas.
 

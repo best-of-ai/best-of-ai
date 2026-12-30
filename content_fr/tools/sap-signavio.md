@@ -5,6 +5,7 @@ subtitle: "Process mining et gestion des processus métier"
 slug: 'sap-signavio'
 description: "SAP Signavio cartographie et analyse les processus métier, y compris le process mining sur les journaux d'événements des systèmes. C'est la réponse de SAP à Celonis, et il est surtout utile aux entreprises qui font déjà tourner SAP."
 website: 'https://www.signavio.com'
+company: 'sap-ai'
 logo_url: ''
 category: 'automation'
 category_name: "Automatisation"
@@ -18,7 +19,7 @@ alternatives:
   - workato-ai
 date: '2026-11-05'
 tags: [automation, workflow, productivity, repetitive_tasks, efficiency, process_automation, triggers, scheduling, bots]
-i18n_source: 'eb8695909e50'
+i18n_source: 'dafac6b8c773'
 ---
 Signavio aide les entreprises à comprendre comment leurs processus fonctionnent vraiment. Les équipes modélisent les processus dans une notation visuelle pour que tout le monde voie les étapes prévues, les responsables et les règles, et les stockent dans un dépôt partagé. Ça rend plus simple de documenter, d'améliorer et de standardiser le travail entre services.
 

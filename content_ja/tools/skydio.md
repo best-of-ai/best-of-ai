@@ -5,6 +5,7 @@ subtitle: 'パイロットなしで飛行し点検する自律ドローン'
 slug: 'skydio'
 description: 'Skydioは、障害物回避と自律飛行のためのAIを機体に搭載したドローンを作っています。操縦者は手動で飛ばす代わりに、携帯電話基地局の点検といった目標を設定できます。公共安全、公益事業、防衛の顧客が使っています。'
 website: 'https://www.skydio.com'
+company: 'skydio'
 logo_url: ''
 category: 'robotics'
 category_name: 'ロボティクス'
@@ -17,7 +18,7 @@ alternatives:
   - propeller-aero
 date: '2026-02-10'
 tags: [autonomous, ai_powered, intelligent, platform, tool, service, solution, saas]
-i18n_source: 'e8bc838372e3'
+i18n_source: 'eb9c750accb4'
 ---
 
 Skydioのドローンは、自分で安全に飛びます。カメラと機上の計算機能で周囲を把握し、橋の下や構造物の周りのような複雑な場所でも、リアルタイムで障害物を避けます。墜落が減り、操縦者に求められる技量も下がります。

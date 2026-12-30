@@ -12,13 +12,13 @@ install: 'See the repository README for setup instructions.'
 price: 'Free'
 open_source: true
 license: 'MIT'
-stars: 10491
-stars_this_week: 0
-stars_updated: '2026-11-08'
+stars: 13599
+stars_this_week: 872
+stars_updated: '2026-12-26'
 rank: 7
 date: '2026-11-08'
 tags: [security, red-team, pentesting, offensive-security]
-i18n_source: '7be6be85e09c'
+i18n_source: 'a3bb26a78d77'
 ---
 このリポジトリには次のスキルが含まれています。
 

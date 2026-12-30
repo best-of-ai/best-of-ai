@@ -5,6 +5,7 @@ subtitle: 'AIによるトリアージと要約を備えたインシデント対�
 slug: 'pagerduty'
 description: 'PagerDutyは、監視ツールからのアラートを適切な当番エンジニアに届け、最初の通知から解決までインシデントを追跡します。AIは、何が変わったかを要約し、過去の似たインシデントから考えられる原因を示し、対応手順を自動化します。'
 website: 'https://www.pagerduty.com'
+company: 'pagerduty'
 logo_url: ''
 category: 'observability'
 category_name: 'オブザーバビリティ'
@@ -18,7 +19,7 @@ alternatives:
   - everbridge
 date: '2026-02-10'
 tags: [collaboration, ai_powered, intelligent, platform, tool, service, solution, saas]
-i18n_source: '706b3cad8ce5'
+i18n_source: '37f91801b38b'
 ---
 
 PagerDutyは、インシデント管理のプラットフォームです。監視ツールがアラートを送ると、PagerDutyがスケジュールとエスカレーションのルールに基づいて誰が対応するかを決め、電話、テキスト、アプリで通知します。関連するアラートをまとめるので、1つの問題で通知が殺到することはありません。

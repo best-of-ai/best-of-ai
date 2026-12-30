@@ -5,6 +5,7 @@ subtitle: 'チーム向けのAI搭載コラボレーションホワイトボー�
 slug: 'miro-ai'
 description: 'Miroは、ブレインストーミング、計画、ワークショップのためのオンライン共同ホワイトボードです。AI機能が、テキストのプロンプトから図を作り、付箋を要約し、プロトタイプを作り、Sidekicksが作業を手伝います。'
 website: 'https://miro.com'
+company: 'miro'
 logo_url: ''
 category: 'productivity'
 category_name: '生産性'
@@ -20,7 +21,7 @@ alternatives:
   - creately
 date: '2025-09-21'
 tags: [productivity, ai_assistant, efficiency, workflow, organization, tasks, focus, time_management, collaboration, image_based]
-i18n_source: 'c5ad6b0d61c1'
+i18n_source: '3be313914f3b'
 ---
 
 Miroは、無限に広がる共有キャンバスで、チームが付箋、図、ドキュメント、画像を置き、リアルタイムまたは非同期で一緒に作業できます。ブレインストーミング、振り返り、ユーザージャーニーマップ、ロードマップ、ワークショップに使われ、特に分散したチームで活躍します。豊富なテンプレート、Jira、Slack、Google Driveなどとの連携、タイマーや投票といったファシリテーション機能で、幅広い使い方ができます。

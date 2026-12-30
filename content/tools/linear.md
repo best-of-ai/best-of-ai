@@ -20,6 +20,7 @@ alternatives:
   - monday
   - trello
   - notion
+  - layerpx
 date: '2025-09-21'
 tags: [project_management, productivity, team, collaboration, planning, tasks, milestones, tracking, agile, fast]
 ---

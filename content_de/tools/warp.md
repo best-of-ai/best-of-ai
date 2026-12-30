@@ -21,6 +21,9 @@ alternatives:
 - cline
 - herdr
 - windsurf
+- paradev
+- mira-ai
+- zots
 date: '2025-09-21'
 tags:
 - developer_tools
@@ -33,7 +36,7 @@ tags:
 - cloud
 - api
 - nlp
-i18n_source: '7afcba42448f'
+i18n_source: '4de601be083c'
 ---
 
 Warp gestaltet die Kommandozeile neu. Jeder Befehl und seine Ausgabe erscheinen als Block, den du kopieren, teilen, durchsuchen oder einklappen kannst. Die Eingabe verhält sich wie ein Texteditor mit Cursorsteuerung, mehreren Cursorn und Autovervollständigung. Das macht das Terminal zugänglicher für Menschen, die klassische Shells als unnachsichtig empfinden, ohne die Shell selbst zu ersetzen.

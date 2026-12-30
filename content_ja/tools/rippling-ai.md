@@ -5,6 +5,7 @@ subtitle: 'AI自動化を備えた、人事、IT、財務の統合プラット�
 slug: 'rippling-ai'
 description: 'Ripplingは、人事、給与、IT、経費管理をまとめたオールインワンのプラットフォームです。AIがオンボーディングのワークフローの自動化、求人票の作成、承認フローの設定を助けます。'
 website: 'https://rippling.com'
+company: 'rippling'
 logo_url: ''
 category: 'hr'
 category_name: '人事'
@@ -22,7 +23,7 @@ alternatives:
   - hibob-ai
 date: '2025-09-21'
 tags: [hr, business, recruitment, employees, human_resources, onboarding, performance, payroll, talent, customizable, analytics]
-i18n_source: 'a8ef52b0238e'
+i18n_source: '53b690703b61'
 ---
 
 Ripplingは、従業員データと、それに依存するシステムを結びつけます。新しい人が入社すると、1つの信頼できる情報源をもとに、給与レコードの作成、福利厚生の設定、ノートPCやソフトウェアアカウントの準備、備品の発注を行います。従業員レコードの変更は、各システムに連鎖して反映されます。

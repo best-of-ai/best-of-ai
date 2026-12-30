@@ -21,6 +21,8 @@ alternatives:
 - comfyui
 - invokeai
 - ideogram
+- youart
+- fetra-ai
 date: '2025-01-01'
 tags:
 - image_generation
@@ -35,7 +37,7 @@ tags:
 - real_time
 - image_based
 - easy_to_use
-i18n_source: 'c813c7c8f47b'
+i18n_source: '982c81e02e0f'
 ---
 
 Krea wurde durch seine Leinwand in Echtzeit bekannt. Während du einen Prompt eingibst oder Formen skizzierst, aktualisiert sich das Bild fast sofort. Dadurch wird die Bilderzeugung zu einem laufenden Erkundungsprozess statt zu einer Reihe von Wartezeiten. Das unmittelbare Feedback eignet sich für Designer und Künstler, die visuell arbeiten und Komposition und Stil mit Gesten statt durch wiederholtes Umschreiben von Prompts anpassen.

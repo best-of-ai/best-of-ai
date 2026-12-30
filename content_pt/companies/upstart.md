@@ -15,7 +15,7 @@ founders:
 - Paul Gu
 ai_native: true
 date: '2026-07-16'
-rank: 5
-i18n_source: '40b915bebfa2'
+rank: 7
+i18n_source: 'f78d636092ae'
 ---
 

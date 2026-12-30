@@ -5,6 +5,7 @@ subtitle: 'ベクトル検索を内蔵したマネージドのMongoDB'
 slug: 'mongodb-atlas'
 description: 'MongoDB Atlasは、ドキュメントデータベースであるMongoDBの完全マネージドのクラウドサービスです。AWS、Azure、Google Cloudで動き、Atlas Vector Searchを含むため、チームはAI機能向けにエンベディングをアプリケーションのデータの隣に保存できます。'
 website: 'https://www.mongodb.com/atlas'
+company: 'mongodb-inc'
 logo_url: ''
 category: 'devtools'
 category_name: '開発者向け'
@@ -20,7 +21,7 @@ alternatives:
   - elasticsearch
 date: '2026-11-05'
 tags: [developer_tools, code_generation, infrastructure, deployment, development, devops, ci_cd, cloud, api, collaboration]
-i18n_source: '38c8f7841c9e'
+i18n_source: '6073ce6b1571'
 ---
 
 MongoDBは、データを行と列ではなく、柔軟なJSONのようなドキュメントとして保存するので、データの形が頻繁に変わるアプリケーションに向いています。Atlasはそれをマネージドサービスとして動かします。プロビジョニング、バックアップ、スケーリング、セキュリティを担い、主要なクラウドをまたいで動きます。開発者はほとんどの言語のドライバーで接続し、レプリケーションとシャーディングの機能が高可用性と大規模なデータセットを支えます。無料枠で小さなプロジェクトや学習ができます。

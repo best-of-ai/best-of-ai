@@ -5,6 +5,7 @@ subtitle: 'スワイプ式の出会い系アプリ'
 slug: 'tinder'
 description: 'Tinderは、Match Groupが所有するスワイプ式の出会い系アプリです。プロフィールを見て、スワイプして「いいね」か見送りを選び、2人がマッチするとチャットできます。AI機能には、ユーザーのベストなプロフィール写真を選ぶ写真セレクターがあります。'
 website: 'https://tinder.com'
+company: 'match-group'
 logo_url: ''
 category: 'dating'
 category_name: '出会い'
@@ -18,7 +19,7 @@ alternatives:
   - wingman
 date: '2026-11-05'
 tags: [ai_powered, intelligent, platform, tool, service, solution, saas, online]
-i18n_source: '636631eee486'
+i18n_source: '68ee8898e979'
 ---
 
 Tinderはスワイプを広めました。写真と短い自己紹介のあるプロフィールが表示され、右にスワイプで「いいね」、左で見送りです。相手も「いいね」していれば、マッチしてメッセージを送れます。形式は速くて気軽で、多くの国にいる若い大規模なユーザー層に合っています。デートや交際、新しい人との出会いに使われ、設定で距離、年齢、性別の希望で絞り込めます。

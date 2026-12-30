@@ -34,7 +34,7 @@ tags:
 - telemedicine
 - customizable
 - machine_learning
-i18n_source: 710af23b8563
+i18n_source: '710af23b8563'
 ---
 
 Tempus conecta resultados de laboratório a decisões clínicas. A empresa sequencia tumores e outras amostras, combina os resultados com dados clínicos e fornece relatórios para ajudar médicos a escolher tratamentos, como relacionar pacientes a terapias-alvo ou ensaios clínicos. Com o tempo, montou uma ampla biblioteca de dados clínicos e moleculares vinculados.

@@ -4,6 +4,7 @@ name: 'Firecrawl'
 slug: 'firecrawl'
 description: 'Firecrawl es una API de web scraping que rastrea sitios web completos y convierte el contenido en Markdown limpio o en datos estructurados para usar en aplicaciones de IA. Los desarrolladores la usan para llevar contenido web a pipelines de recuperación y a agentes.'
 website: 'https://firecrawl.dev'
+company: 'firecrawl'
 logo_url: ''
 category: 'devtools'
 category_name: 'Herramientas para desarrolladores'
@@ -17,9 +18,12 @@ alternatives:
   - diffbot
   - tavily
   - browserbase
+  - glasshand
+  - tabstack
+  - ateve
 date: '2026-06-15'
 tags: [developer_tools, code_generation, infrastructure, deployment, development, devops, ci_cd, cloud, api, api_available, model_based]
-i18n_source: 'c781e9f64190'
+i18n_source: 'e7f2bf0a7275'
 ---
 
 Firecrawl resuelve un paso habitual en los proyectos de IA: convertir el contenido web en algo que los modelos de lenguaje puedan usar. El desarrollador le da una URL, y Firecrawl descarga la página, se ocupa del renderizado de JavaScript, elimina el contenido repetitivo y devuelve Markdown limpio. También puede rastrear un sitio entero, mapear sus enlaces o extraer campos estructurados de las páginas a partir de un esquema.

@@ -20,9 +20,12 @@ alternatives:
   - cline
   - herdr
   - windsurf
+  - paradev
+  - mira-ai
+  - zots
 date: '2025-09-21'
 tags: [developer_tools, code_generation, infrastructure, deployment, development, devops, ci_cd, cloud, api, nlp]
-i18n_source: '7afcba42448f'
+i18n_source: '4de601be083c'
 ---
 
 Warp replantea la interfaz de línea de comandos. Cada comando y su salida aparecen como un bloque que se puede copiar, compartir, buscar o contraer, y la entrada se comporta como un editor de texto, con movimiento del cursor, varios cursores y autocompletado. Así la terminal resulta más amable para quienes encuentran poco indulgentes los shells tradicionales, sin quitar el shell en sí.

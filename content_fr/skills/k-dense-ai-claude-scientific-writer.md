@@ -12,13 +12,13 @@ install: 'See the repository README for setup instructions.'
 price: 'Free'
 open_source: true
 license: 'MIT'
-stars: 2561
-stars_this_week: 0
-stars_updated: '2026-11-08'
+stars: 2680
+stars_this_week: 16
+stars_updated: '2026-12-26'
 rank: 5
 date: '2026-11-08'
 tags: [scientific-writing, research, citations, academic]
-i18n_source: 'b2b3988eabf2'
+i18n_source: '687a44f06b5a'
 ---
 Ce dépôt regroupe les skills suivants :
 

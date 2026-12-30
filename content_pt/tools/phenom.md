@@ -33,7 +33,7 @@ tags:
 - talent
 - customizable
 - analytics
-i18n_source: af9a76fe0fa3
+i18n_source: 'af9a76fe0fa3'
 ---
 
 Phenom ajuda empregadores a atrair e gerenciar talentos. Os sites de carreira apresentam vagas e conteúdo personalizado aos interesses dos candidatos; um CRM de recrutamento nutre grupos de talentos; e outras ferramentas cuidam de agendamento, chat e candidaturas. A mesma plataforma apoia funcionários com correspondência de vagas internas e planos de carreira.

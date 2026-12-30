@@ -30,7 +30,7 @@ tags:
 - productivity
 - enterprise
 - agent
-i18n_source: de905cfbb694
+i18n_source: 'de905cfbb694'
 ---
 
 Perplexity Computer amplia a Perplexity: além de responder a perguntas, passa a executar trabalhos. Você informa um objetivo, como pesquisar um mercado e criar um relatório, acompanhar um conjunto de fontes ou montar uma apresentação; a ferramenta planeja a tarefa, divide-a em partes e as executa, às vezes em paralelo. Etapas diferentes são encaminhadas a modelos de IA distintos conforme suas capacidades, ideia central do produto.

@@ -16,9 +16,10 @@ alternatives:
   - snyk-ai
   - semgrep-ai
   - coderabbit
+  - openqodex
 date: '2026-11-05'
 tags: [developer_tools, code_generation, infrastructure, deployment, development, devops, ci_cd, cloud, api, collaboration]
-i18n_source: '22cab4c9103e'
+i18n_source: 'dc0dfec8d412'
 ---
 
 Codacy se conecta a repositórios no GitHub, GitLab e Bitbucket e analisa o código à medida que muda. Executa análise estática em muitas linguagens, verifica problemas de estilo, bugs, questões de segurança e complexidade e publica resultados como comentários em pull requests. As equipes podem definir critérios de qualidade que bloqueiam a integração quando o código não atende aos padrões acordados.

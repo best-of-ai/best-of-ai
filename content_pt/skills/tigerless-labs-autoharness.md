@@ -18,15 +18,15 @@ install: Run /plugin marketplace add tigerless-labs/autoharness, then /plugin in
 price: Free
 open_source: true
 license: MIT
-stars: 10819
+stars: 7873
 stars_this_week: 0
-stars_updated: '2026-11-08'
-rank: 7
+stars_updated: '2026-12-26'
+rank: 6
 date: '2026-11-08'
 tags:
 - self-learning
 - skills
 - plugin
 - agents
-i18n_source: '73cee599b741'
+i18n_source: '43d71534baa0'
 ---

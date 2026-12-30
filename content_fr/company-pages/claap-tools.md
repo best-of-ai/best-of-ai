@@ -4,4 +4,5 @@ name: 'Claap'
 company: 'claap'
 list_kind: 'tools'
 url: '/fr/companies/claap/tools/'
+i18n_source: '903bfdd42b95'
 ---

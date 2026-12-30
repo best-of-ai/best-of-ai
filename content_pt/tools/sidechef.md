@@ -30,7 +30,7 @@ tags:
 - diet
 - culinary
 - customizable
-i18n_source: b041ef3170dc
+i18n_source: 'b041ef3170dc'
 ---
 
 SideChef foi criado para ajudar quem cozinha em casa. Cada receita é dividida em etapas curtas com fotos ou vídeos, para que você acompanhe enquanto cozinha; controle por voz sem as mãos e cronômetros ajudam a seguir o preparo sem tocar no celular com as mãos sujas. As receitas abrangem várias culinárias e dietas, e é possível ajustar porções, trocar ingredientes e salvar favoritas.

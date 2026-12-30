@@ -7,6 +7,7 @@ description: Snorkel AI surgiu de uma pesquisa de Stanford sobre supervisão fra
   Ajuda equipes a criar dados de treinamento e avaliação escrevendo funções de rotulagem
   e pedindo que especialistas revisem amostras, em vez de rotular cada exemplo manualmente.
 website: https://snorkel.ai
+company: snorkel-ai
 logo_url: ''
 category: data-labeling
 category_name: Rotulagem de dados
@@ -29,7 +30,7 @@ tags:
 - tool
 - service
 - solution
-i18n_source: 93f405d26ce6
+i18n_source: '755279b9bfa1'
 ---
 
 Snorkel começou como um projeto acadêmico que perguntava se seria possível rotular dados programaticamente. Em vez de marcar milhares de exemplos um a um, um especialista escreve funções de rotulagem: regras, padrões ou chamadas a modelos que votam em um rótulo. Snorkel combina as saídas ruidosas para gerar rótulos de treinamento; essa técnica é chamada de supervisão fraca.

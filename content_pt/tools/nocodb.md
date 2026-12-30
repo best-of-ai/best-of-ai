@@ -32,7 +32,7 @@ tags:
 - open_source
 - api_available
 - community_driven
-i18n_source: 73cbc5a8ab61
+i18n_source: '73cbc5a8ab61'
 ---
 
 NocoDB transforma um banco de dados em algo semelhante ao Airtable. Conecte um banco SQL existente ou crie um novo, e os usuários verão tabelas em formato de planilha, que podem filtrar, ordenar e editar, além de visualizações kanban, galerias, calendários e formulários. Colegas sem conhecimento técnico acessam os dados sem precisar aprender SQL.

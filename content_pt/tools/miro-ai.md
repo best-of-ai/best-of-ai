@@ -5,6 +5,7 @@ subtitle: 'Quadro branco colaborativo com IA para equipes'
 slug: 'miro-ai'
 description: 'O Miro é um quadro branco colaborativo online para brainstorming, planejamento e workshops. Seus recursos de IA transformam prompts de texto em diagramas, resumem notas adesivas, criam protótipos e usam Sidekicks para ajudar em tarefas.'
 website: 'https://miro.com'
+company: 'miro'
 logo_url: ''
 category: 'productivity'
 category_name: 'Produtividade'
@@ -20,7 +21,7 @@ alternatives:
   - creately
 date: '2025-09-21'
 tags: [productivity, ai_assistant, efficiency, workflow, organization, tasks, focus, time_management, collaboration, image_based]
-i18n_source: 'c5ad6b0d61c1'
+i18n_source: '3be313914f3b'
 ---
 
 O Miro oferece uma tela compartilhada infinita onde equipes posicionam notas adesivas, diagramas, documentos e imagens e trabalham juntas em tempo real ou de forma assíncrona. É usado para brainstorming, retrospectivas, mapas de jornada do usuário, roadmaps e workshops, especialmente por equipes distribuídas. Uma ampla biblioteca de modelos, integrações com ferramentas como Jira, Slack e Google Drive e recursos de facilitação, como cronômetros e votações, tornam a plataforma versátil.

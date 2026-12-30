@@ -33,7 +33,7 @@ tags:
 - proposals
 - workflow
 - analytics
-i18n_source: d984dbefe982
+i18n_source: 'd984dbefe982'
 ---
 Zoho desenvolve uma ampla variedade de aplicativos empresariais em sua própria plataforma. Empresas podem usar Zoho CRM para vendas, Books para contabilidade, Desk para suporte, Projects para acompanhar trabalho, Mail para e-mail, People para RH e dezenas de outros aplicativos, muitos integrados entre si. Zoho One reúne a suíte completa em um único preço por usuário.
 

@@ -12,11 +12,11 @@ install: 'Run npx add-skill Astro-Han/karpathy-llm-wiki.'
 price: 'Free'
 open_source: true
 license: 'MIT'
-stars: 2697
-stars_this_week: 0
-stars_updated: '2026-11-08'
+stars: 2982
+stars_this_week: 33
+stars_updated: '2026-12-26'
 rank: 5
 date: '2026-11-08'
 tags: [wiki, knowledge-base, karpathy, citations]
-i18n_source: '44a1521bc4d1'
+i18n_source: 'fa687ec8e427'
 ---

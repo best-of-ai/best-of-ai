@@ -19,9 +19,10 @@ alternatives:
   - scalenut
   - neural-text
   - semrush
+  - wellows
 date: '2025-09-21'
 tags: [seo, marketing, analytics, ranking, optimization, keywords, content_seo, backlinks, serp, collaboration]
-i18n_source: '8ec5ea2d8d91'
+i18n_source: '38ee1fd0053f'
 ---
 
 Fraseは、コンテンツチームが検索で順位を狙える記事を計画し、書くのを助けます。キーワードを入れると、上位の検索結果を分析し、そこで扱われるトピック、質問、見出しと、使われている語句を示し、ライターの指針になるブリーフを作ります。下書きの途中では、競合と比べて記事がトピックをどれだけカバーしているかをスコアで示し、不足を埋める提案を出します。

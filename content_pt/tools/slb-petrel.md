@@ -27,7 +27,7 @@ tags:
 - service
 - solution
 - saas
-i18n_source: 0d30896c5ecb
+i18n_source: '0d30896c5ecb'
 ---
 
 Equipes combinam dados sísmicos, de poços e de produção em modelos 3D. Ferramentas dão suporte à modelagem geológica, preparação de simulações e planejamento de poços. Versões na nuvem e interpretação assistida por IA foram adicionadas.

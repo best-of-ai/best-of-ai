@@ -5,6 +5,7 @@ subtitle: 'Travel search engine for flights, hotels, and cars'
 slug: 'kayak'
 description: 'KAYAK is a travel search engine that compares prices for flights, hotels, rental cars, and packages across many booking sites. It offers price alerts, fare forecasts, and AI-assisted search, and is part of Booking Holdings.'
 website: 'https://www.kayak.com'
+company: 'kayak'
 logo_url: ''
 category: 'travel'
 category_name: 'Travel'
@@ -15,6 +16,7 @@ alternatives:
   - hopper
   - tripadvisor
   - wanderlog
+  - tripmojo
 date: '2026-11-05'
 tags: [ai_powered, intelligent, platform, tool, service, solution, saas, online]
 ---

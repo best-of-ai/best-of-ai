@@ -7,6 +7,7 @@ description: Box AI ergänzt in Box gespeicherte Dokumente um Frage-Antwort-Funk
   Die Funktionen berücksichtigen bestehende Zugriffsrechte, unterstützen mehrere KI-Modelle und bieten Agenten für Verträge,
   Formulare und andere Inhalte.
 website: https://www.box.com/ai
+company: box
 logo_url: ''
 category: knowledge-management
 category_name: Wissensmanagement
@@ -30,7 +31,7 @@ tags:
 - wiki
 - search
 - retrieval
-i18n_source: '801ad5a6a29d'
+i18n_source: '1e9d4fd5dc15'
 ---
 
 Box ist eine Plattform für Inhaltsverwaltung; Box AI ergänzt die dort gespeicherten Dateien um KI-Funktionen. Nutzer:innen können Fragen zu einem Dokument stellen, mehrere Dateien vergleichen, einen langen Bericht zusammenfassen oder anhand der Inhalte in einem Ordner einen Text erstellen lassen. Die Antworten basieren auf den Dateien und lassen sich auf ihre Quellen zurückführen.

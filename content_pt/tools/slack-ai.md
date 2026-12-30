@@ -35,7 +35,7 @@ tags:
 - enterprise
 - integrations
 - secure
-i18n_source: d18afe2e6b92
+i18n_source: 'd18afe2e6b92'
 ---
 
 Slack AI ajuda a colocar conversas em dia. Ao voltar de uma folga ou entrar em um canal movimentado, a ferramenta pode resumir o que aconteceu, listar decisões e destacar o que merece sua atenção. Resumos de tópicos reduzem discussões longas a poucas linhas, e retrospectivas diárias abrangem os canais escolhidos, permitindo acompanhar as novidades sem ler cada mensagem.

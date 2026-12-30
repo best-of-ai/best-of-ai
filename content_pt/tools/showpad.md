@@ -30,7 +30,7 @@ tags:
 - forecasting
 - collaboration
 - training
-i18n_source: 33bda3174f56
+i18n_source: '33bda3174f56'
 ---
 
 Showpad ajuda vendedores a encontrar e usar conteúdo aprovado. A equipe de marketing publica apresentações, vídeos e guias; os representantes recebem recomendações conforme o cliente e a etapa da negociação. Compradores recebem links compartilhados que registram o engajamento, indicando aos vendedores o que despertou interesse.

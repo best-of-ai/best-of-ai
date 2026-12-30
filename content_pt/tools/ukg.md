@@ -31,7 +31,7 @@ tags:
 - performance
 - payroll
 - talent
-i18n_source: 627973766f79
+i18n_source: '627973766f79'
 ---
 UKG é uma grande fornecedora de software de gestão de capital humano. Empregadores usam seus produtos para processar a folha de pagamento, registrar horas e frequência, montar escalas para trabalhadores por hora, administrar benefícios, contratar e desenvolver funcionários. A plataforma é especialmente forte em setores com muitas equipes horistas, como varejo, saúde e manufatura, nos quais escalas e conformidade trabalhista são complexas.
 

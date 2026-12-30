@@ -5,6 +5,7 @@ subtitle: '女性が最初のメッセージを送る出会いアプリ'
 slug: 'bumble'
 description: 'Bumbleは、男女のマッチでは女性が最初のメッセージを送る出会いアプリです。友だち作りと仕事のネットワーキングのモードもあり、AIで偽プロフィールと不適切な内容に印を付けます。'
 website: 'https://bumble.com'
+company: 'bumble'
 logo_url: ''
 category: 'dating'
 category_name: '出会い'
@@ -18,7 +19,7 @@ alternatives:
   - wingman
 date: '2026-11-05'
 tags: [ai_powered, intelligent, platform, tool, service, solution, saas, online]
-i18n_source: 'e73076098042'
+i18n_source: '6e225284c6c6'
 ---
 
 Bumbleは、会話を始める相手を変えることで他と区別しました。男性と女性がマッチすると、女性は制限時間内に最初のメッセージを送る必要があります。同社は、これで望まないメッセージが減り、女性側の主導権が増すとしています。同性同士のマッチでは、どちらからでも始められます。アプリはスワイプ形式で、興味、目的、距離のフィルターがあります。

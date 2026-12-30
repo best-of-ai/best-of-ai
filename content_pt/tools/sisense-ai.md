@@ -33,7 +33,7 @@ tags:
 - sql
 - cloud_based
 - nlp
-i18n_source: 4adf8cf89dde
+i18n_source: '4adf8cf89dde'
 ---
 
 Sisense ajuda organizações a analisar dados e compartilhar insights. Analistas conectam fontes de dados, criam modelos e painéis, e usuários exploram os resultados no navegador. Seu ponto forte é a incorporação: empresas de software colocam gráficos e análises da Sisense dentro de seus produtos para clientes.

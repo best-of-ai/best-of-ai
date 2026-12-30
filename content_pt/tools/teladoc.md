@@ -32,7 +32,7 @@ tags:
 - solution
 - saas
 - online
-i18n_source: 9535a2b25092
+i18n_source: '9535a2b25092'
 ---
 
 Teladoc Health oferece atendimento por telefone e vídeo. Membros podem consultar profissionais para condições comuns, receber prescrições quando apropriado e acessar especialistas, terapeutas e dermatologistas sem deslocamento. Empregadores e planos de saúde compram o serviço para seus membros, oferecendo acesso rápido e conveniente a questões não emergenciais. A empresa também oferece serviços de segunda opinião médica especializada e enfermagem virtual.

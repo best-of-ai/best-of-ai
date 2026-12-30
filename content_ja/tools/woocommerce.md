@@ -5,6 +5,7 @@ subtitle: 'AIで強化されたWordPress向けEコマースプラグイン'
 slug: 'woocommerce'
 description: 'WooCommerceは、WordPress向けの無料のオープンソースEコマースプラグインです。サイトを、商品、決済、配送、税金を扱えるオンラインストアに変えます。豊富な拡張ライブラリが機能やAIツールを加えます。'
 website: 'https://woocommerce.com'
+company: 'automattic'
 logo_url: ''
 category: 'e-commerce'
 category_name: 'Eコマース'
@@ -18,7 +19,7 @@ alternatives:
   - squarespace
 date: '2025-09-21'
 tags: [ecommerce, business, marketing, retail, shopping, online_store, product_catalog, checkout, conversions, customizable, versatile, extensible]
-i18n_source: '02ed8948a402'
+i18n_source: 'b638613a77e6'
 ---
 
 WooCommerceは、WordPressでストアを運営する方法として最も広く使われています。プラグインを入れ、商品を追加し、決済、配送、税金を設定すれば、注文はWordPressの管理画面から扱えます。オープンソースなので、ストアとデータは自分のものになり、好きな場所でホスティングでき、コードや拡張であらゆる部分を変更できます。

@@ -31,7 +31,7 @@ tags:
 - trends
 - intelligence
 - fast
-i18n_source: f76ec3ece8f2
+i18n_source: 'f76ec3ece8f2'
 ---
 
 Remesh amplia a escala de um grupo focal. Um moderador faz perguntas a centenas de participantes simultaneamente; as pessoas respondem com suas próprias palavras e depois avaliam as respostas umas das outras, revelando rapidamente onde as opiniões convergem ou divergem. As respostas são analisadas enquanto chegam.

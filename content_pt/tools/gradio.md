@@ -5,6 +5,7 @@ subtitle: "Biblioteca Python para criar interfaces de demonstração de modelos 
 slug: 'gradio'
 description: "Gradio é uma biblioteca Python de código aberto para criar interfaces web para modelos e funções de aprendizado de máquina com poucas linhas de código. Alimenta muitas demonstrações no Hugging Face Spaces, e a Hugging Face é proprietária da ferramenta."
 website: 'https://www.gradio.app'
+company: 'hugging-face'
 logo_url: ''
 category: 'devtools'
 category_name: "Ferramentas para desenvolvedores"
@@ -17,7 +18,7 @@ alternatives:
   - hugging-face
 date: '2026-11-05'
 tags: [developer_tools, code_generation, infrastructure, deployment, development, devops, ci_cd, cloud, api, model_based]
-i18n_source: '561349bd6740'
+i18n_source: 'bbbbbbf968c8'
 ---
 
 Gradio facilita apresentar um modelo a outras pessoas. Com poucas linhas de Python, você envolve uma função — por exemplo, uma que recebe uma imagem e retorna uma legenda — e Gradio produz uma interface web com componentes de entrada e saída apropriados: caixas de texto, envio de imagens, gravadores de áudio, controles deslizantes e muito mais. Executar o script inicia um aplicativo web local, e uma opção de compartilhamento cria um link público temporário, útil para demonstrações e feedback.

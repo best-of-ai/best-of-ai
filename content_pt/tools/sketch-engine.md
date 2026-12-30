@@ -29,7 +29,7 @@ tags:
 - citations
 - discovery
 - synthesis
-i18n_source: 939b9ae798c9
+i18n_source: '939b9ae798c9'
 ---
 
 Usuários pesquisam palavras e expressões, consultam colocações e comparam o uso em diferentes corpora. Um perfil lexical resume padrões gramaticais de uma palavra. Também é possível criar corpora a partir dos próprios textos.

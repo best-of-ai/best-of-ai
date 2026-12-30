@@ -5,6 +5,7 @@ subtitle: 'Infraestructura de código abierto de audio y vídeo en tiempo real p
 slug: 'livekit'
 description: 'LiveKit es infraestructura de código abierto para audio y vídeo en tiempo real, con un framework de Agents para crear IA de voz. Los desarrolladores lo usan para añadir videollamadas, retransmisiones en directo y agentes conversacionales a sus apps, en LiveKit Cloud o en servidores propios.'
 website: 'https://livekit.io'
+company: 'livekit'
 logo_url: ''
 category: 'devtools'
 category_name: 'Herramientas para desarrolladores'
@@ -16,9 +17,10 @@ alternatives:
   - openai-realtime-api
   - bland-ai
   - cartesia
+  - agentcall
 date: '2026-11-05'
 tags: [developer_tools, code_generation, infrastructure, deployment, development, devops, ci_cd, cloud, api, open_source, mobile_app, real_time]
-i18n_source: '505c1a864efe'
+i18n_source: '5847690689d4'
 ---
 
 LiveKit nació como una plataforma WebRTC de código abierto que resuelve las partes difíciles de la comunicación en tiempo real: enrutar audio y vídeo entre muchos participantes, escalar a salas grandes y funcionar en web y móvil. Los desarrolladores usan sus SDK para crear videoconferencias, retransmisiones en directo, telemedicina y funciones de emisión interactiva, y pueden ejecutarlo en sus propios servidores o usar LiveKit Cloud, la versión alojada.

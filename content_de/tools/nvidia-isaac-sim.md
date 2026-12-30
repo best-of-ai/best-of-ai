@@ -6,6 +6,7 @@ slug: nvidia-isaac-sim
 description: Isaac Sim ist der Robotersimulator von NVIDIA. Ingenieur:innen testen Roboter in realistischen virtuellen Umgebungen
   und erzeugen synthetische Daten.
 website: https://developer.nvidia.com/isaac/sim
+company: nvidia
 logo_url: ''
 category: robotics
 category_name: Robotik
@@ -26,7 +27,7 @@ tags:
 - solution
 - saas
 - online
-i18n_source: 'f7feabf76d81'
+i18n_source: '0dedd7fc7931'
 ---
 
 Nutzer:innen importieren Robotermodelle, bauen Szenen mit Physik und Sensoren und führen Tests durch. Isaac Sim kann beschriftete Bilder zum Trainieren von Bildverarbeitungsmodellen erzeugen. Dank der ROS-Integration können Teams vorhandenen Code weiterverwenden.

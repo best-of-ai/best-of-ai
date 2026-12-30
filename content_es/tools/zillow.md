@@ -5,6 +5,7 @@ subtitle: 'Plataforma inmobiliaria con valoración de propiedades mediante IA'
 slug: 'zillow'
 description: 'Zillow es un gran marketplace inmobiliario para buscar viviendas en venta y en alquiler. Muestra anuncios, estimaciones de precio llamadas Zestimates, información de barrios y herramientas hipotecarias, y ofrece búsqueda con IA para encontrar vivienda.'
 website: 'https://zillow.com'
+company: 'zillow-group'
 logo_url: ''
 category: 'real-estate'
 category_name: 'Inmobiliaria'
@@ -18,7 +19,7 @@ alternatives:
   - zumper
 date: '2025-09-21'
 tags: [real_estate, business, property, housing, investment, listings, mortgage, valuation, market_data, model_based, fast]
-i18n_source: 'd632a62157b1'
+i18n_source: 'af9be593e488'
 ---
 
 Zillow es donde muchas personas empiezan a buscar casa. Los anuncios de venta y alquiler aparecen en mapas y listas con fotos, historial de precios, impuestos y datos de colegios, y se puede filtrar por precio, tamaño y características, guardar búsquedas y recibir alertas cuando aparecen viviendas que coinciden. Los agentes y los propietarios pagan por anunciarse o gestionar anuncios.

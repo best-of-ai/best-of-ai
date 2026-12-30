@@ -18,9 +18,9 @@ install: See the repository README for setup instructions.
 price: Free
 open_source: true
 license: MIT
-stars: 26359
-stars_this_week: 0
-stars_updated: '2026-11-04'
+stars: 27445
+stars_this_week: 173
+stars_updated: '2026-12-26'
 rank: 8
 date: '2026-11-04'
 tags:
@@ -28,5 +28,5 @@ tags:
 - knowledge-transfer
 - profiles
 - agents
-i18n_source: 'b75a6720a57f'
+i18n_source: 'f4a5fa2392f8'
 ---

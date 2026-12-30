@@ -35,7 +35,7 @@ tags:
 - enterprise
 - customizable
 - machine_learning
-i18n_source: ebbd9efcbf9d
+i18n_source: 'ebbd9efcbf9d'
 ---
 
 Netomi cria agentes de IA para atendimento ao cliente. Grandes marcas conectam a plataforma a seus help desks e sistemas de back-end; os agentes respondem a perguntas, acompanham pedidos, processam devoluções e tratam outras solicitações em diferentes canais. Quando não conseguem resolver um caso, encaminham-no a uma pessoa com o contexto reunido.

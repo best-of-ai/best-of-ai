@@ -5,6 +5,7 @@ subtitle: 'Tool integration platform for AI agents'
 slug: 'composio-ai'
 description: 'Composio provides hundreds of pre-built tool integrations, such as GitHub, Slack, Notion, and HubSpot, for AI agents and LLM applications. Developers connect agents to these tools without building each integration from scratch.'
 website: 'https://composio.dev'
+company: 'composio'
 logo_url: ''
 category: 'ai-agents'
 category_name: 'AI Agents'
@@ -17,6 +18,7 @@ alternatives:
   - langchain
   - e2b-ai
   - mastra
+  - scalekit
 date: '2025-09-21'
 tags: [ai_agent, automation, autonomous, ai_assistants, agents, multi_agent, task_automation, orchestration, agentic, integrations, model_based, community_driven]
 ---

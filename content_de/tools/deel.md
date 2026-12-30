@@ -5,6 +5,7 @@ subtitle: 'Globale Plattform für Lohnabrechnung und Compliance'
 slug: 'deel'
 description: 'Deel verwaltet Lohnabrechnung, Verträge und Steuer-Compliance für Unternehmen mit Beschäftigten und Auftragnehmern in verschiedenen Ländern. Als Employer of Record unterstützt es lokale Beschäftigung; KI prüft Verträge und Compliance.'
 website: 'https://www.deel.com'
+company: 'deel'
 logo_url: ''
 category: 'hr'
 category_name: 'Personalwesen'
@@ -19,7 +20,7 @@ alternatives:
   - personio-ai
 date: '2026-10-03'
 tags: [hr, business, recruitment, employees, human_resources, onboarding, performance, payroll, talent]
-i18n_source: '156d0ff7b59d'
+i18n_source: 'f625ba1a2b80'
 ---
 
 Deel ist eine globale Plattform für Einstellungen und Zahlungen. Unternehmen, die jemanden im Ausland beschäftigen möchten, können Deel als Employer of Record nutzen: Deel übernimmt lokal die rechtliche Beschäftigungsbeziehung und kümmert sich um Verträge, Lohnabrechnung, Leistungen und Steuern. Auch Auftragnehmer werden mit Vereinbarungen und Zahlungen in vielen Währungen verwaltet.

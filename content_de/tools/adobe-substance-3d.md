@@ -6,6 +6,7 @@ slug: adobe-substance-3d
 description: Adobe Substance 3D ist eine Suite zum Bemalen von Texturen und Erstellen von Materialien für 3D-Modelle. Painter,
   Designer und Sampler decken manuelles Malen, prozedurale Materialien und die Umwandlung von Fotos in Materialien ab.
 website: https://www.adobe.com/products/substance3d.html
+company: adobe
 logo_url: ''
 category: 3d
 category_name: 3D
@@ -28,7 +29,7 @@ tags:
 - digital_art
 - sculpting
 - model_based
-i18n_source: '974eb9765505'
+i18n_source: 'dd417b3d0430'
 ---
 
 Mit Substance 3D Painter können Künstler Modelle direkt mit Ebenen, Masken und intelligenten Materialien bemalen, die auf die darunterliegende Form reagieren. Designer erstellt prozedurale Materialien mithilfe von Knotendiagrammen. So kann ein Material viele Varianten hervorbringen. Sampler wandelt Fotos und Scans in kachelbare Materialien um. KI-Funktionen unterstützen diesen Vorgang.

@@ -5,6 +5,7 @@ subtitle: 'Kanban-style project boards from Atlassian'
 slug: 'trello'
 description: 'Trello is a visual project board tool where work is organized as cards in lists. It is easy to learn, supports automation rules, and has AI features from Atlassian for summarizing and creating cards.'
 website: 'https://trello.com'
+company: 'atlassian'
 logo_url: ''
 category: 'project-management'
 category_name: 'Project Management'
@@ -20,6 +21,7 @@ alternatives:
   - jira
   - notion
   - taskade
+  - layerpx
 date: '2026-11-05'
 tags: [project_management, productivity, team, collaboration, planning, tasks, milestones, tracking, agile, easy_to_use]
 ---

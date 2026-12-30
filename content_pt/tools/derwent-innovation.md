@@ -5,6 +5,7 @@ subtitle: 'Plataforma de inteligência de patentes da Clarivate para pesquisa e 
 slug: 'derwent-innovation'
 description: 'O Derwent Innovation é a plataforma de inteligência de patentes da Clarivate para pesquisar patentes, analisar portfólios e acompanhar concorrentes. É conhecido pelo Derwent World Patents Index, que acrescenta resumos escritos por especialistas e dados padronizados aos registros de patentes.'
 website: 'https://www.derwentinnovation.com'
+company: 'clarivate'
 logo_url: ''
 category: 'patent-tools'
 category_name: 'Ferramentas para patentes'
@@ -18,7 +19,7 @@ alternatives:
   - lens-org
 date: '2025-10-01'
 tags: [collaboration, powerful, ai_powered, intelligent, platform, tool, service, solution]
-i18n_source: '1c14d0c4e8be'
+i18n_source: '3842f086ee41'
 ---
 
 O Derwent Innovation atende profissionais de propriedade intelectual que precisam de pesquisas abrangentes de patentes. A plataforma permite pesquisar documentos de patentes de vários países, criar consultas complexas, filtrar resultados e analisar tendências. Seu diferencial é o Derwent World Patents Index: editores da Clarivate reescrevem os resumos de patentes em linguagem clara e padronizam nomes e classificações, facilitando encontrar documentos relevantes apesar da variação de terminologia.

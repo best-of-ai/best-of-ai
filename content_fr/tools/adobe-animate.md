@@ -5,6 +5,7 @@ subtitle: 'Logiciel d''animation 2D pour le web, les jeux et la vidéo'
 slug: 'adobe-animate'
 description: 'Adobe Animate est un outil d''animation 2D avec une timeline, du dessin vectoriel et des outils de rigging. Les animateurs s''en servent pour des dessins animés, du contenu interactif et des assets de jeu.'
 website: 'https://www.adobe.com/products/animate.html'
+company: 'adobe'
 logo_url: ''
 category: 'animation'
 category_name: 'Animation'
@@ -17,7 +18,7 @@ alternatives:
   - cartoon-animator
 date: '2026-11-08'
 tags: [animation, video, creative, motion, graphics, motion_design, 2d_animation, 3d_animation, visual_effects]
-i18n_source: '93f3a90bfe6a'
+i18n_source: '5f1482fb642a'
 ---
 
 Il prend en charge l'animation image par image, l'interpolation (tweening) et les rigs de personnages, et exporte vers la vidéo, le GIF, HTML5 Canvas et des sprite sheets. Il s'intègre aux autres apps Adobe, donc un visuel d'Illustrator ou de Photoshop entre facilement.

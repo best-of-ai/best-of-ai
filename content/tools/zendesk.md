@@ -20,6 +20,7 @@ alternatives:
   - gorgias
   - kustomer-ai
   - gladly-ai
+  - gleap
 date: '2025-09-21'
 tags: [customer_support, chatbot, business, help_desk, support, ticketing, live_chat, service, resolution, collaboration, customizable, voice_enabled]
 ---

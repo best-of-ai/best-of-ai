@@ -31,7 +31,7 @@ tags:
 - distribution
 - voice_enabled
 - easy_to_use
-i18n_source: 4efda9f6ae59
+i18n_source: '4efda9f6ae59'
 ---
 Zencastr foi criado para entrevistas remotas de podcast. Em vez de gravar uma chamada, captura o áudio do microfone de cada participante no próprio dispositivo e envia as faixas separadas, produzindo som mais limpo do que a transmissão comprimida ouvida durante a chamada. Os convidados entram por um link no navegador, sem precisar de conta.
 

@@ -29,7 +29,7 @@ tags:
 - tool
 - service
 - solution
-i18n_source: ea8961963a79
+i18n_source: 'ea8961963a79'
 ---
 
 NEXT Insurance se concentra em pequenas empresas, como empreiteiras, consultorias, serviços de limpeza e lojas. Em vez de procurar um corretor, o proprietário responde a algumas perguntas on-line, recebe uma cotação em poucos minutos, compra a apólice e obtém imediatamente um comprovante de seguro. Certificados digitais podem ser baixados ou enviados a clientes quando necessário, economizando tempo de profissionais que precisam comprovar cobertura.

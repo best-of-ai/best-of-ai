@@ -32,7 +32,7 @@ tags:
 - analytics
 - audience
 - platform
-i18n_source: 9f187367236f
+i18n_source: '9f187367236f'
 ---
 
 SocialBee organiza publicações por categoria, como promoções, dicas e bastidores, para que o perfil mantenha uma combinação planejada em vez de publicações aleatórias. Conteúdo permanente pode ser republicado automaticamente, e um calendário mostra o que está agendado.

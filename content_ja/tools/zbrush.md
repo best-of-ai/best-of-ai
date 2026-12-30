@@ -5,6 +5,7 @@ subtitle: '細部まで作り込む3Dキャラクターやクリーチャー向�
 slug: 'zbrush'
 description: 'ZBrushは、粘土のように3Dモデルを造形し、肌の毛穴や布のしわまで表現できるデジタルスカルプトのツールです。映画、ゲーム、コレクターズアイテムの制作で標準的に使われています。'
 website: 'https://www.maxon.net/en/zbrush'
+company: 'maxon'
 logo_url: ''
 category: '3d'
 category_name: '3D'
@@ -17,7 +18,7 @@ alternatives:
   - masterpiece-studio
 date: '2026-11-08'
 tags: [3d, design, creative, modeling, rendering, visualization, 3d_art, digital_art, sculpting, model_based]
-i18n_source: 'ba7d6a9046d4'
+i18n_source: '13f4c04675ba'
 ---
 
 ZBrushは数百万のポリゴンを一度に扱えるので、アーティストは別のソフトに移らずに、大まかなブロックアウトから細かい表面のディテールまでモデルを仕上げられます。ブラシの種類は、大きな形の変更から小さなしわやうろこまで幅広くカバーします。DynaMeshとZRemesherが、造形しながらジオメトリをきれいに保ちます。

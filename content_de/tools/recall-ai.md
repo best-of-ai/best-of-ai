@@ -19,6 +19,7 @@ alternatives:
 - notion-ai
 - obsidian-ai
 - capacities
+- agentcall
 date: '2025-01-01'
 tags:
 - knowledge_base
@@ -32,7 +33,7 @@ tags:
 - retrieval
 - nlp
 - fast
-i18n_source: '5de2f3a10909'
+i18n_source: '9d68d4368f0a'
 ---
 
 Recall ist ein persönliches Archiv, das sich selbst organisiert. Du speicherst Webseiten, YouTube-Videos, Podcasts oder Dokumente mit einer Browsererweiterung oder App. Recall erstellt eine Zusammenfassung, extrahiert Kernaussagen und verknüpft den Inhalt über einen Wissensgraphen mit verwandten gespeicherten Materialien.

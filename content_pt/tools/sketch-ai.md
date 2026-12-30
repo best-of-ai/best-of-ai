@@ -32,7 +32,7 @@ tags:
 - ui_design
 - illustration
 - powerful
-i18n_source: c677d98cc797
+i18n_source: 'c677d98cc797'
 ---
 
 Sketch ajudou a definir o design moderno de interfaces. Designers criam telas com vetores e símbolos reutilizáveis, montam sistemas de design e prototipam interações. Seu aplicativo nativo para Mac é rápido e conta com um amplo ecossistema de plugins.

@@ -32,7 +32,7 @@ tags:
 - tracking
 - agile
 - nlp
-i18n_source: a762d68a9800
+i18n_source: 'a762d68a9800'
 ---
 
 Smartsheet se organiza em torno de uma grade. Equipes gerenciam projetos, solicitações e processos em planilhas que se parecem com planilhas tradicionais, mas acrescentam anexos, comentários, dependências e aprovações. Os mesmos dados podem ser vistos como gráfico de Gantt, calendário, quadro ou formulário; relatórios e painéis resumem o progresso para líderes. Muitas grandes organizações usam a ferramenta em planos de projeto, calendários de marketing, processos de solicitação e acompanhamento de portfólios.

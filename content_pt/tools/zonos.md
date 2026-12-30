@@ -28,7 +28,7 @@ tags:
 - forecasting
 - operations
 - customizable
-i18n_source: c6a5742d84e8
+i18n_source: 'c6a5742d84e8'
 ---
 Varejistas e despachantes usam o serviço para classificar produtos com códigos tarifários, estimar impostos e tarifas no checkout e criar a documentação necessária. A IA ajuda a relacionar descrições de produtos aos códigos do Sistema Harmonizado (SH). APIs se integram a lojas virtuais e transportadoras.
 

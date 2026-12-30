@@ -16,9 +16,10 @@ alternatives:
   - highspot
   - showpad
   - jiminny
+  - oraton
 date: '2025-06-15'
 tags: [sales, business, crm, revenue, conversion, pipeline, prospecting, closing, forecasting, collaboration]
-i18n_source: '7656433bd4ae'
+i18n_source: 'fab25ff14737'
 ---
 
 Quantified AI ayuda a los representantes de ventas a practicar antes de hablar con clientes reales. El representante entra en una conversación simulada con un comprador de IA que responde en tiempo real, plantea objeciones y cambia de rumbo. El sistema puntúa aspectos como la detección de necesidades, la respuesta a las objeciones y el mensaje comercial.

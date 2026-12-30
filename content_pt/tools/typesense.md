@@ -31,7 +31,7 @@ tags:
 - open_source
 - fast
 - community_driven
-i18n_source: 35afec5638da
+i18n_source: '35afec5638da'
 ---
 O Typesense foi criado para experiências de busca instantânea, como os resultados que aparecem enquanto alguém digita em uma loja virtual ou em um site de documentação. Ele mantém o índice na memória para ganhar velocidade, lida com erros de digitação por padrão e oferece filtros, facetas, ordenação e agrupamento. Sua API é simples, e há bibliotecas para linguagens populares.
 

@@ -4,4 +4,5 @@ name: 'Wiz'
 company: 'wiz-security'
 list_kind: 'tools'
 url: '/ja/companies/wiz-security/tools/'
+i18n_source: '68914a187c03'
 ---

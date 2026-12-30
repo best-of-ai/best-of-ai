@@ -8,6 +8,7 @@ description: A Exscientia era uma empresa de descoberta de medicamentos com IA q
   projetava candidatos a pequenas moléculas e os testava em laboratórios automatizados.
   Ela se fundiu à Recursion, e sua tecnologia continua sendo usada nessa empresa.
 website: https://www.exscientia.ai
+company: exscientia
 logo_url: ''
 category: drug-discovery
 category_name: Descoberta de medicamentos
@@ -34,7 +35,7 @@ tags:
 - tool
 - service
 - solution
-i18n_source: '271ebcd6d79a'
+i18n_source: 'ee1d547179a3'
 ---
 
 Exscientia projetava candidatos a medicamentos de pequenas moléculas usando modelos de IA e operava laboratórios automatizados para sintetizar e testar as principais previsões. Os resultados eram devolvidos aos modelos para aprimorar a próxima rodada, formando um ciclo fechado que buscava reduzir o tempo de descoberta e o número de compostos que precisavam ser produzidos.

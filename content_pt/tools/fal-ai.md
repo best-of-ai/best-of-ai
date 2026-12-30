@@ -7,6 +7,7 @@ description: A fal.ai é uma plataforma de inferência para executar modelos de 
   generativa, especialmente de imagem e vídeo, por meio de uma API em GPUs sem servidor.
   Seu foco é baixa latência para modelos como Flux e Stable Diffusion.
 website: https://fal.ai
+company: fal-ai
 logo_url: ''
 category: devtools
 category_name: Ferramentas para desenvolvedores
@@ -34,7 +35,7 @@ tags:
 - open_source
 - api_available
 - image_based
-i18n_source: '8e2cde5a5a53'
+i18n_source: '9f759573bfe7'
 ---
 
 A fal.ai oferece aos desenvolvedores uma forma rápida de usar modelos de mídia generativa sem gerenciar GPUs. Uma equipe chama uma API para acessar modelos que produzem imagens, vídeos, áudio e elementos 3D, e a fal cuida da infraestrutura, da escalabilidade e da otimização. O principal atrativo é a velocidade, importante para aplicativos em que usuários aguardam cada geração.

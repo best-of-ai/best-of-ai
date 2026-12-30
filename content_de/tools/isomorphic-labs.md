@@ -6,6 +6,7 @@ slug: isomorphic-labs
 description: Isomorphic Labs ist Alphabets Unternehmen für Wirkstoffforschung. Aufbauend auf der Proteinforschung hinter AlphaFold entwickelt es neue Moleküle für Krankheitsziele. Das Unternehmen arbeitet
   mit Partnern und an eigenen Programmen.
 website: https://www.isomorphiclabs.com
+company: isomorphic-labs
 logo_url: ''
 category: drug-discovery
 category_name: Arzneimittelforschung
@@ -30,7 +31,7 @@ tags:
 - service
 - solution
 - saas
-i18n_source: '7ae6830afcb4'
+i18n_source: 'aba9003d798e'
 ---
 
 Isomorphic Labs will KI für die Entwicklung von Medikamenten nutzen. Das Unternehmen baut auf DeepMinds Arbeit zur Vorhersage von Proteinstrukturen auf und erweitert diesen Ansatz auf Wechselwirkungen zwischen Proteinen und Wirkstoffmolekülen. So können Modelle Verbindungen vorschlagen, die an ein Zielprotein binden. Ziel ist es, Zeit und Kosten bei der Suche nach Wirkstoffkandidaten zu senken.

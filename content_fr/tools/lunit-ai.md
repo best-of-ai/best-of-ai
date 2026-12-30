@@ -5,6 +5,7 @@ subtitle: 'Dépistage du cancer et analyse de pathologie avec IA'
 slug: 'lunit-ai'
 description: 'Lunit est une entreprise coréenne d''IA médicale qui développe des logiciels de détection et de traitement du cancer. Ses produits analysent des radiographies thoraciques et des mammographies, et elle propose aussi des outils qui analysent des lames de pathologie pour aider à orienter le traitement.'
 website: 'https://lunit.io'
+company: 'lunit'
 logo_url: ''
 category: 'healthcare'
 category_name: 'Santé'
@@ -20,7 +21,7 @@ alternatives:
   - zebra-medical
 date: '2025-09-21'
 tags: [healthcare, medical, health, wellness, clinical, diagnosis, patient, ehr, telemedicine]
-i18n_source: '70c6a84f7e4f'
+i18n_source: '9c6dcfea4456'
 ---
 
 Lunit applique le deep learning aux images médicales. Insight CXR lit des radiographies thoraciques et signale des anomalies comme des nodules et des signes de tuberculose, tandis qu'Insight MMG relit des mammographies pour aider les radiologues à détecter le cancer du sein. Les radiologues voient des zones marquées et des scores de probabilité pour appuyer leur lecture.

@@ -5,6 +5,7 @@ subtitle: 'Daten, Analysen und klinische Forschungsdienste im Gesundheitswesen'
 slug: 'iqvia'
 description: 'IQVIA bietet Gesundheitsdaten, Analysen und klinische Forschungsdienste. Pharmaunternehmen nutzen die Plattform für Verschreibungs- und Patientendaten, Marktanalysen und klinische Studien.'
 website: 'https://www.iqvia.com'
+company: 'iqvia'
 logo_url: ''
 category: 'healthcare'
 category_name: 'Gesundheitswesen'
@@ -17,7 +18,7 @@ alternatives:
   - medidata
 date: '2026-11-05'
 tags: [healthcare, medical, health, wellness, clinical, diagnosis, patient, ehr, telemedicine, analytics]
-i18n_source: '5cbb65d918d9'
+i18n_source: 'e4e94da43172'
 ---
 IQVIA steht im Zentrum des Informationsflusses der Pharmaindustrie. Das Unternehmen sammelt und verkauft Daten zu Verschreibungen, Gesundheitsnutzung und Patientenaktivitäten aus zahlreichen Quellen. Pharmafirmen nutzen diese, um Märkte und Chancen einzuschätzen und ihre Geschäftsstrategie zu planen. IQVIA ist außerdem eine große Auftragsforschungsorganisation und führt klinische Studien im Auftrag von Arzneimittelentwicklern durch, von der Patientenrekrutierung bis zur Verwaltung von Prüfzentren und Studiendaten.
 

@@ -5,6 +5,7 @@ subtitle: "Plateforme de streaming en direct, populaire chez les joueurs et les 
 slug: 'twitch'
 description: "Twitch est un service de streaming en direct. Joueurs, musiciens et créateurs diffusent pour discuter avec leur audience."
 website: 'https://www.twitch.tv'
+company: 'amazon'
 logo_url: ''
 category: 'video'
 category_name: "Vidéo"
@@ -17,7 +18,7 @@ alternatives:
   - discord
 date: '2026-11-08'
 tags: [video, creative, media, content, production, recording, streaming, publishing, video_creation]
-i18n_source: '884c8adfd3f6'
+i18n_source: 'cbc8f33fed27'
 ---
 
 Les streamers passent en direct, modèrent le chat et gagnent de l'argent par les abonnements, la publicité et les bits. AutoMod et des outils de modération filtrent le chat. Les clips capturent des temps forts à partager.

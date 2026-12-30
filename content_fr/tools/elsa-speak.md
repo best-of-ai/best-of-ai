@@ -5,6 +5,7 @@ subtitle: 'App d''IA pour la prononciation et la pratique orale de l''anglais'
 slug: 'elsa-speak'
 description: 'ELSA Speak aide les non-natifs à améliorer la prononciation, la fluidité et la confiance en anglais. Elle donne un retour immédiat sur la façon de dire les mots et propose un tuteur d''IA bilingue et des scénarios de jeu de rôle.'
 website: 'https://elsaspeak.com'
+company: 'elsa-speak'
 logo_url: ''
 category: 'language-learning'
 category_name: 'Apprentissage des langues'
@@ -16,7 +17,7 @@ alternatives:
   - duolingo
 date: '2026-11-08'
 tags: [language_learning, education, languages, learning, multilingual, vocabulary, grammar, speaking, immersion, mobile_app, fast]
-i18n_source: 'f89f5cf5da05'
+i18n_source: '6f528917cea5'
 ---
 
 ELSA Speak se concentre sur l'anglais parlé. On parle dans l'app, et elle analyse la prononciation et dit quels sons demandent du travail. Un parcours d'apprentissage personnalisé fixe des leçons selon les points de difficulté, et le suivi des progrès montre l'amélioration dans le temps.

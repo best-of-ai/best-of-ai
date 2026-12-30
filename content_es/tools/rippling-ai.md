@@ -5,6 +5,7 @@ subtitle: 'Plataforma unificada de RR. HH., TI y finanzas con automatización de
 slug: 'rippling-ai'
 description: 'Rippling es una plataforma integral que reúne recursos humanos, nóminas, TI y gestión de gastos. Su IA ayuda a automatizar la incorporación de empleados, redactar descripciones de puestos y configurar cadenas de aprobación.'
 website: 'https://rippling.com'
+company: 'rippling'
 logo_url: ''
 category: 'hr'
 category_name: 'Recursos humanos'
@@ -22,7 +23,7 @@ alternatives:
   - hibob-ai
 date: '2025-09-21'
 tags: [hr, business, recruitment, employees, human_resources, onboarding, performance, payroll, talent, customizable, analytics]
-i18n_source: 'a8ef52b0238e'
+i18n_source: '53b690703b61'
 ---
 
 Rippling combina los datos de los empleados con los sistemas que dependen de ellos. Cuando alguien se incorpora, Rippling crea su registro de nómina, configura las prestaciones, prepara el portátil y las cuentas de software, y solicita el equipo desde una única fuente de datos. Los cambios en el expediente del empleado se propagan a los demás sistemas.

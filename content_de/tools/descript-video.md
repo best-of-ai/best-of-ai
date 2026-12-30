@@ -20,9 +20,13 @@ alternatives:
   - riverside
   - wisecut
   - clipchamp
+  - videco
+  - shot-video
+  - wandeo
+  - clueso
 date: '2025-09-21'
 tags: [video_editing, creative, video, production, media, cutting, transitions, effects, export, voice_enabled]
-i18n_source: 'a853fe85ebb6'
+i18n_source: '539e28927b53'
 ---
 
 Descript hat die Bearbeitung von Podcasts und Videos für viele verändert. Nach einer Aufnahme transkribiert Descript den Ton; ein Wort im Transkript zu löschen, schneidet es aus dem Medium. Dadurch ähnelt die Bearbeitung der Arbeit an einem Dokument und ist für Menschen ohne Videoschnitterfahrung zugänglicher.

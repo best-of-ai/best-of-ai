@@ -28,7 +28,7 @@ tags:
 - knowledge
 - retrieval
 - image_based
-i18n_source: d919964a3e85
+i18n_source: 'd919964a3e85'
 ---
 
 A ferramenta encontra cópias, edições e versões anteriores e as organiza por data. Verificadores de fatos a usam para rastrear a origem de fotos. Há uma extensão de navegador e uma API.

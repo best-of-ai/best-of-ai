@@ -4,4 +4,5 @@ name: 'Consensus'
 company: 'consensus-app'
 list_kind: 'tools'
 url: '/ja/companies/consensus-app/tools/'
+i18n_source: 'f2abbd018f90'
 ---

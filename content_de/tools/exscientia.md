@@ -5,6 +5,7 @@ subtitle: 'KI-entworfene Wirkstoffkandidaten mit automatisierten Labor-Feedbacks
 slug: 'exscientia'
 description: 'Exscientia war ein KI-Unternehmen zur Wirkstoffentdeckung, das niedermolekulare Kandidaten entwarf und in automatisierten Laboren testete. Es fusionierte mit Recursion; die Technologie wird dort weitergeführt.'
 website: 'https://www.exscientia.ai'
+company: 'exscientia'
 logo_url: ''
 category: 'drug-discovery'
 category_name: 'Arzneimittelentwicklung'
@@ -23,7 +24,7 @@ alternatives:
   - benevolentai
 date: '2026-02-10'
 tags: [model_based, fast, ai_powered, intelligent, platform, tool, service, solution]
-i18n_source: '271ebcd6d79a'
+i18n_source: 'ee1d547179a3'
 ---
 
 Exscientia entwarf mithilfe von KI-Modellen niedermolekulare Wirkstoffkandidaten und nutzte automatisierte Labore, um die besten Vorhersagen herzustellen und zu testen. Ergebnisse flossen in die Modelle zurück und verbesserten die nächste Runde. Diese geschlossene Schleife sollte die Entdeckungszeit verkürzen und die Zahl herzustellender Verbindungen senken.

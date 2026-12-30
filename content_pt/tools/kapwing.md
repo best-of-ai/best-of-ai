@@ -22,6 +22,7 @@ alternatives:
 - flexclip
 - descript-video
 - capcut
+- clueso
 date: '2025-09-21'
 tags:
 - meme
@@ -35,7 +36,7 @@ tags:
 - captions
 - collaboration
 - easy_to_use
-i18n_source: '3541f5cbca6f'
+i18n_source: '1b82055347cf'
 ---
 
 O Kapwing é um editor online voltado a criadores e equipes que precisam produzir conteúdo bem-acabado rapidamente. Você envia um vídeo ou começa com um modelo, corta o material, adiciona legendas, música e efeitos e exporta em formatos adequados a plataformas como TikTok, Instagram e YouTube. Como funciona no navegador, não é necessário instalar nada, e colaboradores podem trabalhar no mesmo projeto e deixar comentários.

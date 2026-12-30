@@ -17,9 +17,11 @@ alternatives:
   - supademo
   - descript-video
   - kapwing
+  - wandeo
+  - clueso
 date: '2025-09-21'
 tags: [video, creative, media, content, production, recording, streaming, publishing, video_creation, collaboration, fast]
-i18n_source: 'a984ea543eb9'
+i18n_source: '19d036646e8c'
 ---
 
 Loomは、多くの会議や長いメールを短い動画に置き換えます。録画ボタンを押し、話しながら画面を見せると、Loomがすぐに動画をアップロードして、共有用のリンクを用意します。視聴者は自分のペースで見て、絵文字でリアクションし、特定のタイムスタンプにコメントを付けられ、自動の文字起こしも受け取れます。製品のウォークスルー、バグ報告、オンボーディング、フィードバック、分散したチームへの近況共有によく使われています。

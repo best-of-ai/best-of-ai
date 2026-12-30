@@ -28,7 +28,7 @@ tags:
 - npcs
 - immersive
 - customizable
-i18n_source: ac94411b786b
+i18n_source: 'ac94411b786b'
 ---
 
 Usuários enviam ilustrações e escolhem componentes como cartas, tabuleiros, fichas e caixas. Os pedidos podem ser feitos em cópias únicas, sem quantidade mínima de produção. A plataforma também permite que designers vendam jogos em sua loja.

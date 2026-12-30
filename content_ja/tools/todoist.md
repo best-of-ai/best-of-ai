@@ -20,9 +20,10 @@ alternatives:
   - notion
   - trello
   - reclaim-ai
+  - bond-ai
 date: '2025-09-21'
 tags: [productivity, ai_assistant, efficiency, workflow, organization, tasks, focus, time_management, collaboration, integrations, powerful]
-i18n_source: '42ce4b330839'
+i18n_source: '091758441f34'
 ---
 
 Todoistは、すっきりして速いタスク管理ツールです。「毎週金曜の午後3時にレポートを送る」のように普通の言葉で入力してタスクを追加すると、繰り返しの期限に変換されます。タスクはプロジェクトとセクションに整理でき、優先度とラベルを付けて、リスト、ボード、カレンダーで見られます。フィルターで、すべてのプロジェクトで今日が期限のものすべてといったビューを作れます。スマートフォン、パソコン、ブラウザ、メールクライアント間で同期します。

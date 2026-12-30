@@ -19,9 +19,9 @@ install: Run npm install -g @googleworkspace/cli, or cargo install --git https:/
 price: Free
 open_source: true
 license: Apache-2.0
-stars: 32173
-stars_this_week: 0
-stars_updated: '2026-11-08'
+stars: 32940
+stars_this_week: 101
+stars_updated: '2026-12-26'
 rank: 8
 date: '2026-11-08'
 tags:
@@ -29,5 +29,5 @@ tags:
 - gmail
 - drive
 - cli
-i18n_source: '7793cd04ea81'
+i18n_source: 'b43ac9940927'
 ---

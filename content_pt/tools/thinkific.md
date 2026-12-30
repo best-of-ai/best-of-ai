@@ -30,7 +30,7 @@ tags:
 - contracts
 - proposals
 - workflow
-i18n_source: 0052f83de7f5
+i18n_source: '0052f83de7f5'
 ---
 
 Thinkific é uma plataforma de cursos on-line. Criadores montam cursos com vídeos, áudio, textos e questionários, organizam-nos em capítulos e os hospedam em um site com marca e domínio próprios. Alunos entram para estudar, e a plataforma acompanha a conclusão e emite certificados.

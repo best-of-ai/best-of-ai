@@ -20,9 +20,11 @@ alternatives:
   - prowritingaid
   - writer
   - rytr
+  - getsolved-ai-humanizer
+  - inflow-ai
 date: '2025-01-01'
 tags: [writing, text_generation, productivity, content, editing, grammar, paraphrasing, ai_writing, drafting, voice_enabled]
-i18n_source: '9cc42fc2fdcc'
+i18n_source: 'ef00a8fd7dd8'
 ---
 
 O Wordtune foi criado para reescrever. Destaque uma frase do seu rascunho e ele oferece várias alternativas: mais curta, mais longa, mais informal ou mais formal. Você escolhe a que soa melhor e mantém sua própria voz, em vez de colar um bloco de texto gerado. Por isso, é mais uma ferramenta de edição do que um gerador de texto, adequada para quem já sabe o que quer dizer e precisa de ajuda para formular a ideia.

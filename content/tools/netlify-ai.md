@@ -5,6 +5,7 @@ subtitle: 'Web development platform with AI-powered builds'
 slug: 'netlify-ai'
 description: 'Netlify is a web development platform that automates deployment of modern web apps with CI/CD, serverless functions, edge computing, and forms. AI features include an agent that builds and edits sites from prompts.'
 website: 'https://netlify.com'
+company: 'netlify'
 logo_url: ''
 category: 'devtools'
 category_name: 'DevTools'
@@ -17,6 +18,8 @@ alternatives:
   - railway-app
   - heroku
   - fly-io
+  - spacefast
+  - volcano-kong
 date: '2025-09-21'
 tags: [developer_tools, code_generation, infrastructure, deployment, development, devops, ci_cd, cloud, api, integrations]
 ---

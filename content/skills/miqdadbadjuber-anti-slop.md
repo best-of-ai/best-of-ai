@@ -12,10 +12,10 @@ install: 'Use the installer in the README, or install as a plugin for Claude Cod
 price: 'Free'
 open_source: true
 license: 'MIT'
-stars: 8612
-stars_this_week: 0
-stars_updated: '2026-11-08'
-rank: 6
+stars: 11931
+stars_this_week: 280
+stars_updated: '2026-12-26'
+rank: 7
 date: '2026-11-08'
 tags: [ui, copywriting, accessibility, quality]
 ---

@@ -12,10 +12,10 @@ install: 'Run npx designlang https://stripe.com to extract everything, or use th
 price: 'Free'
 open_source: true
 license: 'MIT'
-stars: 4883
-stars_this_week: 0
-stars_updated: '2026-11-08'
-rank: 5
+stars: 5424
+stars_this_week: 61
+stars_updated: '2026-12-26'
+rank: 6
 date: '2026-11-08'
 tags: [design-system, tokens, css, mcp]
 ---

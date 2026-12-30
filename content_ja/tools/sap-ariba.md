@@ -5,6 +5,7 @@ subtitle: 'AIを備えた調達・サプライチェーンのプラットフォ�
 slug: 'sap-ariba'
 description: 'SAP Aribaは、クラウド型の調達・サプライヤー連携プラットフォームで、ビジネスネットワークでもあります。購入側はソーシング、契約、購買、請求書処理を管理し、サプライヤーはAriba Network経由でつながります。AIの支援はSAPのJouleが担います。'
 website: 'https://ariba.com'
+company: 'sap-ai'
 logo_url: ''
 category: 'supply-chain'
 category_name: 'サプライチェーン'
@@ -18,7 +19,7 @@ alternatives:
   - tipalti-ai
 date: '2025-09-21'
 tags: [supply_chain, logistics, business, inventory, management, procurement, distribution, forecasting, operations, collaboration, enterprise, analytics]
-i18n_source: 'de10657c9470'
+i18n_source: 'eb9deee3e43f'
 ---
 
 SAP Aribaは、大企業が必要なものを整然と購入するための仕組みです。調達チームは、サプライヤーの探索と評価、ソーシングイベントの実施、契約管理、発注書や請求書の処理、サプライヤーのリスク監視に使います。Ariba Networkが購入側とサプライヤーを電子的につなぐので、注文書や請求書が手入力なしでシステム間を流れます。

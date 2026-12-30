@@ -12,9 +12,9 @@ install: 'Install the draw.io desktop CLI first, then add the skill as described
 price: 'Free'
 open_source: true
 license: 'MIT'
-stars: 10629
-stars_this_week: 0
-stars_updated: '2026-11-08'
+stars: 11508
+stars_this_week: 149
+stars_updated: '2026-12-26'
 rank: 7
 date: '2026-11-08'
 tags: [diagrams, drawio, architecture, terraform]

@@ -17,9 +17,10 @@ alternatives:
   - runway-gen3
   - hailuo-ai
   - vidu
+  - aisma
 date: '2026-06-15'
 tags: [video_generation, creative, text_to_video, animation, production, ai_video, generative, short_form, clips, image_based]
-i18n_source: '46fab9af49a1'
+i18n_source: '7c3d79bb1359'
 ---
 
 Viggleは、キャラクターアニメーションを気軽に試せるようにしました。キャラクター、人物、ミーム画像の画像をアップロードし、テンプレートから動きを選ぶか参照動画をアップロードすると、そのキャラクターがその動きをする動画ができます。物理ベースの手法で、自然に見える動きになります。

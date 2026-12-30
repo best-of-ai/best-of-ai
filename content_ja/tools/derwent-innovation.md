@@ -5,6 +5,7 @@ subtitle: 'Clarivateの特許インテリジェンス基盤。幅広い特許検
 slug: 'derwent-innovation'
 description: 'Derwent Innovationは、特許の検索、ポートフォリオの分析、競合の追跡に使うClarivateの特許インテリジェンス基盤です。専門家が書いた抄録と、正規化したデータを特許記録に足すDerwent World Patents Indexで知られています。'
 website: 'https://www.derwentinnovation.com'
+company: 'clarivate'
 logo_url: ''
 category: 'patent-tools'
 category_name: '特許'
@@ -18,7 +19,7 @@ alternatives:
   - lens-org
 date: '2025-10-01'
 tags: [collaboration, powerful, ai_powered, intelligent, platform, tool, service, solution]
-i18n_source: '1c14d0c4e8be'
+i18n_source: '3842f086ee41'
 ---
 
 Derwent Innovationは、ていねいな特許調査が必要な知財の担当者向けです。多くの国の特許文献を検索でき、複雑な検索式を組み立て、結果を絞り、動向を分析する道具が付いています。ほかと違う点はDerwent World Patents Indexです。Clarivateの編集者が特許の抄録を平易な言葉に書き直し、名称と分類を揃えるので、用語がばらついていても関連する文献を探しやすくなります。

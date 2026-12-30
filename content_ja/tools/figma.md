@@ -19,9 +19,11 @@ alternatives:
   - framer
   - uizard
   - adobe-express
+  - playyy
+  - openpencil
 date: '2025-09-21'
 tags: [design, image_editing, creative, visual, branding, typography, layouts, ui_design, illustration, collaboration, extensible]
-i18n_source: '5cb56b6f86bb'
+i18n_source: '7e42ae7cd02b'
 ---
 
 Figmaは、誰かがコードを書く前に、多くのソフトウェアがデザインされる場所です。ブラウザで動くので、デザイナー、プロダクトマネージャー、エンジニア、ライターが同じファイルを同時に開き、コメントを残し、変更がその場で現れるのを見られます。これで、デザインファイルをメールで往復させていた昔の習慣は終わりました。中心になる強みは、ベクター編集、正しくサイズが変わるコンポーネント向けのAuto Layout、色と文字とボタンを製品全体で揃える共有ライブラリです。

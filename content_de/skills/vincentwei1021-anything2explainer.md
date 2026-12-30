@@ -11,11 +11,11 @@ compatible_with: ['Claude Code', 'Codex']
 install: 'Clone the repo and symlink it into ~/.claude/skills/ or ~/.codex/skills/.'
 price: 'Free'
 open_source: true
-stars: 3118
-stars_this_week: 0
-stars_updated: '2026-11-08'
+stars: 4317
+stars_this_week: 138
+stars_updated: '2026-12-26'
 rank: 5
 date: '2026-11-08'
 tags: [video, explainer, tts, motion-graphics]
-i18n_source: '96119209093b'
+i18n_source: '0d2104950758'
 ---

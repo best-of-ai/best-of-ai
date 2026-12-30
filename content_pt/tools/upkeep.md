@@ -27,7 +27,7 @@ tags:
 - tool
 - service
 - solution
-i18n_source: f19b2444c655
+i18n_source: 'f19b2444c655'
 ---
 UpKeep ajuda equipes de manutenção a planejar e acompanhar o trabalho. O produto se concentra em ordens de serviço, cronogramas de manutenção preventiva, histórico de ativos e estoque de peças, com um aplicativo móvel para técnicos. É usado em setores como manufatura, gestão de instalações, alimentação, frotas e saúde.
 

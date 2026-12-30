@@ -5,6 +5,7 @@ subtitle: 'App de bureau pour faire tourner des modèles de langage en local'
 slug: 'gpt4all'
 description: 'GPT4All, de Nomic, est une app de bureau qui télécharge des modèles ouverts et les fait tourner en local sur ton ordinateur. Elle peut discuter à partir de tes propres documents, n''a pas besoin de compte, et garde les données sur ton appareil.'
 website: 'https://www.nomic.ai/gpt4all'
+company: 'nomic-ai'
 logo_url: ''
 category: 'devtools'
 category_name: 'Outils de développement'
@@ -19,7 +20,7 @@ alternatives:
   - open-webui
 date: '2026-11-05'
 tags: [developer_tools, code_generation, infrastructure, deployment, development, devops, ci_cd, cloud, api, model_based]
-i18n_source: 'b75ac6ff9ed3'
+i18n_source: '870bf914767c'
 ---
 GPT4All amène les modèles de langage sur les ordinateurs personnels. Après avoir installé l'app sur Windows, macOS ou Linux, tu choisis un modèle dans une liste intégrée, tu le télécharges, et tu discutes sans connexion internet. Tout tourne sur ton propre CPU ou GPU, donc tes prompts et tes fichiers ne partent pas vers un serveur distant.
 

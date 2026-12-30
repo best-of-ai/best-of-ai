@@ -29,7 +29,7 @@ tags:
 - discovery
 - synthesis
 - model_based
-i18n_source: c76dc42ac9be
+i18n_source: 'c76dc42ac9be'
 ---
 
 O MATLAB inclui ferramentas para matrizes, processamento de sinais, projeto de sistemas de controle e estatística. Caixas de ferramentas acrescentam aprendizado de máquina, visão computacional e funções específicas de cada área. O MATLAB pode gerar código C para sistemas embarcados, e versões recentes incluem um assistente de IA para ajudar a escrever código.

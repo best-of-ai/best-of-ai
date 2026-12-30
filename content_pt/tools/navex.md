@@ -25,7 +25,7 @@ tags:
 - service
 - solution
 - saas
-i18n_source: 05d333597fbd
+i18n_source: '05d333597fbd'
 ---
 
 NAVEX atende equipes de conformidade e gestão de riscos em grandes organizações. Seu serviço mais conhecido é uma linha telefônica e um portal on-line para que funcionários relatem anonimamente preocupações sobre má conduta. Os relatos seguem para um sistema de gestão de casos, que designa investigadores, acompanha as ações e mantém registros.

@@ -20,9 +20,10 @@ alternatives:
   - semantic-scholar
   - research-rabbit
   - litmaps
+  - lenz
 date: '2025-09-21'
 tags: [research, education, academic, papers, scholars, literature, citations, peer_review, university, powerful]
-i18n_source: '1660c1f19f4b'
+i18n_source: '035dfa21d5cf'
 ---
 
 Consensus busca en una gran base de datos de artículos académicos en lugar de en la web abierta. Haces una pregunta en lenguaje natural, por ejemplo si un suplemento mejora el sueño, y devuelve una respuesta construida a partir de los estudios que encuentra, con cada afirmación enlazada a su fuente. En las preguntas de sí o no, el Consensus Meter muestra cómo se reparten los artículos entre sí, no y resultados mixtos. El resultado es una forma más rápida de ver qué dice la evidencia sin leer decenas de resúmenes.

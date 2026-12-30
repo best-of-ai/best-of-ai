@@ -5,6 +5,7 @@ subtitle: '英語の発音とスピーキング練習のAIアプリ'
 slug: 'elsa-speak'
 description: 'ELSA Speakは、英語を母語としない人が発音、流暢さ、自信を高めるのを助けます。単語の言い方にすぐフィードバックし、二言語のAIチューターとロールプレイの場面も用意しています。'
 website: 'https://elsaspeak.com'
+company: 'elsa-speak'
 logo_url: ''
 category: 'language-learning'
 category_name: '語学学習'
@@ -16,7 +17,7 @@ alternatives:
   - duolingo
 date: '2026-11-08'
 tags: [language_learning, education, languages, learning, multilingual, vocabulary, grammar, speaking, immersion, mobile_app, fast]
-i18n_source: 'f89f5cf5da05'
+i18n_source: '6f528917cea5'
 ---
 
 ELSA Speakは、話す英語に焦点を当てています。アプリに向かって話すと、発音を分析し、どの音を練習すべきかを示します。苦手なところに合わせて学習の道筋がレッスンを組み、進捗の記録で時間とともに上達が見えます。

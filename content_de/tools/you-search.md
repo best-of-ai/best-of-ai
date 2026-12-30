@@ -20,6 +20,7 @@ alternatives:
 - exa-ai
 - andi-search
 - devv-ai
+- ateve
 date: '2025-09-21'
 tags:
 - search
@@ -33,7 +34,7 @@ tags:
 - retrieval
 - free_tier
 - secure
-i18n_source: 'd97bc791c8a4'
+i18n_source: 'c0cd21370991'
 ---
 
 You.com verbindet Websuchergebnisse mit KI-generierten Antworten. Du stellst eine Frage und erhältst eine dialogbasierte Antwort mit Quellenlinks sowie klassische Ergebnisse und Apps für Aufgaben wie Programmieren oder Bilderstellung. Datenschutz ist Teil des Angebots: Es gibt einen privaten Modus und das Unternehmen verspricht, personenbezogene Daten nicht zu verkaufen.

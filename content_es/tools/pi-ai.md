@@ -19,9 +19,10 @@ alternatives:
   - character-ai
   - nomi-ai
   - meta-ai
+  - nico-ai
 date: '2025-09-21'
 tags: [ai_assistant, productivity, chatbot, support, helpful, personal, tasks, reminders, smart, mobile_app]
-i18n_source: '5d60f9789cae'
+i18n_source: 'a72518d35e12'
 ---
 
 Pi se creó para ser un interlocutor amable y curioso, más que una herramienta de productividad. Sus respuestas son breves, cálidas y conversacionales, y a menudo hace preguntas de seguimiento, lo que lo convirtió en favorito de quienes querían hablar de ideas, planes o sentimientos sin presión. Admite conversaciones de voz con varias voces, algo que encaja con un uso informal.

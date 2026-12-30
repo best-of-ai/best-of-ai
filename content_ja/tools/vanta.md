@@ -5,6 +5,7 @@ subtitle: 'SOC 2、ISO 27001、HIPAA などの取得を支援する、セキュ�
 slug: 'vanta'
 description: 'Vanta は、セキュリティ管理策を監視し、SOC 2、ISO 27001、HIPAA などの監査に必要な証跡を集めるコンプライアンス自動化プラットフォームです。クラウドや業務システムに接続し、ポリシーとベンダーリスクを管理し、AIでアンケート回答を速めます。'
 website: 'https://www.vanta.com'
+company: 'vanta'
 logo_url: ''
 category: 'compliance'
 category_name: 'コンプライアンス'
@@ -18,7 +19,7 @@ alternatives:
   - navex
 date: '2025-10-01'
 tags: [collaboration, customizable, cloud_based, secure, fast, ai_powered, intelligent, platform]
-i18n_source: 'da943ec3da48'
+i18n_source: 'dba7f662f2b6'
 ---
 
 Vanta は、企業が安全な運用をしていることを証明するのを助けます。AWS、Google Workspace、GitHub、Okta、人事システムなどと連携し、暗号化、アクセス権の見直し、従業員研修といった管理策が実施されているかを継続的に確認して、監査人が必要とする証跡を集めます。手作業のスクリーンショットや表計算の代わりになり、1年を通して監査に備えた状態を保てます。

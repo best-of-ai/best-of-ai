@@ -12,11 +12,11 @@ install: 'Run npm install -g @a5c-ai/babysitter, or npm install -g @a5c-ai/adapt
 price: 'Free'
 open_source: true
 license: 'MIT'
-stars: 1898
-stars_this_week: 0
-stars_updated: '2026-11-08'
+stars: 1975
+stars_this_week: 5
+stars_updated: '2026-12-26'
 rank: 4
 date: '2026-11-08'
 tags: [orchestration, workflow, determinism, agents]
-i18n_source: 'c9abab64e4c2'
+i18n_source: '24fbc9a1ba99'
 ---

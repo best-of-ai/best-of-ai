@@ -5,6 +5,7 @@ subtitle: 'Analyse de logs, observabilité et plateforme de sécurité'
 slug: 'splunk'
 description: 'Splunk, désormais dans Cisco, collecte et interroge des données machines pour la supervision, le dépannage et la sécurité. Les organisations s''en servent pour l''analyse de logs, le SIEM et l''observabilité, avec des assistants d''IA pour la recherche et l''investigation.'
 website: 'https://www.splunk.com'
+company: 'cisco'
 logo_url: ''
 category: 'observability'
 category_name: 'Observabilité'
@@ -19,7 +20,7 @@ alternatives:
   - elasticsearch
 date: '2026-11-05'
 tags: [enterprise, secure, ai_powered, intelligent, platform, tool, service, solution]
-i18n_source: '8d4ff9cd87f2'
+i18n_source: '3c418dda3dc7'
 ---
 
 Splunk a rendu les données machines cherchables. Il ingère des logs, des métriques et des événements venus des serveurs, des applications, des réseaux et des services cloud, les indexe, et permet de chercher et de visualiser avec son Search Processing Language. Les entreprises s'en servent pour diagnostiquer des pannes, surveiller les performances et enquêter sur des incidents de sécurité, et il est un pilier des centres d'opérations de sécurité depuis de nombreuses années.

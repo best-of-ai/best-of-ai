@@ -5,6 +5,7 @@ subtitle: 'Website-Builder mit Vorlagen, E-Commerce und KI-Designwerkzeugen'
 slug: 'squarespace'
 description: 'Squarespace ist ein Website-Builder, bekannt für hochwertige Vorlagen. Er unterstützt Websites, Blogs, Onlineshops und Terminplanung. KI-Werkzeuge helfen beim Erstellen von Websites, Schreiben von Texten und Entwerfen von Layouts. Squarespace gehört einem Private-Equity-Unternehmen.'
 website: 'https://www.squarespace.com'
+company: 'squarespace'
 logo_url: ''
 category: 'website-builders'
 category_name: 'Website-Builder'
@@ -20,7 +21,7 @@ alternatives:
   - shopify
 date: '2026-11-05'
 tags: [website_builder, no_code, design, web, creation, cms, hosting, templates, publishing]
-i18n_source: '15dea374981c'
+i18n_source: '14c70404b50d'
 ---
 Squarespace richtet sich an Menschen, die eine ansprechende Website ohne Entwickler erstellen möchten. Du wählst eine Vorlage, bearbeitest Inhalte in einem visuellen Editor und veröffentlichst die Seite mit integriertem Hosting, Sicherheit und Domain. Die Designs sind für klare Layouts und gute Typografie bekannt und daher bei Kreativen, kleinen Unternehmen, Restaurants und Portfolio-Websites beliebt.
 

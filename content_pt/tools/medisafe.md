@@ -27,7 +27,7 @@ tags:
 - patient
 - ehr
 - telemedicine
-i18n_source: 9a1b2ebc75f8
+i18n_source: '9a1b2ebc75f8'
 ---
 
 Medisafe ajuda as pessoas a tomar medicamentos conforme a prescrição. Os usuários cadastram os medicamentos, recebem lembretes no horário adequado e registram as doses. Se uma dose for esquecida, o aplicativo envia um aviso, e cuidadores podem ser notificados. A verificação de interações alerta sobre conflitos entre medicamentos quando um novo é adicionado.

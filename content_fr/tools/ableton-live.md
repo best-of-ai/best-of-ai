@@ -5,6 +5,7 @@ subtitle: 'Station de travail audio numérique pour la production musicale et le
 slug: 'ableton-live'
 description: 'Ableton Live est une station de travail audio numérique connue pour sa Session View basée sur les boucles et sa vue Arrangement souple. Les producteurs s''en servent pour composer et jouer.'
 website: 'https://www.ableton.com/en/live/'
+company: 'ableton'
 logo_url: ''
 category: 'audio'
 category_name: 'Audio'
@@ -17,7 +18,7 @@ alternatives:
   - splice
 date: '2026-11-08'
 tags: [audio, creative, sound, music, recording, audio_editing, sound_design, mixing, production, voice_enabled, versatile]
-i18n_source: 'f602b6cfe7aa'
+i18n_source: '365b384ada4b'
 ---
 
 Il inclut des instruments, des effets et des outils MIDI, plus Max for Live pour construire des appareils sur mesure. Les versions récentes proposent la séparation des stems et d'autres fonctions assistées. Live tourne sur Windows et macOS.

@@ -4,4 +4,5 @@ name: 'Asana'
 company: 'asana-inc'
 list_kind: 'tools'
 url: '/fr/companies/asana-inc/tools/'
+i18n_source: '25b99e55492f'
 ---
