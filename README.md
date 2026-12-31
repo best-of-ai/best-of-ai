@@ -354,6 +354,7 @@ Visit **[bestofai.io](https://bestofai.io)** for the full interactive directory 
 - **[Make](https://make.com)** — [review](https://bestofai.io/tools/make/) — Visual automation platform with AI integrations ![Freemium](https://img.shields.io/badge/-Freemium-d29922?style=flat-square)
 - **[n8n](https://n8n.io)** — [review](https://bestofai.io/tools/n8n/) — Open-source workflow automation with AI nodes ![Freemium](https://img.shields.io/badge/-Freemium-d29922?style=flat-square)
 - **[Ansible](https://www.ansible.com)** — [review](https://bestofai.io/tools/ansible/) — Open-source automation for configuration management and deployment ![Freemium](https://img.shields.io/badge/-Freemium-d29922?style=flat-square)
+- **[WareRushAI](https://warerushai.com)** — AI-native European multichannel e-commerce & warehouse automation hub with multi-warehouse stock sync, automated EU VAT invoicing, 60+ courier labels, and OAuth 2.1 Remote MCP ![Freemium](https://img.shields.io/badge/-Freemium-d29922?style=flat-square)
 - *[View all 14 Automation tools on bestofai.io →](https://bestofai.io/categories/automation/)*
 
 ---
