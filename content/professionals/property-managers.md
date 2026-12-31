@@ -12,16 +12,27 @@ categories:
   - automation
   - document-ai
   - chatbots
-featured_tools:
+specific_tools:
+  - appfolio
+  - yardi
+  - buildium
+  - zumper
+  - matterport
+  - virtual-staging-ai
+  - boxbrownie
+  - docusign-ai
+  - tidio
+  - doorloop
+  - hemlane
+  - turbotenant
+  - hospitable
+  - hostaway
+  - pricelabs
+general_tools:
   - chatgpt
-  - hubspot-crm
+  - claude
   - zapier
-  - salesforce
+  - hubspot-crm
   - canva
   - mailchimp
-  - zillow
-  - claude
-  - gemini
-  - grok
-
 ---

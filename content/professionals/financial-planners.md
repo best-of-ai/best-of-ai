@@ -8,19 +8,25 @@ icon: '💰'
 sort_order: 0
 categories:
   - finance
+  - tax-accounting
   - data
   - productivity
   - document-ai
-featured_tools:
+specific_tools:
+  - holistiplan
+  - morningstar-ai
+  - wealth-com
+  - ynab
+  - monarch-money
+  - yodlee
+  - plaid
+general_tools:
   - chatgpt
-  - asana
+  - claude
   - julius-ai
-  - amplitude-ai
-  - scale-ai
   - tableau
-  - power-bi
   - adobe-acrobat-ai
-  - clickup
-  - todoist
-
+  - docusign-ai
+  - calendly
+  - otter-ai
 ---

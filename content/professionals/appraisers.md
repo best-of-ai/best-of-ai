@@ -11,16 +11,19 @@ categories:
   - data
   - document-ai
   - market-research
-featured_tools:
-  - chatgpt
-  - adobe-acrobat-ai
+specific_tools:
   - zillow
-  - tableau
-  - notebooklm
-  - hubspot-crm
+  - redfin
   - compass
-  - amplitude-ai
+  - matterport
+  - nearmap
+  - costar
+  - archistar
+general_tools:
+  - chatgpt
+  - claude
+  - adobe-acrobat-ai
+  - tableau
   - power-bi
-  - scale-ai
-
+  - gemini-notebook
 ---

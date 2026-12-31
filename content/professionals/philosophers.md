@@ -11,16 +11,20 @@ categories:
   - research-tools
   - writing-assistants
   - productivity
-featured_tools:
-  - chatgpt
-  - perplexity
+specific_tools:
+  - philpapers
   - semantic-scholar
-  - notebooklm
-  - grammarly
+  - connected-papers
+  - overleaf
+  - zotero-ai
+  - mendeley
   - elicit
-  - asana
-  - clickup
   - consensus
-  - copy-ai
-
+  - scholarcy
+general_tools:
+  - chatgpt
+  - claude
+  - perplexity
+  - gemini-notebook
+  - grammarly
 ---

@@ -11,16 +11,22 @@ categories:
   - 3d
   - fashion
   - graphic-design
-featured_tools:
+specific_tools:
+  - rhino
+  - matrixgold
+  - keyshot
+  - blender
+  - meshy-ai
+  - tripo3d
+  - kaedim
   - midjourney
   - ideogram
-  - canva
-  - spline
   - adobe-firefly
+  - spline
+general_tools:
+  - chatgpt
+  - claude
   - figma
-  - tripo3d
-  - adobe-express
-  - adobe-sensei
+  - canva
   - flux
-
 ---

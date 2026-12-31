@@ -11,16 +11,22 @@ categories:
   - medical-imaging
   - 3d
   - document-ai
-featured_tools:
+specific_tools:
+  - 3shape
+  - dolphin-imaging
+  - cephx
+  - diagnocat
+  - softsmile
+  - ulab-systems
+  - align-technology
+  - dental-monitoring
+  - overjet
+  - pearl-dental
+  - videahealth
+  - dentrix
+  - weave-communications
+general_tools:
   - chatgpt
-  - nuance-dax
-  - adobe-acrobat-ai
-  - notebooklm
-  - aidoc-ai
-  - viz-ai
+  - claude
   - canva
-  - alpha3d
-  - arterys
-  - chatpdf
-
 ---

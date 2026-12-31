@@ -12,16 +12,24 @@ categories:
   - compliance
   - document-ai
   - climate
-featured_tools:
-  - chatgpt
+  - geospatial
+specific_tools:
   - arcgis
+  - qgis
+  - tomorrow-io
+  - google-earth-engine
+  - planet-labs
+  - climate-trace
+  - seequent
+  - carto
+  - watershed
+  - persefoni
+  - comsol
+general_tools:
+  - chatgpt
+  - claude
+  - power-bi
   - tableau
   - semantic-scholar
-  - notebooklm
-  - amplitude-ai
-  - grammarly
-  - adobe-acrobat-ai
-  - perplexity-research
-  - power-bi
-
+  - gemini-notebook
 ---

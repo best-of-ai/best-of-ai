@@ -11,16 +11,17 @@ categories:
   - healthcare
   - document-ai
   - productivity
-featured_tools:
-  - chatgpt
+specific_tools:
+  - mentalyc
+  - upheal
+  - simplepractice
   - wysa
-  - woebot
-  - betterhelp
+  - spring-health
+  - lyra-health
+general_tools:
+  - chatgpt
+  - claude
   - otter-ai
-  - notebooklm
-  - nuance-dax
-  - asana
+  - notion-ai
   - adobe-acrobat-ai
-  - clickup
-
 ---

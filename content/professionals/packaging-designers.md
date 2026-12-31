@@ -10,17 +10,21 @@ categories:
   - graphic-design
   - 3d
   - image-generation
-  - sustainability
-featured_tools:
-  - midjourney
-  - canva
+  - cleantech
+specific_tools:
+  - esko
+  - adobe-illustrator
+  - rhino
+  - keyshot
+  - solidworks
   - spline
-  - ideogram
-  - adobe-firefly
-  - figma
-  - adobe-express
-  - adobe-sensei
-  - flux
   - alpha3d
-
+  - midjourney
+  - adobe-firefly
+general_tools:
+  - chatgpt
+  - claude
+  - canva
+  - figma
+  - flux
 ---

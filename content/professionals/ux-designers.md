@@ -12,16 +12,23 @@ categories:
   - app-builders
   - image-generation
   - productivity
-featured_tools:
+specific_tools:
   - figma
+  - uizard
+  - framer
+  - maze-ai
+  - hotjar-ai
+  - fullstory
+  - microsoft-clarity
+  - miro-ai
+  - whimsical-ai
+  - visily
+  - magic-patterns
+  - dovetail-ai
+general_tools:
+  - chatgpt
+  - claude
   - midjourney
   - canva
-  - uizard
-  - galileo-ai
-  - hotjar-ai
-  - asana
   - adobe-express
-  - adobe-sensei
-  - bubble
-
 ---

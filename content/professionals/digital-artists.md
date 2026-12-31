@@ -11,16 +11,31 @@ categories:
   - image-editing
   - graphic-design
   - 3d
-featured_tools:
+specific_tools:
   - midjourney
   - stable-diffusion
   - flux
+  - leonardo-ai
   - adobe-firefly
-  - canva
   - krea-ai
   - ideogram
-  - figma
-  - adobe-express
-  - adobe-sensei
-
+  - civitai
+  - playground-ai
+  - comfyui
+  - invokeai
+  - nightcafe
+  - artbreeder
+  - magnific-ai
+  - procreate
+  - adobe-photoshop
+  - topaz-photo-ai
+  - gpt-image
+  - recraft
+  - nano-banana-pro
+general_tools:
+  - chatgpt
+  - claude
+  - canva
+  - affinity
+  - clipdrop
 ---

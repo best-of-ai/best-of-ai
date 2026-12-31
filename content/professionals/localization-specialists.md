@@ -12,16 +12,25 @@ categories:
   - document-ai
   - software-testing
   - dubbing
-featured_tools:
-  - adobe-acrobat-ai
+specific_tools:
+  - smartling
+  - lokalise-ai
+  - memoq
+  - phrase-ai
+  - crowdin
+  - transifex
+  - weglot
+  - trados
+  - smartcat-ai
+  - systran
+  - deepl
   - google-translate
+  - dubverse
+  - rask-ai
+  - deepdub
   - applitools
-  - chatpdf
-  - humata
-  - mabl
-  - notebooklm
-  - testim
-  - abbyy
-  - browserstack-test-companion
-
+general_tools:
+  - chatgpt
+  - claude
+  - gemini-notebook
 ---

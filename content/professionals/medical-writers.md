@@ -12,16 +12,24 @@ categories:
   - document-ai
   - healthcare
   - compliance
-featured_tools:
-  - chatgpt
-  - grammarly
+specific_tools:
+  - trinka
+  - paperpal
   - semantic-scholar
   - elicit
   - scite-ai
-  - notebooklm
   - prowritingaid
+  - openevidence
+  - covidence
+  - zotero-ai
+  - mendeley
+  - overleaf
+  - scopus
+  - uptodate
+general_tools:
+  - chatgpt
+  - claude
+  - gemini-notebook
   - adobe-acrobat-ai
-  - copy-ai
-  - jasper
-
+  - grammarly
 ---

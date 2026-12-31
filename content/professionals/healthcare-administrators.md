@@ -12,16 +12,20 @@ categories:
   - document-ai
   - automation
   - compliance
-featured_tools:
+specific_tools:
+  - qventus
+  - leantaas
+  - epic-systems
+  - pointclickcare
+  - navina-ai
+  - notable-health
+  - careforce-ai
+  - hippocratic-ai
+  - everbridge
+general_tools:
   - chatgpt
-  - amplitude-ai
-  - scale-ai
-  - notebooklm
-  - drata
+  - claude
   - tableau
   - zapier
-  - adobe-acrobat-ai
-  - make
-  - n8n
-
+  - power-bi
 ---

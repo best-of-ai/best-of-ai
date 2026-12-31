@@ -11,16 +11,20 @@ categories:
   - 3d
   - image-generation
   - graphic-design
-featured_tools:
-  - midjourney
-  - figma
+specific_tools:
   - sketchup
-  - ideogram
+  - planner5d
+  - homestyler
+  - houzz
+  - plantnet
+  - picturethis
+  - midjourney
+  - roomgpt
+  - vectorworks
+general_tools:
+  - chatgpt
+  - claude
   - canva
-  - flux
   - adobe-express
-  - adobe-sensei
-  - adobe-firefly
-  - alpha3d
-
+  - figma
 ---

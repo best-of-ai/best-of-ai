@@ -12,16 +12,21 @@ categories:
   - research-tools
   - academia
   - data
-featured_tools:
+specific_tools:
+  - praat
+  - sketch-engine
+  - whisper
+  - assemblyai
+  - speechmatics
+  - transkribus
+  - memoq
+general_tools:
   - chatgpt
+  - claude
   - deepl
   - google-translate
-  - otter-ai
   - semantic-scholar
-  - assemblyai
-  - whisper
-  - amplitude-ai
-  - consensus
   - elicit
-
+  - consensus
+  - otter-ai
 ---

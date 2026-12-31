@@ -11,16 +11,29 @@ categories:
   - resume-tools
   - productivity
   - learning-tools
-featured_tools:
-  - chatgpt
-  - linkedin
+specific_tools:
   - resume-io
   - kickresume
-  - notion
-  - grammarly
+  - jobscan
+  - rezi
+  - teal
+  - huntr
+  - reztune
+  - yoodli
+  - jobgpt-ai
   - betterup
-  - asana
-  - clickup
-  - todoist
-
+  - linkedin
+  - poised
+  - enhancv
+  - zety
+  - interview-warmup
+  - final-round-ai
+general_tools:
+  - chatgpt
+  - claude
+  - grammarly
+  - notion-ai
+  - calendly
+  - canva
+  - otter-ai
 ---

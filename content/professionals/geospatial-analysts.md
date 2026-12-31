@@ -12,16 +12,23 @@ categories:
   - computer-vision
   - infographics
   - research-tools
-featured_tools:
-  - chatgpt
+specific_tools:
   - arcgis
+  - qgis
   - mapbox
-  - amplitude-ai
-  - tableau
+  - carto
+  - felt
+  - planet-labs
+  - maxar
+  - nearmap
+  - google-earth-engine
   - clarifai
-  - notebooklm
-  - aws-rekognition
-  - canva-infographics
-  - perplexity-research
-
+  - roboflow
+  - dronedeploy
+  - pix4d
+general_tools:
+  - chatgpt
+  - claude
+  - tableau
+  - perplexity
 ---

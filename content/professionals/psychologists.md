@@ -11,16 +11,22 @@ categories:
   - research-tools
   - document-ai
   - writing-assistants
-featured_tools:
-  - chatgpt
+specific_tools:
+  - simplepractice
+  - mentalyc
+  - upheal
+  - wysa
   - semantic-scholar
   - scispace
-  - notebooklm
-  - grammarly
   - elicit
-  - perplexity-research
-  - adobe-acrobat-ai
-  - copy-ai
-  - jasper
-
+  - zotero-ai
+  - prolific
+  - graphpad-prism
+  - posit
+general_tools:
+  - chatgpt
+  - claude
+  - gemini-notebook
+  - grammarly
+  - overleaf
 ---

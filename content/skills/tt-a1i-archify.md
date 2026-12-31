@@ -12,10 +12,10 @@ install: 'Install with npx skills add tt-a1i/archify -g, or try it without insta
 price: 'Free'
 open_source: true
 license: 'MIT'
-stars: 51687
-stars_this_week: 1913
-stars_updated: '2026-09-07'
-rank: 9
-date: '2026-09-07'
+stars: 114445
+stars_this_week: 2041
+stars_updated: '2026-12-26'
+rank: 10
+date: '2026-11-04'
 tags: [diagrams, design, architecture]
 ---

@@ -12,16 +12,21 @@ categories:
   - translator
   - market-research
   - document-ai
-featured_tools:
-  - chatgpt
+specific_tools:
+  - flexport
+  - freightos
+  - zonos
+  - avalara
+  - project44
+  - fourkites
+  - sap-ariba
+  - coupa
   - deepl
-  - google-translate
+general_tools:
+  - chatgpt
+  - claude
   - salesforce
-  - tableau
-  - notebooklm
-  - zapier
+  - gemini-notebook
   - adobe-acrobat-ai
-  - attention-insight
-  - brandwatch
-
+  - zapier
 ---

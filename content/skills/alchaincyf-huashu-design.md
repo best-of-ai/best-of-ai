@@ -12,10 +12,10 @@ install: 'Install via npx skills add alchaincyf/huashu-design, or clone the repo
 price: 'Free'
 open_source: true
 license: 'MIT'
-stars: 23944
-stars_this_week: 40
-stars_updated: '2026-09-07'
+stars: 32881
+stars_this_week: 330
+stars_updated: '2026-12-26'
 rank: 8
-date: '2026-09-07'
+date: '2026-11-04'
 tags: [design, html]
 ---

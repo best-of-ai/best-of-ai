@@ -12,16 +12,20 @@ categories:
   - translator
   - crm
   - automation
-featured_tools:
-  - chatgpt
+specific_tools:
+  - boundless
+  - docketwise
+  - clio
+  - filevine
   - harvey
   - deepl
-  - notebooklm
-  - salesforce
-  - grammarly
-  - hubspot-crm
-  - zapier
-  - adobe-acrobat-ai
   - google-translate
-
+  - microsoft-translator
+  - legora
+general_tools:
+  - chatgpt
+  - claude
+  - gemini-notebook
+  - adobe-acrobat-ai
+  - zapier
 ---

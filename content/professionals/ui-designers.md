@@ -12,16 +12,24 @@ categories:
   - no-code
   - app-builders
   - productivity
-featured_tools:
+specific_tools:
   - figma
-  - midjourney
-  - canva
   - uizard
-  - galileo-ai
+  - framer
+  - visily
+  - magic-patterns
+  - google-stitch
+  - figma-make
+  - v0
+  - penpot-ai
+  - sketch-ai
+  - midjourney
   - ideogram
+  - lottie
+  - rive
+general_tools:
+  - chatgpt
+  - claude
+  - canva
   - adobe-express
-  - asana
-  - adobe-sensei
-  - bubble
-
 ---

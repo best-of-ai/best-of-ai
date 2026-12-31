@@ -11,16 +11,22 @@ categories:
   - image-editing
   - business-tools
   - social-media-tools
-featured_tools:
-  - hubspot-business
-  - buffer
-  - sprout-social
+  - calendar-scheduling
+specific_tools:
+  - perfectcorp
+  - perfect365
+  - skinvision
+  - vagaro
+  - styleseat
+  - fresha
+  - square
+  - acuity-scheduling
+general_tools:
+  - chatgpt
+  - claude
+  - canva
   - adobe-lightroom-ai
-  - befunky
-  - cleanup-pictures
-  - fotor
-  - lensa-ai
-  - luminar-neo
-  - neural-love
-
+  - later
+  - buffer
+  - capcut
 ---

@@ -12,16 +12,24 @@ categories:
   - research-tools
   - transcription
   - productivity
-featured_tools:
-  - chatgpt
+specific_tools:
+  - clio
+  - filevine
+  - relativity
+  - everlaw
+  - disco
+  - litera
+  - docketwise
+  - lexisnexis-protege
   - harvey
-  - casetext
+  - legora
   - otter-ai
-  - notebooklm
-  - grammarly
-  - asana
+  - trint
+  - verbit
+general_tools:
+  - chatgpt
+  - claude
+  - gemini-notebook
   - adobe-acrobat-ai
-  - assemblyai
-  - clickup
-
+  - grammarly
 ---

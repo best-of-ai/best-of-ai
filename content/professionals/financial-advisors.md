@@ -10,18 +10,26 @@ categories:
   - finance
   - research-tools
   - data
+  - tax-accounting
+  - lead-generation
   - market-research
   - document-ai
-featured_tools:
-  - chatgpt
+specific_tools:
   - alphasense
+  - holistiplan
+  - catchlight-ai
   - morningstar-ai
   - pitchbook-ai
-  - tableau
-  - scispace
-  - julius-ai
+  - wealth-com
+  - kensho
+  - plaid
+  - yodlee
+general_tools:
+  - chatgpt
+  - claude
+  - perplexity
+  - gemini-notebook
   - adobe-acrobat-ai
-  - amplitude-ai
-  - perplexity-research
-
+  - otter-ai
+  - fathom
 ---

@@ -11,16 +11,17 @@ categories:
   - medical-imaging
   - image-editing
   - document-ai
-featured_tools:
-  - chatgpt
+specific_tools:
+  - crisalix
   - nuance-dax
-  - viz-ai
-  - notebooklm
-  - aidoc-ai
-  - adobe-acrobat-ai
-  - grammarly
+  - heidi-health
+  - freed
+  - jane-app
+general_tools:
+  - chatgpt
+  - claude
   - adobe-lightroom-ai
-  - arterys
-  - befunky
-
+  - canva
+  - grammarly
+  - gemini-notebook
 ---

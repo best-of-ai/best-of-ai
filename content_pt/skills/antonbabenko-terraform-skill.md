@@ -1,0 +1,21 @@
+---
+title: 'terraform-skill'
+name: 'terraform-skill'
+slug: 'antonbabenko-terraform-skill'
+subtitle: 'Boas práticas de Terraform e OpenTofu: testes, módulos e CI/CD.'
+description: 'A skill ajuda agentes a estruturar módulos, escrever testes, configurar pipelines e lidar com segurança. Os exemplos usam AWS por padrão, mas oferecem as mesmas orientações para Azure e GCP. A instalação é feita pelo marketplace antonbabenko/agent-plugins.'
+author: 'antonbabenko'
+skill_type: 'Development & Engineering'
+source_url: 'https://github.com/antonbabenko/terraform-skill'
+compatible_with: ['Claude Code']
+install: 'See the repository README for setup instructions.'
+price: 'Free'
+open_source: true
+stars: 2549
+stars_this_week: 5
+stars_updated: '2026-12-26'
+rank: 5
+date: '2026-11-08'
+tags: [terraform, opentofu, devops, iac]
+i18n_source: '005c47ec1588'
+---

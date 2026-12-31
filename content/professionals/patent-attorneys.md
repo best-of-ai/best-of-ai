@@ -12,16 +12,20 @@ categories:
   - research-tools
   - document-ai
   - writing-assistants
-featured_tools:
-  - chatgpt
+specific_tools:
   - patsnap
   - derwent-innovation
   - iplytics
+  - questel
+  - lens-org
   - harvey
-  - notebooklm
+  - luminance-ai
+  - spellbook
+  - dimensions-ai
+general_tools:
+  - chatgpt
+  - claude
+  - gemini-notebook
   - grammarly
   - adobe-acrobat-ai
-  - copy-ai
-  - jasper
-
 ---

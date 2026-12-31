@@ -12,16 +12,25 @@ categories:
   - writing-assistants
   - productivity
   - document-ai
-featured_tools:
+specific_tools:
+  - mermaid-chart
+  - drawio
+  - excalidraw
+  - eraser-io
+  - lucidchart-ai
+  - swimm-ai
+  - archbee
+  - gitbook
+  - confluence-ai
+  - creately
+  - sourcegraph-cody
+  - augment-code
+general_tools:
+  - chatgpt
+  - claude
   - github-copilot
   - cursor
-  - claude
-  - drawio
+  - claude-code
   - notion-ai
-  - chatgpt
-  - cline
-  - asana
-  - adobe-acrobat-ai
-  - aider
-
+  - perplexity
 ---

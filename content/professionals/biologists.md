@@ -11,16 +11,24 @@ categories:
   - research-tools
   - data
   - healthcare
-featured_tools:
-  - chatgpt
+  - computer-vision
+specific_tools:
   - benchling
-  - semantic-scholar
   - alphafold-ai
-  - elicit
   - geneious
+  - snapgene
+  - biorender
+  - graphpad-prism
+  - inaturalist
+  - plantnet
+  - merlin-bird-id
+  - dnanexus
+general_tools:
+  - chatgpt
+  - claude
+  - elicit
+  - semantic-scholar
   - scispace
-  - amplitude-ai
-  - consensus
-  - perplexity-research
-
+  - gemini-notebook
+  - perplexity
 ---

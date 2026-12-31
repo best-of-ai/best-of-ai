@@ -11,16 +11,23 @@ categories:
   - image-generation
   - graphic-design
   - market-research
-featured_tools:
+specific_tools:
+  - heuritech
+  - fashwell
+  - clo3d
+  - browzwear
+  - adobe-illustrator
+  - adobe-photoshop
+  - procreate
   - midjourney
   - ideogram
-  - canva
   - adobe-firefly
   - stable-diffusion
-  - fashwell
+  - recraft
+general_tools:
+  - chatgpt
+  - claude
   - figma
-  - adobe-express
-  - adobe-sensei
   - flux
-
+  - canva
 ---

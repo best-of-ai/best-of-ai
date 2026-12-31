@@ -7,20 +7,23 @@ description: 'The best AI tools for petroleum engineers — AI reservoir simulat
 icon: '🛢️'
 sort_order: 0
 categories:
+  - energy
   - data
   - geospatial
   - research-tools
-  - automation
-featured_tools:
+specific_tools:
+  - slb-petrel
+  - cognite
+  - aspentech
+  - seequent
+  - aveva
+  - augury
+  - ibm-maximo
+  - matlab
+general_tools:
   - chatgpt
-  - arcgis
+  - claude
   - tableau
+  - gemini-notebook
   - wolfram-alpha-ai
-  - notebooklm
-  - zapier
-  - drawio
-  - amplitude-ai
-  - make
-  - n8n
-
 ---

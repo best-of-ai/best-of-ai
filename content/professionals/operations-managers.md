@@ -12,16 +12,26 @@ categories:
   - project-management
   - data
   - business-tools
-featured_tools:
-  - chatgpt
-  - linear
-  - hubspot-business
-  - zapier
-  - tableau
+specific_tools:
+  - celonis
+  - uipath
+  - power-automate
+  - nintex
+  - relay-app
+  - workato-ai
+  - tray-io
+  - boomi
+  - monday
   - asana
-  - slack-ai
-  - amplitude-ai
+  - smartsheet-ai
+  - airtable
+  - sap-signavio
+general_tools:
+  - chatgpt
+  - claude
+  - zapier
   - make
   - n8n
-
+  - tableau
+  - notion-ai
 ---

@@ -11,16 +11,15 @@ categories:
   - document-ai
   - productivity
   - automation
-featured_tools:
+specific_tools:
+  - pulsara
+  - eso-solutions
+  - imagetrend
+  - everbridge
+  - nuance-dax
+general_tools:
   - chatgpt
-  - asana
+  - claude
   - otter-ai
-  - notebooklm
-  - adobe-acrobat-ai
-  - grammarly
-  - zapier
-  - clickup
-  - make
-  - n8n
-
+  - gemini-notebook
 ---

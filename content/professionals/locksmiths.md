@@ -11,16 +11,17 @@ categories:
   - productivity
   - fleet-management
   - customer-support
-featured_tools:
-  - asana
-  - hubspot-business
-  - clickup
-  - drift
-  - freshdesk
+specific_tools:
+  - jobber
+  - housecall-pro
+  - servicetitan
+  - acuity-scheduling
+  - calendly
+general_tools:
+  - chatgpt
+  - claude
   - intercom
+  - hubspot-business
   - todoist
-  - zendesk
   - akiflow
-  - chatbase
-
 ---

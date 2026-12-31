@@ -12,16 +12,20 @@ categories:
   - productivity
   - data
   - presentation
-featured_tools:
-  - chatgpt
-  - linear
+specific_tools:
   - asana
-  - make
+  - monday
+  - smartsheet-ai
+  - jira
+  - wrike
+  - linear
+  - clickup
+  - celonis
+general_tools:
+  - chatgpt
+  - claude
   - gamma
   - zapier
-  - slack-ai
-  - amplitude-ai
-  - clickup
-  - n8n
-
+  - make
+  - notion-ai
 ---

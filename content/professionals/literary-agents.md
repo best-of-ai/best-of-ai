@@ -11,16 +11,19 @@ categories:
   - research-tools
   - contract-management
   - document-ai
-featured_tools:
+specific_tools:
+  - publishers-marketplace
+  - goodreads
+  - autocrit
+  - prowritingaid
+  - originality-ai
+  - gptzero
+  - docusign-ai
+general_tools:
   - chatgpt
-  - notion-ai
+  - claude
+  - gemini-notebook
   - grammarly
-  - notebooklm
-  - quillbot
   - perplexity
-  - writesonic
-  - adobe-acrobat-ai
-  - copy-ai
-  - jasper
-
+  - notion-ai
 ---

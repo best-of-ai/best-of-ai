@@ -8,19 +8,26 @@ icon: '👨‍🍳'
 sort_order: 65
 categories:
   - food
+  - business-tools
+  - nutrition
   - image-editing
-  - productivity
   - writing-assistants
-featured_tools:
+specific_tools:
+  - meez
+  - marketman
+  - whisk
+  - sidechef
+  - esha-genesis
+  - fooddocs
+  - cronometer
+  - toast
+  - winnow
+  - nory
+general_tools:
   - chatgpt
+  - claude
   - midjourney
   - canva
-  - whisk
-  - grammarly
   - ideogram
-  - myfitnesspal
-  - asana
-  - clickup
-  - copy-ai
-
+  - grammarly
 ---

@@ -12,16 +12,23 @@ categories:
   - automation
   - document-ai
   - customer-support
-featured_tools:
+specific_tools:
+  - tractable
+  - shift-technology
+  - ccc-intelligent-solutions
+  - xactimate
+  - lemonade
+  - next-insurance
+  - root-insurance
+  - zest-ai
+  - feedzai
+  - sardine
+  - hyperscience
+  - applied-epic
+general_tools:
   - chatgpt
-  - salesforce
-  - hubspot-business
-  - tableau
-  - zapier
-  - notebooklm
-  - grammarly
+  - claude
   - adobe-acrobat-ai
-  - amplitude-ai
-  - drift
-
+  - gemini-notebook
+  - salesforce
 ---

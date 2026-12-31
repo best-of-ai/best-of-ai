@@ -11,16 +11,24 @@ categories:
   - productivity
   - business-tools
   - learning-tools
-featured_tools:
-  - asana
-  - hubspot-business
-  - clickup
-  - todoist
-  - akiflow
+specific_tools:
+  - kajabi
+  - teachable
+  - thinkific
+  - mighty-networks
+  - circle-so
   - betterup
-  - brilliant
+  - coachhub
+  - headspace
   - calm
-  - carnegie-learning
-  - chegg-ai
-
+  - insight-timer
+  - acuity-scheduling
+  - honeybook
+general_tools:
+  - chatgpt
+  - claude
+  - notion-ai
+  - canva
+  - otter-ai
+  - grammarly
 ---

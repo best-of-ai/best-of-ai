@@ -11,16 +11,18 @@ categories:
   - 3d
   - document-ai
   - research-tools
-featured_tools:
-  - chatgpt
+specific_tools:
+  - csi-etabs
+  - tekla-structures
+  - autodesk-revit
+  - autocad
+  - ansys
   - finch3d
-  - drawio
-  - tableau
-  - notebooklm
-  - adobe-acrobat-ai
   - autodesk-construction
-  - perplexity-research
-  - scispace
-  - semantic-scholar
-
+  - bluebeam
+general_tools:
+  - chatgpt
+  - claude
+  - drawio
+  - adobe-acrobat-ai
 ---

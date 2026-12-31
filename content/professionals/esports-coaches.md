@@ -11,16 +11,16 @@ categories:
   - sports-analytics
   - data
   - video
-featured_tools:
-  - runway
-  - amplitude-ai
-  - pika-labs
-  - power-bi
-  - scale-ai
-  - tableau
-  - catapult-sports
-  - dataiku
+specific_tools:
+  - mobalytics
+  - leetify
   - hudl
   - stats-perform
-
+  - kinexon
+  - obs-studio
+general_tools:
+  - chatgpt
+  - claude
+  - runway
+  - power-bi
 ---

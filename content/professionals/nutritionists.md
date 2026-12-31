@@ -11,16 +11,20 @@ categories:
   - food
   - productivity
   - automation
-featured_tools:
-  - chatgpt
-  - myfitnesspal
+specific_tools:
+  - nutrium
   - cronometer
-  - asana
+  - myfitnesspal
+  - noom
+  - lifesum
+  - esha-genesis
+  - whisk
+  - yuka
+  - openevidence
+general_tools:
+  - chatgpt
+  - claude
   - canva
   - grammarly
-  - noom
   - zapier
-  - clickup
-  - make
-
 ---

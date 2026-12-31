@@ -11,16 +11,26 @@ categories:
   - tax-accounting
   - spreadsheets
   - document-ai
-featured_tools:
-  - adobe-acrobat-ai
-  - alphasense
+specific_tools:
+  - pilot-ai
+  - vic-ai
+  - dext
+  - quickbooks
+  - xero
+  - bill-com-ai
+  - expensify-ai
+  - jupid
+  - zeni-ai
   - avalara
-  - chatpdf
-  - humata
-  - morningstar-ai
-  - notebooklm
   - taxjar
-  - turbotax
+  - nanonets
+  - rossum
   - abbyy
-
+general_tools:
+  - chatgpt
+  - claude
+  - microsoft-365-copilot
+  - formula-bot
+  - adobe-acrobat-ai
+  - gemini-notebook
 ---

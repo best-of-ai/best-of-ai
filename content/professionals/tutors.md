@@ -11,16 +11,20 @@ categories:
   - language-learning
   - document-ai
   - productivity
-featured_tools:
-  - asana
-  - adobe-acrobat-ai
-  - clickup
-  - todoist
-  - akiflow
-  - babbel
+specific_tools:
+  - khanmigo
+  - photomath
+  - mathway-ai
   - brilliant
-  - busuu
   - carnegie-learning
-  - chatpdf
-
+  - quizlet-ai
+  - studysmarter
+  - babbel
+  - busuu
+  - preply
+  - geogebra
+general_tools:
+  - chatgpt
+  - claude
+  - adobe-acrobat-ai
 ---

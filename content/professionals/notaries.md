@@ -11,16 +11,18 @@ categories:
   - legal-assistants
   - business-tools
   - identity
-featured_tools:
-  - hubspot-business
-  - adobe-acrobat-ai
-  - casetext
-  - chatpdf
-  - donotpay
-  - harvey
-  - humata
+specific_tools:
+  - notarize
+  - docusign-ai
+  - dropbox-sign
   - jumio
-  - kira-systems
-  - lawgeex
-
+  - persona
+  - sumsub
+  - legalzoom
+  - rocket-lawyer
+general_tools:
+  - chatgpt
+  - claude
+  - adobe-acrobat-ai
+  - calendly
 ---

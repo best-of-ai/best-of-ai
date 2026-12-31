@@ -12,16 +12,22 @@ categories:
   - finance
   - writing-assistants
   - productivity
-featured_tools:
-  - chatgpt
+  - contract-management
+specific_tools:
+  - trust-and-will
+  - wealth-com
+  - legalzoom
+  - rocket-lawyer
+  - clio
+  - filevine
+  - docusign-ai
+  - holistiplan
   - harvey
-  - asana
-  - notebooklm
+  - legora
+general_tools:
+  - chatgpt
+  - claude
+  - gemini-notebook
   - adobe-acrobat-ai
   - grammarly
-  - quillbot
-  - clickup
-  - copy-ai
-  - jasper
-
 ---

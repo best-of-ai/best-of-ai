@@ -11,16 +11,18 @@ categories:
   - audio
   - document-ai
   - productivity
-featured_tools:
-  - chatgpt
-  - asana
-  - otter-ai
+specific_tools:
+  - theraplatform
+  - simplepractice
+  - jane-app
+  - heidi-health
+  - speechify
+  - naturalreader
   - elevenlabs
-  - notebooklm
+general_tools:
+  - chatgpt
+  - claude
+  - otter-ai
+  - gemini-notebook
   - grammarly
-  - murf
-  - adobe-acrobat-ai
-  - adobe-podcast
-  - clickup
-
 ---

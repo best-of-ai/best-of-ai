@@ -11,16 +11,18 @@ categories:
   - tax-accounting
   - research-tools
   - document-ai
-featured_tools:
-  - chatgpt
+specific_tools:
+  - bloomberg-tax
   - harvey
-  - casetext
-  - turbotax
-  - taxjar
-  - notebooklm
-  - grammarly
+  - legora
+  - lexisnexis-protege
+  - clio
+  - avalara
+  - vertex-inc
+general_tools:
+  - chatgpt
+  - claude
+  - gemini-notebook
   - adobe-acrobat-ai
-  - perplexity-research
-  - scispace
-
+  - perplexity
 ---

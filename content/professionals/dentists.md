@@ -8,19 +8,28 @@ icon: '🦷'
 sort_order: 76
 categories:
   - healthcare
+  - medical-imaging
   - image-editing
   - productivity
   - business-tools
-featured_tools:
+specific_tools:
+  - overjet
+  - pearl-dental
+  - diagnocat
+  - videahealth
+  - dental-monitoring
+  - cephx
+  - dentrix
+  - weave-communications
+  - align-technology
+  - softsmile
+  - ulab-systems
+  - heidi-health
+general_tools:
   - chatgpt
-  - asana
-  - nuance-dax
-  - notebooklm
-  - suki-ai
+  - claude
   - canva
-  - hubspot-business
-  - clickup
-  - todoist
+  - gemini-notebook
   - adobe-lightroom-ai
-
+  - hubspot-business
 ---

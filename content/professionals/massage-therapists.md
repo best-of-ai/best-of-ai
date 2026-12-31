@@ -11,16 +11,19 @@ categories:
   - wellness
   - business-tools
   - productivity
-featured_tools:
-  - asana
-  - hubspot-business
-  - clickup
-  - todoist
-  - akiflow
-  - betterup
+specific_tools:
+  - massagebook
+  - vagaro
+  - noterro
+  - jane-app
+  - fresha
+  - square
+  - acuity-scheduling
+general_tools:
+  - chatgpt
+  - claude
+  - canva
   - calm
   - headspace
-  - slack-ai
-  - sunsama
-
+  - akiflow
 ---

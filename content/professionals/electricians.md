@@ -11,16 +11,17 @@ categories:
   - business-tools
   - document-ai
   - fleet-management
-featured_tools:
-  - hubspot-business
-  - adobe-acrobat-ai
-  - autodesk-construction
-  - chatpdf
-  - fleetio
-  - humata
-  - notebooklm
-  - procore
-  - abbyy
+specific_tools:
+  - servicetitan
+  - housecall-pro
+  - jobber
   - buildxact
-
+  - fleetio
+  - autodesk-construction
+general_tools:
+  - chatgpt
+  - claude
+  - adobe-acrobat-ai
+  - chatpdf
+  - gemini-notebook
 ---

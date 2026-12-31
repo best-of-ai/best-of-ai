@@ -12,16 +12,22 @@ categories:
   - research-tools
   - infographics
   - writing-assistants
-featured_tools:
-  - chatgpt
-  - tableau
+specific_tools:
+  - ecmwf
+  - tomorrow-io
+  - windy
+  - accuweather
+  - weather-ai
+  - weatherbug
   - wolfram-alpha-ai
   - arcgis
   - infogram
-  - piktochart
-  - amplitude-ai
-  - canva-infographics
-  - copy-ai
-  - grammarly
-
+  - datawrapper
+  - flourish
+general_tools:
+  - chatgpt
+  - claude
+  - tableau
+  - posit
+  - canva
 ---

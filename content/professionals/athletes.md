@@ -7,20 +7,27 @@ description: 'The best AI tools for athletes — AI performance analytics platfo
 icon: '🏅'
 sort_order: 82
 categories:
-  - healthcare
-  - data
+  - sports-analytics
+  - fitness
   - video-editor
   - productivity
-featured_tools:
+specific_tools:
   - whoop
+  - oura-ring
+  - strava
+  - trainingpeaks
   - catapult-sports
   - hudl
+  - kinexon
   - stats-perform
-  - capcut
-  - asana
   - fitbod
-  - adobe-premiere-pro-ai
-  - amplitude-ai
-  - clickup
-
+  - freeletics
+  - cronometer
+  - myfitnesspal
+  - mobalytics
+  - leetify
+general_tools:
+  - chatgpt
+  - claude
+  - capcut
 ---

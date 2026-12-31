@@ -13,16 +13,25 @@ categories:
   - writing-assistants
   - audio
   - talking-avatar-generator
-featured_tools:
-  - chatgpt
-  - gamma
+specific_tools:
+  - articulate-360
+  - adobe-captivate
+  - 360learning
+  - docebo
+  - quizgecko
   - synthesia
   - heygen
-  - sora
-  - canva
-  - grammarly
+  - colossyan
+  - elai
   - elevenlabs
-  - luma-dream-machine
+  - xpilot-ai
+  - schole
+  - thea-ai
+  - storylane
+general_tools:
+  - chatgpt
+  - claude
+  - gamma
+  - canva
   - adobe-podcast
-
 ---

@@ -8,19 +8,28 @@ icon: '⚗️'
 sort_order: 0
 categories:
   - research-tools
+  - manufacturing
   - data
   - automation
   - document-ai
-featured_tools:
-  - chatgpt
-  - wolfram-alpha-ai
-  - semantic-scholar
-  - tableau
+specific_tools:
+  - aspentech
+  - ansys
+  - comsol
+  - matlab
+  - cognite
+  - aveva
+  - reaxys
   - schrodinger
-  - scispace
+  - augury
+  - sight-machine
+  - wolfram-alpha-ai
+general_tools:
+  - chatgpt
+  - claude
   - elicit
-  - zapier
+  - semantic-scholar
+  - scispace
   - adobe-acrobat-ai
-  - amplitude-ai
-
+  - tableau
 ---

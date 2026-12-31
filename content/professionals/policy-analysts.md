@@ -12,16 +12,22 @@ categories:
   - data
   - document-ai
   - sentiment-analysis
-featured_tools:
-  - chatgpt
+specific_tools:
+  - fiscalnote
+  - quorum
+  - dimensions-ai
+  - stata
+  - posit
+  - datawrapper
+  - flourish
   - perplexity
   - elicit
   - semantic-scholar
-  - notebooklm
+general_tools:
+  - chatgpt
+  - claude
+  - gemini-notebook
   - grammarly
   - tableau
   - adobe-acrobat-ai
-  - amplitude-ai
-  - copy-ai
-
 ---

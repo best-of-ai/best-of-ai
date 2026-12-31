@@ -11,16 +11,21 @@ categories:
   - document-ai
   - productivity
   - research-tools
-featured_tools:
-  - chatgpt
-  - grammarly
-  - quillbot
-  - adobe-acrobat-ai
-  - notebooklm
-  - notion-ai
+specific_tools:
+  - prowritingaid
+  - autocrit
+  - hemingway-editor
+  - languagetool
+  - sudowrite
   - wordtune
-  - asana
+  - quillbot
+  - originality-ai
+  - lex-page
+general_tools:
+  - chatgpt
+  - claude
+  - grammarly
+  - gemini-notebook
+  - adobe-acrobat-ai
   - clickup
-  - copy-ai
-
 ---

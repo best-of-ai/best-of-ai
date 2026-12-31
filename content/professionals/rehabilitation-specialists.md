@@ -11,16 +11,17 @@ categories:
   - fitness
   - document-ai
   - productivity
-featured_tools:
-  - chatgpt
-  - asana
-  - otter-ai
+specific_tools:
+  - webpt
+  - physitrack
+  - jane-app
+  - suki-ai
+  - freed
+  - trainerize
   - fitbod
-  - notebooklm
-  - grammarly
+general_tools:
+  - chatgpt
+  - claude
   - adobe-acrobat-ai
-  - clickup
-  - todoist
-  - akiflow
-
+  - gemini-notebook
 ---

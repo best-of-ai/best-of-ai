@@ -11,16 +11,13 @@ categories:
   - business-tools
   - e-commerce
   - social-media-tools
-featured_tools:
+specific_tools:
+  - wine-searcher
+  - cellartracker
+  - vivino
+general_tools:
+  - chatgpt
+  - claude
   - hubspot-business
-  - shopify
-  - buffer
-  - sprout-social
-  - bigcommerce
-  - docusign-ai
-  - dynamic-yield
-  - flick-ai
-  - later
-  - magento
-
+  - canva
 ---

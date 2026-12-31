@@ -11,16 +11,24 @@ categories:
   - drug-discovery
   - data
   - research-tools
-featured_tools:
-  - chatgpt
-  - benchling
+specific_tools:
   - alphafold-ai
-  - semantic-scholar
+  - rosettafold
   - schrodinger
+  - atomwise
+  - isomorphic-labs
+  - recursion
   - dnanexus
-  - tableau
-  - amplitude-ai
-  - perplexity-research
-  - power-bi
-
+  - geneious
+  - benchling
+  - nextflow
+  - insilico-medicine
+  - biorender
+general_tools:
+  - chatgpt
+  - claude
+  - github-copilot
+  - elicit
+  - semantic-scholar
+  - scispace
 ---

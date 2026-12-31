@@ -9,18 +9,26 @@ sort_order: 69
 categories:
   - academia
   - research-tools
+  - biotech
+  - drug-discovery
   - data
-  - healthcare
-featured_tools:
-  - chatgpt
-  - wolfram-alpha-ai
-  - benchling
-  - semantic-scholar
-  - tableau
-  - elicit
+specific_tools:
+  - chemdraw
+  - scifinder
+  - reaxys
   - schrodinger
-  - amplitude-ai
+  - benchling
+  - dotmatics
+  - wolfram-alpha-ai
+  - rosettafold
+  - graphpad-prism
+  - biorender
+general_tools:
+  - chatgpt
+  - claude
+  - semantic-scholar
+  - elicit
   - consensus
-  - perplexity-research
-
+  - perplexity
+  - scispace
 ---

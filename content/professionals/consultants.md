@@ -13,16 +13,24 @@ categories:
   - writing-assistants
   - productivity
   - mind-mapping
-featured_tools:
-  - chatgpt
-  - perplexity
+specific_tools:
   - gamma
+  - pitch
+  - beautiful-ai
+  - slidebean
+  - cb-insights-ai
+  - crunchbase-ai
+  - alphasense
+  - similarweb
+  - exa-ai
+  - perplexity
+  - miro-ai
+general_tools:
+  - chatgpt
+  - claude
   - notion-ai
-  - tableau
+  - gemini-notebook
   - grammarly
-  - notebooklm
-  - asana
-  - amplitude-ai
-  - clickup
-
+  - tableau
+  - microsoft-365-copilot
 ---

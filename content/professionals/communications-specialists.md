@@ -11,16 +11,21 @@ categories:
   - marketing
   - social-media-tools
   - email-assistants
-featured_tools:
-  - chatgpt
-  - jasper
-  - grammarly
+  - market-research
+specific_tools:
+  - muck-rack
+  - meltwater
+  - cision
+  - talkwalker
+  - brandwatch
   - sprout-social
-  - buffer
-  - mailchimp
+  - hootsuite-social
+general_tools:
+  - chatgpt
+  - claude
+  - grammarly
   - canva
+  - mailchimp
   - hubspot
-  - activecampaign-ai
-  - boomerang
-
+  - jasper
 ---

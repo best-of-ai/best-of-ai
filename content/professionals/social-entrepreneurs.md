@@ -12,16 +12,18 @@ categories:
   - marketing
   - automation
   - data
-featured_tools:
+specific_tools:
+  - givebutter
+  - bonterra
+  - bloomerang
+  - instrumentl
+  - candid
+  - keela
+general_tools:
   - chatgpt
-  - quillbot
+  - claude
   - canva
   - grammarly
   - mailchimp
   - gamma
-  - zapier
-  - amplitude-ai
-  - copy-ai
-  - hubspot
-
 ---

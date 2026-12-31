@@ -12,16 +12,23 @@ categories:
   - image-generation
   - presentation
   - graphic-design
-featured_tools:
-  - midjourney
-  - figma
-  - ideogram
+specific_tools:
+  - roomgpt
+  - collov-ai
+  - homestyler
+  - houzz
+  - planner5d
   - sketchup
-  - canva
-  - flux
-  - spline
-  - adobe-express
-  - adobe-sensei
+  - midjourney
   - adobe-firefly
-
+  - flux
+  - matterport
+  - d5-render
+  - enscape
+general_tools:
+  - chatgpt
+  - claude
+  - canva
+  - figma
+  - gamma
 ---

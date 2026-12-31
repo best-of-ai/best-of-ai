@@ -11,16 +11,19 @@ categories:
   - research-tools
   - 3d
   - computer-vision
-featured_tools:
-  - chatgpt
+specific_tools:
   - arcgis
+  - qgis
+  - pix4d
+  - agisoft-metashape
+  - polycam-ai
   - luma-ai
-  - semantic-scholar
-  - clarifai
-  - notebooklm
-  - research-rabbit
-  - aws-rekognition
-  - perplexity-research
-  - scispace
-
+  - transkribus
+  - faro
+general_tools:
+  - chatgpt
+  - claude
+  - perplexity
+  - gemini-notebook
+  - zotero-ai
 ---

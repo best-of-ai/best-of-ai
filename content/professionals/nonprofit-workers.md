@@ -12,16 +12,22 @@ categories:
   - social-media-tools
   - productivity
   - data
-featured_tools:
+specific_tools:
+  - keela
+  - givebutter
+  - bloomerang
+  - bonterra
+  - blackbaud
+  - virtuous
+  - instrumentl
+  - candid
+  - nationbuilder
+general_tools:
   - chatgpt
-  - grammarly
+  - claude
   - canva
   - mailchimp
-  - asana
-  - jasper
+  - grammarly
   - gamma
-  - amplitude-ai
   - buffer
-  - clickup
-
 ---

@@ -12,16 +12,27 @@ categories:
   - document-ai
   - healthcare
   - writing-assistants
-featured_tools:
+  - medical-imaging
+specific_tools:
+  - viz-ai
+  - paige-ai
+  - aidoc-ai
+  - qure-ai
+  - heartflow
+  - subtle-medical
+  - edge-impulse
+  - solidworks
+  - matlab
+  - greenlight-guru
+  - qualio
+  - mastercontrol
+  - ansys
+general_tools:
   - chatgpt
-  - benchling
+  - claude
   - semantic-scholar
   - elicit
-  - grammarly
   - scispace
-  - tableau
+  - grammarly
   - adobe-acrobat-ai
-  - amplitude-ai
-  - copy-ai
-
 ---

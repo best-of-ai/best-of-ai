@@ -9,19 +9,22 @@ sort_order: 254
 categories:
   - healthcare
   - document-ai
-  - productivity
+  - telemedicine
   - transcription
   - writing-assistants
-featured_tools:
+specific_tools:
+  - freed
+  - heidi-health
+  - suki-ai
+  - nabla
+  - abridge-ai
+  - jane-app
+  - simplepractice
+  - openevidence
+general_tools:
   - chatgpt
-  - asana
-  - otter-ai
-  - notebooklm
+  - claude
   - grammarly
   - adobe-acrobat-ai
-  - semantic-scholar
-  - assemblyai
-  - clickup
-  - copy-ai
-
+  - gemini-notebook
 ---

@@ -11,16 +11,21 @@ categories:
   - legal-assistants
   - document-ai
   - productivity
-featured_tools:
-  - chatgpt
+specific_tools:
+  - verbit
+  - trint
   - otter-ai
-  - casetext
-  - sonix
-  - notebooklm
-  - grammarly
   - assemblyai
-  - asana
+  - rev
+  - sonix
+  - deepgram
+  - speechmatics
+  - happyscribe
+  - whisper
+general_tools:
+  - chatgpt
+  - claude
+  - grammarly
   - adobe-acrobat-ai
-  - clickup
-
+  - gemini-notebook
 ---

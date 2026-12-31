@@ -11,16 +11,16 @@ categories:
   - fashion
   - business-tools
   - productivity
-featured_tools:
-  - asana
-  - hubspot-business
+specific_tools:
+  - stitch-fix
+  - fashwell
+  - heuritech
+  - outfit-fm
+  - perfectcorp
   - shopify
-  - clickup
-  - todoist
-  - akiflow
-  - slack-ai
-  - sunsama
-  - aiprm
-  - bigcommerce
-
+general_tools:
+  - chatgpt
+  - claude
+  - canva
+  - perplexity
 ---

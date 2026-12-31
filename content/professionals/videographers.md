@@ -11,16 +11,21 @@ categories:
   - video-enhancer
   - transcription
   - productivity
-featured_tools:
-  - capcut
+specific_tools:
+  - davinci-resolve
   - adobe-premiere-pro-ai
-  - runway
+  - final-cut-pro
+  - frame-io
   - topaz-video-ai
-  - asana
+  - capcut
+  - descript
+  - whisper
   - otter-ai
   - assemblyai
-  - clickup
-  - todoist
-  - whisper
-
+  - runway
+general_tools:
+  - chatgpt
+  - claude
+  - elevenlabs
+  - ffmpeg
 ---

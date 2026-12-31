@@ -11,16 +11,22 @@ categories:
   - document-ai
   - image-editing
   - computer-vision
-featured_tools:
-  - adobe-acrobat-ai
+specific_tools:
+  - xactimate
+  - ccc-intelligent-solutions
+  - tractable
+  - shift-technology
+  - matterport
+  - nearmap
   - aws-rekognition
   - clarifai
-  - adobe-lightroom-ai
-  - befunky
+  - abbyy
+  - hyperscience
+general_tools:
+  - chatgpt
+  - claude
+  - adobe-acrobat-ai
   - chatpdf
-  - cleanup-pictures
-  - fotor
   - humata
-  - lemonade
-
+  - gemini-notebook
 ---

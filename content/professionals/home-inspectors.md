@@ -11,16 +11,17 @@ categories:
   - document-ai
   - image-editing
   - computer-vision
-featured_tools:
-  - adobe-acrobat-ai
+specific_tools:
+  - spectora
+  - homegauge
+  - matterport
   - aws-rekognition
   - clarifai
   - adobe-lightroom-ai
-  - befunky
+  - boxbrownie
+general_tools:
+  - chatgpt
+  - claude
+  - adobe-acrobat-ai
   - chatpdf
-  - cleanup-pictures
-  - fotor
-  - humata
-  - lensa-ai
-
 ---

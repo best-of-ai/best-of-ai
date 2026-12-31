@@ -11,16 +11,20 @@ categories:
   - document-ai
   - writing-assistants
   - automation
-featured_tools:
-  - chatgpt
-  - asana
-  - todoist
-  - grammarly
+specific_tools:
+  - commcare
+  - simplepractice
+  - upheal
+  - mentalyc
   - otter-ai
-  - notebooklm
-  - zapier
+  - pointclickcare
+  - bonterra
+general_tools:
+  - chatgpt
+  - claude
+  - grammarly
+  - gemini-notebook
   - adobe-acrobat-ai
-  - clickup
-  - copy-ai
-
+  - zapier
+  - google-translate
 ---

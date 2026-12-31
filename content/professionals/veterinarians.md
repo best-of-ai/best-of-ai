@@ -12,16 +12,16 @@ categories:
   - document-ai
   - research-tools
   - pets
-featured_tools:
+specific_tools:
+  - idexx
+  - ezyvet
+  - digitail
+  - wisdom-panel
+  - embark
+general_tools:
   - chatgpt
-  - nuance-dax
-  - asana
-  - notebooklm
-  - semantic-scholar
-  - todoist
+  - claude
+  - gemini-notebook
   - grammarly
   - adobe-acrobat-ai
-  - clickup
-  - perplexity-research
-
 ---

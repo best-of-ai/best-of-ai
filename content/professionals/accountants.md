@@ -9,20 +9,42 @@ sort_order: 24
 sidebar: true
 categories:
   - finance
+  - tax-accounting
   - data
   - automation
   - document-ai
   - workflow-automation
-featured_tools:
-  - chatgpt
-  - zapier
-  - tableau
-  - adobe-acrobat-ai
-  - morningstar-ai
-  - botkeeper
+specific_tools:
+  - pilot-ai
+  - vic-ai
+  - trullion
+  - avalara
+  - stampli-ai
+  - bill-com-ai
+  - tipalti-ai
+  - expensify-ai
   - ramp
-  - amplitude-ai
-  - make
-  - n8n
-
+  - quickbooks
+  - xero
+  - netsuite
+  - taxjar
+  - vertex-inc
+  - rossum
+  - nanonets
+  - docsumo
+  - zeni-ai
+  - sap-concur
+  - brex
+  - dext
+general_tools:
+  - chatgpt
+  - claude
+  - microsoft-365-copilot
+  - adobe-acrobat-ai
+  - zapier
+  - power-bi
+  - tableau
+  - formula-bot
+  - numerous
+  - gemini-notebook
 ---

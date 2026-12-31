@@ -12,16 +12,21 @@ categories:
   - document-ai
   - automation
   - data
-featured_tools:
+specific_tools:
+  - aws-govcloud
+  - microsoft-gov-cloud
+  - palantir-gotham
+  - ibm-watson-gov
+  - fiscalnote
+  - quorum
+  - docusign-ai
+  - deepl
+general_tools:
   - chatgpt
-  - asana
-  - grammarly
-  - gamma
-  - zapier
-  - notebooklm
-  - microsoft-copilot
+  - claude
+  - microsoft-365-copilot
+  - gemini
+  - gemini-notebook
   - adobe-acrobat-ai
-  - amplitude-ai
-  - clickup
-
+  - zapier
 ---

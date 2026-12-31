@@ -10,17 +10,19 @@ categories:
   - food
   - business-tools
   - productivity
-  - customer-support
-featured_tools:
-  - asana
-  - hubspot-business
-  - clickup
-  - drift
-  - freshdesk
-  - intercom
+  - hr
+specific_tools:
+  - toast
+  - square
+  - marketman
+  - 7shifts
+  - deputy
+  - vivino
+  - untappd
+  - whisk
+general_tools:
+  - chatgpt
+  - claude
+  - canva
   - todoist
-  - zendesk
-  - akiflow
-  - chatbase
-
 ---

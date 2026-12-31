@@ -12,16 +12,22 @@ categories:
   - document-ai
   - data
   - computer-vision
-featured_tools:
-  - chatgpt
+specific_tools:
   - procore
   - autodesk-construction
-  - buildxact
-  - linear
+  - buildertrend
+  - trimble-construction
+  - bluebeam
+  - dronedeploy
+  - matterport
+  - samsara
+  - pix4d
+  - icc-digital-codes
+  - openspace
+general_tools:
+  - chatgpt
+  - claude
   - adobe-acrobat-ai
   - tableau
-  - amplitude-ai
-  - aws-rekognition
-  - clarifai
-
+  - power-bi
 ---

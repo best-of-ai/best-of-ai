@@ -12,16 +12,26 @@ categories:
   - automation
   - research-tools
   - productivity
-featured_tools:
-  - chatgpt
+specific_tools:
   - julius-ai
   - tableau
   - power-bi
+  - hex
+  - looker
+  - thoughtspot
   - databricks
-  - zapier
-  - asana
+  - dbt-cloud
   - amplitude-ai
-  - clickup
-  - make
-
+  - mixpanel
+  - metabase-ai
+  - qlik
+  - deepnote
+  - bigquery
+  - formula-bot
+general_tools:
+  - chatgpt
+  - claude
+  - microsoft-365-copilot
+  - github-copilot
+  - notion-ai
 ---

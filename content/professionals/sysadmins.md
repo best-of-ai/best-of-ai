@@ -12,16 +12,24 @@ categories:
   - automation
   - observability
   - cybersecurity
-featured_tools:
+specific_tools:
+  - datadog
+  - pagerduty
+  - grafana
+  - splunk
+  - new-relic
+  - better-stack
+  - terraform
+  - ansible
+  - okta
+  - microsoft-entra-id
+  - snyk-ai
+  - tenable
+general_tools:
   - chatgpt
+  - claude
   - github-copilot
+  - cursor
   - n8n
   - zapier
-  - snyk-ai
-  - cursor
-  - drawio
-  - datadog
-  - amazon-bedrock
-  - azure-openai
-
 ---

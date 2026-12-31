@@ -11,16 +11,19 @@ categories:
   - accessibility
   - document-ai
   - productivity
-featured_tools:
-  - asana
-  - adobe-acrobat-ai
-  - clickup
-  - todoist
-  - akiflow
-  - brilliant
+specific_tools:
+  - goalbook
+  - texthelp-readwrite
+  - naturalreader
+  - speechify
+  - khanmigo
+  - magicschool-ai
+  - brisk-teaching
+  - diffit
   - carnegie-learning
-  - chatpdf
-  - chegg-ai
-  - coursera
-
+general_tools:
+  - chatgpt
+  - claude
+  - adobe-acrobat-ai
+  - canva
 ---

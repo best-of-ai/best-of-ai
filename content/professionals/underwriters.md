@@ -11,16 +11,21 @@ categories:
   - insurance
   - data
   - document-ai
-featured_tools:
-  - adobe-acrobat-ai
-  - amplitude-ai
-  - power-bi
-  - scale-ai
-  - tableau
-  - alphasense
-  - chatpdf
-  - dataiku
-  - humata
+specific_tools:
+  - zest-ai
+  - feedzai
+  - shift-technology
+  - tractable
   - lemonade
-
+  - hyperscience
+  - applied-epic
+  - dataiku
+  - datarobot
+  - alphasense
+general_tools:
+  - chatgpt
+  - claude
+  - tableau
+  - power-bi
+  - adobe-acrobat-ai
 ---

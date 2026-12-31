@@ -11,16 +11,24 @@ categories:
   - research-tools
   - learning-tools
   - writing-assistants
-featured_tools:
-  - chatgpt
+specific_tools:
   - elicit
   - semantic-scholar
-  - notebooklm
+  - connected-papers
+  - consensus
+  - scite-ai
+  - zotero-ai
+  - mendeley
+  - turnitin-ai
+  - gptzero
+  - copyleaks-ai
+  - gradescope
+  - overleaf
+  - gemini-notebook
+general_tools:
+  - chatgpt
+  - claude
   - grammarly
   - gamma
-  - turnitin-ai
-  - consensus
-  - copy-ai
-  - jasper
-
+  - canva
 ---

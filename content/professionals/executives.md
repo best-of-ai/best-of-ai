@@ -12,16 +12,22 @@ categories:
   - research-tools
   - presentation
   - meeting-assistants
-featured_tools:
-  - chatgpt
+specific_tools:
+  - glean
   - otter-ai
+  - fathom
   - gamma
-  - hubspot-business
-  - perplexity
-  - microsoft-copilot
+  - pitch
   - slack-ai
-  - asana
+  - microsoft-365-copilot
+  - gemini-workspace
+  - perplexity
+  - cb-insights-ai
+  - alphasense
+general_tools:
+  - chatgpt
+  - claude
+  - notion-ai
   - zoom-ai
-  - clickup
-
+  - asana
 ---

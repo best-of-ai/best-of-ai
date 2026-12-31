@@ -11,16 +11,21 @@ categories:
   - writing-assistants
   - storytelling
   - copywriting
-featured_tools:
-  - chatgpt
+  - character-design
+specific_tools:
+  - twine
+  - articy-draft
+  - novelai
   - sudowrite
+  - charisma-ai
+  - ai-dungeon
+  - inworld-ai
+  - convai
+  - ludo-ai
+general_tools:
+  - chatgpt
+  - claude
   - notion-ai
   - grammarly
-  - jasper
-  - novelai
-  - quillbot
-  - copy-ai
-  - wordtune
-  - writesonic
-
+  - obsidian
 ---

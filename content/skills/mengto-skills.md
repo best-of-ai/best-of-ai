@@ -12,11 +12,11 @@ install: 'Reference the relevant skill from CLAUDE.md, or copy it into a Claude 
 price: 'Free'
 open_source: true
 license: 'MIT'
-stars: 5844
-stars_this_week: 27
-stars_updated: '2026-09-07'
-rank: 6
-date: '2026-09-07'
+stars: 14229
+stars_this_week: 2870
+stars_updated: '2026-12-26'
+rank: 7
+date: '2026-11-04'
 tags: [design, games, web]
 ---
 This repository bundles the following skills:

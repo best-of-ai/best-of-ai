@@ -12,16 +12,19 @@ categories:
   - document-ai
   - academia
   - productivity
-featured_tools:
+  - nonprofit
+specific_tools:
+  - instrumentl
+  - candid
+  - bonterra
+  - blackbaud
+  - virtuous
+  - keela
+general_tools:
   - chatgpt
+  - claude
   - grammarly
-  - jasper
   - elicit
-  - notebooklm
-  - research-rabbit
-  - asana
-  - adobe-acrobat-ai
-  - clickup
-  - consensus
-
+  - gemini-notebook
+  - perplexity
 ---

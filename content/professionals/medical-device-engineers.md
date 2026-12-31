@@ -11,16 +11,23 @@ categories:
   - research-tools
   - compliance
   - document-ai
-featured_tools:
+specific_tools:
+  - greenlight-guru
+  - qualio
+  - mastercontrol
+  - solidworks
+  - ansys
+  - comsol
+  - matlab
+  - edge-impulse
+  - viz-ai
+  - subtle-medical
+  - aidoc-ai
+general_tools:
   - chatgpt
+  - claude
   - semantic-scholar
-  - drata
-  - notebooklm
-  - tableau
+  - gemini-notebook
   - elicit
-  - scispace
   - adobe-acrobat-ai
-  - perplexity-research
-  - chatpdf
-
 ---

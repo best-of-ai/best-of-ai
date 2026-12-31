@@ -13,16 +13,28 @@ categories:
   - code-assistant
   - audio
   - ar-vr
-featured_tools:
+  - animation
+specific_tools:
+  - unreal-engine
+  - unity
+  - godot
+  - inworld-ai
+  - convai
+  - promethean-ai
+  - scenario
+  - ludo-ai
+  - charisma-ai
+  - tripo3d
+  - meshy-ai
+  - elevenlabs
+  - suno
+  - blender
+  - leonardo-ai
+  - unakin
+general_tools:
   - github-copilot
   - cursor
   - chatgpt
+  - claude
   - midjourney
-  - elevenlabs
-  - suno
-  - tripo3d
-  - adobe-podcast
-  - aider
-  - amazon-codewhisperer
-
 ---

@@ -11,16 +11,17 @@ categories:
   - data
   - sports-analytics
   - social-media-tools
-featured_tools:
-  - chatgpt
-  - grammarly
+specific_tools:
   - stats-perform
+  - statsbomb
+  - hudl
   - otter-ai
-  - notebooklm
+  - trint
+general_tools:
+  - chatgpt
+  - claude
+  - grammarly
+  - gemini-notebook
   - perplexity
-  - quillbot
-  - amplitude-ai
   - buffer
-  - copy-ai
-
 ---

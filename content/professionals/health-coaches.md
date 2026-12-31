@@ -11,16 +11,23 @@ categories:
   - fitness
   - nutrition
   - productivity
-featured_tools:
-  - chatgpt
-  - asana
-  - canva
+specific_tools:
+  - noom
+  - lifesum
   - myfitnesspal
+  - cronometer
   - fitbod
-  - grammarly
   - headspace
-  - clickup
-  - todoist
+  - calm
+  - insight-timer
+  - oura-ring
+  - whoop
+  - kajabi
+general_tools:
+  - chatgpt
+  - claude
+  - canva
+  - grammarly
   - akiflow
-
+  - todoist
 ---

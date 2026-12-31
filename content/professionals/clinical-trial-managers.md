@@ -8,19 +8,22 @@ icon: '🧬'
 sort_order: 0
 categories:
   - healthcare
-  - clinical-researchers
+  - research-tools
   - document-ai
   - compliance
-featured_tools:
-  - chatgpt
-  - elicit
-  - notebooklm
-  - onetrust
-  - adobe-acrobat-ai
-  - semantic-scholar
-  - vanta
-  - chatpdf
-  - humata
+specific_tools:
+  - medidata
+  - veeva-systems
+  - iqvia
+  - redcap
+  - openevidence
   - abbyy
-
+  - onetrust
+general_tools:
+  - chatgpt
+  - claude
+  - gemini-notebook
+  - adobe-acrobat-ai
+  - chatpdf
+  - elicit
 ---

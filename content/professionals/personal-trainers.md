@@ -8,19 +8,23 @@ icon: '💪'
 sort_order: 58
 categories:
   - healthcare
-  - productivity
+  - fitness
   - automation
   - business-tools
-featured_tools:
-  - chatgpt
+specific_tools:
+  - trainerize
+  - truecoach
   - fitbod
   - whoop
-  - asana
-  - canva
-  - grammarly
+  - oura-ring
+  - strava
+  - trainingpeaks
+  - cronometer
   - myfitnesspal
-  - hubspot-business
-  - zapier
-  - clickup
-
+  - freeletics
+general_tools:
+  - chatgpt
+  - claude
+  - canva
+  - capcut
 ---

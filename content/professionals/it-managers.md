@@ -12,16 +12,21 @@ categories:
   - devtools
   - customer-support
   - cybersecurity
-featured_tools:
-  - chatgpt
-  - cursor
-  - linear
-  - zapier
+specific_tools:
+  - servicenow
+  - pagerduty
+  - moveworks
   - freshdesk
   - drata
-  - microsoft-copilot
-  - amazon-bedrock
-  - azure-openai
-  - drift
-
+  - datadog
+  - new-relic
+  - okta
+  - microsoft-entra-id
+  - jira
+  - linear
+general_tools:
+  - chatgpt
+  - claude
+  - microsoft-365-copilot
+  - zapier
 ---

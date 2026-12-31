@@ -12,16 +12,29 @@ categories:
   - automation
   - crm
   - writing-assistants
-featured_tools:
-  - chatgpt
+specific_tools:
   - greenhouse
-  - linkedin
+  - lever
+  - ashby
+  - workable
+  - smartrecruiters
+  - gem
+  - seekout
+  - beamery
+  - eightfold-ai
+  - hirevue
+  - hiredscore
+  - paradox-ai
   - textio
-  - zapier
+  - linkedin-sales-navigator
+  - hunter
+  - lusha
+  - apollo
+general_tools:
+  - chatgpt
+  - claude
+  - linkedin
+  - calendly
   - grammarly
-  - hubspot-crm
-  - salesforce
-  - copy-ai
-  - jasper
-
+  - zapier
 ---

@@ -14,16 +14,26 @@ categories:
   - knowledge-management
   - data-labeling
   - synthetic-data
-featured_tools:
-  - chatgpt
-  - julius-ai
-  - tableau
-  - databricks
+specific_tools:
+  - kaggle
   - weights-biases
+  - h2o-ai
+  - databricks
+  - hex
+  - deepnote
+  - datarobot
+  - dataiku
+  - julius-ai
+  - mlflow
+  - hugging-face
+  - posit
+  - clearml
+  - comet-ml
+general_tools:
+  - chatgpt
+  - claude
   - github-copilot
   - cursor
-  - notion-ai
-  - amplitude-ai
-  - perplexity-research
-
+  - perplexity
+  - gemini
 ---

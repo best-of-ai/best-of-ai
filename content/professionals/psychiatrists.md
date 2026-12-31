@@ -11,16 +11,21 @@ categories:
   - healthcare
   - document-ai
   - telemedicine
-featured_tools:
-  - chatgpt
+specific_tools:
   - nuance-dax
-  - adobe-acrobat-ai
-  - wysa
-  - betterhelp
-  - notebooklm
-  - semantic-scholar
-  - chatpdf
+  - suki-ai
+  - heidi-health
+  - freed
+  - mentalyc
+  - upheal
+  - simplepractice
   - doxy-me
-  - humata
-
+  - openevidence
+  - uptodate
+  - lexicomp
+general_tools:
+  - chatgpt
+  - claude
+  - gemini-notebook
+  - adobe-acrobat-ai
 ---

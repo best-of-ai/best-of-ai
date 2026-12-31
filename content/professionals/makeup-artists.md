@@ -11,16 +11,20 @@ categories:
   - image-generation
   - business-tools
   - social-media-tools
-featured_tools:
-  - hubspot-business
-  - buffer
-  - ideogram
-  - sprout-social
-  - stable-diffusion
+specific_tools:
+  - perfectcorp
+  - perfect365
+  - vagaro
+  - styleseat
+  - fresha
+  - acuity-scheduling
+  - honeybook
+general_tools:
+  - chatgpt
+  - claude
+  - canva
   - adobe-lightroom-ai
-  - artbreeder
-  - befunky
-  - bing-image-creator
-  - civitai
-
+  - later
+  - buffer
+  - capcut
 ---

@@ -12,16 +12,19 @@ categories:
   - research-tools
   - writing-assistants
   - healthcare
-featured_tools:
-  - chatgpt
+specific_tools:
+  - mentalyc
+  - upheal
+  - simplepractice
   - nuance-dax
-  - wysa
+  - freed
+  - heidi-health
+general_tools:
+  - chatgpt
+  - claude
   - otter-ai
   - grammarly
   - semantic-scholar
-  - notebooklm
+  - gemini-notebook
   - adobe-acrobat-ai
-  - copy-ai
-  - jasper
-
 ---

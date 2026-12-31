@@ -10,18 +10,27 @@ categories:
   - graphic-design
   - no-code
   - research-tools
-  - productivity
-  - 3d-printing
-featured_tools:
+  - app-builders
+specific_tools:
   - figma
-  - midjourney
-  - canva
-  - asana
   - uizard
-  - galileo-ai
+  - framer
+  - visily
+  - magic-patterns
+  - penpot-ai
+  - google-stitch
+  - figma-make
+  - v0
+  - lovable
+  - maze-ai
+  - dovetail-ai
+  - miro-ai
+  - whimsical-ai
+  - midjourney
+  - sketch-ai
+general_tools:
+  - chatgpt
+  - claude
+  - canva
   - ideogram
-  - adobe-express
-  - adobe-sensei
-  - clickup
-
 ---

@@ -13,16 +13,20 @@ categories:
   - productivity
   - market-research
   - content-moderation
-featured_tools:
-  - chatgpt
+specific_tools:
+  - discord
+  - circle-so
+  - mighty-networks
+  - skool
+  - hive-moderation
   - intercom
+  - brandwatch
+  - sprout-social
+general_tools:
+  - chatgpt
+  - claude
+  - canva
   - buffer
   - notion-ai
-  - sprout-social
-  - canva
-  - brandwatch
-  - asana
-  - clickup
-  - copy-ai
-
+  - typefully
 ---

@@ -11,16 +11,20 @@ categories:
   - image-editing
   - social-media-tools
   - business-tools
-featured_tools:
-  - hubspot-business
-  - buffer
+specific_tools:
+  - tattoojinn
+  - procreate
+  - midjourney
   - ideogram
-  - sprout-social
   - stable-diffusion
-  - adobe-lightroom-ai
-  - artbreeder
-  - befunky
-  - bing-image-creator
   - civitai
-
+  - vagaro
+  - square
+  - acuity-scheduling
+general_tools:
+  - chatgpt
+  - claude
+  - canva
+  - buffer
+  - later
 ---

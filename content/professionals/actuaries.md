@@ -11,16 +11,25 @@ categories:
   - data
   - research-tools
   - spreadsheets
-featured_tools:
-  - chatgpt
+specific_tools:
+  - datarobot
+  - h2o-ai
+  - dataiku
+  - sas-viya
+  - julius-ai
+  - obviously-ai
+  - shift-technology
+  - tractable
+  - zest-ai
+  - kensho
   - wolfram-alpha-ai
-  - tableau
+  - matlab
+general_tools:
+  - chatgpt
+  - claude
   - power-bi
-  - semantic-scholar
-  - morningstar-ai
-  - alphasense
-  - amplitude-ai
-  - perplexity-research
-  - scale-ai
-
+  - tableau
+  - microsoft-365-copilot
+  - gemini-notebook
+  - perplexity
 ---

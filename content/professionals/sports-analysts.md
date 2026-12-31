@@ -12,16 +12,17 @@ categories:
   - computer-vision
   - research-tools
   - writing-assistants
-featured_tools:
-  - chatgpt
-  - catapult-sports
-  - hudl
+specific_tools:
+  - statsbomb
   - stats-perform
-  - tableau
-  - julius-ai
-  - amplitude-ai
+  - hudl
+  - catapult-sports
+  - kinexon
   - aws-rekognition
   - clarifai
-  - copy-ai
-
+  - tableau
+general_tools:
+  - chatgpt
+  - claude
+  - julius-ai
 ---

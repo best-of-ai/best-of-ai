@@ -9,18 +9,19 @@ sort_order: 0
 categories:
   - wellness
   - fitness
-  - content-creators
-  - productivity
-featured_tools:
-  - chatgpt
-  - canva
-  - asana
-  - grammarly
+  - social-media-tools
+specific_tools:
+  - mindbody
+  - zen-planner
+  - vagaro
+  - acuity-scheduling
+  - insight-timer
   - headspace
   - calm
-  - myfitnesspal
-  - clickup
-  - todoist
-  - akiflow
-
+general_tools:
+  - chatgpt
+  - claude
+  - canva
+  - grammarly
+  - capcut
 ---

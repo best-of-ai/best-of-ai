@@ -12,16 +12,23 @@ categories:
   - document-ai
   - computer-vision
   - writing-assistants
-featured_tools:
-  - chatgpt
+specific_tools:
   - aidoc-ai
   - viz-ai
-  - paige-ai
+  - qure-ai
+  - annalise-ai
+  - brainomix
+  - gleamer
+  - lunit-ai
+  - rapidai
+  - subtle-medical
+  - zebra-medical
+  - heartflow
   - nuance-dax
-  - notebooklm
-  - semantic-scholar
+  - paige-ai
+general_tools:
+  - chatgpt
+  - claude
+  - gemini-notebook
   - adobe-acrobat-ai
-  - aws-rekognition
-  - clarifai
-
 ---

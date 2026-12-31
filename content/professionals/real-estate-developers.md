@@ -11,16 +11,22 @@ categories:
   - data
   - finance
   - project-management
-featured_tools:
-  - chatgpt
-  - linear
-  - tableau
-  - amplitude-ai
-  - gamma
+specific_tools:
+  - testfit
+  - spacemaker-ai
+  - archistar
   - arcgis
-  - scale-ai
-  - power-bi
+  - costar
+  - reonomy
+  - zillow
+  - redfin
+  - compass
+  - procore
   - alphasense
-  - height
-
+general_tools:
+  - chatgpt
+  - claude
+  - tableau
+  - power-bi
+  - gamma
 ---

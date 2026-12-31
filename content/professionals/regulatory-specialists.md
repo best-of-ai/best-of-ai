@@ -12,16 +12,21 @@ categories:
   - research-tools
   - writing-assistants
   - legal-assistants
-featured_tools:
-  - chatgpt
-  - drata
+specific_tools:
+  - veeva-systems
+  - mastercontrol
+  - greenlight-guru
+  - qualio
+  - navex
   - onetrust
-  - notebooklm
-  - grammarly
-  - harvey
+  - drata
+  - abbyy
+  - complyadvantage
+general_tools:
+  - chatgpt
+  - claude
+  - gemini-notebook
   - adobe-acrobat-ai
-  - copy-ai
-  - jasper
-  - perplexity-research
-
+  - grammarly
+  - perplexity
 ---

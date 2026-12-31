@@ -11,16 +11,18 @@ categories:
   - research-tools
   - productivity
   - data
-featured_tools:
+specific_tools:
+  - lexicomp
+  - medisafe
+  - mytherapy
+  - openevidence
+  - uptodate
+  - doximity
+general_tools:
   - chatgpt
+  - claude
   - semantic-scholar
-  - notebooklm
-  - asana
   - scispace
   - elicit
-  - grammarly
-  - amplitude-ai
-  - clickup
-  - perplexity-research
-
+  - gemini-notebook
 ---

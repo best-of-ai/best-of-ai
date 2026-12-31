@@ -12,16 +12,22 @@ categories:
   - data
   - presentation
   - document-ai
-featured_tools:
+specific_tools:
+  - pigment
+  - anaplan
+  - causal-app
+  - mosaic-tech
+  - formula-bot
+  - numerous
+  - sheet-plus
+  - ajelix
+general_tools:
   - chatgpt
-  - tableau
+  - claude
+  - microsoft-365-copilot
   - power-bi
-  - adobe-acrobat-ai
-  - morningstar-ai
-  - notion-ai
+  - tableau
   - gamma
-  - amplitude-ai
-  - scale-ai
-  - alphasense
-
+  - adobe-acrobat-ai
+  - notion-ai
 ---

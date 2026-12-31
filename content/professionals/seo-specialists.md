@@ -12,16 +12,23 @@ categories:
   - writing-assistants
   - research-tools
   - data
-featured_tools:
-  - chatgpt
+specific_tools:
+  - screaming-frog
   - semrush
   - ahrefs
   - surfer-seo
   - clearscope
-  - jasper
   - frase
-  - amplitude-ai
-  - copy-ai
-  - grammarly
-
+  - moz-ai
+  - brightedge
+  - mangools
+  - spyfu
+  - seojuice
+  - keyword-insights
+  - alli-ai
+  - google-analytics
+  - peec-ai
+general_tools:
+  - chatgpt
+  - claude
 ---

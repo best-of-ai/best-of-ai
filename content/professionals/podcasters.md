@@ -12,16 +12,27 @@ categories:
   - audio
   - voice-cloning
   - social-media-tools
-featured_tools:
-  - descript
-  - otter-ai
+specific_tools:
   - riverside
-  - assemblyai
-  - elevenlabs
-  - transistor
+  - descript
+  - zencastr
+  - podcastle
   - cleanvoice
+  - auphonic
+  - buzzsprout
+  - transistor
+  - libsyn
   - adobe-podcast
-  - buffer
   - krisp
-
+  - elevenlabs
+  - assemblyai
+  - spotify-podcasters
+  - opus-clip
+  - submagic
+  - cleanfeed-ai
+general_tools:
+  - chatgpt
+  - claude
+  - canva
+  - buffer
 ---

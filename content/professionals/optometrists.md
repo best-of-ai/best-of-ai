@@ -8,20 +8,21 @@ icon: '👁️'
 sort_order: 257
 categories:
   - healthcare
+  - medical-imaging
   - document-ai
-  - transcription
   - computer-vision
   - writing-assistants
-featured_tools:
-  - chatgpt
-  - adobe-acrobat-ai
-  - notebooklm
-  - grammarly
+specific_tools:
+  - eyenuk
+  - digital-diagnostics
   - nuance-dax
-  - assemblyai
-  - semantic-scholar
-  - aws-rekognition
-  - clarifai
-  - copy-ai
-
+  - heidi-health
+  - freed
+  - jane-app
+general_tools:
+  - chatgpt
+  - claude
+  - adobe-acrobat-ai
+  - gemini-notebook
+  - grammarly
 ---

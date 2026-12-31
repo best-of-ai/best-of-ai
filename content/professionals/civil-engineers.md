@@ -12,16 +12,24 @@ categories:
   - project-management
   - documentation
   - data
-featured_tools:
-  - chatgpt
+specific_tools:
+  - autocad
+  - autodesk-civil-3d
+  - autodesk-revit
   - procore
-  - drawio
   - autodesk-construction
-  - linear
-  - tableau
-  - gitbook
-  - amplitude-ai
+  - bluebeam
+  - trimble-construction
+  - pix4d
+  - dronedeploy
+  - faro
+  - arcgis
+  - buildertrend
+general_tools:
+  - chatgpt
+  - claude
+  - drawio
   - power-bi
-  - scale-ai
-
+  - microsoft-365-copilot
+  - gemini-notebook
 ---

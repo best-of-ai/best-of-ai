@@ -12,16 +12,24 @@ categories:
   - productivity
   - document-ai
   - dubbing
-featured_tools:
-  - chatgpt
+specific_tools:
   - deepl
+  - trados
+  - memoq
+  - smartcat-ai
+  - phrase-ai
+  - smartling
+  - systran
+  - reverso
+  - lokalise-ai
+  - crowdin
+  - languagetool
   - google-translate
-  - asana
+  - microsoft-translator
+  - dubverse
+general_tools:
+  - chatgpt
+  - claude
   - grammarly
   - quillbot
-  - writesonic
-  - adobe-acrobat-ai
-  - clickup
-  - copy-ai
-
 ---

@@ -12,16 +12,19 @@ categories:
   - transcription
   - productivity
   - data
-featured_tools:
-  - chatgpt
-  - asana
-  - otter-ai
-  - notebooklm
-  - adobe-acrobat-ai
+specific_tools:
+  - pulsara
+  - eso-solutions
+  - imagetrend
+  - everbridge
   - arcgis
-  - zapier
-  - amplitude-ai
-  - assemblyai
-  - clickup
-
+  - carto
+  - tomorrow-io
+  - windy
+general_tools:
+  - chatgpt
+  - claude
+  - otter-ai
+  - gemini-notebook
+  - adobe-acrobat-ai
 ---

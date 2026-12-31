@@ -12,16 +12,25 @@ categories:
   - computer-vision
   - geospatial
   - writing-assistants
-featured_tools:
-  - chatgpt
+specific_tools:
+  - wildbook
+  - global-fishing-watch
+  - google-earth-engine
   - arcgis
-  - tableau
+  - qgis
+  - planet-labs
+  - spire-global
+  - kaggle
+  - roboflow
+  - inaturalist
+  - posit
+  - graphpad-prism
+general_tools:
+  - chatgpt
+  - claude
   - semantic-scholar
-  - notebooklm
+  - gemini-notebook
   - elicit
   - scispace
-  - amplitude-ai
-  - aws-rekognition
-  - clarifai
-
+  - overleaf
 ---

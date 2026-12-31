@@ -11,16 +11,18 @@ categories:
   - medical-imaging
   - robotics
   - document-ai
-featured_tools:
-  - chatgpt
+specific_tools:
+  - touch-surgery
   - nuance-dax
-  - aidoc-ai
-  - adobe-acrobat-ai
-  - semantic-scholar
-  - notebooklm
+  - openevidence
+  - uptodate
   - viz-ai
-  - arterys
-  - chatpdf
-  - covariant
-
+  - aidoc-ai
+  - heartflow
+  - rapidai
+general_tools:
+  - chatgpt
+  - claude
+  - semantic-scholar
+  - gemini-notebook
 ---

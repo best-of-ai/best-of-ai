@@ -11,16 +11,24 @@ categories:
   - research-tools
   - data
   - academia
-featured_tools:
-  - chatgpt
+  - geospatial
+specific_tools:
+  - google-earth-engine
   - arcgis
-  - tableau
+  - qgis
+  - planet-labs
+  - tomorrow-io
+  - climate-trace
+  - kaggle
+  - posit
+  - inaturalist
+  - watershed
+general_tools:
+  - chatgpt
+  - claude
   - semantic-scholar
-  - notebooklm
+  - gemini-notebook
   - scispace
   - elicit
-  - amplitude-ai
   - consensus
-  - perplexity-research
-
 ---

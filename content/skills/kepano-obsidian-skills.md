@@ -12,11 +12,11 @@ install: 'Install via the skills marketplace, the npx skills command, or by manu
 price: 'Free'
 open_source: true
 license: 'MIT'
-stars: 47967
-stars_this_week: 57
-stars_updated: '2026-09-07'
-rank: 8
-date: '2026-09-07'
+stars: 60023
+stars_this_week: 686
+stars_updated: '2026-12-26'
+rank: 9
+date: '2026-11-04'
 tags: [obsidian, notes, productivity]
 ---
 This repository bundles the following skills:

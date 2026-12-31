@@ -11,16 +11,19 @@ categories:
   - data
   - automation
   - research-tools
-featured_tools:
-  - chatgpt
+specific_tools:
+  - ptv-vissim
   - arcgis
-  - tableau
-  - drawio
-  - zapier
+  - qgis
   - mapbox
-  - notebooklm
-  - amplitude-ai
-  - make
-  - n8n
-
+  - carto
+  - felt
+  - autocad
+  - autodesk-civil-3d
+  - pix4d
+general_tools:
+  - chatgpt
+  - claude
+  - tableau
+  - gemini-notebook
 ---

@@ -12,16 +12,25 @@ categories:
   - devtools
   - debugging
   - documentation
-featured_tools:
+  - cybersecurity
+specific_tools:
+  - alchemy-web3
+  - moralis
+  - dune-analytics
+  - forta-network
+  - infura
+  - quicknode
+  - nansen
+  - certik
+  - chainalysis
+  - openzeppelin
+  - tenderly
+general_tools:
   - github-copilot
   - cursor
   - chatgpt
-  - alchemy-web3
-  - dune-analytics
+  - claude
+  - claude-code
   - cline
   - sentry
-  - aider
-  - amazon-bedrock
-  - amazon-codewhisperer
-
 ---

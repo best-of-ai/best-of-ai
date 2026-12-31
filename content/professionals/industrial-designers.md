@@ -12,16 +12,28 @@ categories:
   - image-generation
   - data
   - 3d-printing
-featured_tools:
-  - chatgpt
+specific_tools:
+  - keyshot
+  - solidworks
+  - autodesk-fusion
+  - rhino
+  - ntopology
+  - physna
   - spline
-  - midjourney
   - tripo3d
-  - canva
+  - meshy-ai
+  - kaedim
+  - vizcom
+  - bambu-studio
+  - prusaslicer
+  - ultimaker-cura
+  - orca-slicer
+  - midjourney
+general_tools:
+  - chatgpt
+  - claude
   - figma
+  - canva
+  - adobe-photoshop
   - ideogram
-  - adobe-express
-  - adobe-sensei
-  - amplitude-ai
-
 ---

@@ -12,16 +12,21 @@ categories:
   - transcription
   - document-ai
   - writing-assistants
-featured_tools:
-  - chatgpt
-  - elicit
+specific_tools:
+  - transkribus
+  - familysearch
+  - ancestry
+  - documentcloud
+  - abbyy
+  - zotero-ai
   - semantic-scholar
+  - elicit
+  - scopus
+general_tools:
+  - chatgpt
+  - claude
+  - gemini-notebook
   - otter-ai
-  - notebooklm
   - grammarly
-  - assemblyai
-  - adobe-acrobat-ai
   - consensus
-  - copy-ai
-
 ---

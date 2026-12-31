@@ -11,16 +11,25 @@ categories:
   - market-research
   - graphic-design
   - copywriting
-featured_tools:
-  - chatgpt
-  - semrush
-  - similarweb
-  - canva
-  - midjourney
-  - jasper
+specific_tools:
   - brandwatch
+  - talkwalker
+  - crayon
+  - similarweb
+  - meltwater
+  - coolors
+  - looka
+  - brandmark
+  - tailor-brands
+  - cb-insights-ai
+  - theo-ai
+  - klue
+general_tools:
+  - chatgpt
+  - claude
+  - semrush
+  - midjourney
+  - canva
   - figma
-  - adobe-express
-  - adobe-sensei
-
+  - gamma
 ---

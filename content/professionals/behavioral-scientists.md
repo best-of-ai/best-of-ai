@@ -11,16 +11,23 @@ categories:
   - data
   - academia
   - sentiment-analysis
-featured_tools:
-  - chatgpt
+  - market-research
+specific_tools:
+  - prolific
+  - qualtrics
+  - remesh
+  - quantilope
+  - dovetail-ai
+  - maze-ai
+  - kaggle
   - elicit
-  - semantic-scholar
-  - tableau
-  - brandwatch
   - scite-ai
-  - scispace
-  - amplitude-ai
-  - consensus
-  - perplexity-research
-
+general_tools:
+  - chatgpt
+  - claude
+  - perplexity
+  - gemini-notebook
+  - otter-ai
+  - grammarly
+  - overleaf
 ---

@@ -11,16 +11,23 @@ categories:
   - code-assistant
   - automation
   - workflow-automation
-featured_tools:
+specific_tools:
+  - qodo-ai
+  - applitools
+  - mabl
+  - testim
+  - percy
+  - browserstack-test-companion
+  - qa-wolf
+  - momentic-mo
+  - testifly
+  - sentry
+  - postman
+general_tools:
   - chatgpt
+  - claude
   - github-copilot
   - cursor
   - coderabbit
-  - qodo-ai
-  - zapier
-  - linear
   - aider
-  - amazon-bedrock
-  - amazon-codewhisperer
-
 ---

@@ -11,16 +11,23 @@ categories:
   - crm
   - presentation
   - documentation
-featured_tools:
-  - hubspot-crm
-  - salesforce
-  - pipedrive
-  - zoho-crm
-  - amplemarket
-  - apollo
-  - beautiful-ai
+specific_tools:
+  - storylane
+  - navattic
+  - supademo
+  - arcade-software
+  - gong
   - chorus-ai
-  - clay
+  - clari-ai
+  - highspot
+  - seismic
   - confluence-ai
-
+  - mermaid-chart
+general_tools:
+  - chatgpt
+  - claude
+  - salesforce
+  - hubspot-crm
+  - beautiful-ai
+  - clay
 ---

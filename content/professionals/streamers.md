@@ -11,16 +11,21 @@ categories:
   - social-media-tools
   - chatbot-builders
   - audio
-featured_tools:
+specific_tools:
+  - obs-studio
+  - streamlabs
+  - twitch
+  - discord
   - elevenlabs
-  - runway
-  - adobe-podcast
-  - buffer
-  - descript
+  - voicemod
   - krisp
-  - murf
-  - pika-labs
-  - sprout-social
+  - opus-clip
+  - clipfinder-ai
+  - submagic
+  - runway
+general_tools:
+  - chatgpt
+  - claude
+  - descript
   - botpress
-
 ---

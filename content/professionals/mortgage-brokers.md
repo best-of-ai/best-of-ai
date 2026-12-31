@@ -11,16 +11,23 @@ categories:
   - real-estate
   - document-ai
   - automation
-featured_tools:
+specific_tools:
+  - blend
+  - sales-boomerang
+  - floify
+  - ncino
+  - persona
+  - docsumo
+  - hyperscience
+  - abbyy
+  - docusign-ai
+  - zillow
+  - redfin
+general_tools:
   - chatgpt
+  - claude
   - adobe-acrobat-ai
   - hubspot-crm
-  - grammarly
-  - notebooklm
   - canva
   - zapier
-  - make
-  - n8n
-  - alphasense
-
 ---

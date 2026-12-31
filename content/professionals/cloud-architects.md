@@ -13,16 +13,24 @@ categories:
   - diagramming
   - code-assistant
   - database-tools
-featured_tools:
-  - chatgpt
-  - github-copilot
-  - drawio
-  - n8n
-  - cursor
+specific_tools:
+  - terraform
+  - cast-ai
+  - spot-io
   - turbonomic
-  - cline
-  - zapier
-  - aider
-  - amazon-bedrock
-
+  - cloudhealth
+  - datadog
+  - new-relic
+  - grafana
+  - dynatrace
+  - snyk-ai
+  - eraser-io
+general_tools:
+  - chatgpt
+  - claude
+  - github-copilot
+  - cursor
+  - claude-code
+  - amazon-q
+  - drawio
 ---

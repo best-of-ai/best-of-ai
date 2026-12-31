@@ -12,16 +12,24 @@ categories:
   - geospatial
   - data
   - writing-assistants
-featured_tools:
-  - chatgpt
+specific_tools:
+  - wildlife-insights
+  - megadetector
+  - movebank
+  - wildbook
+  - inaturalist
+  - merlin-bird-id
+  - birdnet
+  - qgis
   - arcgis
-  - clarifai
+  - planet-labs
+  - roboflow
+  - cvat
+  - posit
+general_tools:
+  - chatgpt
+  - claude
   - semantic-scholar
-  - notebooklm
-  - tableau
+  - gemini-notebook
   - elicit
-  - amplitude-ai
-  - aws-rekognition
-  - copy-ai
-
 ---

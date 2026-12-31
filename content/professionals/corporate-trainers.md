@@ -12,16 +12,26 @@ categories:
   - video-generator
   - writing-assistants
   - automation
-featured_tools:
-  - chatgpt
-  - gamma
+specific_tools:
+  - docebo
+  - articulate-360
+  - 360learning
+  - adobe-captivate
+  - cornerstone-ondemand
   - synthesia
   - heygen
-  - khanmigo
+  - colossyan
+  - elai
+  - quizgecko
+  - mentimeter
+  - xpilot-ai
+  - schole
+general_tools:
+  - chatgpt
+  - claude
+  - gamma
   - canva
   - grammarly
-  - luma-dream-machine
-  - sora
+  - notion-ai
   - zapier
-
 ---

@@ -12,16 +12,21 @@ categories:
   - diagramming
   - documentation
   - space-tech
-featured_tools:
+specific_tools:
+  - ansys
+  - matlab
+  - solidworks
+  - autodesk-fusion
+  - ntopology
+  - maxar
+  - spire-global
+general_tools:
   - chatgpt
+  - claude
   - wolfram-alpha-ai
   - semantic-scholar
-  - tableau
-  - maxar
+  - mermaid-chart
   - drawio
-  - scispace
-  - amplitude-ai
-  - perplexity-research
-  - power-bi
-
+  - confluence-ai
+  - github-copilot
 ---

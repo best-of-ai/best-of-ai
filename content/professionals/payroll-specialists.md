@@ -11,16 +11,21 @@ categories:
   - finance
   - compliance
   - document-ai
-featured_tools:
-  - adobe-acrobat-ai
-  - greenhouse
-  - alphasense
-  - chatpdf
-  - humata
-  - morningstar-ai
-  - notebooklm
-  - onetrust
-  - 15five-ai
+specific_tools:
+  - gusto
+  - adp
+  - paychex
+  - paycom
+  - paylocity
+  - ukg
+  - deel
+  - remote-com
+  - rippling-ai
+  - justworks
   - abbyy
-
+general_tools:
+  - chatgpt
+  - claude
+  - adobe-acrobat-ai
+  - gemini-notebook
 ---

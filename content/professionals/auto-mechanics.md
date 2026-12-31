@@ -11,16 +11,18 @@ categories:
   - document-ai
   - fleet-management
   - customer-support
-featured_tools:
-  - hubspot-business
-  - adobe-acrobat-ai
-  - drift
-  - freshdesk
-  - intercom
-  - zendesk
-  - chatbase
-  - chatpdf
+specific_tools:
+  - shopmonkey
+  - tekmetric
   - fleetio
-  - forethought-ai
-
+  - geotab
+  - tractable
+  - aquant
+general_tools:
+  - chatgpt
+  - claude
+  - adobe-acrobat-ai
+  - chatpdf
+  - canva
+  - mailchimp
 ---

@@ -12,16 +12,18 @@ categories:
   - productivity
   - document-ai
   - research-tools
-featured_tools:
+specific_tools:
+  - simplepractice
+  - mentalyc
+  - upheal
+  - nabla
+  - freed
+  - theraplatform
+  - wysa
+general_tools:
   - chatgpt
-  - asana
-  - quillbot
-  - writesonic
+  - claude
   - otter-ai
-  - notebooklm
-  - wordtune
+  - gemini-notebook
   - adobe-acrobat-ai
-  - clickup
-  - copy-ai
-
 ---

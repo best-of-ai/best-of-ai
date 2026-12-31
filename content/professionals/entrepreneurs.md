@@ -15,16 +15,26 @@ categories:
   - research-tools
   - ai-directories
   - ai-newsletters
-featured_tools:
-  - chatgpt
-  - hubspot-business
+specific_tools:
+  - lovable
+  - bolt-new
+  - base44
+  - durable
+  - denovo-ai
+  - born-to-found
   - gamma
-  - canva
+  - pitch
+  - slidebean
+  - evalyze
+  - product-hunt
+  - crunchbase-ai
+  - stripe
+  - shopify
+general_tools:
+  - chatgpt
+  - claude
   - zapier
-  - hubspot-crm
   - perplexity
-  - hubspot
-  - make
-  - n8n
-
+  - notion-ai
+  - canva
 ---

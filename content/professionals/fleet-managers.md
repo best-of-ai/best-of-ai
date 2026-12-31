@@ -12,16 +12,19 @@ categories:
   - automation
   - productivity
   - supply-chain
-featured_tools:
-  - chatgpt
+specific_tools:
   - samsara
-  - asana
+  - geotab
+  - fleetio
+  - motive
+  - blue-yonder
+  - project44
+  - fourkites
+  - flexport
+general_tools:
+  - chatgpt
+  - claude
   - tableau
   - zapier
-  - linear
-  - blue-yonder
-  - amplitude-ai
-  - clickup
   - make
-
 ---

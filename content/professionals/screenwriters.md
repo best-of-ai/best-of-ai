@@ -11,16 +11,18 @@ categories:
   - copywriting
   - productivity
   - note-taking-apps
-featured_tools:
-  - chatgpt
-  - notion-ai
+specific_tools:
+  - final-draft
+  - studiobinder
   - sudowrite
-  - grammarly
-  - jasper
-  - asana
+  - novelai
+  - lex-page
   - prowritingaid
-  - clickup
-  - copy-ai
+  - hemingway-editor
   - obsidian
-
+general_tools:
+  - chatgpt
+  - claude
+  - notion-ai
+  - grammarly
 ---

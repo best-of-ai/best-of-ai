@@ -11,16 +11,18 @@ categories:
   - market-research
   - data
   - research-tools
-featured_tools:
-  - chatgpt
-  - alphasense
+specific_tools:
   - pitchbook-ai
   - cb-insights-ai
   - crunchbase-ai
-  - amplitude-ai
+  - carta
+  - evalyze
+  - alphasense
+  - kensho
+general_tools:
+  - chatgpt
+  - claude
   - gamma
-  - perplexity-research
-  - power-bi
-  - scale-ai
-
+  - perplexity
+  - gemini-notebook
 ---

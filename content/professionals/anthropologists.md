@@ -12,16 +12,24 @@ categories:
   - writing-assistants
   - academia
   - document-ai
-featured_tools:
-  - chatgpt
-  - otter-ai
+specific_tools:
+  - nvivo
+  - atlas-ti
+  - transkribus
+  - trint
+  - sonix
+  - happyscribe
+  - dovetail-ai
+  - zotero-ai
+  - mendeley
   - elicit
-  - notebooklm
-  - grammarly
   - semantic-scholar
-  - scispace
-  - adobe-acrobat-ai
-  - assemblyai
-  - consensus
-
+general_tools:
+  - chatgpt
+  - claude
+  - gemini-notebook
+  - grammarly
+  - otter-ai
+  - perplexity
+  - deepl
 ---

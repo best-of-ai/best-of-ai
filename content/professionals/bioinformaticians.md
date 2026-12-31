@@ -11,16 +11,22 @@ categories:
   - data
   - research-tools
   - drug-discovery
-featured_tools:
-  - amplitude-ai
-  - perplexity-research
-  - power-bi
-  - scale-ai
+specific_tools:
+  - dnanexus
+  - geneious
+  - alphafold-ai
+  - rosettafold
+  - nextflow
+  - benchling
+  - deepnote
+  - kaggle
+  - biorender
+  - graphpad-prism
+general_tools:
+  - chatgpt
+  - claude
+  - github-copilot
+  - elicit
   - scispace
   - semantic-scholar
-  - tableau
-  - atomwise
-  - benchling
-  - connected-papers
-
 ---

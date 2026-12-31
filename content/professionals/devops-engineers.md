@@ -8,20 +8,35 @@ icon: '⚙️'
 sort_order: 39
 categories:
   - devtools
+  - observability
   - automation
   - workflow-automation
   - code-assistant
   - productivity
-featured_tools:
+specific_tools:
+  - datadog
+  - honeycomb
+  - pagerduty
+  - grafana
+  - new-relic
+  - dynatrace
+  - splunk
+  - better-stack
+  - terraform
+  - github-actions
+  - snyk-ai
+  - sonarqube
+  - cast-ai
+  - gitlab-duo
+  - codacy
+  - semgrep-ai
+  - temporal
+  - prefect
+general_tools:
+  - chatgpt
+  - claude
   - github-copilot
   - cursor
+  - claude-code
   - n8n
-  - zapier
-  - chatgpt
-  - asana
-  - azure-openai
-  - aider
-  - amazon-bedrock
-  - amazon-codewhisperer
-
 ---

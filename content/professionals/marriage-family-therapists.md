@@ -11,16 +11,20 @@ categories:
   - healthcare
   - document-ai
   - telemedicine
-featured_tools:
-  - adobe-acrobat-ai
-  - betterhelp
-  - chatpdf
+specific_tools:
+  - simplepractice
+  - mentalyc
+  - upheal
   - doxy-me
-  - humata
-  - notebooklm
-  - teladoc
-  - woebot
+  - talkspace
   - wysa
-  - abbyy
-
+  - nuance-dax
+  - freed
+general_tools:
+  - chatgpt
+  - claude
+  - gemini-notebook
+  - adobe-acrobat-ai
+  - grammarly
+  - otter-ai
 ---

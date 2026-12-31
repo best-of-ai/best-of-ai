@@ -12,16 +12,23 @@ categories:
   - data
   - document-ai
   - research-tools
-featured_tools:
-  - chatgpt
-  - drata
-  - tableau
+specific_tools:
+  - kensho
   - alphasense
-  - notebooklm
-  - amplitude-ai
-  - grammarly
-  - adobe-acrobat-ai
-  - perplexity-research
+  - feedzai
+  - sardine
+  - complyadvantage
+  - onetrust
+  - drata
+  - auditboard
+  - credo-ai
+  - persefoni
+  - watershed
+general_tools:
+  - chatgpt
+  - claude
+  - tableau
   - power-bi
-
+  - adobe-acrobat-ai
+  - perplexity
 ---

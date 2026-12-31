@@ -11,16 +11,18 @@ categories:
   - data
   - document-ai
   - identity
-featured_tools:
+specific_tools:
+  - tracers
+  - maltego
+  - hunchly
+  - tineye
+  - clarifai
+  - familysearch
+  - ancestry
+  - documentcloud
+general_tools:
+  - chatgpt
+  - claude
+  - perplexity
   - adobe-acrobat-ai
-  - amplitude-ai
-  - perplexity-research
-  - power-bi
-  - scale-ai
-  - scispace
-  - semantic-scholar
-  - tableau
-  - chatpdf
-  - connected-papers
-
 ---

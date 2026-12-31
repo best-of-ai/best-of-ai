@@ -16,16 +16,26 @@ categories:
   - app-builders
   - presentation
   - ai-directories
-featured_tools:
+specific_tools:
+  - lovable
+  - bolt-new
+  - base44
+  - durable
+  - carta
+  - stripe
+  - pitch
+  - slidebean
+  - evalyze
+  - crunchbase-ai
+  - product-hunt
+  - hubspot-crm
+  - bubble
+general_tools:
   - chatgpt
-  - hubspot-business
+  - claude
   - gamma
   - perplexity
   - zapier
   - canva
-  - hubspot-crm
   - asana
-  - bubble
-  - clickup
-
 ---

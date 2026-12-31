@@ -11,16 +11,23 @@ categories:
   - document-ai
   - data
   - transcription
-featured_tools:
-  - chatgpt
-  - perplexity
-  - otter-ai
-  - notebooklm
-  - grammarly
+specific_tools:
+  - documentcloud
+  - hunchly
+  - maltego
+  - tineye
+  - datawrapper
+  - flourish
   - assemblyai
-  - tableau
+  - otter-ai
+  - trint
+  - exa-ai
+  - perplexity
+  - kagi
+  - transkribus
+general_tools:
+  - chatgpt
+  - claude
+  - gemini-notebook
   - adobe-acrobat-ai
-  - amplitude-ai
-  - perplexity-research
-
 ---

@@ -11,16 +11,17 @@ categories:
   - productivity
   - learning-tools
   - automation
-featured_tools:
+specific_tools:
+  - foreflight
+  - garmin-pilot
+  - windy
+  - flightaware
+  - flightradar24
+  - accuweather
+  - tomorrow-io
+general_tools:
   - chatgpt
-  - asana
-  - wanderlog
-  - grammarly
+  - claude
   - gamma
   - deepl
-  - microsoft-copilot
-  - zapier
-  - clickup
-  - make
-
 ---

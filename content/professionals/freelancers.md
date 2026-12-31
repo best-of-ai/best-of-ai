@@ -12,16 +12,22 @@ categories:
   - automation
   - crm
   - project-management
-featured_tools:
+specific_tools:
+  - bonsai
+  - honeybook
+  - upwork
+  - qwilr-ai
+  - proposify-ai
+  - pandadoc-ai
+  - quickbooks
+  - wise
+general_tools:
   - chatgpt
-  - asana
+  - claude
+  - notion-ai
   - grammarly
   - zapier
   - canva
-  - hubspot-crm
   - gamma
-  - linear
-  - salesforce
   - clickup
-
 ---

@@ -12,16 +12,22 @@ categories:
   - writing-assistants
   - productivity
   - healthcare
-featured_tools:
+specific_tools:
+  - upheal
+  - mentalyc
+  - simplepractice
+  - nabla
+  - wysa
+  - spring-health
+  - lyra-health
+  - freed
+  - heidi-health
+  - talkspace
+general_tools:
   - chatgpt
-  - asana
-  - adobe-acrobat-ai
-  - quillbot
+  - claude
   - otter-ai
-  - notebooklm
-  - writesonic
-  - clickup
-  - copy-ai
+  - gemini-notebook
+  - adobe-acrobat-ai
   - grammarly
-
 ---

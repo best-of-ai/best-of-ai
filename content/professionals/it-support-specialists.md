@@ -12,16 +12,19 @@ categories:
   - knowledge-management
   - chatbots
   - productivity
-featured_tools:
-  - chatgpt
-  - freshdesk
+specific_tools:
+  - moveworks
+  - servicenow
   - zendesk
+  - freshdesk
   - intercom
-  - notion-ai
-  - grammarly
-  - zapier
-  - asana
+  - aisera
+  - help-scout
+  - front
+general_tools:
+  - chatgpt
   - claude
+  - notion-ai
+  - zapier
   - gemini
-
 ---

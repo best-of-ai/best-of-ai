@@ -12,16 +12,19 @@ categories:
   - productivity
   - document-ai
   - learning-tools
-featured_tools:
+specific_tools:
+  - naviance
+  - scoir
+  - khanmigo
+  - wysa
+  - magicschool-ai
+  - studysmarter
+general_tools:
   - chatgpt
-  - asana
+  - claude
   - canva
   - grammarly
   - gamma
-  - khanmigo
-  - quillbot
   - adobe-acrobat-ai
-  - clickup
-  - copy-ai
-
+  - gemini-notebook
 ---

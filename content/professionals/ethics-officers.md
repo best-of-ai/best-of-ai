@@ -11,16 +11,18 @@ categories:
   - document-ai
   - research-tools
   - productivity
-featured_tools:
-  - chatgpt
-  - drata
-  - notebooklm
-  - semantic-scholar
-  - asana
-  - grammarly
+specific_tools:
+  - navex
   - onetrust
+  - drata
+  - vanta
+  - credo-ai
+  - auditboard
+  - secureframe
+general_tools:
+  - chatgpt
+  - claude
+  - gemini-notebook
+  - semantic-scholar
   - adobe-acrobat-ai
-  - clickup
-  - perplexity-research
-
 ---

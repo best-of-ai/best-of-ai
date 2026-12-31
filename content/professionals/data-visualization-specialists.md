@@ -12,16 +12,23 @@ categories:
   - diagramming
   - presentation
   - spreadsheets
-featured_tools:
-  - chatgpt
+specific_tools:
   - tableau
   - power-bi
-  - julius-ai
+  - looker
+  - datawrapper
+  - flourish
   - infogram
   - piktochart
   - venngage
-  - amplitude-ai
   - canva-infographics
-  - scale-ai
-
+  - domo-ai
+  - qlik
+  - observable
+general_tools:
+  - chatgpt
+  - claude
+  - figma
+  - canva
+  - adobe-illustrator
 ---

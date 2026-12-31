@@ -12,16 +12,23 @@ categories:
   - productivity
   - learning-tools
   - automation
-featured_tools:
+specific_tools:
+  - kajabi
+  - teachable
+  - thinkific
+  - mighty-networks
+  - circle-so
+  - coachhub
+  - betterup
+  - honeybook
+  - acuity-scheduling
+  - calendly
+  - fathom
+general_tools:
   - chatgpt
+  - claude
   - notion-ai
+  - canva
   - grammarly
   - zapier
-  - betterup
-  - canva
-  - khanmigo
-  - asana
-  - hubspot-business
-  - clickup
-
 ---

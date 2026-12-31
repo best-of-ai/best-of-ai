@@ -12,16 +12,19 @@ categories:
   - research-tools
   - writing-assistants
   - document-ai
-featured_tools:
-  - chatgpt
+specific_tools:
+  - seequent
+  - datarock
   - arcgis
-  - tableau
+  - qgis
+  - planet-labs
+  - google-earth-engine
+  - pix4d
+  - dronedeploy
+general_tools:
+  - chatgpt
+  - claude
   - semantic-scholar
-  - notebooklm
-  - amplitude-ai
+  - gemini-notebook
   - elicit
-  - adobe-acrobat-ai
-  - copy-ai
-  - grammarly
-
 ---

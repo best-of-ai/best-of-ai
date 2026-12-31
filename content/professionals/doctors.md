@@ -12,16 +12,23 @@ categories:
   - research-tools
   - productivity
   - transcription
-featured_tools:
-  - chatgpt
+specific_tools:
+  - openevidence
+  - uptodate
   - nuance-dax
-  - asana
   - abridge-ai
   - suki-ai
-  - notebooklm
+  - heidi-health
+  - freed
+  - ambience-healthcare
+  - nabla
+  - glass-health
+  - deepscribe
+  - doximity
+general_tools:
+  - chatgpt
+  - claude
+  - gemini-notebook
   - semantic-scholar
   - adobe-acrobat-ai
-  - assemblyai
-  - clickup
-
 ---

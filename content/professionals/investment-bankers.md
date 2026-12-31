@@ -13,16 +13,25 @@ categories:
   - market-research
   - document-ai
   - presentation
-featured_tools:
-  - chatgpt
+specific_tools:
   - alphasense
+  - rogo-ai
+  - daloopa
   - pitchbook-ai
   - cb-insights-ai
   - morningstar-ai
+  - bloomberg-terminal
+  - factset
+  - kensho
+  - crunchbase-ai
   - gamma
-  - amplitude-ai
+  - beautiful-ai
+  - hebbia
+general_tools:
+  - chatgpt
+  - claude
   - adobe-acrobat-ai
-  - perplexity-research
-  - power-bi
-
+  - perplexity
+  - microsoft-365-copilot
+  - gemini-notebook
 ---

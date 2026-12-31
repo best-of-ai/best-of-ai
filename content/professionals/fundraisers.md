@@ -12,16 +12,20 @@ categories:
   - crm
   - email-assistants
   - data
-featured_tools:
+specific_tools:
+  - givebutter
+  - bloomerang
+  - bonterra
+  - blackbaud
+  - virtuous
+  - keela
+  - instrumentl
+  - nationbuilder
+general_tools:
   - chatgpt
-  - grammarly
+  - claude
   - mailchimp
-  - salesforce
   - canva
+  - grammarly
   - hubspot-crm
-  - jasper
-  - amplitude-ai
-  - copy-ai
-  - pipedrive
-
 ---

@@ -15,16 +15,25 @@ categories:
   - note-taking-apps
   - mind-mapping
   - reading
-featured_tools:
-  - chatgpt
-  - notebooklm
-  - grammarly
+specific_tools:
+  - gemini-notebook
+  - quizlet-ai
+  - studysmarter
   - khanmigo
-  - writesonic
+  - chegg-ai
+  - course-hero
+  - brainly
+  - photomath
+  - mathway-ai
+  - remnote
+  - anki
+  - obsidian
+  - coursera
   - quillbot
+general_tools:
+  - chatgpt
+  - claude
+  - grammarly
   - elicit
   - consensus
-  - copy-ai
-  - jasper
-
 ---

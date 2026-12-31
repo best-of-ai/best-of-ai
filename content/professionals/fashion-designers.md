@@ -10,17 +10,24 @@ categories:
   - fashion
   - image-generation
   - graphic-design
+  - 3d
   - market-research
-featured_tools:
+specific_tools:
+  - clo3d
+  - browzwear
+  - heuritech
+  - vizcom
+  - adobe-illustrator
+  - procreate
   - midjourney
   - ideogram
-  - canva
   - adobe-firefly
-  - fashwell
   - stable-diffusion
-  - figma
-  - adobe-express
-  - adobe-sensei
   - flux
-
+general_tools:
+  - chatgpt
+  - claude
+  - canva
+  - figma
+  - perplexity
 ---

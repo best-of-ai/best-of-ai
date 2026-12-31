@@ -12,16 +12,23 @@ categories:
   - diagramming
   - documentation
   - computer-vision
-featured_tools:
+specific_tools:
+  - ansys
+  - matlab
+  - solidworks
+  - autodesk-fusion
+  - ntopology
+  - altium-designer
+  - cvat
+  - labelbox
+  - roboflow
+  - foxglove
+general_tools:
   - chatgpt
-  - drawio
-  - tableau
+  - claude
+  - github-copilot
   - wolfram-alpha-ai
-  - clarifai
-  - notebooklm
-  - semantic-scholar
-  - amplitude-ai
-  - aws-rekognition
-  - perplexity-research
-
+  - mermaid-chart
+  - drawio
+  - confluence-ai
 ---

@@ -12,16 +12,25 @@ categories:
   - data
   - productivity
   - note-taking-apps
-featured_tools:
-  - chatgpt
-  - asana
+specific_tools:
+  - productboard
   - linear
-  - scispace
-  - semantic-scholar
-  - perplexity
-  - gamma
+  - jira
+  - dovetail-ai
   - amplitude-ai
-  - clickup
+  - mixpanel
+  - pendo
+  - posthog-ai
+  - heap
+  - hotjar-ai
+  - fullstory
+  - maze-ai
+  - miro-ai
+  - gamma
+general_tools:
+  - chatgpt
+  - claude
+  - perplexity
+  - notion-ai
   - obsidian
-
 ---

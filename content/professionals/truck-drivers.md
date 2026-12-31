@@ -11,16 +11,16 @@ categories:
   - travel
   - weather
   - productivity
-featured_tools:
-  - asana
-  - clickup
-  - todoist
-  - akiflow
+specific_tools:
+  - samsara
+  - geotab
+  - motive
   - fleetio
-  - hopper
-  - slack-ai
-  - sunsama
-  - tripadvisor
-  - wanderlog
-
+  - google-maps
+  - waze
+  - windy
+  - accuweather
+general_tools:
+  - chatgpt
+  - claude
 ---

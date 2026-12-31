@@ -11,16 +11,22 @@ categories:
   - research-tools
   - copywriting
   - productivity
-featured_tools:
-  - chatgpt
-  - grammarly
+  - transcription
+specific_tools:
   - perplexity
-  - notion-ai
-  - jasper
-  - quillbot
+  - trint
+  - otter-ai
+  - substack
+  - beehiiv
+  - ghost
+  - hemingway-editor
+  - languagetool
+  - originality-ai
+  - prowritingaid
+general_tools:
+  - chatgpt
+  - claude
+  - gemini-notebook
+  - grammarly
   - wordtune
-  - asana
-  - clickup
-  - copy-ai
-
 ---

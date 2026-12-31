@@ -11,16 +11,18 @@ categories:
   - music-generation
   - social-media-tools
   - writing-assistants
-featured_tools:
-  - chatgpt
-  - elevenlabs
-  - murf
-  - canva
-  - suno
+specific_tools:
+  - backstage
+  - casting-networks
+  - voicemod
+  - moises
+  - riverside
+  - capcut
   - descript
-  - grammarly
-  - adobe-podcast
+general_tools:
+  - chatgpt
+  - claude
+  - canva
   - buffer
-  - copy-ai
-
+  - grammarly
 ---

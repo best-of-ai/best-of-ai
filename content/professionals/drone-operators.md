@@ -8,19 +8,24 @@ icon: '🚁'
 sort_order: 0
 categories:
   - geospatial
+  - robotics
   - computer-vision
   - 3d
   - video
-featured_tools:
-  - runway
-  - aws-rekognition
-  - clarifai
-  - pika-labs
-  - alpha3d
+specific_tools:
+  - dronedeploy
+  - pix4d
+  - skydio
+  - agisoft-metashape
+  - propeller-aero
+  - litchi
   - arcgis
-  - kaedim
-  - luma-ai
   - mapbox
-  - masterpiece-studio
-
+  - nearmap
+  - luma-ai
+general_tools:
+  - chatgpt
+  - claude
+  - davinci-resolve
+  - capcut
 ---

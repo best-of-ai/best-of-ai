@@ -11,16 +11,18 @@ categories:
   - video-editor
   - research-tools
   - productivity
-featured_tools:
-  - chatgpt
+specific_tools:
   - hudl
   - catapult-sports
-  - adobe-premiere-pro-ai
-  - tableau
-  - capcut
+  - stats-perform
+  - statsbomb
+  - kinexon
   - whoop
-  - asana
-  - amplitude-ai
-  - clickup
-
+  - trainingpeaks
+  - adobe-premiere-pro-ai
+  - capcut
+general_tools:
+  - chatgpt
+  - claude
+  - tableau
 ---

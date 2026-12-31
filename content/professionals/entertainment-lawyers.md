@@ -11,16 +11,20 @@ categories:
   - contract-management
   - document-ai
   - research-tools
-featured_tools:
-  - chatgpt
+specific_tools:
   - harvey
-  - casetext
-  - adobe-acrobat-ai
   - spellbook
-  - notebooklm
-  - grammarly
-  - perplexity-research
-  - scispace
-  - semantic-scholar
-
+  - evisort
+  - ironclad-ai
+  - legora
+  - lexisnexis-protege
+  - clio
+  - juro-ai
+  - luminance-ai
+general_tools:
+  - chatgpt
+  - claude
+  - adobe-acrobat-ai
+  - gemini-notebook
+  - perplexity
 ---

@@ -9,18 +9,23 @@ sort_order: 66
 categories:
   - farming
   - climate
+  - weather
   - data
   - automation
-featured_tools:
-  - chatgpt
+specific_tools:
   - climate-fieldview
   - farmlogs
   - granular
   - john-deere-ops
-  - tableau
+  - planet-labs
+  - tomorrow-io
+  - accuweather
+  - dronedeploy
+  - plantnet
+  - taranis
+general_tools:
+  - chatgpt
+  - claude
   - zapier
-  - amplitude-ai
-  - make
-  - n8n
-
+  - tableau
 ---

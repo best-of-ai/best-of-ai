@@ -12,16 +12,27 @@ categories:
   - data
   - writing-assistants
   - academia
-featured_tools:
-  - chatgpt
+specific_tools:
+  - covidence
+  - rayyan
+  - redcap
+  - medidata
+  - openevidence
   - elicit
+  - litmaps
+  - scite-ai
+  - consensus
+  - research-rabbit
   - semantic-scholar
   - scispace
-  - notebooklm
+  - graphpad-prism
+  - posit
+general_tools:
+  - chatgpt
+  - claude
+  - gemini-notebook
   - grammarly
-  - research-rabbit
-  - adobe-acrobat-ai
-  - amplitude-ai
-  - consensus
-
+  - perplexity
+  - zotero-ai
+  - overleaf
 ---

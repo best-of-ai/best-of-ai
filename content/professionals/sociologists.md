@@ -12,16 +12,22 @@ categories:
   - writing-assistants
   - academia
   - market-research
-featured_tools:
-  - chatgpt
-  - semantic-scholar
-  - elicit
-  - tableau
-  - notebooklm
+specific_tools:
+  - nvivo
+  - atlas-ti
+  - stata
+  - posit
+  - prolific
+  - qualtrics
+  - dovetail-ai
   - brandwatch
-  - scispace
-  - amplitude-ai
+  - semantic-scholar
+general_tools:
+  - chatgpt
+  - claude
+  - elicit
+  - connected-papers
+  - gemini-notebook
   - consensus
-  - copy-ai
-
+  - tableau
 ---

@@ -12,11 +12,11 @@ install: 'Run /plugin install {plugin-name}@claude-plugins-official inside Claud
 price: 'Free'
 open_source: true
 license: 'Apache-2.0'
-stars: 36000
-stars_this_week: 53
-stars_updated: '2026-09-07'
-rank: 8
-date: '2026-09-07'
+stars: 50698
+stars_this_week: 477
+stars_updated: '2026-12-26'
+rank: 9
+date: '2026-11-04'
 tags: [anthropic, official, plugins]
 ---
 This repository bundles the following skills:

@@ -11,16 +11,17 @@ categories:
   - research-tools
   - writing-assistants
   - compliance
-featured_tools:
+specific_tools:
+  - quorum
+  - fiscalnote
+  - muck-rack
+  - meltwater
+  - cision
+general_tools:
   - chatgpt
+  - claude
   - perplexity
-  - grammarly
-  - notebooklm
-  - semantic-scholar
-  - scispace
+  - gemini-notebook
   - gamma
-  - copy-ai
-  - jasper
-  - perplexity-research
-
+  - grammarly
 ---

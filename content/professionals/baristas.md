@@ -10,17 +10,18 @@ categories:
   - food
   - business-tools
   - productivity
-  - e-commerce
-featured_tools:
-  - asana
-  - hubspot-business
-  - shopify
-  - clickup
+  - hr
+specific_tools:
+  - toast
+  - square
+  - marketman
+  - 7shifts
+  - deputy
+general_tools:
+  - chatgpt
+  - claude
+  - canva
+  - capcut
+  - mailchimp
   - todoist
-  - akiflow
-  - slack-ai
-  - sunsama
-  - aiprm
-  - bigcommerce
-
 ---

@@ -12,16 +12,18 @@ categories:
   - transcription
   - writing-assistants
   - knowledge-management
-featured_tools:
+specific_tools:
+  - ancestry
+  - myheritage
+  - familysearch
+  - findmypast
+  - transkribus
+  - abbyy
+general_tools:
   - chatgpt
-  - otter-ai
-  - notebooklm
-  - assemblyai
-  - grammarly
-  - semantic-scholar
-  - notion-ai
+  - claude
+  - gemini-notebook
   - adobe-acrobat-ai
-  - copy-ai
-  - jasper
-
+  - otter-ai
+  - grammarly
 ---

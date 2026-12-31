@@ -12,16 +12,21 @@ categories:
   - data
   - productivity
   - e-commerce
-featured_tools:
-  - chatgpt
+specific_tools:
+  - manhattan-associates
   - blue-yonder
-  - asana
+  - kinaxis
+  - oracle-scm
+  - o9-solutions
+  - fourkites
+  - project44
+  - coupa
+  - sortly
+  - netsuite
+  - shopify
+general_tools:
+  - chatgpt
+  - claude
   - tableau
   - zapier
-  - linear
-  - shopify
-  - amplitude-ai
-  - clickup
-  - make
-
 ---

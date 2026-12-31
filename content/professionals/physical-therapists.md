@@ -11,16 +11,20 @@ categories:
   - productivity
   - data
   - document-ai
-featured_tools:
+specific_tools:
+  - webpt
+  - physitrack
+  - jane-app
+  - suki-ai
+  - freed
+  - heidi-health
+  - nabla
+  - openevidence
+  - uptodate
+  - trainerize
+general_tools:
   - chatgpt
-  - asana
-  - otter-ai
-  - notebooklm
+  - claude
+  - gemini-notebook
   - grammarly
-  - todoist
-  - fitbod
-  - adobe-acrobat-ai
-  - amplitude-ai
-  - clickup
-
 ---

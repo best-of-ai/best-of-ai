@@ -11,16 +11,24 @@ categories:
   - computer-vision
   - geospatial
   - data
-featured_tools:
-  - chatgpt
+specific_tools:
+  - wildlife-insights
+  - megadetector
+  - movebank
+  - wildbook
+  - inaturalist
+  - merlin-bird-id
+  - birdnet
+  - roboflow
+  - cvat
   - arcgis
-  - clarifai
+  - qgis
+  - posit
+general_tools:
+  - chatgpt
+  - claude
   - semantic-scholar
-  - notebooklm
-  - tableau
+  - gemini-notebook
   - elicit
-  - amplitude-ai
-  - aws-rekognition
-  - perplexity-research
-
+  - perplexity
 ---

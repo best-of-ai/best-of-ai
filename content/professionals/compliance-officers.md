@@ -12,16 +12,24 @@ categories:
   - legal-assistants
   - contract-management
   - data
-featured_tools:
-  - chatgpt
+specific_tools:
   - drata
   - vanta
+  - secureframe
   - onetrust
-  - notebooklm
-  - harvey
-  - contractsafe
+  - complyadvantage
+  - navex
+  - osano
+  - bigid
+  - securiti
+  - credo-ai
+  - auditboard
+  - fiscalnote
+general_tools:
+  - chatgpt
+  - claude
+  - gemini-notebook
   - adobe-acrobat-ai
-  - amplitude-ai
   - power-bi
-
+  - microsoft-365-copilot
 ---

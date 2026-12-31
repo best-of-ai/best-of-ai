@@ -12,16 +12,21 @@ categories:
   - data
   - writing-assistants
   - computer-vision
-featured_tools:
-  - chatgpt
-  - luma-ai
-  - tableau
+specific_tools:
+  - autopsy
+  - cellebrite
+  - magnet-forensics
+  - maltego
+  - hunchly
+  - relativity
   - clarifai
-  - notebooklm
-  - semantic-scholar
-  - scispace
-  - adobe-acrobat-ai
-  - amplitude-ai
   - aws-rekognition
-
+  - assemblyai
+  - trint
+general_tools:
+  - chatgpt
+  - claude
+  - gemini-notebook
+  - semantic-scholar
+  - adobe-acrobat-ai
 ---

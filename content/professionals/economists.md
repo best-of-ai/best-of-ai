@@ -12,16 +12,22 @@ categories:
   - finance
   - academia
   - writing-assistants
-featured_tools:
-  - chatgpt
-  - wolfram-alpha-ai
-  - tableau
-  - semantic-scholar
-  - alphasense
+specific_tools:
+  - stata
+  - posit
+  - matlab
   - julius-ai
-  - scispace
-  - amplitude-ai
+  - wolfram-alpha-ai
+  - bloomberg-terminal
+  - factset
+  - kaggle
+  - overleaf
+general_tools:
+  - chatgpt
+  - claude
+  - semantic-scholar
   - consensus
-  - copy-ai
-
+  - elicit
+  - scispace
+  - grammarly
 ---

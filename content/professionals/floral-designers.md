@@ -11,16 +11,17 @@ categories:
   - graphic-design
   - business-tools
   - productivity
-featured_tools:
+specific_tools:
+  - floranext
+  - plantnet
+  - square
+  - honeybook
   - midjourney
-  - canva
   - ideogram
+general_tools:
   - chatgpt
-  - figma
-  - grammarly
+  - claude
+  - canva
   - adobe-express
-  - asana
-  - hubspot-business
-  - adobe-sensei
-
+  - later
 ---

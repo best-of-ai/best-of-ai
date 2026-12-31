@@ -12,16 +12,22 @@ categories:
   - image-generation
   - document-ai
   - social-media-tools
-featured_tools:
+specific_tools:
+  - smartify
+  - transkribus
+  - abbyy
+  - matterport
+  - polycam-ai
+  - luma-ai
+  - documentcloud
+  - familysearch
+general_tools:
   - chatgpt
+  - claude
   - midjourney
-  - notebooklm
-  - grammarly
+  - gemini-notebook
   - canva
-  - scispace
+  - gamma
+  - grammarly
   - semantic-scholar
-  - adobe-acrobat-ai
-  - buffer
-  - copy-ai
-
 ---

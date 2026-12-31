@@ -12,16 +12,19 @@ categories:
   - data
   - compliance
   - writing-assistants
-featured_tools:
-  - chatgpt
-  - aurora-solar
-  - amplitude-ai
+specific_tools:
+  - watershed
+  - persefoni
+  - carbon-trust
+  - climate-trace
+  - sylvera
+  - energycap
   - uplight
+  - google-earth-engine
+general_tools:
+  - chatgpt
+  - claude
   - tableau
-  - notebooklm
-  - scale-ai
-  - copy-ai
+  - gemini-notebook
   - grammarly
-  - jasper
-
 ---

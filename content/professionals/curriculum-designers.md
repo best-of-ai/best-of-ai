@@ -8,19 +8,25 @@ icon: '📚'
 sort_order: 0
 categories:
   - learning-tools
-  - elearning-developers
+  - writing-assistants
   - document-ai
   - productivity
-featured_tools:
+specific_tools:
+  - magicschool-ai
+  - khanmigo
+  - articulate-360
+  - adobe-captivate
+  - quizgecko
+  - docebo
+  - 360learning
+  - xpilot-ai
+  - thea-ai
+general_tools:
   - chatgpt
-  - synthesis
+  - claude
   - notion-ai
   - canva
-  - khanmigo
   - grammarly
-  - synthesia
-  - asana
-  - adobe-acrobat-ai
-  - clickup
-
+  - gamma
+  - gemini-notebook
 ---

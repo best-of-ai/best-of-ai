@@ -11,16 +11,20 @@ categories:
   - research-tools
   - document-ai
   - productivity
-featured_tools:
-  - chatgpt
+specific_tools:
+  - everlaw
+  - relativity
+  - lexisnexis-protege
   - harvey
-  - casetext
-  - notebooklm
-  - grammarly
-  - asana
-  - scispace
+  - legora
+  - clio
+  - filevine
+  - otter-ai
+  - trint
+general_tools:
+  - chatgpt
+  - claude
+  - gemini-notebook
   - adobe-acrobat-ai
-  - clickup
-  - perplexity-research
-
+  - grammarly
 ---

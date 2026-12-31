@@ -12,16 +12,16 @@ categories:
   - data
   - document-ai
   - nutrition
-featured_tools:
+specific_tools:
+  - esha-genesis
+  - fooddocs
+  - benchling
+  - graphpad-prism
+  - posit
+general_tools:
   - chatgpt
+  - claude
   - semantic-scholar
   - elicit
-  - notebooklm
-  - tableau
-  - benchling
-  - scite-ai
-  - adobe-acrobat-ai
-  - amplitude-ai
-  - perplexity-research
-
+  - gemini-notebook
 ---

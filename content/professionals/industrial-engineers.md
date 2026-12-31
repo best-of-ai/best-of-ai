@@ -12,16 +12,20 @@ categories:
   - automation
   - diagramming
   - productivity
-featured_tools:
+specific_tools:
+  - anylogic
+  - tulip
+  - sight-machine
+  - landing-ai
+  - celonis
+  - sap-signavio
+  - aspentech
+  - augury
+  - blue-yonder
+general_tools:
   - chatgpt
+  - claude
   - tableau
   - drawio
-  - linear
-  - asana
-  - tulip
   - zapier
-  - amplitude-ai
-  - clickup
-  - make
-
 ---

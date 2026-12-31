@@ -11,16 +11,20 @@ categories:
   - knowledge-management
   - research-tools
   - data
-featured_tools:
+specific_tools:
+  - transkribus
+  - abbyy
+  - documentcloud
+  - hyperscience
+  - google-document-ai
+  - amazon-textract
+  - unstructured
+general_tools:
+  - chatgpt
+  - claude
+  - gemini-notebook
+  - glean
   - notion-ai
   - adobe-acrobat-ai
-  - amplitude-ai
-  - perplexity-research
-  - power-bi
-  - scale-ai
-  - scispace
-  - semantic-scholar
-  - tableau
-  - capacities
-
+  - chatpdf
 ---

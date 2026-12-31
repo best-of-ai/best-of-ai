@@ -7,21 +7,31 @@ description: 'The best AI tools for cybersecurity professionals — AI-powered t
 icon: '🔒'
 sort_order: 40
 categories:
+  - cybersecurity
   - devtools
   - automation
   - code-assistant
   - data
-  - business-tools
-featured_tools:
-  - chatgpt
-  - snyk-ai
-  - wiz
+specific_tools:
   - crowdstrike
+  - sentinelone
   - darktrace
+  - vectra-ai
+  - wiz
+  - snyk-ai
+  - microsoft-security-copilot
+  - splunk
+  - tenable
+  - burp-suite
+  - vanta
   - drata
+  - semgrep-ai
+  - lakera
+  - nightfall
+general_tools:
+  - chatgpt
+  - claude
   - github-copilot
   - cursor
-  - hubspot-business
   - zapier
-
 ---

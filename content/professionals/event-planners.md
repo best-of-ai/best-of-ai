@@ -12,16 +12,23 @@ categories:
   - marketing
   - automation
   - social-media-tools
-featured_tools:
+  - events
+specific_tools:
+  - cvent
+  - bizzabo
+  - grip-events
+  - eventbrite
+  - tripleseat
+  - honeybook
+  - canary-technologies
+  - mentimeter
+  - opentable
+general_tools:
   - chatgpt
-  - hubspot-business
+  - claude
   - canva
   - gamma
-  - zapier
   - mailchimp
-  - sprout-social
-  - asana
+  - zapier
   - buffer
-  - clickup
-
 ---

@@ -9,18 +9,20 @@ sort_order: 0
 categories:
   - translator
   - learning-tools
+  - calendar-scheduling
   - productivity
   - travel
-featured_tools:
-  - chatgpt
+specific_tools:
+  - duolingo
+  - babbel
+  - speak
+  - pimsleur
   - deepl
   - google-translate
-  - duolingo
-  - asana
+  - microsoft-translator
+general_tools:
+  - chatgpt
+  - claude
   - grammarly
-  - wanderlog
-  - clickup
-  - todoist
   - akiflow
-
 ---
