@@ -28,8 +28,10 @@ specific_tools:
   - alli-ai
   - google-analytics
   - peec-ai
+  - profound
+  - otterly-ai
 general_tools:
   - chatgpt
   - claude
-i18n_source: '8f6cfb5e2234'
+i18n_source: 'be29988840e2'
 ---

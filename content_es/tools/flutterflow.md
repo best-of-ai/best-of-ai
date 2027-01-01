@@ -20,9 +20,10 @@ alternatives:
   - appsheet
   - power-apps
   - dhiwise
+  - rork
 date: '2025-09-21'
 tags: [no_code, app_builder, developer_tools, app_development, lowcode, rapid_prototyping, mobile_apps, web_apps, deployment, mobile_app, collaboration, image_based]
-i18n_source: '3ce7f8066d33'
+i18n_source: '8c00c926bee1'
 ---
 
 FlutterFlow combina la rapidez de un creador visual con código real. Diseñas las pantallas arrastrando widgets, defines la lógica con un editor visual de acciones y te conectas a backends como Firebase, Supabase o cualquier API. Como genera código de Flutter, las apps funcionan de forma nativa en iOS y Android y también en la web, y puedes exportar el código para seguir desarrollando en un IDE estándar, lo que evita la dependencia de muchas herramientas no-code.

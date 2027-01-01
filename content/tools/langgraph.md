@@ -20,6 +20,11 @@ alternatives:
   - smolagents
   - mastra
   - zots
+  - openai-agents-sdk
+  - google-adk
+  - strands-agents
+  - pydantic-ai
+  - semantic-kernel
 date: '2026-11-05'
 tags: [ai_agent, automation, autonomous, ai_assistants, agents, multi_agent, task_automation, orchestration, agentic, collaboration, model_based]
 ---

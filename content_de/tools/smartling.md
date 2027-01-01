@@ -5,6 +5,7 @@ slug: smartling
 description: Smartling verbindet Content-Systeme mit Übersetzer:innen. Die Übersetzungsmanagementplattform kombiniert neuronale
   maschinelle Übersetzung mit menschlichen Prüfabläufen zur Lokalisierung digitaler Inhalte.
 website: https://smartling.com
+company: smartling
 logo_url: ''
 category: translator
 category_name: Übersetzung
@@ -34,7 +35,7 @@ tags:
 - collaboration
 - integrations
 - machine_learning
-i18n_source: 'a9c053e892fe'
+i18n_source: '14aa1623eef0'
 ---
 
 Smartling verbindet Inhaltssysteme mit Übersetzungsteams. Websites, Apps und Dokumente gelangen über Integrationen in die Plattform. Translation Memory und maschinelle Übersetzung kommen zum Einsatz; wo Qualität besonders wichtig ist, werden Texte an Linguist:innen weitergeleitet. Übersetzungen fließen zurück ins Quellsystem.

@@ -17,9 +17,12 @@ alternatives:
   - langgraph
   - dify
   - flowise
+  - ragflow
+  - semantic-kernel
+  - dspy
 date: '2026-06-15'
 tags: [developer_tools, code_generation, infrastructure, deployment, development, devops, ci_cd, cloud, api, open_source, nlp, model_based]
-i18n_source: '28272b0f0194'
+i18n_source: 'aee2d85d2ef6'
 ---
 
 Haystackは、文書への質問に答えるアプリケーションを開発者が組み立てるのを助けます。パイプラインは、ファイルの変換、テキストの分割、埋め込みの作成、関連箇所の検索、言語モデルによる回答の生成といったコンポーネントをつなぎます。各コンポーネントは差し替えられるので、チームは全体を書き直さずにモデルやデータベースを変えられます。

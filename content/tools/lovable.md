@@ -22,6 +22,8 @@ alternatives:
   - fabricate-ai
   - pwr
   - 21st
+  - emergent
+  - rork
 date: '2025-01-01'
 tags: [code_generation, developer_tools, productivity, coding, programming, autocomplete, debugging, refactoring, ide, fast]
 ---

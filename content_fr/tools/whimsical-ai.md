@@ -19,9 +19,10 @@ alternatives:
   - drawio
   - eraser-io
   - creately
+  - napkin-ai
 date: '2025-09-21'
 tags: [design, image_editing, creative, visual, branding, typography, layouts, ui_design, illustration, collaboration, image_based, fast]
-i18n_source: 'f46275ae0e62'
+i18n_source: 'eb67401823ff'
 ---
 
 Whimsical met plusieurs outils visuels légers au même endroit. Tu peux dessiner des logigrammes et des diagrammes de séquence, esquisser des wireframes basse fidélité, brainstormer sur des cartes mentales, écrire des docs et arranger des notes adhésives sur un tableau. Les outils sont conçus autour de la vitesse, avec des raccourcis clavier, l'aimantation et un rendu propre qui rend une réflexion approximative facile à partager.

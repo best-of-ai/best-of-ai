@@ -1,0 +1,35 @@
+---
+title: 'AI for Corporate Communications Managers'
+slug: 'corporate-communications-managers'
+name: 'Corporate Communications Managers'
+subtitle: 'AI tools for managers who shape a company''s internal and external messaging'
+description: 'AI tools for corporate communications managers covering media monitoring, press and announcement drafting, brand voice, internal updates and crisis response. They help you keep messaging consistent and react quickly when news breaks.'
+icon: '📣'
+sort_order: 0
+categories:
+  - 'marketing'
+  - 'writing-assistants'
+  - 'social-media-tools'
+  - 'market-research'
+specific_tools:
+  - 'cision'
+  - 'muck-rack'
+  - 'brandwatch'
+  - 'sprout-social'
+  - 'hootsuite-social'
+  - 'textio'
+  - 'writer'
+  - 'grammarly'
+  - 'prowritingaid'
+  - 'descript'
+  - 'heygen'
+  - 'synthesia'
+  - 'elevenlabs'
+  - 'gamma'
+general_tools:
+  - 'chatgpt'
+  - 'claude'
+  - 'perplexity'
+  - 'gemini-notebook'
+  - 'canva'
+---

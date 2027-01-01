@@ -20,9 +20,10 @@ alternatives:
   - mixmax
   - spike
   - glassmail
+  - fyxer-ai
 date: '2025-09-21'
 tags: [email, productivity, writing, communication, inbox, email_management, drafting, scheduling, follow_up, powerful]
-i18n_source: 'cff0cfdd40bc'
+i18n_source: 'f78a5b56d197'
 ---
 
 SaneBoxは、メールアプリを置き換えずに、受信トレイの混雑に取り組みます。既存のアカウントにつなぎ、誰に返信するか、どのメッセージを開くかといった行動を分析して、重要度の低いメールをSaneLaterというフォルダに移します。ニュースレター、通知、営業の一斉メールはそこに入り、好きなときに目を通せるダイジェストが届きます。重要なメールは受信トレイに残ります。

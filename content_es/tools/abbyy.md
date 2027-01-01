@@ -21,9 +21,10 @@ alternatives:
   - reducto
   - amazon-textract
   - google-document-ai
+  - docling
 date: '2025-06-15'
 tags: [document_ai, pdf, productivity, extraction, documents, ocr, summarization, document_processing, parsing, enterprise, voice_enabled]
-i18n_source: 'b2962f0c6d8c'
+i18n_source: 'a5226a64ea0c'
 ---
 
 ABBYY lleva décadas trabajando con el reconocimiento óptico de caracteres. Su software FineReader convierte páginas escaneadas y PDF en texto editable, y sus productos para empresas leen facturas, contratos, documentos de identidad y formularios a gran escala. El machine learning clasifica el tipo de documento, localiza campos clave como los totales y las fechas de las facturas y extrae los datos en un formato estructurado que otros sistemas pueden usar.

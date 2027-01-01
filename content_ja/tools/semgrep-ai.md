@@ -18,9 +18,11 @@ alternatives:
   - codacy
   - codiga
   - coderabbit
+  - socket-security
+  - aikido-security
 date: '2025-09-21'
 tags: [developer_tools, code_generation, infrastructure, deployment, development, devops, ci_cd, cloud, api, open_source, customizable, secure]
-i18n_source: '1ad08c36251f'
+i18n_source: '5fb13651e359'
 ---
 
 Semgrepは、コードをパターンでスキャンします。ルールは照合する対象のコードに似た形で書くので、従来のアナライザーのクエリより書きやすくなります。チームは、よくある脆弱性にはコミュニティのルールを使い、自社の基準にはカスタムルールを書いて、CIと開発者のマシンでスキャンを走らせます。

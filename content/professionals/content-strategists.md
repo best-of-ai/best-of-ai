@@ -23,6 +23,7 @@ specific_tools:
   - keyword-insights
   - spyfu
   - mangools
+  - profound
 general_tools:
   - chatgpt
   - claude

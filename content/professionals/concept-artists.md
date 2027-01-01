@@ -1,0 +1,36 @@
+---
+title: 'AI for Concept Artists'
+slug: 'concept-artists'
+name: 'Concept Artists'
+subtitle: 'AI tools for artists who design characters, environments and props for games, film and animation'
+description: 'AI tools for concept artists covering fast ideation, style exploration, reference building, 3D blockouts and polish. They help you explore many directions early and move to a finished design faster, with the art direction staying with you.'
+icon: '🎨'
+sort_order: 0
+categories:
+  - 'image-generation'
+  - 'graphic-design'
+  - '3d'
+specific_tools:
+  - 'midjourney'
+  - 'leonardo-ai'
+  - 'krea-ai'
+  - 'comfyui'
+  - 'stable-diffusion'
+  - 'flux'
+  - 'ideogram'
+  - 'recraft'
+  - 'procreate'
+  - 'clip-studio-paint'
+  - 'adobe-firefly'
+  - 'scenario'
+  - 'meshy-ai'
+  - 'tripo3d'
+  - 'vizcom'
+  - 'blender'
+  - 'zbrush'
+general_tools:
+  - 'chatgpt'
+  - 'claude'
+  - 'gemini'
+  - 'perplexity'
+---

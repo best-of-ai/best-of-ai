@@ -19,9 +19,10 @@ alternatives:
   - coze
   - stack-ai
   - langchain
+  - ragflow
 date: '2025-09-21'
 tags: [ai_agent, automation, autonomous, ai_assistants, agents, multi_agent, task_automation, orchestration, agentic, open_source, cloud_based, image_based]
-i18n_source: '2b814beff3f0'
+i18n_source: '94252b00d2b9'
 ---
 
 Langflow permite criar uma aplicação de IA conectando blocos em uma tela. Os componentes representam modelos de linguagem, prompts, memória, carregadores de documentos, bancos de dados vetoriais e ferramentas; você os conecta para definir como os dados circulam. Um ambiente interativo integrado permite conversar com o fluxo, inspecionar cada etapa e fazer ajustes, sendo útil para experimentar recuperação de dados e comportamento de agentes sem escrever uma aplicação completa.

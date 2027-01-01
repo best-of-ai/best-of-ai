@@ -20,6 +20,9 @@ alternatives:
   - cursor
   - github-copilot
   - kilo-code
+  - crush
+  - goose
+  - qwen-code
 date: '2026-08-31'
 tags: [code_generation, developer_tools, productivity, coding, programming, autocomplete, debugging, refactoring, ide, open_source, api_available, collaboration]
 ---

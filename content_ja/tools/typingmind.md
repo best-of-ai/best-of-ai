@@ -19,9 +19,10 @@ alternatives:
   - open-webui
   - serno-ai
   - cuey
+  - librechat
 date: '2026-09-28'
 tags: [chatbot, text_generation, ai_assistant, conversational, nlp, dialogue, llm, general_ai, question_answering, api_available, collaboration, templates]
-i18n_source: 'c6711358e9c8'
+i18n_source: '6bd2abb3bfcd'
 ---
 
 TypingMindはAIモデルのフロントエンドです。APIキーを入力すると、会話フォルダ、プロンプトライブラリ、ツールを備えた見やすいチャットアプリが使えます。従量課金のAPI料金は、複数のサブスクリプションを契約するより安くなることがあり、あまり使わない人ほど差が出ます。

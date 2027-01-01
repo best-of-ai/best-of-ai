@@ -20,9 +20,10 @@ alternatives:
   - codex
   - google-jules
   - github-agent-hq
+  - goose
 date: '2025-09-21'
 tags: [ai_agent, automation, autonomous, ai_assistants, agents, multi_agent, task_automation, orchestration, agentic, open_source, nlp, community_driven]
-i18n_source: '7f1759c7a1df'
+i18n_source: '1965ed4a96cb'
 ---
 
 OpenHands propose une alternative ouverte aux agents de code commerciaux. Un utilisateur lui donne une tâche, et l'agent travaille dans un bac à sable avec un terminal, un éditeur et un navigateur, en enchaînant des étapes pour finir le travail et en montrant ce qu'il fait. Il peut résoudre des issues GitHub et ouvrir des pull requests.

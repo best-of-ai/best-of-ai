@@ -4,5 +4,4 @@ name: 'StockImg AI'
 company: 'stockimg-ai'
 list_kind: 'tools'
 url: '/ja/companies/stockimg-ai/tools/'
-i18n_source: '4a466bddc2f6'
 ---

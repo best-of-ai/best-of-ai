@@ -4,5 +4,4 @@ name: 'Quizlet AI'
 company: 'quizlet-ai'
 list_kind: 'tools'
 url: '/ja/companies/quizlet-ai/tools/'
-i18n_source: '9db573ecfa08'
 ---

@@ -20,9 +20,10 @@ alternatives:
   - kimi
   - baidu-ernie
   - mistral-le-chat
+  - doubao
 date: '2026-07-17'
 tags: [chatbot, text_generation, ai_assistant, conversational, nlp, dialogue, llm, general_ai, question_answering, multimodal, image_based, model_based]
-i18n_source: 'f130f6ac0c7d'
+i18n_source: 'b1406e85a6be'
 ---
 
 Qwen Studio é a forma voltada ao público de usar os modelos Qwen da Alibaba. Usuários conversam com o assistente, pesquisam na web, enviam documentos e imagens para análise, escrevem código e geram imagens e vídeos. Um modo exibe o raciocínio do modelo para problemas mais difíceis.

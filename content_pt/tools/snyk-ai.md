@@ -20,6 +20,8 @@ alternatives:
 - semgrep-ai
 - codacy
 - codiga
+- socket-security
+- aikido-security
 date: '2025-09-21'
 tags:
 - developer_tools
@@ -34,7 +36,7 @@ tags:
 - open_source
 - secure
 - community_driven
-i18n_source: '71cc02da7750'
+i18n_source: 'cc911876cbbf'
 ---
 
 Snyk integra verificações de segurança ao fluxo de desenvolvimento. Desenvolvedores conectam repositórios e pipelines de CI, e Snyk examina código próprio, bibliotecas de terceiros, imagens de contêiner e configurações de nuvem em busca de vulnerabilidades conhecidas e padrões inseguros; depois apresenta os problemas e orientações. Os resultados aparecem na IDE, em pull requests e painéis, e solicitações automáticas de correção podem atualizar dependências vulneráveis.

@@ -17,9 +17,10 @@ alternatives:
   - posthog-ai
   - hotjar-ai
   - glassbox
+  - statsig
 date: '2026-11-05'
 tags: [data_analysis, analytics, business, insights, visualization, data_science, reporting, dashboards, sql, collaboration]
-i18n_source: '693e1faab394'
+i18n_source: 'a54b35a49e0c'
 ---
 Heap setzt auf automatische Erfassung. Nach Einbau des Snippets auf einer Website oder in einer App zeichnet die Plattform Nutzerinteraktionen auf, ohne dass Entwickler für jedes Ereignis Trackingcode hinzufügen müssen. Produktmanager können später definieren, was als Registrierung oder Kauf gilt, und historische Daten analysieren. So entstehen keine Lücken, weil ein Ereignis vergessen wurde.
 

@@ -4,5 +4,4 @@ name: 'Match Group'
 company: 'match-group'
 list_kind: 'tools'
 url: '/pt/companies/match-group/tools/'
-i18n_source: 'e36fdf4cfb18'
 ---

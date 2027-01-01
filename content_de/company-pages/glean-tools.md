@@ -4,5 +4,4 @@ name: 'Glean'
 company: 'glean'
 list_kind: 'tools'
 url: '/de/companies/glean/tools/'
-i18n_source: '0bcbcac641ed'
 ---

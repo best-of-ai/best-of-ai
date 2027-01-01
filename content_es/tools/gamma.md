@@ -22,9 +22,10 @@ alternatives:
   - slidesai
   - claude-slides
   - playyy
+  - napkin-ai
 date: '2025-09-21'
 tags: [presentation, productivity, design, slides, communication, pitch_deck, storytelling, visual, templates, image_based, fast]
-i18n_source: '87f6a6d39aba'
+i18n_source: 'd1701a387d20'
 ---
 
 Gamma replanteó la presentación. En lugar de diapositivas construidas sobre una plantilla en blanco, describes lo que quieres, como un pitch para un producto nuevo o una lección sobre la fotosíntesis, y Gamma genera una presentación completa y diseñada, con texto, maquetación e imágenes. El formato usa tarjetas flexibles que se expanden y se contraen, de modo que las presentaciones pueden parecerse más a documentos interactivos, y también produce documentos y sitios web de una sola página.

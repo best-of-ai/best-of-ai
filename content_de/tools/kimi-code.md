@@ -19,9 +19,10 @@ alternatives:
   - opencode
   - aider
   - cursor
+  - qwen-code
 date: '2026-10-23'
 tags: [code_generation, developer_tools, coding, programming, debugging, refactoring, terminal, cli, agentic, open_source]
-i18n_source: '0182f68425f5'
+i18n_source: '5ed51db820f1'
 ---
 Kimi Code ist ein Kommandozeilenagent aus derselben Produktfamilie wie Claude Code und Codex CLI. Nutzer starten ihn in einem Projektordner, beschreiben eine Aufgabe, und er liest Dateien, bearbeitet Code, führt Befehle aus und prüft Ergebnisse. Auf Grundlage des Verlaufs entscheidet er, was als Nächstes zu tun ist. Berechtigungen erlauben die Freigabe riskanter Aktionen.
 

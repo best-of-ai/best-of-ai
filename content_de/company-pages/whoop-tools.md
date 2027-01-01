@@ -4,5 +4,4 @@ name: 'Whoop'
 company: 'whoop'
 list_kind: 'tools'
 url: '/de/companies/whoop/tools/'
-i18n_source: '82d9468a4a3c'
 ---

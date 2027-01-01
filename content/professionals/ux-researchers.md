@@ -27,6 +27,8 @@ specific_tools:
   - remesh
   - nvivo
   - atlas-ti
+  - plaud
+  - granola
 general_tools:
   - chatgpt
   - claude

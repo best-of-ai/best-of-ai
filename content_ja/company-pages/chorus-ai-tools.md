@@ -4,5 +4,4 @@ name: 'Chorus.ai'
 company: 'chorus-ai'
 list_kind: 'tools'
 url: '/ja/companies/chorus-ai/tools/'
-i18n_source: '6c3bde85a43e'
 ---

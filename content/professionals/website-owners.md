@@ -26,6 +26,7 @@ specific_tools:
   - surfer-seo
   - mangools
   - seojuice
+  - emergent
 general_tools:
   - chatgpt
   - claude

@@ -31,10 +31,15 @@ specific_tools:
   - codex
   - cline
   - aider
+  - vercel-ai-sdk
+  - kiro
+  - gemini-cli
+  - trae
+  - emergent
 general_tools:
   - chatgpt
   - claude
   - gemini
   - perplexity
-i18n_source: '4ecbf8fca74d'
+i18n_source: 'f188f275f440'
 ---

@@ -23,9 +23,10 @@ alternatives:
   - vellum
   - helicone
   - wandb-weave
+  - dspy
 date: '2025-06-15'
 tags: [developer_tools, code_generation, infrastructure, deployment, development, devops, ci_cd, cloud, api, collaboration, model_based]
-i18n_source: 'c66fc9473e2d'
+i18n_source: 'f43db52bf385'
 ---
 
 Humanloopは、チームが言語モデルの上で信頼できるアプリケーションを作るのを助けていました。開発者はプロンプトを管理してバージョンを残し、自動と人手の評価を走らせ、本番での挙動を監視していました。変更を出荷前に試し、プロンプトがどう変わったかの記録を残す必要のある企業で使われていました。

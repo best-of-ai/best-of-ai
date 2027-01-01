@@ -19,9 +19,10 @@ alternatives:
   - nanonets
   - instabase
   - reducto
+  - docling
 date: '2026-11-05'
 tags: [document_ai, pdf, productivity, extraction, documents, ocr, summarization, document_processing, parsing, customizable, templates, voice_enabled]
-i18n_source: 'c4948982b9d4'
+i18n_source: 'd34652e4a833'
 ---
 
 Azure AI Document Intelligence lê documentos para que aplicativos possam usar seus dados. Seu modelo de layout identifica texto, tabelas, títulos e marcas de seleção, e modelos pré-criados reconhecem tipos comuns de documentos, como faturas, recibos, cartões de visita, documentos de identidade e vários formulários fiscais e hipotecários, retornando campos como totais, datas e nomes com índices de confiança. É possível treinar modelos personalizados com poucos exemplos para extrair campos dos seus próprios formulários.

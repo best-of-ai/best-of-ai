@@ -4,5 +4,4 @@ name: 'Appen'
 company: 'appen'
 list_kind: 'tools'
 url: '/ja/companies/appen/tools/'
-i18n_source: '04eac2105302'
 ---

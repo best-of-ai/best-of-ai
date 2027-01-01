@@ -22,9 +22,10 @@ alternatives:
   - youart
   - fetra-ai
   - lumier
+  - meta-muse-video
 date: '2026-06-15'
 tags: [video_generation, creative, text_to_video, animation, production, ai_video, generative, short_form, clips]
-i18n_source: '2a188aa6dbab'
+i18n_source: '467d6afe1353'
 ---
 
 Higgsfield se centra en la dirección. Además de describir una escena con texto, los usuarios eligen movimientos de cámara como dolly, órbita o crash zoom, y aplican preajustes que definen el aspecto y el movimiento. La plataforma reúne sus propios modelos y otros, y ofrece herramientas para mantener la coherencia de un personaje entre planos.

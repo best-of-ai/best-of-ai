@@ -16,9 +16,10 @@ alternatives:
   - mutiny
   - instapage
   - unbounce-ai
+  - statsig
 date: '2026-11-05'
 tags: [marketing, business, campaigns, growth, promotion, demand_generation, brand, digital_marketing, roi, collaboration, customizable]
-i18n_source: 'bb44bb19aeb0'
+i18n_source: '1cd645171089'
 ---
 
 OptimizelyはA/Bテストのツールとして始まり、デジタル体験向けのスイートに成長しました。ウェブ実験ではページのバージョンを比べ、機能実験ではフィーチャーフラグの裏でアプリの変更をテストし、パーソナライズではオーディエンスごとに違うコンテンツを見せます。統計エンジンがどのバリエーションが勝つかを判定し、リスクを抑えるようにリリースの範囲を調整できます。

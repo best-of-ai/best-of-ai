@@ -34,6 +34,9 @@ specific_tools:
   - vidmob
   - peec-ai
   - omnisend
+  - profound
+  - otterly-ai
+  - meta-muse-video
 general_tools:
   - chatgpt
   - claude

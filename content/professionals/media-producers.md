@@ -34,6 +34,7 @@ specific_tools:
   - buzzsprout
   - libsyn
   - zencastr
+  - meta-muse-video
 general_tools:
   - chatgpt
   - claude

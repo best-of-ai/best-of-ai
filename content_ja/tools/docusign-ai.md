@@ -5,6 +5,7 @@ subtitle: '契約の把握と電子署名に使うAI'
 slug: 'docusign-ai'
 description: 'Docusignは電子署名と契約のプラットフォームで、いまはIntelligent Agreement Managementという名称を前面に出しています。AIは契約から条項を取り出し、要約し、契約の保管庫を検索し、ワークフローを自動化します。'
 website: 'https://docusign.com'
+company: docusign
 logo_url: ''
 category: 'business-tools'
 category_name: 'ビジネス'
@@ -19,7 +20,7 @@ alternatives:
   - icertis
 date: '2025-09-21'
 tags: [business, productivity, enterprise, operations, management, documents, contracts, proposals, workflow, customizable]
-i18n_source: 'a68f5082a275'
+i18n_source: 'cd5ffe82a7ce'
 ---
 
 Docusignは電子署名を日常のものにしました。送信者は文書をアップロードし、署名者と欄を指定し、受信者はどの端末からでも署名します。監査証跡があり、多くの国で法的な効力があります。営業契約、人事の書類、不動産、かつてはペンが必要だった合意に使われ、Salesforce、Microsoft 365、Google Workspace、多くの業務システムと連携します。

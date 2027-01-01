@@ -27,6 +27,7 @@ specific_tools:
   - snyk-ai
   - temporal
   - cast-ai
+  - aikido-security
 general_tools:
   - chatgpt
   - claude

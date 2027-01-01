@@ -4,5 +4,4 @@ name: 'AI21 Labs'
 company: 'ai21-labs'
 list_kind: 'models'
 url: '/de/companies/ai21-labs/models/'
-i18n_source: '369bd0c7c3dd'
 ---

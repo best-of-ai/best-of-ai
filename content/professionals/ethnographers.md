@@ -23,6 +23,7 @@ specific_tools:
   - zotero-ai
   - obsidian
   - rayyan
+  - plaud
 general_tools:
   - chatgpt
   - claude

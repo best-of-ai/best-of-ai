@@ -4,5 +4,4 @@ name: 'Scholarcy'
 company: 'scholarcy'
 list_kind: 'tools'
 url: '/fr/companies/scholarcy/tools/'
-i18n_source: '13c5328b3aa0'
 ---

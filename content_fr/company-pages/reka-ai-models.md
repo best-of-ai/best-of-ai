@@ -4,5 +4,4 @@ name: 'Reka AI'
 company: 'reka-ai'
 list_kind: 'models'
 url: '/fr/companies/reka-ai/models/'
-i18n_source: '6e0cf0a7c1e7'
 ---

@@ -20,9 +20,10 @@ alternatives:
   - codex
   - google-jules
   - github-agent-hq
+  - goose
 date: '2025-09-21'
 tags: [ai_agent, automation, autonomous, ai_assistants, agents, multi_agent, task_automation, orchestration, agentic, open_source, nlp, community_driven]
-i18n_source: '7f1759c7a1df'
+i18n_source: '1965ed4a96cb'
 ---
 
 OpenHandsは、商用のコーディングエージェントに代わるオープンな選択肢です。ユーザーがタスクを与えると、エージェントはターミナル、エディタ、ブラウザのあるサンドボックスで作業し、手順を踏んで仕上げ、作業内容を示します。GitHubのissueを解決し、pull requestを開くこともできます。

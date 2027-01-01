@@ -11,6 +11,9 @@ category_name: 'App Builders'
 price: 'Freemium'
 featured: false
 rank: 5
+dead: true
+dead_reason: 'DhiWise was rebranded as Rocket, and Rocket shut down its platform on December 31, 2026.'
+dead_date: '2026-12-31'
 alternatives:
   - flutterflow
   - locofy

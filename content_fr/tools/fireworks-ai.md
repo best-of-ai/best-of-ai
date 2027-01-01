@@ -20,9 +20,10 @@ alternatives:
   - replicate
   - cloudflare-workers-ai
   - openrouter
+  - unsloth
 date: '2025-09-21'
 tags: [developer_tools, code_generation, infrastructure, deployment, development, devops, ci_cd, cloud, api, open_source, api_available, customizable]
-i18n_source: '99e984489bc1'
+i18n_source: '3e4b2a31a0eb'
 ---
 Fireworks AI se concentre sur le service efficace de modèles ouverts. Les développeurs appellent des modèles de langage, de vision, d'image et de parole à poids ouverts via une API compatible avec le format d'OpenAI, et le moteur d'inférence optimisé de la plateforme offre une faible latence et un débit élevé. Beaucoup d'entreprises s'en servent pour faire tourner des modèles à un coût plus bas que les alternatives fermées et pour garder le contrôle des modèles utilisés.
 

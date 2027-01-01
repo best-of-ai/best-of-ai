@@ -23,9 +23,10 @@ alternatives:
   - vellum
   - helicone
   - wandb-weave
+  - dspy
 date: '2025-06-15'
 tags: [developer_tools, code_generation, infrastructure, deployment, development, devops, ci_cd, cloud, api, collaboration, model_based]
-i18n_source: 'c66fc9473e2d'
+i18n_source: 'f43db52bf385'
 ---
 
 Humanloop ayudaba a los equipos a crear aplicaciones fiables sobre modelos de lenguaje. Los desarrolladores gestionaban y versionaban prompts, ejecutaban evaluaciones automáticas y humanas y monitorizaban el comportamiento en producción. Lo usaban empresas que necesitaban probar los cambios antes de lanzarlos y conservar un registro de cómo evolucionaban los prompts.

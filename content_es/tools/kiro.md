@@ -20,9 +20,11 @@ alternatives:
   - google-antigravity
   - github-copilot
   - myspec-ai
+  - trae
+  - qoder
 date: '2026-07-29'
 tags: [code_generation, developer_tools, productivity, coding, programming, autocomplete, debugging, refactoring, ide, extensible]
-i18n_source: '85f0afaed192'
+i18n_source: 'd5dbeaccc06b'
 ---
 
 Kiro se basa en el desarrollo guiado por especificaciones. Quien desarrolla describe una funcionalidad, y Kiro genera un documento de requisitos, un diseño técnico y una lista de tareas. Se revisan y editan, y después el agente recorre las tareas escribiendo código y pruebas. La idea es mantener al agente alineado con la intención en trabajos grandes en lugar de improvisar a partir del chat.

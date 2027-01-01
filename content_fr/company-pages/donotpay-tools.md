@@ -4,5 +4,4 @@ name: 'DoNotPay'
 company: 'donotpay'
 list_kind: 'tools'
 url: '/fr/companies/donotpay/tools/'
-i18n_source: '3f32590a715f'
 ---

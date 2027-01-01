@@ -1,0 +1,37 @@
+---
+title: 'AI for Analytics Engineers'
+slug: 'analytics-engineers'
+name: 'Analytics Engineers'
+subtitle: 'AI tools for engineers who model and transform data for analysis'
+description: 'AI tools for analytics engineers covering data transformation, warehouses, pipelines, testing and semantic layers. They help you turn raw data into clean, documented models that analysts can trust.'
+icon: '📐'
+sort_order: 0
+categories:
+  - 'data'
+  - 'devtools'
+  - 'automation'
+  - 'database-tools'
+specific_tools:
+  - 'dbt-cloud'
+  - 'snowflake'
+  - 'bigquery'
+  - 'databricks'
+  - 'motherduck'
+  - 'fivetran-ai'
+  - 'airbyte-ai'
+  - 'meltano'
+  - 'matillion'
+  - 'dagster'
+  - 'apache-airflow'
+  - 'prefect'
+  - 'hex'
+  - 'metabase-ai'
+  - 'looker'
+  - 'thoughtspot'
+general_tools:
+  - 'chatgpt'
+  - 'claude'
+  - 'github-copilot'
+  - 'cursor'
+  - 'perplexity'
+---

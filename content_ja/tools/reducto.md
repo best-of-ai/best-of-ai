@@ -21,9 +21,10 @@ alternatives:
   - instabase
   - amazon-textract
   - google-document-ai
+  - docling
 date: '2025-06-15'
 tags: [document_ai, pdf, productivity, extraction, documents, ocr, summarization, document_processing, parsing, api_available, collaboration]
-i18n_source: '5208a6215b11'
+i18n_source: 'eca552029615'
 ---
 
 Reductoは、雑然とした文書をきれいなデータに変えます。開発者がPDFや画像を送ると、APIがレイアウト、表、図を保ったまま構造化した出力を返します。その出力は言語モデルやデータベースに渡せます。視覚モデルと従来の手法を組み合わせて、扱いにくいページにも対応します。

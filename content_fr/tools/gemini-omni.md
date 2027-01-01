@@ -19,9 +19,10 @@ alternatives:
   - wan-video
   - hailuo-ai
   - vidu
+  - meta-muse-video
 date: '2026-11-26'
 tags: [video_generation, creative, text_to_video, animation, production, ai_video, generative, short_form, clips, image_based, voice_enabled, model_based]
-i18n_source: '184acb04543f'
+i18n_source: '3ec4c70b9220'
 ---
 
 Dans l'app Gemini, Omni remplace Veo comme modèle vidéo, et Google le décrit comme un Nano Banana pour la vidéo. Tu lui donnes du texte, des photos ou un court clip, et il renvoie une vidéo avec un son généré. La version 1.2 Flash, que Google a publiée le 5 novembre 2026, crée des clips de 3 à 15 secondes jusqu'en 4K et à 24 images par seconde.

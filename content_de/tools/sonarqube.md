@@ -18,6 +18,8 @@ alternatives:
 - semgrep-ai
 - codiga
 - coderabbit
+- socket-security
+- aikido-security
 date: '2026-11-05'
 tags:
 - developer_tools
@@ -30,7 +32,7 @@ tags:
 - cloud
 - api
 - secure
-i18n_source: '6c3b93545a09'
+i18n_source: '144dd8655752'
 ---
 
 SonarQube analysiert Quellcode, ohne ihn auszuführen. Es prüft auf Fehler, Sicherheitslücken, fest codierte Geheimnisse, Code-Smells, Duplikate und Testabdeckung und meldet Probleme in einem Dashboard und Pull Requests. Teams legen Qualitätsprüfungen fest, etwa keine neuen kritischen Fehler. Werden die Vorgaben nicht erfüllt, kann ein Merge blockiert werden, sodass Probleme früh auffallen.

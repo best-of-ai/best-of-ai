@@ -20,6 +20,7 @@ alternatives:
 - langchain
 - smolagents
 - agno-ai
+- vercel-ai-sdk
 date: '2025-06-15'
 tags:
 - developer_tools
@@ -34,7 +35,7 @@ tags:
 - open_source
 - integrations
 - model_based
-i18n_source: '92a8ea648588'
+i18n_source: '38d437127cab'
 ---
 
 Mastra richtet sich an JavaScript- und TypeScript-Entwickler:innen, die KI-Funktionen bauen. Es bietet Bausteine für Agenten mit Werkzeugzugriff, Workflows mit Schritten und Verzweigungen, Dokumentensuche, Speicher, Evaluation und Observability. Lokal lässt es sich in einem Playground testen und debuggen.

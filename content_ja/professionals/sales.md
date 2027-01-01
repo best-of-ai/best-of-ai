@@ -31,6 +31,8 @@ specific_tools:
   - jiminny
   - chorus-ai
   - zoominfo
+  - granola
+  - circleback
 general_tools:
   - chatgpt
   - claude
@@ -38,5 +40,5 @@ general_tools:
   - fireflies-ai
   - otter-ai
   - gamma
-i18n_source: 'c24a4c9333bb'
+i18n_source: '27e4edf6a31e'
 ---

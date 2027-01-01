@@ -25,6 +25,7 @@ alternatives:
 - adobe-firefly
 - dfirst
 - playyy
+- napkin-ai
 date: '2025-09-21'
 tags:
 - design
@@ -38,7 +39,7 @@ tags:
 - illustration
 - image_based
 - powerful
-i18n_source: '565dbecd0411'
+i18n_source: '8b03b2b5e9e3'
 ---
 
 Canva ist ein Designwerkzeug für Menschen, die keine Designer:innen sind. Du wählst eine Vorlage, ersetzt Text und Fotos durch eigene Inhalte und exportierst das Ergebnis. So entfallen viele Layoutentscheidungen, die Designsoftware schwer erlernbar machen. In einem Editor erstellst du Beiträge für soziale Medien, Präsentationen, Flyer, Lebensläufe, Poster, kurze Videos, Whiteboards und einfache Websites. Eine integrierte Bibliothek mit Fotos, Grafiken, Schriftarten und Musik deckt viele Projekte ab, ohne dass du die App verlassen musst.

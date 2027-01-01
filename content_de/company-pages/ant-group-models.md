@@ -4,5 +4,4 @@ name: 'Ant Group'
 company: 'ant-group'
 list_kind: 'models'
 url: '/de/companies/ant-group/models/'
-i18n_source: '586d0cecb23b'
 ---

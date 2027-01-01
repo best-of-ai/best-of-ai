@@ -17,9 +17,10 @@ alternatives:
   - vertex-ai
   - databricks-agent-bricks
   - salesforce-agentforce
+  - strands-agents
 date: '2026-11-05'
 tags: [ai, assistant, automation, productivity, enterprise, agent]
-i18n_source: '27c7992a821e'
+i18n_source: 'ffe988250e52'
 ---
 AgentCore trata do trabalho de infraestrutura necessário para levar um agente do protótipo à produção. Um ambiente de execução hospeda agentes com isolamento de sessão, mantendo separado o trabalho de cada usuário, e cuida da escalabilidade. Recursos de identidade permitem que agentes se autentiquem em outros serviços em nome de um usuário; um gateway transforma APIs e serviços existentes em ferramentas que agentes podem chamar; e a observabilidade rastreia as ações dos agentes. Desenvolvedores podem usar frameworks como LangGraph, CrewAI e Strands Agents SDK, com modelos do Bedrock ou de outros provedores.
 

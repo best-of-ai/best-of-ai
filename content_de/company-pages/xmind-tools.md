@@ -4,5 +4,4 @@ name: 'XMind'
 company: 'xmind'
 list_kind: 'tools'
 url: '/de/companies/xmind/tools/'
-i18n_source: '9f0dd008d704'
 ---

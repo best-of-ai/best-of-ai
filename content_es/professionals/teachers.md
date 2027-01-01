@@ -28,6 +28,7 @@ specific_tools:
   - copyleaks-ai
   - gradescope
   - goalbook
+  - napkin-ai
 general_tools:
   - chatgpt
   - claude
@@ -35,5 +36,5 @@ general_tools:
   - canva
   - grammarly
   - gemini-notebook
-i18n_source: 'a28b3a6968f4'
+i18n_source: '2548dd56167d'
 ---

@@ -4,5 +4,4 @@ name: 'Replit'
 company: 'replit'
 list_kind: 'tools'
 url: '/fr/companies/replit/tools/'
-i18n_source: '52ec11d7c7ca'
 ---

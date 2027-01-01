@@ -19,6 +19,7 @@ alternatives:
   - open-webui
   - serno-ai
   - cuey
+  - librechat
 date: '2026-09-28'
 tags: [chatbot, text_generation, ai_assistant, conversational, nlp, dialogue, llm, general_ai, question_answering, api_available, collaboration, templates]
 ---

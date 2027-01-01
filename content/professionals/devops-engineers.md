@@ -32,6 +32,8 @@ specific_tools:
   - semgrep-ai
   - temporal
   - prefect
+  - socket-security
+  - aikido-security
 general_tools:
   - chatgpt
   - claude

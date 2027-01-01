@@ -24,6 +24,8 @@ alternatives:
 - figma-make
 - pwr
 - 21st
+- emergent
+- rork
 date: '2025-01-01'
 tags:
 - code_generation
@@ -36,7 +38,7 @@ tags:
 - refactoring
 - ide
 - collaboration
-i18n_source: '42676b084ad1'
+i18n_source: 'e605a2e58f56'
 ---
 
 O Bolt.new transforma uma conversa em um aplicativo funcional. Você descreve o que deseja — como um site de reservas, um painel ou um pequeno protótipo de SaaS —, e o Bolt escreve o código, instala as dependências e executa o resultado em uma prévia ao vivo no navegador. Você pode continuar pedindo alterações, e a ferramenta edita o projeto conforme a conversa avança. O Bolt foi criado sobre o ambiente de desenvolvimento no navegador da StackBlitz, então não é preciso instalar nada no computador.

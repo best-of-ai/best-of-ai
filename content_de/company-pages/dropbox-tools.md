@@ -4,5 +4,4 @@ name: 'Dropbox'
 company: 'dropbox'
 list_kind: 'tools'
 url: '/de/companies/dropbox/tools/'
-i18n_source: '150077b02472'
 ---

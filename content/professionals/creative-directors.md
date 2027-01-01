@@ -25,6 +25,7 @@ specific_tools:
   - claude-design
   - figma-weave
   - recraft
+  - meta-muse-video
 general_tools:
   - chatgpt
   - claude

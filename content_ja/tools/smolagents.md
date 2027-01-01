@@ -20,9 +20,13 @@ alternatives:
   - autogen-ai
   - langchain
   - llamaindex
+  - openai-agents-sdk
+  - google-adk
+  - strands-agents
+  - pydantic-ai
 date: '2025-09-21'
 tags: [ai_agent, automation, autonomous, ai_assistants, agents, multi_agent, task_automation, orchestration, agentic, integrations, model_based]
-i18n_source: '2acb38d44046'
+i18n_source: '4831c8ee8c55'
 ---
 
 SmolAgentsは、読みやすく使いやすいように設計されています。中核のロジックは少量のコードに収まり、エージェントの作成は数行で済みます。モデルを選び、ツールを渡し、タスクを実行します。特徴的なのは、コードエージェントです。モデルは構造化されたツール呼び出しの代わりに、Pythonのコードとして行動を書きます。これにより、ステップをまとめたり、ループや変数を使ったり、複数ステップの問題を効率よく扱えます。従来の方法より少ないステップで済むことも多いです。

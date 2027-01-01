@@ -23,6 +23,9 @@ alternatives:
 - cline
 - opencode
 - windsurf
+- crush
+- goose
+- qwen-code
 date: '2025-09-21'
 tags:
 - code_generation
@@ -35,7 +38,7 @@ tags:
 - refactoring
 - ide
 - extensible
-i18n_source: '012aa47ad99b'
+i18n_source: '89b6289c8c04'
 ---
 
 O Claude Code atua como agente no projeto real, em vez de apenas sugerir alterações em um editor. Você o inicia no repositório pelo terminal e descreve a tarefa, como corrigir um teste com falha, adicionar um endpoint ou atualizar uma dependência. Ele lê os arquivos relevantes, cria um plano, edita o código em várias partes do projeto, executa testes e outros comandos e ajusta o trabalho diante dos erros. Pede permissão para ações potencialmente arriscadas, e você pode revisar as alterações como diferenças de código ou pelo Git antes de confirmar as mudanças.

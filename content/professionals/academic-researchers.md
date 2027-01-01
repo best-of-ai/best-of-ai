@@ -39,6 +39,8 @@ specific_tools:
   - trinka
   - scribbr-ai
   - overleaf
+  - plaud
+  - docling
 general_tools:
   - chatgpt
   - claude

@@ -5,6 +5,7 @@ subtitle: 'Comunidade de ajuda com deveres escolares e tutor de IA'
 slug: 'brainly'
 description: 'Brainly é uma comunidade estudantil e aplicativo de aprendizagem em que alunos fazem perguntas sobre tarefas e recebem respostas de colegas, especialistas e um tutor de IA. Abrange matérias escolares em muitos países e idiomas.'
 website: 'https://brainly.com'
+company: brainly
 logo_url: ''
 category: 'learning-tools'
 category_name: 'Ferramentas de aprendizagem'
@@ -20,7 +21,7 @@ alternatives:
   - khanmigo
 date: '2026-11-05'
 tags: [education, learning, teaching, courses, training, tutoring, study, assessment, e_learning]
-i18n_source: 'f37be99ba0ea'
+i18n_source: 'e3b3171efd59'
 ---
 Brainly começou como um site de perguntas e respostas para estudantes. Um aluno publica uma pergunta, outros usuários e moderadores respondem, e as melhores respostas são verificadas. Com o tempo, criou uma grande biblioteca de perguntas e respostas de matemática, ciências, idiomas e história, com versões para muitos países que seguem currículos locais.
 

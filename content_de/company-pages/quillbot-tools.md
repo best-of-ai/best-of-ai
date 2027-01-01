@@ -4,5 +4,4 @@ name: 'QuillBot'
 company: 'quillbot'
 list_kind: 'tools'
 url: '/de/companies/quillbot/tools/'
-i18n_source: '6a7b085872e4'
 ---

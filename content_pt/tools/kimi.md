@@ -23,6 +23,7 @@ alternatives:
 - gemini
 - grok
 - mistral-le-chat
+- doubao
 date: '2025-09-21'
 tags:
 - chatbot
@@ -35,7 +36,7 @@ tags:
 - general_ai
 - question_answering
 - model_based
-i18n_source: '5fe189fd2c82'
+i18n_source: 'f609f118565b'
 ---
 
 O Kimi chamou atenção inicialmente por lidar com documentos muito extensos. Usuários podem enviar PDFs grandes, livros ou coleções de arquivos e fazer perguntas; o assistente acompanha o texto completo, o que é útil para resumir relatórios e analisar contratos. Também pesquisa na web, escreve e analisa código e oferece recursos agênticos que executam tarefas com várias etapas.

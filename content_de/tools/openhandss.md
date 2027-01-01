@@ -21,6 +21,7 @@ alternatives:
 - codex
 - google-jules
 - github-agent-hq
+- goose
 date: '2025-09-21'
 tags:
 - ai_agent
@@ -35,7 +36,7 @@ tags:
 - open_source
 - nlp
 - community_driven
-i18n_source: '7f1759c7a1df'
+i18n_source: '1965ed4a96cb'
 ---
 
 OpenHands ist eine offene Alternative zu kommerziellen Coding-Agenten. Du gibst eine Aufgabe vor; der Agent arbeitet in einer Sandbox mit Terminal, Editor und Browser, führt Arbeitsschritte aus und zeigt sie an. Er kann GitHub-Issues bearbeiten und Pull Requests erstellen.

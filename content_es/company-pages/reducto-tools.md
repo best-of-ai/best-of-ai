@@ -4,5 +4,4 @@ name: 'Reducto'
 company: 'reducto'
 list_kind: 'tools'
 url: '/es/companies/reducto/tools/'
-i18n_source: '540e872d7358'
 ---

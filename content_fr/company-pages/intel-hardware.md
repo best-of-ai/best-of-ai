@@ -4,5 +4,4 @@ name: 'Intel'
 company: 'intel'
 list_kind: 'hardware'
 url: '/fr/companies/intel/hardware/'
-i18n_source: '9bf6c58cd85c'
 ---

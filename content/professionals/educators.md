@@ -26,6 +26,7 @@ specific_tools:
   - google-classroom
   - brisk-teaching
   - diffit
+  - napkin-ai
 general_tools:
   - chatgpt
   - claude

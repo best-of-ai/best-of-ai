@@ -18,9 +18,10 @@ alternatives:
   - bubble
   - floot
   - pwr
+  - emergent
 date: '2025-01-01'
 tags: [no_code, app_builder, developer_tools, app_development, lowcode, rapid_prototyping, mobile_apps, web_apps, deployment, collaboration, customizable]
-i18n_source: '260f8a109577'
+i18n_source: 'fa54aafd74bf'
 ---
 
 Base44では、チャットでアプリを説明すると、動くものが得られます。プラットフォームは画面、データモデル、ロジック、認証を生成してホストし、変更を頼めば作り込みを続けられます。バックエンドが含まれているので、別のサービスを自分でつなぐ必要はありません。

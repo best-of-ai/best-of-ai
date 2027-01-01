@@ -6,6 +6,7 @@ description: Smartling é uma plataforma de gestão de tradução que combina tr
   automática neural com fluxos de revisão humana para localizar conteúdo digital.
   Equipes de marketing e produto a usam para publicar em vários idiomas.
 website: https://smartling.com
+company: smartling
 logo_url: ''
 category: translator
 category_name: Tradução
@@ -35,7 +36,7 @@ tags:
 - collaboration
 - integrations
 - machine_learning
-i18n_source: 'a9c053e892fe'
+i18n_source: '14aa1623eef0'
 ---
 
 Smartling conecta sistemas de conteúdo a tradutores. Sites, aplicativos e documentos chegam por integrações; a plataforma aplica memória de tradução e tradução automática e encaminha os textos a linguistas humanos quando a qualidade é mais importante. As traduções retornam ao sistema de origem.

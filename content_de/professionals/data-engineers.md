@@ -31,11 +31,12 @@ specific_tools:
   - unstructured
   - cleanlab
   - gretel-ai
+  - docling
 general_tools:
   - chatgpt
   - claude
   - github-copilot
   - cursor
   - aider
-i18n_source: '9260093e59b4'
+i18n_source: '6d1b08eaad90'
 ---

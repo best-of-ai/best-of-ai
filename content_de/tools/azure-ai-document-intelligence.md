@@ -19,9 +19,10 @@ alternatives:
   - nanonets
   - instabase
   - reducto
+  - docling
 date: '2026-11-05'
 tags: [document_ai, pdf, productivity, extraction, documents, ocr, summarization, document_processing, parsing, customizable, templates, voice_enabled]
-i18n_source: 'c4948982b9d4'
+i18n_source: 'd34652e4a833'
 ---
 Azure AI Document Intelligence, früher Form Recognizer, extrahiert Inhalte und Struktur aus Dokumenten. Der Dienst erkennt Text, Tabellen, Schlüssel-Wert-Paare und Layoutinformationen in Rechnungen, Belegen, Ausweisen und Formularen. Vorgefertigte Modelle verarbeiten gängige Dokumenttypen; eigene Modelle lassen sich für unternehmensspezifische Formulare trainieren.
 

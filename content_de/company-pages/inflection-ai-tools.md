@@ -4,5 +4,4 @@ name: 'Inflection AI'
 company: 'inflection-ai'
 list_kind: 'tools'
 url: '/de/companies/inflection-ai/tools/'
-i18n_source: '35ed4559811d'
 ---

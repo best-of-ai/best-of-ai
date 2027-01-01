@@ -20,9 +20,11 @@ alternatives:
   - similarweb
   - rankspot
   - wellows
+  - profound
+  - otterly-ai
 date: '2025-09-21'
 tags: [seo, marketing, analytics, ranking, optimization, keywords, content_seo, backlinks, serp, real_time]
-i18n_source: 'f64272155800'
+i18n_source: '6944e90bd151'
 ---
 
 Ahrefs é mais conhecido por seus dados de backlinks. Seu rastreador mapeia links na web, permitindo analisar qualquer site e ver quem cria links para ele, quais páginas atraem mais tráfego e quais palavras-chave trazem visitantes. Site Explorer é a ferramenta que a maioria abre primeiro e costuma ser usada para estudar a estratégia de concorrentes. Keywords Explorer sugere termos de pesquisa e estima a dificuldade para obter boas posições.

@@ -20,9 +20,11 @@ alternatives:
   - google-antigravity
   - github-copilot
   - myspec-ai
+  - trae
+  - qoder
 date: '2026-07-29'
 tags: [code_generation, developer_tools, productivity, coding, programming, autocomplete, debugging, refactoring, ide, extensible]
-i18n_source: '85f0afaed192'
+i18n_source: 'd5dbeaccc06b'
 ---
 Kiro est construit autour du développement piloté par une spec. Un développeur décrit une fonction, et Kiro produit un document d'exigences, un design technique et une liste de tâches. Le développeur relit et modifie ces documents, puis l'agent enchaîne les tâches, en écrivant le code et les tests. L'idée est de garder un agent aligné sur l'intention pour un travail plus large, au lieu d'improviser à partir du chat.
 

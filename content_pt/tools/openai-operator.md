@@ -23,9 +23,10 @@ alternatives:
   - multion
   - browserbase
   - perplexity-computer
+  - browser-use
 date: '2025-09-21'
 tags: [ai_agent, automation, autonomous, ai_assistants, agents, multi_agent, task_automation, orchestration, agentic, api_available]
-i18n_source: '2c64bde6914e'
+i18n_source: 'f25fd9616a19'
 ---
 
 O Operator foi o primeiro agente da OpenAI amplamente disponível para usar computadores. Ele executava um navegador na nuvem e analisava capturas de tela de páginas da web; em seguida, clicava, digitava e rolava como uma pessoa para realizar tarefas como pedir mantimentos, preencher formulários ou reservar um restaurante. Era possível acompanhar o trabalho, assumir o controle, e o agente pausava para pedir confirmação antes de ações como pagamentos ou o fornecimento de dados confidenciais.

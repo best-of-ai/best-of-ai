@@ -4,5 +4,4 @@ name: 'Wave.video'
 company: 'wavevideo'
 list_kind: 'tools'
 url: '/fr/companies/wavevideo/tools/'
-i18n_source: '68b83fc060a6'
 ---

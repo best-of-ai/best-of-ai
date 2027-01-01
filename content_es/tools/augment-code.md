@@ -20,9 +20,10 @@ alternatives:
   - windsurf
   - tabnine
   - claude-code
+  - qoder
 date: '2025-06-15'
 tags: [code_generation, developer_tools, productivity, coding, programming, autocomplete, debugging, refactoring, ide]
-i18n_source: '97a266f91c4c'
+i18n_source: '89dd7553c48f'
 ---
 
 Augment Code está pensado para equipos con código base grandes y longevos. Su idea principal es el contexto profundo: la herramienta indexa el repositorio y la documentación relacionada, de modo que las sugerencias reflejan las API, las convenciones y la arquitectura del propio proyecto y no patrones genéricos. Eso reduce las llamadas a funciones inventadas, habituales en asistentes con menos información.

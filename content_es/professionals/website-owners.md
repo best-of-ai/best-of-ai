@@ -26,11 +26,12 @@ specific_tools:
   - surfer-seo
   - mangools
   - seojuice
+  - emergent
 general_tools:
   - chatgpt
   - claude
   - canva
   - zapier
   - perplexity
-i18n_source: '83029e9e6990'
+i18n_source: 'b1a6bfdbf524'
 ---

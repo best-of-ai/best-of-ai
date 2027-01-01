@@ -23,6 +23,7 @@ specific_tools:
   - keyword-insights
   - spyfu
   - mangools
+  - profound
 general_tools:
   - chatgpt
   - claude
@@ -30,5 +31,5 @@ general_tools:
   - grammarly
   - perplexity
   - asana
-i18n_source: '211c4468a8fc'
+i18n_source: '3b14ec9abc5c'
 ---

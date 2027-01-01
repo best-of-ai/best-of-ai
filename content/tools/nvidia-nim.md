@@ -15,6 +15,9 @@ alternatives:
   - fireworks-ai
   - deepinfra
   - openrouter
+  - vllm
+  - sglang
+  - tensorrt-llm
 category_name: 'DevTools'
 price: 'Freemium'
 featured: false

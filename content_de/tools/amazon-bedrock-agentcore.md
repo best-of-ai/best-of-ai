@@ -17,9 +17,10 @@ alternatives:
   - vertex-ai
   - databricks-agent-bricks
   - salesforce-agentforce
+  - strands-agents
 date: '2026-11-05'
 tags: [ai, assistant, automation, productivity, enterprise, agent]
-i18n_source: '27c7992a821e'
+i18n_source: 'ffe988250e52'
 ---
 AgentCore übernimmt Infrastrukturaufgaben, die beim Überführen eines Agenten vom Prototyp in den Produktivbetrieb anfallen. Eine verwaltete Laufzeit hostet Agenten mit getrennten Sitzungen und übernimmt die Skalierung. Identitätsfunktionen ermöglichen Agenten die Authentifizierung bei anderen Diensten im Auftrag eines Nutzers. Ein Gateway bindet APIs und Dienste als aufrufbare Werkzeuge ein, während Beobachtungsfunktionen die Aktionen der Agenten nachverfolgen. Entwickler können Frameworks wie LangGraph, CrewAI und Strands Agents SDK sowie Modelle von Bedrock und anderen Anbietern verwenden.
 

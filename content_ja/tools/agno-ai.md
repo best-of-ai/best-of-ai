@@ -19,9 +19,11 @@ alternatives:
   - mastra
   - llamaindex
   - langchain
+  - openai-agents-sdk
+  - pydantic-ai
 date: '2025-09-21'
 tags: [ai_agent, automation, autonomous, ai_assistants, agents, multi_agent, task_automation, orchestration, agentic, open_source, api_available, collaboration]
-i18n_source: 'ef3b4470bdbc'
+i18n_source: '0c7436b60ce4'
 ---
 
 Agnoは、以前はPhidataと呼ばれていました。エージェント作りを分かりやすく、速くすることを目指しています。開発者は数行でエージェントを定義します。モデルを選び、指示とツールを与え、必要ならメモリと知識ベースを付けます。エージェントはウェブを検索し、データベースに問い合わせ、APIを呼び出し、テキスト、画像、音声を扱えます。複数のエージェントをチームにまとめ、複雑な作業で協力させることもできます。

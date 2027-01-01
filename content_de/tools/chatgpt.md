@@ -22,6 +22,7 @@ alternatives:
 - microsoft-copilot
 - mistral-le-chat
 - meta-ai
+- doubao
 date: '2025-09-21'
 tags:
 - chatbot
@@ -34,7 +35,7 @@ tags:
 - general_ai
 - question_answering
 - image_based
-i18n_source: 'b0e34cd59ba5'
+i18n_source: '1ae374b99ec6'
 ---
 
 ChatGPT ist eine Chatoberfläche für die Sprachmodelle von OpenAI. Du tippst oder sprichst eine Anfrage ein und erhältst eine Antwort in Alltagssprache – etwa einen E-Mail-Entwurf, eine Erklärung, Hilfe beim Debuggen einer Funktion oder eine Zusammenfassung eines langen PDFs. ChatGPT kann Bilder und Dateien entgegennehmen und selbst Bilder erzeugen. Für viele war es das erste KI-Tool überhaupt. Diese Vertrautheit trägt dazu bei, dass andere Assistenten oft daran gemessen werden.

@@ -29,6 +29,8 @@ specific_tools:
   - magnet-forensics
   - cellebrite
   - elastic-ai-assistant
+  - socket-security
+  - aikido-security
 general_tools:
   - chatgpt
   - claude

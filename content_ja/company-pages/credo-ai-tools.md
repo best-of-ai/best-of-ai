@@ -4,5 +4,4 @@ name: 'Credo AI'
 company: 'credo-ai'
 list_kind: 'tools'
 url: '/ja/companies/credo-ai/tools/'
-i18n_source: 'f37e412d5953'
 ---

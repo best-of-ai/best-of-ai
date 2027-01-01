@@ -21,9 +21,13 @@ alternatives:
   - openrouter
   - cerebras
   - vertex-ai
+  - sglang
+  - unsloth
+  - axolotl
+  - llama-factory
 date: '2025-09-21'
 tags: [developer_tools, code_generation, infrastructure, deployment, development, devops, ci_cd, cloud, api, open_source, api_available, cloud_based]
-i18n_source: 'e87f0d8a262e'
+i18n_source: '41a2cefeb89d'
 ---
 
 Together AIはオープンなモデルに力を入れています。開発者は、テキスト、コード、画像などの人気のオープンウェイトモデルを、OpenAI互換のAPIで呼び出せます。プラットフォームの最適化された推論スタックにより、速度と手頃な価格を両立しています。すぐに使えるサーバーレスのエンドポイント、安定した負荷向けの専用エンドポイント、コストを抑えるバッチ処理があります。

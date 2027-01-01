@@ -21,6 +21,7 @@ alternatives:
 - prezi
 - gamma
 - pitch
+- napkin-ai
 date: '2025-09-21'
 tags:
 - presentation
@@ -34,7 +35,7 @@ tags:
 - templates
 - collaboration
 - image_based
-i18n_source: 'b9fdb3541559'
+i18n_source: 'fbb4f1713756'
 ---
 
 Visme richtet sich an Menschen, die Informationen ohne Designkenntnisse visuell präsentieren möchten. Ein Drag-and-drop-Editor bietet Tausende Vorlagen für Präsentationen, Infografiken, Berichte, Diagramme, Social-Media-Beiträge und Dokumente. Daten-Widgets erstellen Diagramme aus Tabellen. Interaktive Elemente wie Links und Animationen lassen sich hinzufügen. Marken-Kits halten Farben, Schriftarten und Logos im gesamten Team einheitlich.

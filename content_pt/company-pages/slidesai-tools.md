@@ -4,5 +4,4 @@ name: 'SlidesAI'
 company: 'slidesai'
 list_kind: 'tools'
 url: '/pt/companies/slidesai/tools/'
-i18n_source: '6e69606cb195'
 ---

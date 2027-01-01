@@ -19,9 +19,10 @@ alternatives:
   - qwen-studio
   - kimi
   - mistral-le-chat
+  - doubao
 date: '2026-07-17'
 tags: [chatbot, text_generation, ai_assistant, conversational, nlp, dialogue, llm, general_ai, question_answering, model_based]
-i18n_source: '8e4946304008'
+i18n_source: '378010ce2fed'
 ---
 
 DeepSeek Chatは、DeepSeekの言語モデルを一般の人が使うための入口です。ユーザーは質問し、文章を下書きし、コードを書き、数学と論理を進めます。あるモードでは、答えの前にモデルが段階を追って推論した過程を示します。ファイルのアップロードとウェブ検索に対応しています。

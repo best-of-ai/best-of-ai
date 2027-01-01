@@ -22,6 +22,8 @@ alternatives:
 - google-antigravity
 - github-copilot
 - myspec-ai
+- trae
+- qoder
 date: '2026-07-29'
 tags:
 - code_generation
@@ -34,7 +36,7 @@ tags:
 - refactoring
 - ide
 - extensible
-i18n_source: '85f0afaed192'
+i18n_source: 'd5dbeaccc06b'
 ---
 
 O Kiro se baseia no desenvolvimento orientado por especificações. Um desenvolvedor descreve um recurso, e o Kiro cria um documento de requisitos, um design técnico e uma lista de tarefas. O desenvolvedor revisa e edita esses materiais, e então o agente executa as tarefas, escrevendo código e testes. A proposta é manter o agente alinhado à intenção em trabalhos maiores, em vez de improvisar com base em um chat.

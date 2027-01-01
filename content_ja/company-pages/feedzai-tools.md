@@ -4,5 +4,4 @@ name: 'Feedzai'
 company: 'feedzai'
 list_kind: 'tools'
 url: '/ja/companies/feedzai/tools/'
-i18n_source: '51202dfdf85d'
 ---

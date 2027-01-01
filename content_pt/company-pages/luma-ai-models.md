@@ -4,5 +4,4 @@ name: 'Luma AI'
 company: 'luma-ai'
 list_kind: 'models'
 url: '/pt/companies/luma-ai/models/'
-i18n_source: 'a208368b1ed4'
 ---

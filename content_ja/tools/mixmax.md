@@ -19,9 +19,10 @@ alternatives:
   - spark-mail
   - lemlist
   - outreach
+  - fyxer-ai
 date: '2025-09-21'
 tags: [email, productivity, writing, communication, inbox, email_management, drafting, scheduling, follow_up, collaboration, customizable, templates]
-i18n_source: 'fb31b27388cf'
+i18n_source: '51e2e0afc52d'
 ---
 
 Mixmaxは、Gmailを営業のワークスペースに変えます。開封、クリック、返信を追跡し、メッセージの予約送信ができ、カレンダーのツールで受信者がメールから会議を予約できます。テンプレートとスニペットで繰り返しの文章作成が速くなり、投票、アンケート、ドキュメントも埋め込めます。受信トレイを中心に仕事をする営業、採用、カスタマーサクセスのチームが使っています。

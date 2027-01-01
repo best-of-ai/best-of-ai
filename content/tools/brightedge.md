@@ -17,6 +17,7 @@ alternatives:
   - moz-ai
   - clearscope
   - seojuice
+  - profound
 date: '2026-11-05'
 tags: [seo, marketing, analytics, ranking, optimization, keywords, content_seo, backlinks, serp]
 ---

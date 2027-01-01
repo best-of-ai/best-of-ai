@@ -40,6 +40,7 @@ specific_tools:
   - moonvalley
   - higgsfield
   - kaiber
+  - meta-muse-video
 general_tools:
   - midjourney
   - flux

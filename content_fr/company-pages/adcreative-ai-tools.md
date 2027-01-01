@@ -4,5 +4,4 @@ name: 'AdCreative.ai'
 company: 'adcreative-ai'
 list_kind: 'tools'
 url: '/fr/companies/adcreative-ai/tools/'
-i18n_source: '4b6aeb99e291'
 ---

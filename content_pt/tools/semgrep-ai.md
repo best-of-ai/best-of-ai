@@ -18,9 +18,11 @@ alternatives:
   - codacy
   - codiga
   - coderabbit
+  - socket-security
+  - aikido-security
 date: '2025-09-21'
 tags: [developer_tools, code_generation, infrastructure, deployment, development, devops, ci_cd, cloud, api, open_source, customizable, secure]
-i18n_source: '1ad08c36251f'
+i18n_source: '5fb13651e359'
 ---
 
 Semgrep verifica padrões no código. As regras se parecem com o código que analisam, tornando-as mais fáceis de escrever que as consultas de analisadores tradicionais. Equipes usam regras comunitárias para vulnerabilidades comuns e criam regras personalizadas para seus próprios padrões, executando análises em pipelines de integração contínua e nas máquinas dos desenvolvedores.

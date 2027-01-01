@@ -4,5 +4,4 @@ name: 'Tripadvisor'
 company: 'tripadvisor'
 list_kind: 'tools'
 url: '/pt/companies/tripadvisor/tools/'
-i18n_source: 'ad38fb77180c'
 ---

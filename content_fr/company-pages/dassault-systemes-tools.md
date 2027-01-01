@@ -4,5 +4,4 @@ name: 'Dassault Systèmes'
 company: 'dassault-systemes'
 list_kind: 'tools'
 url: '/fr/companies/dassault-systemes/tools/'
-i18n_source: '2f48ee2cbf8f'
 ---

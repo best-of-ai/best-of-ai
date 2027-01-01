@@ -22,9 +22,11 @@ alternatives:
   - devin
   - opencode
   - google-jules
+  - crush
+  - qwen-code
 date: '2026-08-31'
 tags: [code_generation, developer_tools, productivity, coding, programming, autocomplete, debugging, refactoring, ide, model_based, extensible]
-i18n_source: 'bb5f5002d484'
+i18n_source: '2692d2d09148'
 ---
 
 Codexはソフトウェアエンジニアリングのエージェントとして働きます。開発者がバグの修正や機能の追加といった作業を説明すると、Codexはコードを調べ、計画を立て、ファイルを編集し、テストやlinterを実行して結果を確かめます。何をどう変えたかの要約を返します。

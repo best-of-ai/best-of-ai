@@ -20,9 +20,10 @@ alternatives:
   - perplexity
   - microsoft-copilot
   - grok
+  - librechat
 date: '2025-09-21'
 tags: [chatbot, text_generation, ai_assistant, conversational, nlp, dialogue, llm, general_ai, question_answering, free_tier, customizable, model_based]
-i18n_source: '1f69f4c63b0d'
+i18n_source: '8b8123918649'
 ---
 
 Le Chat est la réponse de Mistral à ChatGPT et Claude. L'entreprise française a conçu l'app pour un usage général : répondre aux questions, écrire et réviser, résumer des documents, analyser des images, générer des images et exécuter du code. Des modes de réponse rapides le rendent vif pour les questions du quotidien, et un canvas permet de travailler sur des documents et du code à côté du chat.

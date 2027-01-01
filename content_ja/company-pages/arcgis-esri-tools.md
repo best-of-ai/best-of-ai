@@ -4,5 +4,4 @@ name: 'Esri'
 company: 'arcgis-esri'
 list_kind: 'tools'
 url: '/ja/companies/arcgis-esri/tools/'
-i18n_source: '45bb89ad23d7'
 ---

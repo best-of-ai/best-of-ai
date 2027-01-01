@@ -29,6 +29,8 @@ specific_tools:
   - linear
   - fireflies-ai
   - reclaim-ai
+  - granola
+  - circleback
 general_tools:
   - chatgpt
   - claude

@@ -20,6 +20,8 @@ alternatives:
 - lm-studio
 - typingmind
 - gemini-notebook
+- librechat
+- ragflow
 date: '2025-09-21'
 tags:
 - knowledge_base
@@ -34,7 +36,7 @@ tags:
 - open_source
 - cloud_based
 - model_based
-i18n_source: '1a6a1f84bbc7'
+i18n_source: '0a9a6026169e'
 ---
 O AnythingLLM oferece um espaço privado para conversar com seus arquivos. Você adiciona documentos, páginas da web ou outros conteúdos a um workspace, e o aplicativo os indexa em um banco de dados vetorial. Quando você faz uma pergunta, ele recupera trechos relevantes e os envia a um modelo de linguagem, que responde com referências.
 

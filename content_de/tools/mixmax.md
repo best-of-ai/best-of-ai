@@ -20,6 +20,7 @@ alternatives:
 - spark-mail
 - lemlist
 - outreach
+- fyxer-ai
 date: '2025-09-21'
 tags:
 - email
@@ -34,7 +35,7 @@ tags:
 - collaboration
 - customizable
 - templates
-i18n_source: 'fb31b27388cf'
+i18n_source: '51e2e0afc52d'
 ---
 
 Mixmax macht Gmail zum Vertriebsarbeitsplatz. Das Tool erfasst Öffnungen, Klicks und Antworten, ermöglicht den zeitversetzten Versand und ergänzt einen Kalender, über den Empfänger:innen direkt aus der E-Mail Termine buchen. Vorlagen und Textbausteine beschleunigen wiederkehrende Aufgaben. Umfragen und Dokumente lassen sich einbetten. Vertriebs-, Recruiting- und Customer-Success-Teams nutzen Mixmax, wenn sie hauptsächlich im Posteingang arbeiten.

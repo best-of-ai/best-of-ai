@@ -19,9 +19,11 @@ alternatives:
   - opencode
   - cline
   - cursor
+  - crush
+  - qwen-code
 date: '2026-11-05'
 tags: [code_generation, developer_tools, productivity, coding, programming, autocomplete, debugging, refactoring, ide, open_source, free_tier, model_based]
-i18n_source: '50f73cca0830'
+i18n_source: 'a9568938398c'
 ---
 Gemini CLI amène Gemini dans le terminal comme agent de programmation et d'automatisation. Dans un répertoire de projet, tu décris une tâche en langage courant, comme expliquer une base de code, corriger un test qui échoue ou construire une fonction, et l'agent lit les fichiers, propose des changements, lance des commandes shell et itère. Il peut chercher sur le web, utiliser un fichier de contexte pour apprendre les conventions du projet, et travailler avec de longs contextes grâce à la grande fenêtre de contexte de Gemini.
 

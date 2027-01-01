@@ -4,5 +4,4 @@ name: 'Samsung'
 company: 'samsung'
 list_kind: 'hardware'
 url: '/de/companies/samsung/hardware/'
-i18n_source: '225bfd437013'
 ---

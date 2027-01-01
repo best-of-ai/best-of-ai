@@ -4,5 +4,4 @@ name: 'Agiloft'
 company: 'agiloft'
 list_kind: 'tools'
 url: '/de/companies/agiloft/tools/'
-i18n_source: '5238618c8b8c'
 ---

@@ -4,5 +4,4 @@ name: 'Embark Veterinary'
 company: 'embark-veterinary'
 list_kind: 'tools'
 url: '/fr/companies/embark-veterinary/tools/'
-i18n_source: '7f67aba49b2a'
 ---

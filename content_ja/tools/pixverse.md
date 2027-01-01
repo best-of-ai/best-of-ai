@@ -5,6 +5,7 @@ subtitle: '高品質な動画制作のためのAIプラットフォーム'
 slug: 'pixverse'
 description: 'PixVerseは、テキストのプロンプトと画像から、動画、キャラクターアニメーション、クリエイティブなコンテンツを生成するAI動画プラットフォームです。クリエイターや映像制作者が、アイデアの検討や短いクリップの制作に使っています。'
 website: 'https://pixverse.ai'
+company: pixverse
 category: 'video-generator'
 category_name: '動画生成'
 price: 'Freemium'
@@ -21,7 +22,7 @@ alternatives:
   - seedance-io
 date: '2025-01-01'
 tags: [video_generation, creative, text_to_video, animation, production, ai_video, generative, short_form, clips, collaboration, image_based]
-i18n_source: '38d9eabe8bbc'
+i18n_source: '0d6ce8f194e7'
 ---
 
 PixVerseは、プロンプトや画像を動画にします。シーンを言葉で説明するか画像をアップロードし、スタイルを選ぶと、クリップができあがります。テンプレートとエフェクトがSNS向けコンテンツを支え、キャラクターの一貫性やリップシンクといった機能がストーリーづくりを助けます。

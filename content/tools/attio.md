@@ -21,6 +21,7 @@ alternatives:
   - copper
   - salesforce
   - altercontacts
+  - day-ai
 date: '2025-06-15'
 tags: [crm, sales, business, customers, relationships, pipeline, contacts, deals, customer_data, collaboration, customizable, analytics]
 ---

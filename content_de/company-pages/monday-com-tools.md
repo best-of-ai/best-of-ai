@@ -4,5 +4,4 @@ name: 'monday.com'
 company: 'monday-com'
 list_kind: 'tools'
 url: '/de/companies/monday-com/tools/'
-i18n_source: '923b331a1593'
 ---

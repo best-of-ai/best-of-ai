@@ -28,6 +28,8 @@ specific_tools:
   - alli-ai
   - google-analytics
   - peec-ai
+  - profound
+  - otterly-ai
 general_tools:
   - chatgpt
   - claude

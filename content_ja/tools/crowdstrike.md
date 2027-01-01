@@ -17,9 +17,10 @@ alternatives:
   - darktrace
   - vectra-ai
   - wiz
+  - socket-security
 date: '2025-10-01'
 tags: [collaboration, cloud_based, secure, ai_powered, intelligent, platform, tool, service]
-i18n_source: '2d8fd760413a'
+i18n_source: 'da7e68726105'
 ---
 
 CrowdStrikeの中核製品は、クラウド型のエンドポイントセキュリティプラットフォームであるFalconです。ノートPC、サーバー、クラウドのワークロード上の小さなエージェントが、行動データをCrowdStrikeのクラウドへ送ります。そこで機械学習と脅威インテリジェンスが、ランサムウェアやhands-on-keyboard攻撃のような悪意のある活動を探します。分析はクラウドで行われるため、エージェントは軽く、更新も速いです。同社の検知と対応のモデルはEDRおよびXDRとして知られ、大企業や政府で広く使われています。

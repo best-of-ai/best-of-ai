@@ -21,6 +21,7 @@ alternatives:
   - instabase
   - amazon-textract
   - google-document-ai
+  - docling
 date: '2025-06-15'
 tags: [document_ai, pdf, productivity, extraction, documents, ocr, summarization, document_processing, parsing, api_available, collaboration]
 ---

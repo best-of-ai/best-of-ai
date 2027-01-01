@@ -20,6 +20,10 @@ alternatives:
   - langchain
   - llamaindex
   - zots
+  - openai-agents-sdk
+  - google-adk
+  - strands-agents
+  - semantic-kernel
 date: '2025-09-21'
 tags: [ai_agent, automation, autonomous, ai_assistants, agents, multi_agent, task_automation, orchestration, agentic, open_source, enterprise, community_driven]
 ---

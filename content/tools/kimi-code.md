@@ -19,6 +19,7 @@ alternatives:
   - opencode
   - aider
   - cursor
+  - qwen-code
 date: '2026-10-23'
 tags: [code_generation, developer_tools, coding, programming, debugging, refactoring, terminal, cli, agentic, open_source]
 ---

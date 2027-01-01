@@ -21,9 +21,10 @@ alternatives:
   - stack-ai
   - relevance-ai
   - langchain
+  - ragflow
 date: '2025-09-21'
 tags: [ai_agent, automation, autonomous, ai_assistants, agents, multi_agent, task_automation, orchestration, agentic, open_source, api_available, collaboration]
-i18n_source: '83af699c41c7'
+i18n_source: '8115892d174b'
 ---
 
 A Dify oferece às equipes uma maneira visual de criar aplicações de IA sem desenvolver tudo do zero. No editor de fluxos de trabalho, você conecta blocos de modelos, prompts, recuperação de conhecimento, código, condições e chamadas de ferramentas para criar chatbots, agentes e automações. Pipelines de conhecimento importam documentos, dividem e indexam o conteúdo e permitem que a aplicação responda a perguntas com base nos próprios dados. É possível testar e depurar cada execução e depois publicar a aplicação como interface web ou API.

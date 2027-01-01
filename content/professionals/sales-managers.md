@@ -28,6 +28,7 @@ specific_tools:
   - attio
   - fireflies-ai
   - avoma
+  - day-ai
 general_tools:
   - chatgpt
   - claude

@@ -20,6 +20,9 @@ alternatives:
 - amazon-bedrock
 - databricks
 - together-ai
+- unsloth
+- axolotl
+- llama-factory
 date: '2025-09-21'
 tags:
 - developer_tools
@@ -34,7 +37,7 @@ tags:
 - enterprise
 - integrations
 - cloud_based
-i18n_source: '889c70a4ac99'
+i18n_source: '955474deceab'
 ---
 
 Kunden von Google Cloud entwickeln ihre KI-Anwendungen mit Vertex AI. Im Zentrum steht Model Garden, ein Katalog mit Googles Modellen Gemini, Imagen und Veo, offenen Modellen wie Llama und Gemma sowie Modellen von Partnern wie Anthropic. Du kannst ein Modell über eine API aufrufen, im Studio testen und anschließend mit den Sicherheits-, Netzwerk- und Compliance-Kontrollen von Google Cloud bereitstellen. Die Daten bleiben unter der Kontrolle des Kunden. Das ist für regulierte Branchen wichtig.

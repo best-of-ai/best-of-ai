@@ -30,6 +30,8 @@ specific_tools:
   - crunchbase-ai
   - stripe
   - shopify
+  - emergent
+  - rork
 general_tools:
   - chatgpt
   - claude

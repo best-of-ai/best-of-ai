@@ -25,6 +25,7 @@ specific_tools:
   - claude-design
   - figma-weave
   - recraft
+  - meta-muse-video
 general_tools:
   - chatgpt
   - claude
@@ -32,5 +33,5 @@ general_tools:
   - figma
   - adobe-express
   - gamma
-i18n_source: '3137ad7b74a5'
+i18n_source: 'bca836d40d95'
 ---

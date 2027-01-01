@@ -4,5 +4,4 @@ name: 'Casetext'
 company: 'casetext'
 list_kind: 'tools'
 url: '/de/companies/casetext/tools/'
-i18n_source: '5852647fa64c'
 ---

@@ -22,9 +22,11 @@ alternatives:
   - figma-make
   - pwr
   - 21st
+  - emergent
+  - rork
 date: '2025-01-01'
 tags: [code_generation, developer_tools, productivity, coding, programming, autocomplete, debugging, refactoring, ide, collaboration]
-i18n_source: '42676b084ad1'
+i18n_source: 'e605a2e58f56'
 ---
 
 Bolt.newは会話を、動くアプリに変えます。予約サイト、ダッシュボード、小さなSaaSの試作など、欲しいものを入力すると、Boltがコードを書き、依存関係を入れ、ブラウザのライブプレビューで結果を動かします。変更を頼み続けると、その場でプロジェクトを直します。基盤はStackBlitzのブラウザ上の開発環境なので、パソコンに何かを入れる必要はありません。

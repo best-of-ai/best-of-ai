@@ -19,6 +19,8 @@ specific_tools:
   - graphite
   - gemini-cli
   - codex
+  - goose
+  - model-context-protocol
 general_tools:
   - chatgpt
   - claude

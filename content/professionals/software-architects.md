@@ -24,6 +24,7 @@ specific_tools:
   - sourcegraph-cody
   - augment-code
   - creately
+  - model-context-protocol
 general_tools:
   - chatgpt
   - claude

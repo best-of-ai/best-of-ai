@@ -17,9 +17,10 @@ alternatives:
   - posthog-ai
   - hotjar-ai
   - glassbox
+  - statsig
 date: '2026-11-05'
 tags: [data_analysis, analytics, business, insights, visualization, data_science, reporting, dashboards, sql, collaboration]
-i18n_source: '693e1faab394'
+i18n_source: 'a54b35a49e0c'
 ---
 Heap aborde l'analytique par la capture automatique. Une fois son snippet sur un site ou une app, il enregistre les interactions utilisateur sans que les développeurs ajoutent du code de tracking pour chaque événement. Les product managers peuvent ensuite définir ce qui compte comme une inscription ou un achat plus tard et regarder en arrière les données historiques, ce qui évite les trous qui viennent d'avoir oublié d'instrumenter quelque chose.
 

@@ -17,9 +17,10 @@ alternatives:
   - glide
   - flutterflow
   - appsheet
+  - rork
 date: '2026-11-05'
 tags: [no_code, app_builder, developer_tools, app_development, lowcode, rapid_prototyping, mobile_apps, web_apps, deployment, mobile_app]
-i18n_source: '614320399c19'
+i18n_source: '402aa44cfaaf'
 ---
 
 Thunkableでは、コードを書かずにモバイルアプリを作れます。デザイナーで、ボタン、リスト、地図などの部品を画面に置き、Scratchに似たビジュアルのブロックエディタでロジックを決めます。スマートフォンのライブテストアプリには変更がその場で反映されるので、学ぶのが速く進みます。

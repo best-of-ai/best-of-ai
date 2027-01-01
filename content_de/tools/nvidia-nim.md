@@ -16,6 +16,9 @@ alternatives:
 - fireworks-ai
 - deepinfra
 - openrouter
+- vllm
+- sglang
+- tensorrt-llm
 category_name: Entwicklertools
 price: Freemium
 featured: false
@@ -33,7 +36,7 @@ tags:
 - api
 - cloud_based
 - model_based
-i18n_source: 'fda6b980e5e2'
+i18n_source: '824e804ec2d5'
 ---
 
 NIM steht für NVIDIA Inference Microservices und bündelt ein Modell für die einfache Bereitstellung. Jeder Microservice enthält das Modell, optimierte Inferenz-Engines wie TensorRT-LLM und standardisierte APIs in einem Container. Teams können ihn in einer Cloud, einem Rechenzentrum oder auf einer Workstation mit NVIDIA-GPUs ausführen und erhalten abgestimmte Leistung.

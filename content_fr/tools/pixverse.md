@@ -5,6 +5,7 @@ subtitle: "Plateforme avec IA pour une création vidéo de bonne qualité"
 slug: 'pixverse'
 description: "PixVerse est une plateforme vidéo avec IA qui génère des vidéos, des animations de personnages et du contenu créatif à partir de prompts textuels et d'images. Créateurs et cinéastes s'en servent pour explorer des idées et produire de courts clips."
 website: 'https://pixverse.ai'
+company: pixverse
 category: 'video-generator'
 category_name: "Générateurs vidéo"
 price: 'Freemium'
@@ -21,7 +22,7 @@ alternatives:
   - seedance-io
 date: '2025-01-01'
 tags: [video_generation, creative, text_to_video, animation, production, ai_video, generative, short_form, clips, collaboration, image_based]
-i18n_source: '38d9eabe8bbc'
+i18n_source: '0d6ce8f194e7'
 ---
 
 PixVerse transforme des prompts et des images en vidéo. On décrit une scène ou on importe une image, on choisit un style, et on reçoit un clip. Des modèles et des effets servent le contenu social, et des fonctions comme la cohérence des personnages et la synchronisation labiale aident à raconter.

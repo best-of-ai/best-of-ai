@@ -26,9 +26,11 @@ specific_tools:
   - notion-ai
   - coda-ai
   - gitbook
+  - docling
+  - ragflow
 general_tools:
   - chatgpt
   - claude
   - gemini-notebook
-i18n_source: '8501420dda85'
+i18n_source: '93c09bc348b1'
 ---

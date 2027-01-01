@@ -17,6 +17,8 @@ alternatives:
   - lm-studio
   - typingmind
   - gemini-notebook
+  - librechat
+  - ragflow
 date: '2025-09-21'
 tags: [knowledge_base, productivity, note_taking, organization, information, second_brain, wiki, search, retrieval, open_source, cloud_based, model_based]
 ---

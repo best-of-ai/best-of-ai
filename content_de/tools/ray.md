@@ -16,6 +16,9 @@ alternatives:
 - modal-ai
 - databricks
 - prefect
+- vllm
+- sglang
+- tensorrt-llm
 date: '2025-06-15'
 tags:
 - developer_tools
@@ -30,7 +33,7 @@ tags:
 - open_source
 - training
 - model_based
-i18n_source: '63e0fca7c6cf'
+i18n_source: '16d1ad10c4e5'
 ---
 
 Ray erleichtert die Ausführung von Python-Code auf vielen Rechnern. Entwickler:innen versehen Funktionen mit einfachen Dekoratoren, damit sie zu verteilten Aufgaben werden; Ray verteilt diese anschließend über einen Cluster. Auf diesem Kern bauen Bibliotheken für Datenverarbeitung, Training, Optimierung und Modellbereitstellung auf.

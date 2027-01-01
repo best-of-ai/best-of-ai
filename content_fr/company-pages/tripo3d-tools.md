@@ -4,5 +4,4 @@ name: 'Tripo3D'
 company: 'tripo3d'
 list_kind: 'tools'
 url: '/fr/companies/tripo3d/tools/'
-i18n_source: '764b498297d4'
 ---

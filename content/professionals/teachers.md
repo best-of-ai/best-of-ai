@@ -28,6 +28,7 @@ specific_tools:
   - copyleaks-ai
   - gradescope
   - goalbook
+  - napkin-ai
 general_tools:
   - chatgpt
   - claude

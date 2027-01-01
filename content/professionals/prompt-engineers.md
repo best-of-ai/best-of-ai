@@ -29,6 +29,10 @@ specific_tools:
   - portkey
   - agentops
   - wandb-weave
+  - dspy
+  - pydantic-ai
+  - openai-agents-sdk
+  - model-context-protocol
 general_tools:
   - chatgpt
   - claude

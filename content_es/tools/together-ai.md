@@ -21,9 +21,13 @@ alternatives:
   - openrouter
   - cerebras
   - vertex-ai
+  - sglang
+  - unsloth
+  - axolotl
+  - llama-factory
 date: '2025-09-21'
 tags: [developer_tools, code_generation, infrastructure, deployment, development, devops, ci_cd, cloud, api, open_source, api_available, cloud_based]
-i18n_source: 'e87f0d8a262e'
+i18n_source: '41a2cefeb89d'
 ---
 
 Together AI se centra en los modelos abiertos. Los desarrolladores llaman a modelos populares de pesos abiertos para texto, código, imágenes y más a través de una API compatible con OpenAI, y la pila de inferencia optimizada de la plataforma ofrece velocidad y precios competitivos. Incluye endpoints serverless para un uso rápido, endpoints dedicados para cargas constantes y procesamiento por lotes para reducir el coste.

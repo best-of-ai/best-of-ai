@@ -21,9 +21,10 @@ alternatives:
   - microsoft-copilot
   - mistral-le-chat
   - meta-ai
+  - doubao
 date: '2025-09-21'
 tags: [chatbot, text_generation, ai_assistant, conversational, nlp, dialogue, llm, general_ai, question_answering, image_based]
-i18n_source: 'b0e34cd59ba5'
+i18n_source: '1ae374b99ec6'
 ---
 
 ChatGPT é uma interface de conversa para os modelos de linguagem da OpenAI. Você digita ou fala um pedido e recebe uma resposta em linguagem natural, seja para redigir um e-mail, explicar um conceito, depurar uma função ou resumir um PDF longo. Pode receber imagens e arquivos e gerar imagens. Para muitas pessoas, foi a primeira ferramenta de IA que usaram, e essa familiaridade é uma das principais razões para continuar sendo a referência padrão na comparação com outros assistentes.

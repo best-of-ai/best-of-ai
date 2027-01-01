@@ -1,0 +1,38 @@
+---
+title: 'AI for Data Architects'
+slug: 'data-architects'
+name: 'Data Architects'
+subtitle: 'AI tools for architects who design data platforms, warehouses and governance'
+description: 'AI tools for data architects covering warehouses, lakehouses, pipelines, vector stores and data catalogs. They help you design platforms that scale, stay documented and are ready for analytics and AI workloads.'
+icon: '🏛️'
+sort_order: 0
+categories:
+  - 'data'
+  - 'devtools'
+  - 'database-tools'
+  - 'knowledge-management'
+specific_tools:
+  - 'snowflake'
+  - 'databricks'
+  - 'bigquery'
+  - 'dbt-cloud'
+  - 'fivetran-ai'
+  - 'airbyte-ai'
+  - 'matillion'
+  - 'apache-airflow'
+  - 'mongodb-atlas'
+  - 'neon'
+  - 'pinecone'
+  - 'weaviate'
+  - 'qdrant'
+  - 'lancedb'
+  - 'milvus'
+  - 'alation'
+  - 'unstructured'
+general_tools:
+  - 'chatgpt'
+  - 'claude'
+  - 'github-copilot'
+  - 'cursor'
+  - 'perplexity'
+---

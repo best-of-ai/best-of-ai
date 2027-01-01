@@ -21,9 +21,12 @@ alternatives:
   - cline
   - opencode
   - windsurf
+  - crush
+  - goose
+  - qwen-code
 date: '2025-09-21'
 tags: [code_generation, developer_tools, productivity, coding, programming, autocomplete, debugging, refactoring, ide, extensible]
-i18n_source: '012aa47ad99b'
+i18n_source: '89b6289c8c04'
 ---
 
 Claude Codeは、エディタの中で候補を出す仕組みではなく、実際のプロジェクトの上で動くエージェントです。ターミナルからリポジトリの中で起動し、失敗しているテストの修正、エンドポイントの追加、依存関係の更新といったタスクを説明します。関係するファイルを読み、計画を立て、プロジェクト全体にわたってコードを編集し、テストやほかのコマンドを実行し、エラーを見ながらやり直します。リスクがあり得る操作は許可を求め、コミットの前に、差分として、またはgitを通して変更を確認できます。

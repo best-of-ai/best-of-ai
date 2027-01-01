@@ -18,9 +18,12 @@ alternatives:
   - amazon-bedrock
   - databricks
   - together-ai
+  - unsloth
+  - axolotl
+  - llama-factory
 date: '2025-09-21'
 tags: [developer_tools, code_generation, infrastructure, deployment, development, devops, ci_cd, cloud, api, enterprise, integrations, cloud_based]
-i18n_source: '889c70a4ac99'
+i18n_source: '955474deceab'
 ---
 
 Vertex AI é onde clientes do Google Cloud criam soluções com IA. No centro da plataforma está o Model Garden, um catálogo que inclui os modelos Gemini, Imagen e Veo do Google, modelos abertos como Llama e Gemma e modelos de parceiros como Anthropic. É possível chamar um modelo por API, testá-lo em um estúdio e implantá-lo com os controles de segurança, rede e conformidade do Google Cloud. Os dados permanecem sob a governança do cliente, algo importante para setores regulados.

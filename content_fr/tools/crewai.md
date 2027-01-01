@@ -23,9 +23,13 @@ alternatives:
   - mastra
   - switch-ai
   - zots
+  - openai-agents-sdk
+  - google-adk
+  - strands-agents
+  - pydantic-ai
 date: '2025-09-21'
 tags: [ai_agent, automation, autonomous, ai_assistants, agents, multi_agent, task_automation, orchestration, agentic, open_source, community_driven]
-i18n_source: '8f6765d4c684'
+i18n_source: '7ec75941f8ec'
 ---
 
 CrewAI utilise la métaphore d'une équipe. Tu crées des agents avec des rôles précis, comme chercheur, rédacteur et relecteur, tu donnes à chacun un objectif et un jeu d'outils, et tu assignes des tâches. Les agents travaillent en séquence ou en parallèle, se passent les résultats, et un manager peut les coordonner. Cette structure convient aux tâches qui se découpent naturellement en étapes traitées par différents spécialistes, comme des rapports d'étude de marché ou des pipelines de contenu.

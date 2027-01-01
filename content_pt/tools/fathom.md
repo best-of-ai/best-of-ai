@@ -26,6 +26,8 @@ alternatives:
 - zoom-ai
 - pauta
 - bluedot-notetaker
+- granola
+- circleback
 date: '2025-09-21'
 tags:
 - meeting
@@ -38,7 +40,7 @@ tags:
 - video_calls
 - recap
 - fast
-i18n_source: '5f27bf243d51'
+i18n_source: '66801baac32a'
 ---
 
 O Fathom é conhecido por oferecer anotações de reuniões gratuitamente. Ele participa de chamadas do Zoom, Google Meet ou Microsoft Teams, grava-as e cria uma transcrição em tempo real. Você pode destacar momentos importantes durante a chamada com um clique e, poucos segundos após o término da reunião, recebe um resumo com decisões, itens de ação e pontos principais para compartilhar. O plano gratuito inclui gravações e transcrições ilimitadas, o que o diferencia de concorrentes que limitam o uso gratuito.

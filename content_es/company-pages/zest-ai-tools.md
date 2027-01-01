@@ -4,5 +4,4 @@ name: 'Zest AI'
 company: 'zest-ai'
 list_kind: 'tools'
 url: '/es/companies/zest-ai/tools/'
-i18n_source: 'd2c9d7046678'
 ---

@@ -20,9 +20,10 @@ alternatives:
   - prezi
   - gamma
   - pitch
+  - napkin-ai
 date: '2025-09-21'
 tags: [presentation, productivity, design, slides, communication, pitch_deck, storytelling, visual, templates, collaboration, image_based]
-i18n_source: 'b9fdb3541559'
+i18n_source: 'fbb4f1713756'
 ---
 
 Visme s'adresse aux gens qui doivent présenter de l'information visuellement sans compétences en design. Il propose un éditeur en glisser-déposer avec des milliers de modèles pour présentations, infographies, rapports, graphiques, posts de réseaux sociaux et documents. Des widgets de données créent des graphiques à partir de tableurs, et des éléments interactifs comme des liens et des animations peuvent être ajoutés. Les kits de marque gardent couleurs, polices et logos cohérents dans une équipe.

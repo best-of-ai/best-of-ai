@@ -22,6 +22,8 @@ alternatives:
 - deepscribe
 - nuance-dax
 - ambience-healthcare
+- scribblevet
+- scribenote
 date: '2026-02-10'
 tags:
 - healthcare
@@ -34,7 +36,7 @@ tags:
 - ehr
 - telemedicine
 - templates
-i18n_source: '3ebf1e1df412'
+i18n_source: '308f483a4b07'
 ---
 
 O Heidi é um escriba de IA para profissionais de saúde. Durante uma consulta, com o consentimento do paciente, grava e transcreve a conversa e depois gera uma anotação no formato preferido pelo profissional, como SOAP ou um modelo específico da especialidade. O profissional revisa e edita a anotação antes de salvá-la no prontuário.

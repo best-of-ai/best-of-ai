@@ -1,0 +1,35 @@
+---
+title: 'AI for Storyboard Artists'
+slug: 'storyboard-artists'
+name: 'Storyboard Artists'
+subtitle: 'AI tools for artists who plan shots and sequences for film, animation and advertising'
+description: 'AI tools for storyboard artists covering shot planning, frame generation, animatics and pitch materials. They help you visualize a sequence quickly and test camera and pacing ideas, with the visual storytelling staying with you.'
+icon: '🎞️'
+sort_order: 0
+categories:
+  - 'video-generator'
+  - 'image-generation'
+  - 'graphic-design'
+  - 'video-editor'
+specific_tools:
+  - 'studiobinder'
+  - 'midjourney'
+  - 'leonardo-ai'
+  - 'runway'
+  - 'luma-dream-machine'
+  - 'kling-ai'
+  - 'veo-3'
+  - 'pika-labs'
+  - 'wan-video'
+  - 'kaiber'
+  - 'krea-ai'
+  - 'procreate'
+  - 'clip-studio-paint'
+  - 'higgsfield'
+general_tools:
+  - 'chatgpt'
+  - 'claude'
+  - 'gemini'
+  - 'perplexity'
+  - 'canva'
+---

@@ -30,11 +30,17 @@ specific_tools:
 - maze-ai
 - miro-ai
 - gamma
+- granola
+- circleback
+- napkin-ai
+- emergent
+- rork
+- statsig
 general_tools:
 - chatgpt
 - claude
 - perplexity
 - notion-ai
 - obsidian
-i18n_source: 'f694900ca005'
+i18n_source: '1cb3144cc399'
 ---

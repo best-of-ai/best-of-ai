@@ -21,6 +21,7 @@ alternatives:
   - microsoft-copilot
   - mistral-le-chat
   - meta-ai
+  - doubao
 date: '2025-09-21'
 tags: [chatbot, text_generation, ai_assistant, conversational, nlp, dialogue, llm, general_ai, question_answering, image_based]
 ---

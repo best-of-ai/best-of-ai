@@ -41,6 +41,8 @@ specific_tools:
 - trinka
 - scribbr-ai
 - overleaf
+- plaud
+- docling
 general_tools:
 - chatgpt
 - claude
@@ -52,5 +54,5 @@ general_tools:
 - obsidian
 - gemini
 - deepl
-i18n_source: '22033f23d330'
+i18n_source: 'b887d2ee1efb'
 ---

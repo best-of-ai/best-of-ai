@@ -27,6 +27,12 @@ specific_tools:
   - maze-ai
   - miro-ai
   - gamma
+  - granola
+  - circleback
+  - napkin-ai
+  - emergent
+  - rork
+  - statsig
 general_tools:
   - chatgpt
   - claude

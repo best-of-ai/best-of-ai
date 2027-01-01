@@ -21,9 +21,14 @@ alternatives:
   - flowise
   - smolagents
   - mastra
+  - pydantic-ai
+  - vercel-ai-sdk
+  - semantic-kernel
+  - dspy
+  - model-context-protocol
 date: '2025-09-21'
 tags: [ai_agent, automation, autonomous, ai_assistants, agents, multi_agent, task_automation, orchestration, agentic, open_source, nlp, model_based]
-i18n_source: '34578ff30a12'
+i18n_source: '4a2758e8326e'
 ---
 LangChain a donné aux développeurs une boîte à outils commune quand les modèles de langage sont devenus disponibles via des API. Il fournit des briques pour les parties habituelles d'une application d'IA : appeler un modèle, formater des prompts, analyser les sorties, se connecter à des outils et à des sources de données, et garder la mémoire d'une conversation. Comme il prend en charge de nombreux fournisseurs de modèles et de bases vectorielles derrière des interfaces cohérentes, on peut en remplacer un par un autre avec peu de changement de code. Des versions Python et JavaScript existent.
 

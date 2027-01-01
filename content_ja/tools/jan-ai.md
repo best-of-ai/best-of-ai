@@ -17,9 +17,11 @@ alternatives:
   - open-webui
   - anything-llm
   - gpt4all
+  - llama-cpp
+  - mlx
 date: '2025-09-21'
 tags: [developer_tools, code_generation, infrastructure, deployment, development, devops, ci_cd, cloud, api, open_source, api_available, cloud_based]
-i18n_source: '563bc2c02c14'
+i18n_source: 'd1873647b153'
 ---
 
 Janを使うと、データをどこにも送らずに言語モデルを使えます。アプリをインストールしたら、モデルハブを見て、LlamaやMistral、Qwenといったモデルを手持ちのハードウェアで扱えるサイズでダウンロードし、オフラインでチャットします。すべてが自分のマシン上で動くので、プライバシーを気にする人やインターネットなしで作業する人に向いていて、使うたびの料金もかかりません。

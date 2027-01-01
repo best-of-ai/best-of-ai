@@ -30,6 +30,7 @@ alternatives:
 - kling-45
 - wandvideo
 - seedance-film
+- meta-muse-video
 date: '2025-01-01'
 tags:
 - video_generation
@@ -42,7 +43,7 @@ tags:
 - short_form
 - clips
 - image_based
-i18n_source: '14cdc85c0696'
+i18n_source: '4a74367a1152'
 ---
 
 Kling ist das KI-Videoprodukt von Kuaishou, dem chinesischen Unternehmen für Kurzvideos hinter der Kwai-App. Die Modelle erstellen Clips aus einer Textbeschreibung oder einem Startbild. Sie gelten als besonders gut bei natürlichen Bewegungen, realistischer Physik sowie Gesichtern und Körpern, die während einer Szene konsistent bleiben. Bei der Einführung war Kling einer der stärksten Konkurrenten westlicher Videotools und ist trotz des schnellen Wandels weiterhin in der Spitzengruppe.

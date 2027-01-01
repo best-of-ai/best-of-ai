@@ -4,5 +4,4 @@ name: 'Meta AI'
 company: 'meta-ai'
 list_kind: 'tools'
 url: '/fr/companies/meta-ai/tools/'
-i18n_source: '3df356a6eeff'
 ---

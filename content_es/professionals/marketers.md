@@ -33,6 +33,8 @@ specific_tools:
   - buzzsumo
   - optimizely
   - apollo
+  - napkin-ai
+  - profound
 general_tools:
   - chatgpt
   - claude
@@ -40,5 +42,5 @@ general_tools:
   - notion-ai
   - zapier
   - grammarly
-i18n_source: '88fb4c8f777f'
+i18n_source: '6fe97a6012e1'
 ---

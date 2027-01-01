@@ -4,6 +4,7 @@ name: 'Smartling'
 slug: 'smartling'
 description: 'Smartlingは、ニューラル機械翻訳と人によるレビューのワークフローを組み合わせた、デジタルコンテンツ向けの翻訳管理プラットフォームです。マーケティングやプロダクトのチームが多言語で公開するために使います。'
 website: 'https://smartling.com'
+company: smartling
 logo_url: ''
 category: 'translator'
 category_name: '翻訳'
@@ -21,7 +22,7 @@ alternatives:
   - systran
 date: '2026-06-15'
 tags: [translation, language, multilingual, communication, localization, globalization, language_ai, interpretation, text, collaboration, integrations, machine_learning]
-i18n_source: 'a9c053e892fe'
+i18n_source: '14aa1623eef0'
 ---
 
 Smartlingはコンテンツ管理のシステムと翻訳者をつなぎます。ウェブサイト、アプリ、文書が連携を通じて流れ込み、Smartlingが翻訳メモリと機械翻訳を適用します。そのうえで、品質が特に求められる部分を人間の翻訳者に回します。翻訳は元のシステムに戻ります。

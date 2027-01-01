@@ -38,6 +38,9 @@ specific_tools:
 - voluum
 - optmyzr
 - peec-ai
+- profound
+- unify-gtm
+- statsig
 general_tools:
 - chatgpt
 - claude
@@ -45,5 +48,5 @@ general_tools:
 - canva
 - zapier
 - jasper
-i18n_source: '400b4603a2f2'
+i18n_source: '17d717147da7'
 ---

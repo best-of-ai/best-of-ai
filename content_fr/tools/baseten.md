@@ -20,9 +20,12 @@ alternatives:
   - runpod-ai
   - bentoml
   - deepinfra
+  - vllm
+  - sglang
+  - tensorrt-llm
 date: '2026-06-15'
 tags: [developer_tools, code_generation, infrastructure, deployment, development, devops, ci_cd, cloud, api, open_source, api_available, collaboration]
-i18n_source: '589b22ff7db2'
+i18n_source: '22c7e5d9d490'
 ---
 
 Baseten fait tourner des modèles pour les entreprises qui construisent des produits d'IA. Une équipe empaquette un modèle, souvent avec l'outil open source Truss, et le déploie comme un endpoint qui monte et descend en charge selon la demande. La plateforme gère le provisionnement des GPU, la mise à l'échelle et la supervision, des corvées qui détournent du produit.

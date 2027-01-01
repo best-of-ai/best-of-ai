@@ -21,9 +21,10 @@ alternatives:
   - reducto
   - amazon-textract
   - google-document-ai
+  - docling
 date: '2025-06-15'
 tags: [document_ai, pdf, productivity, extraction, documents, ocr, summarization, document_processing, parsing, enterprise, voice_enabled]
-i18n_source: 'b2962f0c6d8c'
+i18n_source: 'a5226a64ea0c'
 ---
 
 ABBYY travaille l'OCR depuis des décennies. Son logiciel FineReader convertit des pages scannées et des PDF en texte éditable, et ses produits pour les entreprises lisent des factures, des contrats, des pièces d'identité et des formulaires à grande échelle. Le machine learning classe le type de document, repère les champs clés comme les totaux et les dates de facture, et extrait les données sous une forme structurée que d'autres systèmes peuvent utiliser.

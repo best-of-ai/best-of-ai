@@ -17,9 +17,11 @@ alternatives:
   - semgrep-ai
   - codiga
   - coderabbit
+  - socket-security
+  - aikido-security
 date: '2026-11-05'
 tags: [developer_tools, code_generation, infrastructure, deployment, development, devops, ci_cd, cloud, api, secure]
-i18n_source: '6c3b93545a09'
+i18n_source: '144dd8655752'
 ---
 
 SonarQube analyse le code source sans l'exécuter. Il cherche les bugs, les vulnérabilités de sécurité, les secrets en dur, les code smells, la duplication et la couverture de tests, puis signale les problèmes dans un dashboard et dans les pull requests. Les équipes définissent des quality gates, par exemple aucun nouveau bug critique, qui peuvent bloquer un merge si le code n'atteint pas le seuil. Les problèmes sont ainsi pris tôt dans le développement.

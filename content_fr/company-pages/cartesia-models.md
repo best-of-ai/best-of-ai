@@ -4,5 +4,4 @@ name: 'Cartesia'
 company: 'cartesia'
 list_kind: 'models'
 url: '/fr/companies/cartesia/models/'
-i18n_source: 'b508277fa3a3'
 ---

@@ -21,6 +21,7 @@ alternatives:
 - kimi
 - baidu-ernie
 - mistral-le-chat
+- doubao
 date: '2026-07-17'
 tags:
 - chatbot
@@ -35,7 +36,7 @@ tags:
 - multimodal
 - image_based
 - model_based
-i18n_source: 'f130f6ac0c7d'
+i18n_source: 'b1406e85a6be'
 ---
 
 Qwen Studio ist Alibabas Verbraucheroberfläche für Qwen-Modelle. Nutzer:innen chatten mit dem Assistenten, durchsuchen das Web, laden Dokumente und Bilder zur Analyse hoch, schreiben Code und erzeugen Bilder und Videos. Ein Modus zeigt bei schwierigen Aufgaben die Schlussfolgerungen des Modells.

@@ -21,6 +21,9 @@ alternatives:
 - runpod-ai
 - bentoml
 - deepinfra
+- vllm
+- sglang
+- tensorrt-llm
 date: '2026-06-15'
 tags:
 - developer_tools
@@ -35,7 +38,7 @@ tags:
 - open_source
 - api_available
 - collaboration
-i18n_source: '589b22ff7db2'
+i18n_source: '22c7e5d9d490'
 ---
 
 Baseten führt Modelle für Unternehmen aus, die KI-Produkte entwickeln. Ein Team paketiert ein Modell, oft mit dem Open-Source-Werkzeug Truss, und stellt es als Endpunkt bereit, der sich automatisch an die Nachfrage anpasst. Die Plattform verwaltet Bereitstellung, Skalierung und Überwachung von GPUs – Aufgaben, die sonst von der Produktentwicklung ablenken.

@@ -17,9 +17,10 @@ alternatives:
   - moz-ai
   - clearscope
   - seojuice
+  - profound
 date: '2026-11-05'
 tags: [seo, marketing, analytics, ranking, optimization, keywords, content_seo, backlinks, serp]
-i18n_source: 'f4ba8f83ad96'
+i18n_source: 'cd6e0573a1da'
 ---
 
 BrightEdgeが対象にするのは、SEOをチームで進める大規模サイトです。プラットフォームは、多くのキーワードと市場にわたる順位を追跡し、オーガニックの流入を売上と結びつけ、どのページがうまくいっているかを示します。コンテンツの提案は、検索需要と競合の成果のデータを使い、書く価値のあるトピックと、改善すべきページを示します。

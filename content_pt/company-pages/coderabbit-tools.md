@@ -4,5 +4,4 @@ name: 'CodeRabbit'
 company: 'coderabbit'
 list_kind: 'tools'
 url: '/pt/companies/coderabbit/tools/'
-i18n_source: 'eae58bbad0b9'
 ---

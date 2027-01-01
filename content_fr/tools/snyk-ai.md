@@ -17,9 +17,11 @@ alternatives:
   - semgrep-ai
   - codacy
   - codiga
+  - socket-security
+  - aikido-security
 date: '2025-09-21'
 tags: [developer_tools, code_generation, infrastructure, deployment, development, devops, ci_cd, cloud, api, open_source, secure, community_driven]
-i18n_source: '71cc02da7750'
+i18n_source: 'cc911876cbbf'
 ---
 
 Snyk place les contrôles de sécurité dans le flux de développement. Les développeurs connectent les dépôts et les pipelines de CI, et Snyk analyse leur propre code, les bibliothèques tierces, les images de conteneurs et la configuration cloud pour les vulnérabilités connues et les schémas peu sûrs, puis signale les problèmes avec des indications. Les résultats apparaissent dans l'IDE, les pull requests et les dashboards, et des pull requests de correctif automatiques peuvent mettre à jour les dépendances vulnérables.

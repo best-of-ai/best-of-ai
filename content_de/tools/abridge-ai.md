@@ -22,6 +22,8 @@ alternatives:
 - heidi-health
 - nabla
 - freed
+- scribblevet
+- scribenote
 date: '2025-09-21'
 tags:
 - healthcare
@@ -33,7 +35,7 @@ tags:
 - patient
 - ehr
 - telemedicine
-i18n_source: '83449c228c1d'
+i18n_source: '1e9a14342c7d'
 ---
 
 Abridge widmet sich einer großen Belastung im Gesundheitswesen: der Zeit, die Ärzt:innen mit dem Verfassen von Notizen verbringen. Mit Einwilligung der Patient:innen zeichnet die App ein Gespräch während des Termins auf. Die KI erstellt daraus eine strukturierte klinische Notiz im benötigten Format, die vor dem Einfügen in die elektronische Patientenakte geprüft wird. Nach dem Termin kann außerdem eine patientenfreundliche Zusammenfassung erstellt werden. Ärzt:innen sollen sich so auf die Patient:innen statt auf den Bildschirm konzentrieren können.

@@ -31,6 +31,7 @@ specific_tools:
   - luma-dream-machine
   - kling-ai
   - midjourney
+  - napkin-ai
 general_tools:
   - chatgpt
   - claude
@@ -38,5 +39,5 @@ general_tools:
   - adobe-premiere-pro-ai
   - buffer
   - davinci-resolve
-i18n_source: '202ecda66008'
+i18n_source: '3f52500944d3'
 ---

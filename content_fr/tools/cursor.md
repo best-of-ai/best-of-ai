@@ -24,9 +24,12 @@ alternatives:
   - revolte
   - obvious
   - paradev
+  - trae
+  - qoder
+  - codebuddy
 date: '2025-09-21'
 tags: [developer_tools, code_generation, infrastructure, deployment, development, devops, ci_cd, cloud, api]
-i18n_source: 'f5d1864dba85'
+i18n_source: 'a51cb1755042'
 ---
 
 Cursor a commencé comme un fork de Visual Studio Code, donc l'interface, les extensions et les raccourcis sont familiers à qui a utilisé VS Code. La différence, c'est que l'IA fait partie de l'éditeur plutôt que d'un ajout. Il prédit ta prochaine modification, pas seulement le prochain token, donc un renommage ou un changement répété peut souvent s'appliquer d'une seule tabulation. Tu peux aussi sélectionner du code et demander une réécriture, ou discuter avec un modèle qui a indexé tout le dépôt et peut répondre à des questions sur des fichiers que tu n'as pas ouverts.

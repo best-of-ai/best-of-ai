@@ -21,6 +21,7 @@ alternatives:
 - fullstory
 - hotjar-ai
 - altertable
+- statsig
 date: '2025-09-21'
 tags:
 - data_analysis
@@ -34,7 +35,7 @@ tags:
 - sql
 - open_source
 - community_driven
-i18n_source: '7eb6bd2842b9'
+i18n_source: '1240e2b5c098'
 ---
 
 PostHog bündelt Werkzeuge, die Produktteams zum Verständnis und zur Verbesserung ihrer Software verwenden. Nach Einbindung des SDK kannst du Ereignisse verfolgen, Trichter und Kundenbindung analysieren, Sitzungsaufzeichnungen ansehen, Experimente durchführen, Funktionen schrittweise mit Flags veröffentlichen, Feedback per Umfrage sammeln und Daten mit SQL auswerten. Ein gemeinsamer Datensatz vermeidet Kosten und Komplexität mehrerer separater Tools.

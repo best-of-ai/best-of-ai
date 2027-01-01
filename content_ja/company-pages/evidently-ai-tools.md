@@ -4,5 +4,4 @@ name: 'Evidently AI'
 company: 'evidently-ai'
 list_kind: 'tools'
 url: '/ja/companies/evidently-ai/tools/'
-i18n_source: '785896940c84'
 ---

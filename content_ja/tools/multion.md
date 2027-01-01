@@ -19,9 +19,10 @@ alternatives:
   - cloudflare-kitesurf
   - perplexity-comet
   - bardeen
+  - browser-use
 date: '2025-06-15'
 tags: [ai_agent, automation, autonomous, ai_assistants, agents, multi_agent, task_automation, orchestration, agentic, api_available, browser_extension, extensible]
-i18n_source: '0a84dc8e06f4'
+i18n_source: '41eda22cf2a0'
 ---
 
 MultiOnは、ブラウザを使うエージェントを早い時期に作った企業の1つです。ユーザーが普通の言葉で指示すると、エージェントがサイトを移動し、クリックし、入力して、手順を完了し、ページをまたいでセッションを保ちます。開発者はAPIから呼び出して、独自のエージェントを作れました。

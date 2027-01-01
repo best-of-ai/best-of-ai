@@ -16,6 +16,8 @@ alternatives:
   - ahrefs
   - rankspot
   - wellows
+  - profound
+  - otterly-ai
 date: '2026-11-08'
 tags: [seo, marketing, analytics, ranking, optimization, keywords, content_seo, backlinks, serp]
 ---

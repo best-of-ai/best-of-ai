@@ -21,6 +21,7 @@ alternatives:
 - apify
 - tabstack
 - ateve
+- context7
 date: '2025-06-15'
 tags:
 - developer_tools
@@ -34,7 +35,7 @@ tags:
 - api
 - api_available
 - model_based
-i18n_source: '86bcc4bd1cd9'
+i18n_source: 'f2502c76b3e8'
 ---
 
 Tavily ermöglicht Websuche für Maschinen. Entwickler:innen senden eine Anfrage und erhalten sortierte Ergebnisse mit bereinigten Inhalten und Quellen – zugeschnitten auf den Bedarf eines Sprachmodells. So können Agenten ihre Antworten auf aktuelle Informationen stützen. Zusätzliche Endpunkte extrahieren Seitentexte, durchsuchen Websites und führen vertiefte Recherchen durch.

@@ -32,11 +32,15 @@ specific_tools:
 - portkey
 - agentops
 - wandb-weave
+- dspy
+- pydantic-ai
+- openai-agents-sdk
+- model-context-protocol
 general_tools:
 - chatgpt
 - claude
 - gemini
 - deepseek
 - cursor
-i18n_source: '2d992c1fb19e'
+i18n_source: '58e9f19ea494'
 ---

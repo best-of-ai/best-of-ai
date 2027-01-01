@@ -27,10 +27,12 @@ specific_tools:
   - remesh
   - nvivo
   - atlas-ti
+  - plaud
+  - granola
 general_tools:
   - chatgpt
   - claude
   - tableau
   - gemini-notebook
-i18n_source: '6babe2c49c0f'
+i18n_source: 'dee17d8efc62'
 ---

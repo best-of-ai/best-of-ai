@@ -19,9 +19,10 @@ alternatives:
   - creately
   - whimsical-ai
   - excalidraw
+  - napkin-ai
 date: '2025-09-21'
 tags: [design, image_editing, creative, visual, branding, typography, layouts, ui_design, illustration, collaboration, machine_learning, image_based]
-i18n_source: 'ae62fef8ff04'
+i18n_source: 'b96a775f2c1e'
 ---
 
 Lucidchart é uma ferramenta online de diagramas, consolidada e desenvolvida pela Lucid Software. Usuários criam fluxogramas, mapas de processos, organogramas, wireframes, diagramas de rede e desenhos técnicos com uma grande biblioteca de formas e modelos, e colaboram em tempo real com comentários e histórico de versões. Como funciona no navegador e se integra às ferramentas que as equipes já usam, é popular em empresas e departamentos de TI.

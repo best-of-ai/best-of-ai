@@ -4,5 +4,4 @@ name: 'Blender Foundation'
 company: 'blender-foundation'
 list_kind: 'tools'
 url: '/es/companies/blender-foundation/tools/'
-i18n_source: '91edeb16aa64'
 ---

@@ -20,6 +20,7 @@ alternatives:
   - mixmax
   - spike
   - glassmail
+  - fyxer-ai
 date: '2025-09-21'
 tags: [email, productivity, writing, communication, inbox, email_management, drafting, scheduling, follow_up, powerful]
 ---

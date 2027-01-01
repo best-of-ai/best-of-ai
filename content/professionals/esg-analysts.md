@@ -1,0 +1,35 @@
+---
+title: 'AI for ESG Analysts'
+slug: 'esg-analysts'
+name: 'ESG Analysts'
+subtitle: 'AI tools for analysts who measure environmental, social and governance performance'
+description: 'AI tools for ESG analysts covering emissions accounting, satellite and supply chain data, disclosure reporting and company research. They help you collect evidence faster and produce credible sustainability reports.'
+icon: '🌍'
+sort_order: 0
+categories:
+  - 'climate'
+  - 'compliance'
+  - 'finance'
+  - 'research-tools'
+  - 'data'
+specific_tools:
+  - 'watershed'
+  - 'persefoni'
+  - 'carbon-trust'
+  - 'climate-trace'
+  - 'sylvera'
+  - 'pachama'
+  - 'planet-labs'
+  - 'global-fishing-watch'
+  - 'alphasense'
+  - 'factset'
+  - 'bloomberg-terminal'
+  - 'morningstar-ai'
+  - 'auditboard'
+general_tools:
+  - 'chatgpt'
+  - 'claude'
+  - 'perplexity'
+  - 'gemini-notebook'
+  - 'adobe-acrobat-ai'
+---

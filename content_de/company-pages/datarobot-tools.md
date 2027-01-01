@@ -4,5 +4,4 @@ name: 'DataRobot'
 company: 'datarobot'
 list_kind: 'tools'
 url: '/de/companies/datarobot/tools/'
-i18n_source: '18073ba0de29'
 ---

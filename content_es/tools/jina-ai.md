@@ -20,9 +20,10 @@ alternatives:
   - pinecone
   - tabstack
   - ateve
+  - context7
 date: '2025-06-15'
 tags: [developer_tools, code_generation, infrastructure, deployment, development, devops, ci_cd, cloud, api, open_source, api_available, multimodal]
-i18n_source: '53dee8d9e93f'
+i18n_source: 'cdc7487a4be4'
 ---
 
 Jina AI se centra en la parte de recuperación de las aplicaciones de IA. Sus modelos de embeddings convierten texto e imágenes en vectores para buscar en muchos idiomas, los rerankers ordenan los resultados por relevancia y una API de lectura convierte una página web en texto limpio que los modelos de lenguaje pueden usar. Los endpoints de búsqueda y de investigación profunda se apoyan en estas piezas.

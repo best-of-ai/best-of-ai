@@ -4,5 +4,4 @@ name: 'Mubert'
 company: 'mubert'
 list_kind: 'tools'
 url: '/de/companies/mubert/tools/'
-i18n_source: 'fa622574a638'
 ---

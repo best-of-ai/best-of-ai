@@ -4,5 +4,4 @@ name: 'Topaz Labs'
 company: 'topaz-labs'
 list_kind: 'tools'
 url: '/de/companies/topaz-labs/tools/'
-i18n_source: 'c27aa18f84a9'
 ---

@@ -25,6 +25,9 @@ specific_tools:
   - exa-ai
   - perplexity
   - miro-ai
+  - granola
+  - plaud
+  - napkin-ai
 general_tools:
   - chatgpt
   - claude

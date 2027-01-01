@@ -17,9 +17,10 @@ alternatives:
   - readme-io
   - archbee
   - document360
+  - context7
 date: '2025-09-21'
 tags: [developer_tools, code_generation, infrastructure, deployment, development, devops, ci_cd, cloud, api, api_available, fast, extensible]
-i18n_source: '9e7102043214'
+i18n_source: '0e76155a17d7'
 ---
 
 Mintlifyは、見栄えがよく使いやすいドキュメントを、開発者向けの企業が公開できるようにします。チームはMDXやMarkdownでページを書き、Gitリポジトリで管理します。Mintlifyは、ナビゲーション、検索、コードサンプル、OpenAPI仕様から生成したAPIプレイグラウンドを備えた、速くてブランド付きのサイトを作ります。有名な開発者ツールの多くが使っています。

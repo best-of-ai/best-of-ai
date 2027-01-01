@@ -23,6 +23,7 @@ alternatives:
 - instabase
 - amazon-textract
 - google-document-ai
+- docling
 date: '2025-06-15'
 tags:
 - document_ai
@@ -36,7 +37,7 @@ tags:
 - parsing
 - api_available
 - collaboration
-i18n_source: '5208a6215b11'
+i18n_source: 'eca552029615'
 ---
 
 Reducto transforma documentos desorganizados em dados limpos. Um desenvolvedor envia um PDF ou imagem, e a API retorna dados estruturados que preservam layout, tabelas e figuras, prontos para alimentar modelos de linguagem ou bancos de dados. Combina modelos de visão e técnicas tradicionais para lidar com páginas difíceis.

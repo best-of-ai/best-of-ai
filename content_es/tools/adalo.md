@@ -19,9 +19,10 @@ alternatives:
   - thunkable
   - softr-ai
   - appsheet
+  - rork
 date: '2025-09-21'
 tags: [no_code, app_builder, developer_tools, app_development, lowcode, rapid_prototyping, mobile_apps, web_apps, deployment, mobile_app, collaboration, image_based]
-i18n_source: '3b28320aa039'
+i18n_source: '3c06c6114e55'
 ---
 
 Adalo permite a personas sin conocimientos de programación crear apps móviles. Se diseñan las pantallas con un editor de arrastrar y soltar, se añaden componentes como listas, formularios y botones, se configura una base de datos para los datos y se define qué ocurre cuando los usuarios interactúan. Gestiona cuentas de usuario, pagos y notificaciones push, y genera apps que se pueden publicar en la App Store de Apple y en Google Play, además de apps web.

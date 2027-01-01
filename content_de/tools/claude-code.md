@@ -22,6 +22,9 @@ alternatives:
 - cline
 - opencode
 - windsurf
+- crush
+- goose
+- qwen-code
 date: '2025-09-21'
 tags:
 - code_generation
@@ -34,7 +37,7 @@ tags:
 - refactoring
 - ide
 - extensible
-i18n_source: '012aa47ad99b'
+i18n_source: '89b6289c8c04'
 ---
 
 Claude Code arbeitet als Agent direkt in deinem Projekt statt als Vorschlagswerkzeug im Editor. Du startest ihn im Terminal innerhalb eines Repositorys und beschreibst eine Aufgabe, etwa einen fehlgeschlagenen Test zu beheben, einen Endpunkt hinzuzufügen oder eine Abhängigkeit zu aktualisieren. Claude Code liest die relevanten Dateien, erstellt einen Plan, bearbeitet projektweit den Code, führt Tests und andere Befehle aus und behebt dabei auftretende Fehler. Bei möglicherweise riskanten Aktionen fragt er um Erlaubnis. Änderungen kannst du als Diff oder in Git prüfen, bevor du sie übernimmst.

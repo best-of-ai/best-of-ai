@@ -17,9 +17,11 @@ alternatives:
   - open-webui
   - anything-llm
   - gpt4all
+  - llama-cpp
+  - mlx
 date: '2025-09-21'
 tags: [developer_tools, code_generation, infrastructure, deployment, development, devops, ci_cd, cloud, api, open_source, api_available, cloud_based]
-i18n_source: '563bc2c02c14'
+i18n_source: 'd1873647b153'
 ---
 
 Jan permite usar modelos de linguagem sem enviar dados para nenhum lugar. Depois de instalar o aplicativo, você navega por um catálogo de modelos, baixa modelos como Llama, Mistral ou Qwen em um tamanho adequado ao seu hardware e conversa com eles offline. Tudo é executado na sua máquina, o que atrai pessoas preocupadas com privacidade ou que trabalham sem acesso à internet, além de evitar cobranças por uso.

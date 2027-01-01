@@ -20,9 +20,11 @@ alternatives:
   - deepscribe
   - nuance-dax
   - ambience-healthcare
+  - scribblevet
+  - scribenote
 date: '2026-02-10'
 tags: [healthcare, medical, health, wellness, clinical, diagnosis, patient, ehr, telemedicine, templates]
-i18n_source: '3ebf1e1df412'
+i18n_source: '308f483a4b07'
 ---
 
 Heidi ist ein KI-Dokumentationsassistent für Kliniker. Während eines Besuchs zeichnet es mit Einwilligung des Patienten das Gespräch auf, transkribiert es und erstellt eine Notiz in der gewünschten Struktur, etwa SOAP oder einer Fachvorlage. Der Kliniker prüft und bearbeitet den Text vor der Übernahme in die Akte.

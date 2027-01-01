@@ -20,9 +20,14 @@ alternatives:
   - smolagents
   - mastra
   - zots
+  - openai-agents-sdk
+  - google-adk
+  - strands-agents
+  - pydantic-ai
+  - semantic-kernel
 date: '2026-11-05'
 tags: [ai_agent, automation, autonomous, ai_assistants, agents, multi_agent, task_automation, orchestration, agentic, collaboration, model_based]
-i18n_source: 'df73d43b1b3d'
+i18n_source: 'e93ca5e7973e'
 ---
 LangGraph modélise un agent comme un graphe. Chaque nœud est une étape, comme appeler un modèle, lancer un outil ou vérifier une condition, et les arêtes définissent le flux entre les étapes, y compris les boucles et les bifurcations. Un objet d'état partagé fait passer l'information. Cette structure explicite donne aux développeurs le contrôle de ce que l'agent fait et quand, ce qui rend les agents complexes plus lisibles qu'une boucle libre.
 

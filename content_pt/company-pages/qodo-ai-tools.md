@@ -4,5 +4,4 @@ name: 'Qodo'
 company: 'qodo-ai'
 list_kind: 'tools'
 url: '/pt/companies/qodo-ai/tools/'
-i18n_source: 'ec230b1587fd'
 ---

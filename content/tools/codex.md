@@ -22,6 +22,8 @@ alternatives:
   - devin
   - opencode
   - google-jules
+  - crush
+  - qwen-code
 date: '2026-08-31'
 tags: [code_generation, developer_tools, productivity, coding, programming, autocomplete, debugging, refactoring, ide, model_based, extensible]
 ---

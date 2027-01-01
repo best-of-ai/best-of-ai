@@ -32,6 +32,8 @@ specific_tools:
 - linear
 - fireflies-ai
 - reclaim-ai
+- granola
+- circleback
 general_tools:
 - chatgpt
 - claude
@@ -39,5 +41,5 @@ general_tools:
 - zapier
 - make
 - n8n
-i18n_source: '24daccc814a6'
+i18n_source: 'f35157a89f29'
 ---

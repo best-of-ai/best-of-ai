@@ -7,7 +7,7 @@
 > Herramientas de IA elegidas a mano, sin relleno ni apps mediocres. Cada una está seleccionada por su calidad, su innovación y su impacto real.
 
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
-[![Tools](https://img.shields.io/badge/tools-2254-f97316?style=flat-square)](https://github.com/best-of-ai/best-of-ai)
+[![Tools](https://img.shields.io/badge/tools-2299-f97316?style=flat-square)](https://github.com/best-of-ai/best-of-ai)
 [![Categories](https://img.shields.io/badge/categories-143-f97316?style=flat-square)](https://github.com/best-of-ai/best-of-ai)
 [![License](https://img.shields.io/badge/license-MIT-green?style=flat-square)](LICENSE)
 
@@ -19,7 +19,7 @@
 
 ## ¿Qué es esto?
 
-**Best of AI** es un directorio curado y hecho por la comunidad con las mejores herramientas de IA en 143 categorías. Seguimos más de 2254 herramientas y elegimos a mano las que merecen tu tiempo, para que encuentres las que de verdad funcionan.
+**Best of AI** es un directorio curado y hecho por la comunidad con las mejores herramientas de IA en 143 categorías. Seguimos más de 2299 herramientas y elegimos a mano las que merecen tu tiempo, para que encuentres las que de verdad funcionan.
 
 Qué hace distinta a esta lista:
 
@@ -38,10 +38,10 @@ Visita **[bestofai.io](https://bestofai.io/es/)** para ver el directorio interac
 - [🏆 Ranking](#ranking)
 - **Categorías**
   - [Productividad](#productividad) (25)
-  - [Chatbots](#chatbots) (23)
+  - [Chatbots](#chatbots) (25)
   - [Alimentación](#alimentación) (17)
   - [Asistentes de escritura](#asistentes-de-escritura) (54)
-  - [Asistentes de reuniones](#asistentes-de-reuniones) (24)
+  - [Asistentes de reuniones](#asistentes-de-reuniones) (27)
   - [Asistentes legales](#asistentes-legales) (28)
   - [Asistentes personales](#asistentes-personales) (16)
   - [Atención al cliente](#atención-al-cliente) (41)
@@ -49,15 +49,15 @@ Visita **[bestofai.io](https://bestofai.io/es/)** para ver el directorio interac
   - [Automatización](#automatización) (14)
   - [Buscadores](#buscadores) (18)
   - [Buscadores locales](#buscadores-locales) (5)
-  - [Datos](#datos) (45)
-  - [Diseño gráfico](#diseño-gráfico) (35)
+  - [Datos](#datos) (46)
+  - [Diseño gráfico](#diseño-gráfico) (36)
   - [Herramientas de investigación](#herramientas-de-investigación) (50)
   - [Hojas de cálculo](#hojas-de-cálculo) (4)
   - [Marketing](#marketing) (43)
   - [Meteorología](#meteorología) (7)
   - [Mundo académico](#mundo-académico) (9)
-  - [SEO](#seo) (23)
-  - [Salud](#salud) (65)
+  - [SEO](#seo) (25)
+  - [Salud](#salud) (67)
   - [Videojuegos](#videojuegos) (21)
   - [Vídeo](#vídeo) (11)
   - [Modelos](#modelos) (17)
@@ -65,7 +65,7 @@ Visita **[bestofai.io](https://bestofai.io/es/)** para ver el directorio interac
   - [Otros](#otros) (2)
   - [3D](#3d) (27)
   - [Accesibilidad](#accesibilidad) (10)
-  - [Agentes de IA](#agentes-de-ia) (76)
+  - [Agentes de IA](#agentes-de-ia) (82)
   - [Agricultura](#agricultura) (8)
   - [Analítica deportiva](#analítica-deportiva) (5)
   - [Animación](#animación) (13)
@@ -73,15 +73,15 @@ Visita **[bestofai.io](https://bestofai.io/es/)** para ver el directorio interac
   - [Apps de notas](#apps-de-notas) (8)
   - [Aprendizaje de idiomas](#aprendizaje-de-idiomas) (11)
   - [Arquitectura](#arquitectura) (11)
-  - [Asistentes de correo](#asistentes-de-correo) (18)
-  - [Asistentes de código](#asistentes-de-código) (60)
+  - [Asistentes de correo](#asistentes-de-correo) (19)
+  - [Asistentes de código](#asistentes-de-código) (65)
   - [Automatización de flujos de trabajo](#automatización-de-flujos-de-trabajo) (9)
   - [Bienestar](#bienestar) (6)
   - [Biotecnología](#biotecnología) (7)
   - [Boletines de IA](#boletines-de-ia) (8)
-  - [CRM](#crm) (18)
+  - [CRM](#crm) (19)
   - [Cadena de suministro](#cadena-de-suministro) (16)
-  - [Ciberseguridad](#ciberseguridad) (19)
+  - [Ciberseguridad](#ciberseguridad) (21)
   - [Citas](#citas) (5)
   - [CleanTech](#cleantech) (4)
   - [Clima](#clima) (10)
@@ -90,7 +90,7 @@ Visita **[bestofai.io](https://bestofai.io/es/)** para ver el directorio interac
   - [Compañeros de IA](#compañeros-de-ia) (6)
   - [Construcción](#construcción) (13)
   - [Copywriting](#copywriting) (8)
-  - [Creadores de apps](#creadores-de-apps) (16)
+  - [Creadores de apps](#creadores-de-apps) (18)
   - [Creadores de chatbots](#creadores-de-chatbots) (6)
   - [Creadores de sitios web](#creadores-de-sitios-web) (8)
   - [Crianza](#crianza) (3)
@@ -121,7 +121,7 @@ Visita **[bestofai.io](https://bestofai.io/es/)** para ver el directorio interac
   - [Generadores de avatares parlantes](#generadores-de-avatares-parlantes) (11)
   - [Generadores de logos](#generadores-de-logos) (5)
   - [Generadores de memes](#generadores-de-memes) (4)
-  - [Generadores de vídeo](#generadores-de-vídeo) (51)
+  - [Generadores de vídeo](#generadores-de-vídeo) (52)
   - [Geoespacial](#geoespacial) (18)
   - [Gestión de calendario](#gestión-de-calendario) (9)
   - [Gestión de contratos](#gestión-de-contratos) (5)
@@ -138,10 +138,10 @@ Visita **[bestofai.io](https://bestofai.io/es/)** para ver el directorio interac
   - [Herramientas de patentes](#herramientas-de-patentes) (5)
   - [Herramientas de prompts](#herramientas-de-prompts) (6)
   - [Herramientas de redes sociales](#herramientas-de-redes-sociales) (27)
-  - [Herramientas de ventas](#herramientas-de-ventas) (27)
+  - [Herramientas de ventas](#herramientas-de-ventas) (28)
   - [Herramientas empresariales](#herramientas-empresariales) (39)
-  - [Herramientas para desarrolladores](#herramientas-para-desarrolladores) (145)
-  - [IA para documentos](#ia-para-documentos) (19)
+  - [Herramientas para desarrolladores](#herramientas-para-desarrolladores) (159)
+  - [IA para documentos](#ia-para-documentos) (20)
   - [Identidad](#identidad) (8)
   - [Imagen médica](#imagen-médica) (22)
   - [Impresión 3D](#impresión-3d) (4)
@@ -189,85 +189,85 @@ Visita **[bestofai.io](https://bestofai.io/es/)** para ver el directorio interac
 > Las herramientas de IA mejor valoradas por calidad, innovación e impacto real.
 
 1. **[ChatGPT](https://chat.openai.com)** — [reseña](https://bestofai.io/es/tools/chatgpt/) — `El más usado` ![Freemium](https://img.shields.io/badge/-Freemium-d29922?style=flat-square)
-2. **[Claude](https://claude.ai)** — [reseña](https://bestofai.io/es/tools/claude/) — `Mejor modelo en general` ![Freemium](https://img.shields.io/badge/-Freemium-d29922?style=flat-square)
-3. **[Gemini](https://gemini.google.com)** — [reseña](https://bestofai.io/es/tools/gemini/) — `Lo mejor de Google` ![Freemium](https://img.shields.io/badge/-Freemium-d29922?style=flat-square)
+2. **[Gemini](https://gemini.google.com)** — [reseña](https://bestofai.io/es/tools/gemini/) — `Mejor puntuación en Text Arena` ![Freemium](https://img.shields.io/badge/-Freemium-d29922?style=flat-square)
+3. **[Claude](https://claude.ai)** — [reseña](https://bestofai.io/es/tools/claude/) — `El de mayor crecimiento` ![Freemium](https://img.shields.io/badge/-Freemium-d29922?style=flat-square)
 4. **[Claude Code](https://claude.ai/code)** — [reseña](https://bestofai.io/es/tools/claude-code/) — `Mejor agente de programación` ![Freemium](https://img.shields.io/badge/-Freemium-d29922?style=flat-square)
 5. **[Cursor](https://cursor.sh)** — [reseña](https://bestofai.io/es/tools/cursor/) — `Mejor editor de código con IA` ![Freemium](https://img.shields.io/badge/-Freemium-d29922?style=flat-square)
 6. **[GitHub Copilot](https://github.com/copilot)** — [reseña](https://bestofai.io/es/tools/github-copilot/) — `Mejor puntuación en Terminal-Bench` ![De pago](https://img.shields.io/badge/-De_pago-8b949e?style=flat-square)
 7. **[Codex](https://chatgpt.com/codex)** — [reseña](https://bestofai.io/es/tools/codex/) — `Mejor agente de programación de OpenAI` ![Freemium](https://img.shields.io/badge/-Freemium-d29922?style=flat-square)
 8. **[ChatGPT Work](https://chatgpt.com)** — [reseña](https://bestofai.io/es/tools/chatgpt-work/) — `Mejor agente para el trabajo` ![Freemium](https://img.shields.io/badge/-Freemium-d29922?style=flat-square)
-9. **[GPT Image](https://openai.com/index/gpt-image-1/)** — [reseña](https://bestofai.io/es/tools/gpt-image/) — `Mejor generación de imágenes` ![Freemium](https://img.shields.io/badge/-Freemium-d29922?style=flat-square)
+9. **[GPT Image](https://openai.com/index/gpt-image-1/)** — [reseña](https://bestofai.io/es/tools/gpt-image/) — `Mejor puntuación en texto a imagen` ![Freemium](https://img.shields.io/badge/-Freemium-d29922?style=flat-square)
 10. **[Midjourney](https://midjourney.com)** — [reseña](https://bestofai.io/es/tools/midjourney/) — `Mejor para artistas` ![De pago](https://img.shields.io/badge/-De_pago-8b949e?style=flat-square)
 11. **[Nano Banana Pro](https://gemini.google.com)** — [reseña](https://bestofai.io/es/tools/nano-banana-pro/) — `Mejor fotorrealismo` ![Freemium](https://img.shields.io/badge/-Freemium-d29922?style=flat-square)
 12. **[Google Antigravity](https://antigravity.google)** — [reseña](https://bestofai.io/es/tools/google-antigravity/) — `Mejor IDE agéntico gratuito` ![Gratis](https://img.shields.io/badge/-Gratis-3fb950?style=flat-square)
-13. **[Perplexity AI](https://perplexity.ai)** — [reseña](https://bestofai.io/es/tools/perplexity-search/) — `Mejor búsqueda con IA` ![Freemium](https://img.shields.io/badge/-Freemium-d29922?style=flat-square)
-14. **[Comet](https://www.perplexity.ai/comet)** — [reseña](https://bestofai.io/es/tools/perplexity-comet/) — `Primer navegador nativo de IA` ![Freemium](https://img.shields.io/badge/-Freemium-d29922?style=flat-square)
-15. **[DeepSeek](https://deepseek.com)** — [reseña](https://bestofai.io/es/tools/deepseek/) — `Mejor razonamiento abierto` ![Gratis](https://img.shields.io/badge/-Gratis-3fb950?style=flat-square)
-16. **[Meta Muse](https://ai.meta.com/muse/)** — [reseña](https://bestofai.io/es/tools/meta-muse/) — `Mejor agente personal` ![Freemium](https://img.shields.io/badge/-Freemium-d29922?style=flat-square)
-17. **[OpenAI Dots](https://openai.com)** — [reseña](https://bestofai.io/es/tools/openai-dots/) — `Mejor agente siempre activo` ![De pago](https://img.shields.io/badge/-De_pago-8b949e?style=flat-square)
-18. **[Claude Duet](https://claude.com/resources/articles/claude-duet)** — [reseña](https://bestofai.io/es/tools/claude-duet/) — `Mejor agente proactivo` ![De pago](https://img.shields.io/badge/-De_pago-8b949e?style=flat-square)
-19. **[Gemini Spark](https://gemini.google.com)** — [reseña](https://bestofai.io/es/tools/gemini-spark/) — `Mejor agente para usuarios de Google` ![De pago](https://img.shields.io/badge/-De_pago-8b949e?style=flat-square)
-20. **[ChatGPT Atlas](https://chatgpt.com/atlas)** — [reseña](https://bestofai.io/es/tools/chatgpt-atlas/) — `Mejor navegador nativo de ChatGPT` ![Freemium](https://img.shields.io/badge/-Freemium-d29922?style=flat-square)
-21. **[OpenClaw](https://openclaw.ai)** — [reseña](https://bestofai.io/es/tools/openclaw/) — `Agente abierto viral` ![Freemium](https://img.shields.io/badge/-Freemium-d29922?style=flat-square)
-22. **[Kling AI](https://klingai.com)** — [reseña](https://bestofai.io/es/tools/kling-ai/) — `Mejor IA de vídeo calidad-precio` ![Freemium](https://img.shields.io/badge/-Freemium-d29922?style=flat-square)
-23. **[Veo 3](https://deepmind.google/technologies/veo/)** — [reseña](https://bestofai.io/es/tools/veo-3/) — `Primera IA de vídeo con audio nativo` ![De pago](https://img.shields.io/badge/-De_pago-8b949e?style=flat-square)
-24. **[Wan Video](https://wanvideo.ai)** — [reseña](https://bestofai.io/es/tools/wan-video/) — `Mejor puntuación en texto a vídeo` ![Freemium](https://img.shields.io/badge/-Freemium-d29922?style=flat-square)
-25. **[Google Genie](https://deepmind.google/models/genie/)** — [reseña](https://bestofai.io/es/tools/google-genie/) — `Mejor modelo del mundo` ![De pago](https://img.shields.io/badge/-De_pago-8b949e?style=flat-square)
-26. **[ElevenLabs](https://elevenlabs.io)** — [reseña](https://bestofai.io/es/tools/elevenlabs/) — `Mejor IA de voz` ![Freemium](https://img.shields.io/badge/-Freemium-d29922?style=flat-square)
-27. **[Suno](https://suno.com)** — [reseña](https://bestofai.io/es/tools/suno/) — `Mejor IA de música` ![Freemium](https://img.shields.io/badge/-Freemium-d29922?style=flat-square)
-28. **[Gemini Notebook](https://notebooklm.google/)** — [reseña](https://bestofai.io/es/tools/gemini-notebook/) — `Mejor IA de investigación` ![Freemium](https://img.shields.io/badge/-Freemium-d29922?style=flat-square)
-29. **[Lovable](https://lovable.dev)** — [reseña](https://bestofai.io/es/tools/lovable/) — `Mejor creador de apps` ![Freemium](https://img.shields.io/badge/-Freemium-d29922?style=flat-square)
-30. **[Replit](https://replit.com)** — [reseña](https://bestofai.io/es/tools/replit/) — `Mejor IDE en línea` ![Freemium](https://img.shields.io/badge/-Freemium-d29922?style=flat-square)
-31. **[Bolt.new](https://bolt.new)** — [reseña](https://bestofai.io/es/tools/bolt-new/) — `Mejor para prototipos` ![Freemium](https://img.shields.io/badge/-Freemium-d29922?style=flat-square)
-32. **[v0 by Vercel](https://v0.dev)** — [reseña](https://bestofai.io/es/tools/v0/) — `Mejor generación de interfaces` ![Freemium](https://img.shields.io/badge/-Freemium-d29922?style=flat-square)
-33. **[Kiro](https://kiro.dev)** — [reseña](https://bestofai.io/es/tools/kiro/) — `Mejor IDE guiado por especificaciones` ![Freemium](https://img.shields.io/badge/-Freemium-d29922?style=flat-square)
-34. **[Devin](https://devin.ai)** — [reseña](https://bestofai.io/es/tools/devin/) — `Absorbió Windsurf IDE` ![De pago](https://img.shields.io/badge/-De_pago-8b949e?style=flat-square)
-35. **[FLUX](https://blackforestlabs.ai)** — [reseña](https://bestofai.io/es/tools/flux/) — `Mejor imagen abierta` ![Gratis](https://img.shields.io/badge/-Gratis-3fb950?style=flat-square)
-36. **[Stable Diffusion](https://stability.ai/stable-diffusion)** — [reseña](https://bestofai.io/es/tools/stable-diffusion/) — `Mejor código abierto` ![Gratis](https://img.shields.io/badge/-Gratis-3fb950?style=flat-square)
-37. **[Runway](https://runwayml.com)** — [reseña](https://bestofai.io/es/tools/runway/) — `Mejor plataforma de vídeo` ![Freemium](https://img.shields.io/badge/-Freemium-d29922?style=flat-square)
-38. **[Grok](https://x.ai/grok)** — [reseña](https://bestofai.io/es/tools/grok/) — `Mejor IA en tiempo real` ![Freemium](https://img.shields.io/badge/-Freemium-d29922?style=flat-square)
-39. **[Claude Docs](https://claude.ai)** — [reseña](https://bestofai.io/es/tools/claude-docs/) — `Mejor editor de documentos con IA` ![Freemium](https://img.shields.io/badge/-Freemium-d29922?style=flat-square)
-40. **[Notion AI](https://notion.so/product/ai)** — [reseña](https://bestofai.io/es/tools/notion-ai/) — `Mejor productividad` ![Freemium](https://img.shields.io/badge/-Freemium-d29922?style=flat-square)
-41. **[Grammarly](https://grammarly.com)** — [reseña](https://bestofai.io/es/tools/grammarly/) — `Mejor IA de escritura` ![Freemium](https://img.shields.io/badge/-Freemium-d29922?style=flat-square)
-42. **[Canva](https://canva.com)** — [reseña](https://bestofai.io/es/tools/canva/) — `Mejor IA de diseño` ![Freemium](https://img.shields.io/badge/-Freemium-d29922?style=flat-square)
-43. **[Gamma](https://gamma.app)** — [reseña](https://bestofai.io/es/tools/gamma/) — `Mejor IA para diapositivas` ![Freemium](https://img.shields.io/badge/-Freemium-d29922?style=flat-square)
-44. **[Claude Slides](https://claude.ai)** — [reseña](https://bestofai.io/es/tools/claude-slides/) — `Mejores diapositivas nativas de Claude` ![Freemium](https://img.shields.io/badge/-Freemium-d29922?style=flat-square)
-45. **[Adobe Firefly](https://firefly.adobe.com)** — [reseña](https://bestofai.io/es/tools/adobe-firefly/) — `Mejor IA creativa` ![De pago](https://img.shields.io/badge/-De_pago-8b949e?style=flat-square)
-46. **[Ideogram](https://ideogram.ai)** — [reseña](https://bestofai.io/es/tools/ideogram/) — `Mejor texto en imágenes` ![Freemium](https://img.shields.io/badge/-Freemium-d29922?style=flat-square)
-47. **[HeyGen](https://heygen.com)** — [reseña](https://bestofai.io/es/tools/heygen/) — `Mejor IA de avatares` ![De pago](https://img.shields.io/badge/-De_pago-8b949e?style=flat-square)
-48. **[Descript](https://descript.com)** — [reseña](https://bestofai.io/es/tools/descript/) — `Mejor IA para pódcast` ![Freemium](https://img.shields.io/badge/-Freemium-d29922?style=flat-square)
-49. **[Otter.ai](https://otter.ai)** — [reseña](https://bestofai.io/es/tools/otter-ai/) — `Mejor IA para reuniones` ![Freemium](https://img.shields.io/badge/-Freemium-d29922?style=flat-square)
-50. **[Zapier](https://zapier.com)** — [reseña](https://bestofai.io/es/tools/zapier/) — `Mejor automatización` ![Freemium](https://img.shields.io/badge/-Freemium-d29922?style=flat-square)
-51. **[CodeRabbit](https://coderabbit.ai)** — [reseña](https://bestofai.io/es/tools/coderabbit/) — `Mejor revisión de código` ![Freemium](https://img.shields.io/badge/-Freemium-d29922?style=flat-square)
-52. **[Leonardo AI](https://leonardo.ai)** — [reseña](https://bestofai.io/es/tools/leonardo-ai/) — `Mejor IA de arte para videojuegos` ![Freemium](https://img.shields.io/badge/-Freemium-d29922?style=flat-square)
-53. **[Luma Dream Machine](https://lumalabs.ai/dream-machine)** — [reseña](https://bestofai.io/es/tools/luma-dream-machine/) — `Mejor calidad de vídeo` ![Freemium](https://img.shields.io/badge/-Freemium-d29922?style=flat-square)
-54. **[Cursor Composer](https://cursor.sh)** — [reseña](https://bestofai.io/es/tools/cursor-composer/) — `Mejor programación agéntica` ![Freemium](https://img.shields.io/badge/-Freemium-d29922?style=flat-square)
-55. **[Genspark](https://genspark.ai)** — [reseña](https://bestofai.io/es/tools/genspark/) — `Mejor superagente sin código` ![Freemium](https://img.shields.io/badge/-Freemium-d29922?style=flat-square)
-56. **[Codeium](https://codeium.com)** — [reseña](https://bestofai.io/es/tools/codeium/) — `Mejor copiloto gratuito` ![Freemium](https://img.shields.io/badge/-Freemium-d29922?style=flat-square)
-57. **[Aider](https://aider.chat)** — [reseña](https://bestofai.io/es/tools/aider/) — `Mejor programación en CLI` ![Gratis](https://img.shields.io/badge/-Gratis-3fb950?style=flat-square)
-58. **[OpenCode](https://opencode.ai)** — [reseña](https://bestofai.io/es/tools/opencode/) — `Mejor agente de programación de código abierto` ![Gratis](https://img.shields.io/badge/-Gratis-3fb950?style=flat-square)
-59. **[Kimi Code](https://kimi.ai)** — [reseña](https://bestofai.io/es/tools/kimi-code/) — `Mejor programación de pesos abiertos` ![Freemium](https://img.shields.io/badge/-Freemium-d29922?style=flat-square)
-60. **[Warp](https://warp.dev)** — [reseña](https://bestofai.io/es/tools/warp/) — `Mejor terminal con IA` ![Freemium](https://img.shields.io/badge/-Freemium-d29922?style=flat-square)
-61. **[Tabnine](https://tabnine.com)** — [reseña](https://bestofai.io/es/tools/tabnine/) — `Mejor copiloto privado` ![Freemium](https://img.shields.io/badge/-Freemium-d29922?style=flat-square)
-62. **[DeepL](https://deepl.com)** — [reseña](https://bestofai.io/es/tools/deepl/) — `Mejor traductor` ![Freemium](https://img.shields.io/badge/-Freemium-d29922?style=flat-square)
-63. **[Notion](https://notion.com)** — [reseña](https://bestofai.io/es/tools/notion/) — `Mejor base de conocimiento` ![Gratis](https://img.shields.io/badge/-Gratis-3fb950?style=flat-square)
-64. **[Linear](https://linear.app)** — [reseña](https://bestofai.io/es/tools/linear/) — `Mejor para ingenieros` ![De pago](https://img.shields.io/badge/-De_pago-8b949e?style=flat-square)
-65. **[Clickup](https://clickup.com)** — [reseña](https://bestofai.io/es/tools/clickup/) — `Mejor gestión de proyectos` ![Freemium](https://img.shields.io/badge/-Freemium-d29922?style=flat-square)
-66. **[Asana](https://asana.com)** — [reseña](https://bestofai.io/es/tools/asana-pm/) — `Mejor gestión de equipos` ![Freemium](https://img.shields.io/badge/-Freemium-d29922?style=flat-square)
-67. **[Make](https://make.com)** — [reseña](https://bestofai.io/es/tools/make/) — `Mejor automatización sin código` ![Freemium](https://img.shields.io/badge/-Freemium-d29922?style=flat-square)
-68. **[n8n](https://n8n.io)** — [reseña](https://bestofai.io/es/tools/n8n/) — `Mejor automatización autoalojada` ![Freemium](https://img.shields.io/badge/-Freemium-d29922?style=flat-square)
-69. **[Fireflies.ai](https://fireflies.ai)** — [reseña](https://bestofai.io/es/tools/fireflies-ai/) — `Mejores notas de reuniones` ![Freemium](https://img.shields.io/badge/-Freemium-d29922?style=flat-square)
-70. **[Fathom](https://fathom.video)** — [reseña](https://bestofai.io/es/tools/fathom/) — `Mejores reuniones gratis` ![Freemium](https://img.shields.io/badge/-Freemium-d29922?style=flat-square)
-71. **[Figma](https://figma.com)** — [reseña](https://bestofai.io/es/tools/figma/) — `Mejor diseño de interfaces` ![Freemium](https://img.shields.io/badge/-Freemium-d29922?style=flat-square)
-72. **[Adobe Express](https://express.adobe.com)** — [reseña](https://bestofai.io/es/tools/adobe-express/) — `Mejor diseño rápido` ![Freemium](https://img.shields.io/badge/-Freemium-d29922?style=flat-square)
-73. **[Photoroom](https://photoroom.com)** — [reseña](https://bestofai.io/es/tools/photoroom/) — `Mejor IA de fondos` ![Freemium](https://img.shields.io/badge/-Freemium-d29922?style=flat-square)
-74. **[Krea AI](https://krea.ai)** — [reseña](https://bestofai.io/es/tools/krea-ai/) — `Mejor imagen en tiempo real` ![Freemium](https://img.shields.io/badge/-Freemium-d29922?style=flat-square)
-75. **[Jasper](https://jasper.ai)** — [reseña](https://bestofai.io/es/tools/jasper/) — `Mejores textos de marketing` ![De pago](https://img.shields.io/badge/-De_pago-8b949e?style=flat-square)
-76. **[Copy.ai](https://copy.ai)** — [reseña](https://bestofai.io/es/tools/copy-ai/) — `Mejor redacción publicitaria` ![Freemium](https://img.shields.io/badge/-Freemium-d29922?style=flat-square)
-77. **[QuillBot](https://quillbot.com)** — [reseña](https://bestofai.io/es/tools/quillbot/) — `Mejor paráfrasis` ![Freemium](https://img.shields.io/badge/-Freemium-d29922?style=flat-square)
-78. **[Wordtune](https://wordtune.com)** — [reseña](https://bestofai.io/es/tools/wordtune/) — `Mejor reescritura` ![Freemium](https://img.shields.io/badge/-Freemium-d29922?style=flat-square)
-79. **[Beautiful.ai](https://beautiful.ai)** — [reseña](https://bestofai.io/es/tools/beautiful-ai/) — `Mejores presentaciones` ![De pago](https://img.shields.io/badge/-De_pago-8b949e?style=flat-square)
-80. **[Gemini Pro](https://deepmind.google/technologies/gemini/pro/)** — [reseña](https://bestofai.io/es/tools/gemini-pro/) — `Mejor IA de visión` ![Freemium](https://img.shields.io/badge/-Freemium-d29922?style=flat-square)
+13. **[DeepSeek](https://deepseek.com)** — [reseña](https://bestofai.io/es/tools/deepseek/) — `Mejor razonamiento abierto` ![Gratis](https://img.shields.io/badge/-Gratis-3fb950?style=flat-square)
+14. **[Meta Muse](https://ai.meta.com/muse/)** — [reseña](https://bestofai.io/es/tools/meta-muse/) — `Mejor agente personal` ![Freemium](https://img.shields.io/badge/-Freemium-d29922?style=flat-square)
+15. **[Perplexity AI](https://perplexity.ai)** — [reseña](https://bestofai.io/es/tools/perplexity-search/) — `Mejor búsqueda con IA` ![Freemium](https://img.shields.io/badge/-Freemium-d29922?style=flat-square)
+16. **[Comet](https://www.perplexity.ai/comet)** — [reseña](https://bestofai.io/es/tools/perplexity-comet/) — `Primer navegador nativo de IA` ![Freemium](https://img.shields.io/badge/-Freemium-d29922?style=flat-square)
+17. **[Microsoft Copilot](https://copilot.microsoft.com)** — [reseña](https://bestofai.io/es/tools/microsoft-copilot/) — `Lo mejor para usuarios de Microsoft` ![Freemium](https://img.shields.io/badge/-Freemium-d29922?style=flat-square)
+18. **[OpenAI Dots](https://openai.com)** — [reseña](https://bestofai.io/es/tools/openai-dots/) — `Mejor agente siempre activo` ![De pago](https://img.shields.io/badge/-De_pago-8b949e?style=flat-square)
+19. **[Claude Duet](https://claude.com/resources/articles/claude-duet)** — [reseña](https://bestofai.io/es/tools/claude-duet/) — `Mejor agente proactivo` ![De pago](https://img.shields.io/badge/-De_pago-8b949e?style=flat-square)
+20. **[Gemini Spark](https://gemini.google.com)** — [reseña](https://bestofai.io/es/tools/gemini-spark/) — `Mejor agente para usuarios de Google` ![De pago](https://img.shields.io/badge/-De_pago-8b949e?style=flat-square)
+21. **[ChatGPT Atlas](https://chatgpt.com/atlas)** — [reseña](https://bestofai.io/es/tools/chatgpt-atlas/) — `Mejor navegador nativo de ChatGPT` ![Freemium](https://img.shields.io/badge/-Freemium-d29922?style=flat-square)
+22. **[OpenClaw](https://openclaw.ai)** — [reseña](https://bestofai.io/es/tools/openclaw/) — `Agente abierto viral` ![Freemium](https://img.shields.io/badge/-Freemium-d29922?style=flat-square)
+23. **[Kling AI](https://klingai.com)** — [reseña](https://bestofai.io/es/tools/kling-ai/) — `Mejor IA de vídeo calidad-precio` ![Freemium](https://img.shields.io/badge/-Freemium-d29922?style=flat-square)
+24. **[Muse Video](https://ai.meta.com/blog/introducing-muse-image-muse-video-msl/)** — [reseña](https://bestofai.io/es/tools/meta-muse-video/) — `Mejor puntuación en texto a vídeo` ![De pago](https://img.shields.io/badge/-De_pago-8b949e?style=flat-square)
+25. **[Gemini Omni](https://deepmind.google/models/gemini-omni/)** — [reseña](https://bestofai.io/es/tools/gemini-omni/) — `Mejor vídeo de Google` ![De pago](https://img.shields.io/badge/-De_pago-8b949e?style=flat-square)
+26. **[Veo 3](https://deepmind.google/technologies/veo/)** — [reseña](https://bestofai.io/es/tools/veo-3/) — `Primera IA de vídeo con audio nativo` ![De pago](https://img.shields.io/badge/-De_pago-8b949e?style=flat-square)
+27. **[Wan Video](https://wanvideo.ai)** — [reseña](https://bestofai.io/es/tools/wan-video/) — `Mejor IA de vídeo de Alibaba` ![Freemium](https://img.shields.io/badge/-Freemium-d29922?style=flat-square)
+28. **[Google Genie](https://deepmind.google/models/genie/)** — [reseña](https://bestofai.io/es/tools/google-genie/) — `Mejor modelo del mundo` ![De pago](https://img.shields.io/badge/-De_pago-8b949e?style=flat-square)
+29. **[ElevenLabs](https://elevenlabs.io)** — [reseña](https://bestofai.io/es/tools/elevenlabs/) — `Mejor IA de voz` ![Freemium](https://img.shields.io/badge/-Freemium-d29922?style=flat-square)
+30. **[Suno](https://suno.com)** — [reseña](https://bestofai.io/es/tools/suno/) — `Mejor IA de música` ![Freemium](https://img.shields.io/badge/-Freemium-d29922?style=flat-square)
+31. **[Gemini Notebook](https://notebooklm.google/)** — [reseña](https://bestofai.io/es/tools/gemini-notebook/) — `Mejor IA de investigación` ![Freemium](https://img.shields.io/badge/-Freemium-d29922?style=flat-square)
+32. **[Devin](https://devin.ai)** — [reseña](https://bestofai.io/es/tools/devin/) — `Windsurf ahora es Devin Desktop` ![De pago](https://img.shields.io/badge/-De_pago-8b949e?style=flat-square)
+33. **[Lovable](https://lovable.dev)** — [reseña](https://bestofai.io/es/tools/lovable/) — `Mejor creador de apps` ![Freemium](https://img.shields.io/badge/-Freemium-d29922?style=flat-square)
+34. **[Replit](https://replit.com)** — [reseña](https://bestofai.io/es/tools/replit/) — `Mejor IDE en línea` ![Freemium](https://img.shields.io/badge/-Freemium-d29922?style=flat-square)
+35. **[Base44](https://base44.com)** — [reseña](https://bestofai.io/es/tools/base44/) — `El creador de apps con IA de Wix` ![Freemium](https://img.shields.io/badge/-Freemium-d29922?style=flat-square)
+36. **[Gamma](https://gamma.app)** — [reseña](https://bestofai.io/es/tools/gamma/) — `Mejor IA para diapositivas` ![Freemium](https://img.shields.io/badge/-Freemium-d29922?style=flat-square)
+37. **[Bolt.new](https://bolt.new)** — [reseña](https://bestofai.io/es/tools/bolt-new/) — `Mejor para prototipos` ![Freemium](https://img.shields.io/badge/-Freemium-d29922?style=flat-square)
+38. **[v0 by Vercel](https://v0.dev)** — [reseña](https://bestofai.io/es/tools/v0/) — `Mejor generación de interfaces` ![Freemium](https://img.shields.io/badge/-Freemium-d29922?style=flat-square)
+39. **[Kiro](https://kiro.dev)** — [reseña](https://bestofai.io/es/tools/kiro/) — `Mejor IDE guiado por especificaciones` ![Freemium](https://img.shields.io/badge/-Freemium-d29922?style=flat-square)
+40. **[FLUX](https://blackforestlabs.ai)** — [reseña](https://bestofai.io/es/tools/flux/) — `Mejor imagen abierta` ![Gratis](https://img.shields.io/badge/-Gratis-3fb950?style=flat-square)
+41. **[Stable Diffusion](https://stability.ai/stable-diffusion)** — [reseña](https://bestofai.io/es/tools/stable-diffusion/) — `Mejor código abierto` ![Gratis](https://img.shields.io/badge/-Gratis-3fb950?style=flat-square)
+42. **[Runway](https://runwayml.com)** — [reseña](https://bestofai.io/es/tools/runway/) — `Mejor plataforma de vídeo` ![Freemium](https://img.shields.io/badge/-Freemium-d29922?style=flat-square)
+43. **[Grok](https://x.ai/grok)** — [reseña](https://bestofai.io/es/tools/grok/) — `Mejor IA en tiempo real` ![Freemium](https://img.shields.io/badge/-Freemium-d29922?style=flat-square)
+44. **[Claude Docs](https://claude.ai)** — [reseña](https://bestofai.io/es/tools/claude-docs/) — `Mejor editor de documentos con IA` ![Freemium](https://img.shields.io/badge/-Freemium-d29922?style=flat-square)
+45. **[Notion AI](https://notion.so/product/ai)** — [reseña](https://bestofai.io/es/tools/notion-ai/) — `Mejor productividad` ![Freemium](https://img.shields.io/badge/-Freemium-d29922?style=flat-square)
+46. **[Grammarly](https://grammarly.com)** — [reseña](https://bestofai.io/es/tools/grammarly/) — `Mejor IA de escritura` ![Freemium](https://img.shields.io/badge/-Freemium-d29922?style=flat-square)
+47. **[Canva](https://canva.com)** — [reseña](https://bestofai.io/es/tools/canva/) — `Mejor IA de diseño` ![Freemium](https://img.shields.io/badge/-Freemium-d29922?style=flat-square)
+48. **[Claude Slides](https://claude.ai)** — [reseña](https://bestofai.io/es/tools/claude-slides/) — `Mejores diapositivas nativas de Claude` ![Freemium](https://img.shields.io/badge/-Freemium-d29922?style=flat-square)
+49. **[Adobe Firefly](https://firefly.adobe.com)** — [reseña](https://bestofai.io/es/tools/adobe-firefly/) — `Mejor IA creativa` ![De pago](https://img.shields.io/badge/-De_pago-8b949e?style=flat-square)
+50. **[Ideogram](https://ideogram.ai)** — [reseña](https://bestofai.io/es/tools/ideogram/) — `Mejor texto en imágenes` ![Freemium](https://img.shields.io/badge/-Freemium-d29922?style=flat-square)
+51. **[HeyGen](https://heygen.com)** — [reseña](https://bestofai.io/es/tools/heygen/) — `Mejor IA de avatares` ![De pago](https://img.shields.io/badge/-De_pago-8b949e?style=flat-square)
+52. **[Descript](https://descript.com)** — [reseña](https://bestofai.io/es/tools/descript/) — `Mejor IA para pódcast` ![Freemium](https://img.shields.io/badge/-Freemium-d29922?style=flat-square)
+53. **[Otter.ai](https://otter.ai)** — [reseña](https://bestofai.io/es/tools/otter-ai/) — `Mejor IA para reuniones` ![Freemium](https://img.shields.io/badge/-Freemium-d29922?style=flat-square)
+54. **[Zapier](https://zapier.com)** — [reseña](https://bestofai.io/es/tools/zapier/) — `Mejor automatización` ![Freemium](https://img.shields.io/badge/-Freemium-d29922?style=flat-square)
+55. **[CodeRabbit](https://coderabbit.ai)** — [reseña](https://bestofai.io/es/tools/coderabbit/) — `Mejor revisión de código` ![Freemium](https://img.shields.io/badge/-Freemium-d29922?style=flat-square)
+56. **[Leonardo AI](https://leonardo.ai)** — [reseña](https://bestofai.io/es/tools/leonardo-ai/) — `Mejor IA de arte para videojuegos` ![Freemium](https://img.shields.io/badge/-Freemium-d29922?style=flat-square)
+57. **[Luma Dream Machine](https://lumalabs.ai/dream-machine)** — [reseña](https://bestofai.io/es/tools/luma-dream-machine/) — `Mejor calidad de vídeo` ![Freemium](https://img.shields.io/badge/-Freemium-d29922?style=flat-square)
+58. **[Cursor Composer](https://cursor.sh)** — [reseña](https://bestofai.io/es/tools/cursor-composer/) — `Mejor programación agéntica` ![Freemium](https://img.shields.io/badge/-Freemium-d29922?style=flat-square)
+59. **[Genspark](https://genspark.ai)** — [reseña](https://bestofai.io/es/tools/genspark/) — `Mejor superagente sin código` ![Freemium](https://img.shields.io/badge/-Freemium-d29922?style=flat-square)
+60. **[Aider](https://aider.chat)** — [reseña](https://bestofai.io/es/tools/aider/) — `Mejor programación en CLI` ![Gratis](https://img.shields.io/badge/-Gratis-3fb950?style=flat-square)
+61. **[OpenCode](https://opencode.ai)** — [reseña](https://bestofai.io/es/tools/opencode/) — `Mejor agente de programación de código abierto` ![Gratis](https://img.shields.io/badge/-Gratis-3fb950?style=flat-square)
+62. **[Kimi Code](https://kimi.ai)** — [reseña](https://bestofai.io/es/tools/kimi-code/) — `Mejor programación de pesos abiertos` ![Freemium](https://img.shields.io/badge/-Freemium-d29922?style=flat-square)
+63. **[Warp](https://warp.dev)** — [reseña](https://bestofai.io/es/tools/warp/) — `Mejor terminal con IA` ![Freemium](https://img.shields.io/badge/-Freemium-d29922?style=flat-square)
+64. **[Tabnine](https://tabnine.com)** — [reseña](https://bestofai.io/es/tools/tabnine/) — `Mejor copiloto privado` ![Freemium](https://img.shields.io/badge/-Freemium-d29922?style=flat-square)
+65. **[DeepL](https://deepl.com)** — [reseña](https://bestofai.io/es/tools/deepl/) — `Mejor traductor` ![Freemium](https://img.shields.io/badge/-Freemium-d29922?style=flat-square)
+66. **[Notion](https://notion.com)** — [reseña](https://bestofai.io/es/tools/notion/) — `Mejor base de conocimiento` ![Gratis](https://img.shields.io/badge/-Gratis-3fb950?style=flat-square)
+67. **[Linear](https://linear.app)** — [reseña](https://bestofai.io/es/tools/linear/) — `Mejor para ingenieros` ![De pago](https://img.shields.io/badge/-De_pago-8b949e?style=flat-square)
+68. **[Clickup](https://clickup.com)** — [reseña](https://bestofai.io/es/tools/clickup/) — `Mejor gestión de proyectos` ![Freemium](https://img.shields.io/badge/-Freemium-d29922?style=flat-square)
+69. **[Asana](https://asana.com)** — [reseña](https://bestofai.io/es/tools/asana-pm/) — `Mejor gestión de equipos` ![Freemium](https://img.shields.io/badge/-Freemium-d29922?style=flat-square)
+70. **[Make](https://make.com)** — [reseña](https://bestofai.io/es/tools/make/) — `Mejor automatización sin código` ![Freemium](https://img.shields.io/badge/-Freemium-d29922?style=flat-square)
+71. **[n8n](https://n8n.io)** — [reseña](https://bestofai.io/es/tools/n8n/) — `Mejor automatización autoalojada` ![Freemium](https://img.shields.io/badge/-Freemium-d29922?style=flat-square)
+72. **[Fireflies.ai](https://fireflies.ai)** — [reseña](https://bestofai.io/es/tools/fireflies-ai/) — `Mejores notas de reuniones` ![Freemium](https://img.shields.io/badge/-Freemium-d29922?style=flat-square)
+73. **[Fathom](https://fathom.video)** — [reseña](https://bestofai.io/es/tools/fathom/) — `Mejores reuniones gratis` ![Freemium](https://img.shields.io/badge/-Freemium-d29922?style=flat-square)
+74. **[Figma](https://figma.com)** — [reseña](https://bestofai.io/es/tools/figma/) — `Mejor diseño de interfaces` ![Freemium](https://img.shields.io/badge/-Freemium-d29922?style=flat-square)
+75. **[Adobe Express](https://express.adobe.com)** — [reseña](https://bestofai.io/es/tools/adobe-express/) — `Mejor diseño rápido` ![Freemium](https://img.shields.io/badge/-Freemium-d29922?style=flat-square)
+76. **[Photoroom](https://photoroom.com)** — [reseña](https://bestofai.io/es/tools/photoroom/) — `Mejor IA de fondos` ![Freemium](https://img.shields.io/badge/-Freemium-d29922?style=flat-square)
+77. **[Krea AI](https://krea.ai)** — [reseña](https://bestofai.io/es/tools/krea-ai/) — `Mejor imagen en tiempo real` ![Freemium](https://img.shields.io/badge/-Freemium-d29922?style=flat-square)
+78. **[Jasper](https://jasper.ai)** — [reseña](https://bestofai.io/es/tools/jasper/) — `Mejores textos de marketing` ![De pago](https://img.shields.io/badge/-De_pago-8b949e?style=flat-square)
+79. **[QuillBot](https://quillbot.com)** — [reseña](https://bestofai.io/es/tools/quillbot/) — `Mejor paráfrasis` ![Freemium](https://img.shields.io/badge/-Freemium-d29922?style=flat-square)
+80. **[Beautiful.ai](https://beautiful.ai)** — [reseña](https://bestofai.io/es/tools/beautiful-ai/) — `Mejores presentaciones` ![De pago](https://img.shields.io/badge/-De_pago-8b949e?style=flat-square)
 81. **[Mistral](https://mistral.ai)** — [reseña](https://bestofai.io/es/tools/mistral/) — `Mejor IA europea` ![Freemium](https://img.shields.io/badge/-Freemium-d29922?style=flat-square)
 82. **[Hugging Face](https://huggingface.co)** — [reseña](https://bestofai.io/es/tools/hugging-face/) — `Mejor hub de modelos` ![Freemium](https://img.shields.io/badge/-Freemium-d29922?style=flat-square)
 83. **[LangChain](https://langchain.com)** — [reseña](https://bestofai.io/es/tools/langchain/) — `Mejor framework de IA` ![Gratis](https://img.shields.io/badge/-Gratis-3fb950?style=flat-square)
@@ -318,7 +318,7 @@ Visita **[bestofai.io](https://bestofai.io/es/)** para ver el directorio interac
 - **[Claude](https://claude.ai)** — [reseña](https://bestofai.io/es/tools/claude/) — Asistente de IA de Anthropic para conversaciones útiles, inofensivas y honestas ![Freemium](https://img.shields.io/badge/-Freemium-d29922?style=flat-square)
 - **[DeepSeek](https://deepseek.com)** — [reseña](https://bestofai.io/es/tools/deepseek/) — Modelos de razonamiento de pesos abiertos del laboratorio chino de IA DeepSeek ![Gratis](https://img.shields.io/badge/-Gratis-3fb950?style=flat-square)
 - **[Gemini](https://gemini.google.com)** — [reseña](https://bestofai.io/es/tools/gemini/) — Chatbot de IA de Google con capacidades multimodales ![Freemium](https://img.shields.io/badge/-Freemium-d29922?style=flat-square)
-- *[Ver las 23 herramientas de Chatbots en bestofai.io →](https://bestofai.io/es/categories/chatbots/)*
+- *[Ver las 25 herramientas de Chatbots en bestofai.io →](https://bestofai.io/es/categories/chatbots/)*
 
 ---
 
@@ -354,7 +354,7 @@ Visita **[bestofai.io](https://bestofai.io/es/)** para ver el directorio interac
 - **[Fireflies.ai](https://fireflies.ai)** — [reseña](https://bestofai.io/es/tools/fireflies-ai/) — Asistente de reuniones con IA que transcribe y analiza ![Freemium](https://img.shields.io/badge/-Freemium-d29922?style=flat-square)
 - **[Otter.ai](https://otter.ai)** — [reseña](https://bestofai.io/es/tools/otter-ai/) — Asistente de transcripción de reuniones y toma de notas con IA ![Freemium](https://img.shields.io/badge/-Freemium-d29922?style=flat-square)
 - **[Avoma](https://avoma.com)** — [reseña](https://bestofai.io/es/tools/avoma/) — Asistente de reuniones con IA, con coaching e inteligencia de ingresos ![Freemium](https://img.shields.io/badge/-Freemium-d29922?style=flat-square)
-- *[Ver las 24 herramientas de Asistentes de reuniones en bestofai.io →](https://bestofai.io/es/categories/meeting-assistants/)*
+- *[Ver las 27 herramientas de Asistentes de reuniones en bestofai.io →](https://bestofai.io/es/categories/meeting-assistants/)*
 
 ---
 
@@ -450,7 +450,7 @@ Visita **[bestofai.io](https://bestofai.io/es/)** para ver el directorio interac
 - **[Google Analytics](https://marketingplatform.google.com/about/analytics/)** — [reseña](https://bestofai.io/es/tools/google-analytics/) — Analítica web y de apps de Google ![Freemium](https://img.shields.io/badge/-Freemium-d29922?style=flat-square)
 - **[Power BI](https://powerbi.microsoft.com)** — [reseña](https://bestofai.io/es/tools/power-bi/) — Herramienta de inteligencia de negocio de Microsoft con IA ![De pago](https://img.shields.io/badge/-De_pago-8b949e?style=flat-square)
 - **[Scale AI](https://scale.com)** — [reseña](https://bestofai.io/es/tools/scale-ai/) — Plataforma de etiquetado de datos y evaluación de IA para entrenar modelos de base ![De pago](https://img.shields.io/badge/-De_pago-8b949e?style=flat-square)
-- *[Ver las 45 herramientas de Datos en bestofai.io →](https://bestofai.io/es/categories/data/)*
+- *[Ver las 46 herramientas de Datos en bestofai.io →](https://bestofai.io/es/categories/data/)*
 
 ---
 
@@ -462,7 +462,7 @@ Visita **[bestofai.io](https://bestofai.io/es/)** para ver el directorio interac
 - **[Figma](https://figma.com)** — [reseña](https://bestofai.io/es/tools/figma/) — Plataforma de diseño colaborativo con funciones mejoradas con IA ![Freemium](https://img.shields.io/badge/-Freemium-d29922?style=flat-square)
 - **[Adobe Express](https://express.adobe.com)** — [reseña](https://bestofai.io/es/tools/adobe-express/) — Creación rápida de contenido con IA para redes sociales y marketing ![Freemium](https://img.shields.io/badge/-Freemium-d29922?style=flat-square)
 - **[Adobe Illustrator](https://www.adobe.com/products/illustrator.html)** — [reseña](https://bestofai.io/es/tools/adobe-illustrator/) — Editor de gráficos vectoriales estándar del sector ![De pago](https://img.shields.io/badge/-De_pago-8b949e?style=flat-square)
-- *[Ver las 35 herramientas de Diseño gráfico en bestofai.io →](https://bestofai.io/es/categories/graphic-design/)*
+- *[Ver las 36 herramientas de Diseño gráfico en bestofai.io →](https://bestofai.io/es/categories/graphic-design/)*
 
 ---
 
@@ -534,7 +534,7 @@ Visita **[bestofai.io](https://bestofai.io/es/)** para ver el directorio interac
 - **[Clearscope](https://clearscope.io)** — [reseña](https://bestofai.io/es/tools/clearscope/) — Evaluador de optimización de contenido con IA para redactores SEO ![De pago](https://img.shields.io/badge/-De_pago-8b949e?style=flat-square)
 - **[SEMrush](https://semrush.com)** — [reseña](https://bestofai.io/es/tools/semrush/) — Completo conjunto de herramientas SEO con análisis basados en IA ![De pago](https://img.shields.io/badge/-De_pago-8b949e?style=flat-square)
 - **[Surfer SEO](https://surferseo.com)** — [reseña](https://bestofai.io/es/tools/surfer-seo/) — Optimización y análisis de contenido SEO con IA ![De pago](https://img.shields.io/badge/-De_pago-8b949e?style=flat-square)
-- *[Ver las 23 herramientas de SEO en bestofai.io →](https://bestofai.io/es/categories/seo/)*
+- *[Ver las 25 herramientas de SEO en bestofai.io →](https://bestofai.io/es/categories/seo/)*
 
 ---
 
@@ -546,7 +546,7 @@ Visita **[bestofai.io](https://bestofai.io/es/)** para ver el directorio interac
 - **[UpToDate](https://www.wolterskluwer.com/en/solutions/uptodate)** — [reseña](https://bestofai.io/es/tools/uptodate/) — Apoyo a la decisión clínica con temas médicos basados en evidencia ![De pago](https://img.shields.io/badge/-De_pago-8b949e?style=flat-square)
 - **[Abridge](https://abridge.com)** — [reseña](https://bestofai.io/es/tools/abridge-ai/) — Resúmenes de conversaciones médicas con IA para profesionales clínicos ![De pago](https://img.shields.io/badge/-De_pago-8b949e?style=flat-square)
 - **[Ada Health](https://ada.com)** — [reseña](https://bestofai.io/es/tools/ada-health/) — Verificador de síntomas y evaluación de salud con IA ![Gratis](https://img.shields.io/badge/-Gratis-3fb950?style=flat-square)
-- *[Ver las 65 herramientas de Salud en bestofai.io →](https://bestofai.io/es/categories/healthcare/)*
+- *[Ver las 67 herramientas de Salud en bestofai.io →](https://bestofai.io/es/categories/healthcare/)*
 
 ---
 
@@ -640,7 +640,7 @@ Visita **[bestofai.io](https://bestofai.io/es/)** para ver el directorio interac
 - **[Agent GPT](https://agentgpt.reworkd.ai)** — [reseña](https://bestofai.io/es/tools/agentgpt/) — Plataforma de agentes de IA autónomos ![Freemium](https://img.shields.io/badge/-Freemium-d29922?style=flat-square)
 - **[AutoGPT](https://agpt.co)** — [reseña](https://bestofai.io/es/tools/autogpt/) — Agente de IA autónomo para automatizar tareas ![Gratis](https://img.shields.io/badge/-Gratis-3fb950?style=flat-square)
 - **[Azure AI Foundry](https://ai.azure.com)** — [reseña](https://bestofai.io/es/tools/azure-ai-foundry/) — Plataforma de Microsoft para crear y desplegar agentes de IA ![De pago](https://img.shields.io/badge/-De_pago-8b949e?style=flat-square)
-- *[Ver las 76 herramientas de Agentes de IA en bestofai.io →](https://bestofai.io/es/categories/ai-agents/)*
+- *[Ver las 82 herramientas de Agentes de IA en bestofai.io →](https://bestofai.io/es/categories/ai-agents/)*
 
 ---
 
@@ -735,7 +735,7 @@ Visita **[bestofai.io](https://bestofai.io/es/)** para ver el directorio interac
 - **[Boomerang](https://boomerangmail.com)** — [reseña](https://bestofai.io/es/tools/boomerang/) — Asistente de IA para programar correos y responder ![Freemium](https://img.shields.io/badge/-Freemium-d29922?style=flat-square)
 - **[Brevo AI](https://brevo.com)** — [reseña](https://bestofai.io/es/tools/brevo-ai/) — Plataforma de marketing con IA para correo, SMS y CRM ![Freemium](https://img.shields.io/badge/-Freemium-d29922?style=flat-square)
 - **[Klaviyo AI](https://klaviyo.com)** — [reseña](https://bestofai.io/es/tools/klaviyo-ai/) — Marketing por correo y SMS con IA para comercio electrónico ![Freemium](https://img.shields.io/badge/-Freemium-d29922?style=flat-square)
-- *[Ver las 18 herramientas de Asistentes de correo en bestofai.io →](https://bestofai.io/es/categories/email-assistants/)*
+- *[Ver las 19 herramientas de Asistentes de correo en bestofai.io →](https://bestofai.io/es/categories/email-assistants/)*
 
 ---
 
@@ -747,7 +747,7 @@ Visita **[bestofai.io](https://bestofai.io/es/)** para ver el directorio interac
 - **[Aider](https://aider.chat)** — [reseña](https://bestofai.io/es/tools/aider/) — Programador en pareja con IA en la terminal para tu repositorio git ![Gratis](https://img.shields.io/badge/-Gratis-3fb950?style=flat-square)
 - **[Amazon CodeWhisperer](https://aws.amazon.com/codewhisperer)** — [reseña](https://bestofai.io/es/tools/amazon-codewhisperer/) — Compañero de código con IA de AWS para desarrollo nativo en la nube ![Freemium](https://img.shields.io/badge/-Freemium-d29922?style=flat-square)
 - **[Amazon Q Developer](https://aws.amazon.com/q/developer)** — [reseña](https://bestofai.io/es/tools/amazon-q/) — Asistente de programación con IA de AWS con un conocimiento profundo de los servicios de AWS ![Freemium](https://img.shields.io/badge/-Freemium-d29922?style=flat-square)
-- *[Ver las 60 herramientas de Asistentes de código en bestofai.io →](https://bestofai.io/es/categories/code-assistant/)*
+- *[Ver las 65 herramientas de Asistentes de código en bestofai.io →](https://bestofai.io/es/categories/code-assistant/)*
 
 ---
 
@@ -807,7 +807,7 @@ Visita **[bestofai.io](https://bestofai.io/es/)** para ver el directorio interac
 - **[Salesforce](https://salesforce.com)** — [reseña](https://bestofai.io/es/tools/salesforce/) — CRM con IA y la inteligencia de Einstein ![De pago](https://img.shields.io/badge/-De_pago-8b949e?style=flat-square)
 - **[Pipedrive](https://pipedrive.com)** — [reseña](https://bestofai.io/es/tools/pipedrive/) — CRM de ventas con IA y predicciones ![De pago](https://img.shields.io/badge/-De_pago-8b949e?style=flat-square)
 - **[Zoho CRM](https://zoho.com/crm)** — [reseña](https://bestofai.io/es/tools/zoho-crm/) — Gestión de relaciones con clientes con IA ![Freemium](https://img.shields.io/badge/-Freemium-d29922?style=flat-square)
-- *[Ver las 18 herramientas de CRM en bestofai.io →](https://bestofai.io/es/categories/crm/)*
+- *[Ver las 19 herramientas de CRM en bestofai.io →](https://bestofai.io/es/categories/crm/)*
 
 ---
 
@@ -831,7 +831,7 @@ Visita **[bestofai.io](https://bestofai.io/es/)** para ver el directorio interac
 - **[Burp Suite](https://portswigger.net/burp)** — [reseña](https://bestofai.io/es/tools/burp-suite/) — Conjunto de herramientas para probar la seguridad de aplicaciones web ![Freemium](https://img.shields.io/badge/-Freemium-d29922?style=flat-square)
 - **[CrowdStrike](https://www.crowdstrike.com)** — [reseña](https://bestofai.io/es/tools/crowdstrike/) — Plataforma de ciberseguridad nativa de IA con protección de endpoints, inteligencia de amenazas y más ![De pago](https://img.shields.io/badge/-De_pago-8b949e?style=flat-square)
 - **[Darktrace](https://darktrace.com)** — [reseña](https://bestofai.io/es/tools/darktrace/) — Plataforma de ciberseguridad con IA para la detección autónoma de amenazas ![De pago](https://img.shields.io/badge/-De_pago-8b949e?style=flat-square)
-- *[Ver las 19 herramientas de Ciberseguridad en bestofai.io →](https://bestofai.io/es/categories/cybersecurity/)*
+- *[Ver las 21 herramientas de Ciberseguridad en bestofai.io →](https://bestofai.io/es/categories/cybersecurity/)*
 
 ---
 
@@ -939,7 +939,7 @@ Visita **[bestofai.io](https://bestofai.io/es/)** para ver el directorio interac
 - **[Bubble](https://bubble.io)** — [reseña](https://bestofai.io/es/tools/bubble/) — Creador de apps no-code con funciones mejoradas con IA ![Freemium](https://img.shields.io/badge/-Freemium-d29922?style=flat-square)
 - **[Lovable](https://lovable.dev)** — [reseña](https://bestofai.io/es/tools/lovable/) — Creador de apps full-stack con IA a partir de lenguaje natural ![Freemium](https://img.shields.io/badge/-Freemium-d29922?style=flat-square)
 - **[Microsoft Power Apps](https://powerapps.microsoft.com)** — [reseña](https://bestofai.io/es/tools/power-apps/) — Creador de apps low-code de Microsoft Power Platform ![De pago](https://img.shields.io/badge/-De_pago-8b949e?style=flat-square)
-- *[Ver las 16 herramientas de Creadores de apps en bestofai.io →](https://bestofai.io/es/categories/app-builders/)*
+- *[Ver las 18 herramientas de Creadores de apps en bestofai.io →](https://bestofai.io/es/categories/app-builders/)*
 
 ---
 
@@ -1308,7 +1308,7 @@ Visita **[bestofai.io](https://bestofai.io/es/)** para ver el directorio interac
 - **[Runway](https://runwayml.com)** — [reseña](https://bestofai.io/es/tools/runway/) — Plataforma de edición y generación de vídeo con IA ![Freemium](https://img.shields.io/badge/-Freemium-d29922?style=flat-square)
 - **[Sora](https://openai.com/sora)** — [reseña](https://bestofai.io/es/tools/sora/) — Modelo y app de texto a vídeo de OpenAI, descontinuados ![De pago](https://img.shields.io/badge/-De_pago-8b949e?style=flat-square)
 - **[Kling AI](https://klingai.com)** — [reseña](https://bestofai.io/es/tools/kling-ai/) — Generación de vídeo con IA de alta calidad de Kuaishou ![Freemium](https://img.shields.io/badge/-Freemium-d29922?style=flat-square)
-- *[Ver las 51 herramientas de Generadores de vídeo en bestofai.io →](https://bestofai.io/es/categories/video-generator/)*
+- *[Ver las 52 herramientas de Generadores de vídeo en bestofai.io →](https://bestofai.io/es/categories/video-generator/)*
 
 ---
 
@@ -1512,7 +1512,7 @@ Visita **[bestofai.io](https://bestofai.io/es/)** para ver el directorio interac
 - **[Apollo](https://apollo.io)** — [reseña](https://bestofai.io/es/tools/apollo/) — Plataforma de inteligencia comercial y contacto con clientes potenciales con IA ![Freemium](https://img.shields.io/badge/-Freemium-d29922?style=flat-square)
 - **[Chorus.ai](https://chorus.ai)** — [reseña](https://bestofai.io/es/tools/chorus-ai/) — Inteligencia conversacional con IA para equipos de ventas ![De pago](https://img.shields.io/badge/-De_pago-8b949e?style=flat-square)
 - **[Clay](https://clay.com)** — [reseña](https://bestofai.io/es/tools/clay/) — Enriquecimiento de datos y personalización con IA para go-to-market ![De pago](https://img.shields.io/badge/-De_pago-8b949e?style=flat-square)
-- *[Ver las 27 herramientas de Herramientas de ventas en bestofai.io →](https://bestofai.io/es/categories/sales-tools/)*
+- *[Ver las 28 herramientas de Herramientas de ventas en bestofai.io →](https://bestofai.io/es/categories/sales-tools/)*
 
 ---
 
@@ -1536,7 +1536,7 @@ Visita **[bestofai.io](https://bestofai.io/es/)** para ver el directorio interac
 - **[Visual Studio Code](https://code.visualstudio.com)** — [reseña](https://bestofai.io/es/tools/visual-studio-code/) — Editor de código gratuito de Microsoft con chat y agentes de IA integrados ![Gratis](https://img.shields.io/badge/-Gratis-3fb950?style=flat-square)
 - **[Amazon Bedrock](https://aws.amazon.com/bedrock)** — [reseña](https://bestofai.io/es/tools/amazon-bedrock/) — Servicio gestionado de AWS para acceder a modelos fundacionales mediante API ![Freemium](https://img.shields.io/badge/-Freemium-d29922?style=flat-square)
 - **[Azure OpenAI Service](https://azure.microsoft.com/products/ai-services/openai-service)** — [reseña](https://bestofai.io/es/tools/azure-openai/) — Acceso de nivel empresarial a los modelos de OpenAI a través de Microsoft Azure ![Freemium](https://img.shields.io/badge/-Freemium-d29922?style=flat-square)
-- *[Ver las 145 herramientas de Herramientas para desarrolladores en bestofai.io →](https://bestofai.io/es/categories/devtools/)*
+- *[Ver las 159 herramientas de Herramientas para desarrolladores en bestofai.io →](https://bestofai.io/es/categories/devtools/)*
 
 ---
 
@@ -1548,7 +1548,7 @@ Visita **[bestofai.io](https://bestofai.io/es/)** para ver el directorio interac
 - **[ChatPDF](https://chatpdf.com)** — [reseña](https://bestofai.io/es/tools/chatpdf/) — Chatea con cualquier PDF usando IA ![Freemium](https://img.shields.io/badge/-Freemium-d29922?style=flat-square)
 - **[Gemini Notebook](https://notebooklm.google/)** — [reseña](https://bestofai.io/es/tools/gemini-notebook/) — Asistente de investigación con IA de Google, antes NotebookLM ![Freemium](https://img.shields.io/badge/-Freemium-d29922?style=flat-square)
 - **[Humata](https://humata.ai)** — [reseña](https://bestofai.io/es/tools/humata/) — IA para entender y resumir documentos complejos ![Freemium](https://img.shields.io/badge/-Freemium-d29922?style=flat-square)
-- *[Ver las 19 herramientas de IA para documentos en bestofai.io →](https://bestofai.io/es/categories/document-ai/)*
+- *[Ver las 20 herramientas de IA para documentos en bestofai.io →](https://bestofai.io/es/categories/document-ai/)*
 
 ---
 
@@ -2375,6 +2375,8 @@ Visita **[bestofai.io](https://bestofai.io/es/)** para ver el directorio interac
 - 🧒 **[Trabajadores con jóvenes](https://bestofai.io/es/professionals/youth-workers/)** — Herramientas de IA para planificación de programas, redacción de subvenciones y difusión
 - ✊ **[Abogados de derechos humanos](https://bestofai.io/es/professionals/human-rights-lawyers/)** — Herramientas de IA para investigación de casos, análisis de documentos e incidencia
 - 🎬 **[Abogados de entretenimiento](https://bestofai.io/es/professionals/entertainment-lawyers/)** — Herramientas de IA para redacción de contratos, investigación de propiedad intelectual y gestión...
+- ⚖️ **[Abogados defensores penales](https://bestofai.io/es/professionals/criminal-defense-attorneys/)** — Herramientas de IA para abogados que defienden a clientes en causas penales
+- 🧑‍⚖️ **[Abogados laboralistas](https://bestofai.io/es/professionals/employment-lawyers/)** — Herramientas de IA para abogados que asesoran sobre contratación, conflictos laborales y normativ...
 - 💼 **[Abogados tributarios](https://bestofai.io/es/professionals/tax-lawyers/)** — Herramientas de IA para investigación fiscal, análisis de documentos y planificación del cumplimi...
 - 🎭 **[Actores](https://bestofai.io/es/professionals/actors/)** — Herramientas de IA para self-tapes, ensayo de texto y coaching de dicción
 - 📊 **[Actuarios](https://bestofai.io/es/professionals/actuaries/)** — Herramientas de IA para modelado de riesgos, análisis estadístico y tarificación de seguros
@@ -2384,22 +2386,34 @@ Visita **[bestofai.io](https://bestofai.io/es/)** para ver el directorio interac
 - ⭐ **[Agentes de talento](https://bestofai.io/es/professionals/talent-agents/)** — Herramientas de IA para descubrimiento de talento, gestión de acuerdos y desarrollo de carrera
 - 📖 **[Agentes literarios](https://bestofai.io/es/professionals/literary-agents/)** — Herramientas de IA para evaluar manuscritos, analizar cartas de propuesta e investigar el mercado
 - 📑 **[Ajustadores de siniestros](https://bestofai.io/es/professionals/claims-adjusters/)** — Herramientas de IA para evaluación de daños, tramitación de siniestros y detección de fraude
+- 🌍 **[Analistas ESG](https://bestofai.io/es/professionals/esg-analysts/)** — Herramientas de IA para analistas que miden el desempeño ambiental, social y de gobernanza
+- 🕵️ **[Analistas de fraude](https://bestofai.io/es/professionals/fraud-analysts/)** — Herramientas de IA para analistas que detectan, investigan y previenen el fraude y los delitos fi...
+- 🛰️ **[Analistas de inteligencia](https://bestofai.io/es/professionals/intelligence-analysts/)** — Herramientas de IA para analistas que recopilan, evalúan e informan sobre información para apoyar...
+- 📊 **[Analistas de inteligencia de negocio](https://bestofai.io/es/professionals/business-intelligence-analysts/)** — Herramientas de IA para analistas que crean cuadros de mando e informes para decisiones de negocio
 - 📈 **[Analistas de negocio](https://bestofai.io/es/professionals/business-analysts/)** — Herramientas de IA para toma de requisitos, mapeo de procesos y análisis de datos
+- 📈 **[Analistas de operaciones de ventas](https://bestofai.io/es/professionals/sales-operations-analysts/)** — Herramientas de IA para analistas que gestionan procesos de ventas, territorios, previsiones e in...
 - 📈 **[Analistas financieros](https://bestofai.io/es/professionals/financial-analysts/)** — Herramientas de IA para investigación de empresas, modelado y análisis de mercado
+- 💉 **[Anestesiólogos](https://bestofai.io/es/professionals/anesthesiologists/)** — Herramientas de IA para anestesiólogos que atienden a pacientes antes, durante y después de la ci...
 - 🏠 **[Anfitriones de alquileres de corta duración](https://bestofai.io/es/professionals/short-term-rental-hosts/)** — Herramientas de IA para precios, mensajes a huéspedes y fotos del anuncio
+- 🏷️ **[Anotadores de datos](https://bestofai.io/es/professionals/data-annotators/)** — Herramientas de IA para quienes etiquetan, revisan y controlan la calidad de los datos con los qu...
 - 📣 **[Anunciantes](https://bestofai.io/es/professionals/advertisers/)** — Herramientas de IA para creatividades, gestión de PPC y analítica creativa
 - 🗄️ **[Archiveros](https://bestofai.io/es/professionals/archivists/)** — Herramientas de IA para catalogación, digitalización y generación de metadatos
 - 🏺 **[Arqueólogos](https://bestofai.io/es/professionals/archaeologists/)** — Herramientas de IA para cartografía de yacimientos, análisis de artefactos e investigación histórica
+- 🏛️ **[Arquitectos de datos](https://bestofai.io/es/professionals/data-architects/)** — Herramientas de IA para arquitectos que diseñan plataformas de datos, almacenes y gobierno del dato
 - 🏛️ **[Arquitectos de soluciones](https://bestofai.io/es/professionals/solutions-architects/)** — Herramientas de IA para diagramas de arquitectura, propuestas técnicas y documentación
 - 🔑 **[Arrendadores](https://bestofai.io/es/professionals/landlords/)** — Herramientas de IA para anuncios, selección de inquilinos, contratos y cobro del alquiler
 - 🎨 **[Arteterapeutas](https://bestofai.io/es/professionals/art-therapists/)** — Herramientas de IA para terapia creativa, notas de sesión y seguimiento del paciente
 - 🎨 **[Artistas](https://bestofai.io/es/professionals/artists/)** — Herramientas de IA para arte conceptual, ilustración y exploración creativa
+- 🎨 **[Artistas conceptuales](https://bestofai.io/es/professionals/concept-artists/)** — Herramientas de IA para artistas que diseñan personajes, entornos y objetos para videojuegos, cin...
 - ✨ **[Artistas de efectos visuales](https://bestofai.io/es/professionals/visual-effects-artists/)** — Herramientas de IA para composición, render y generación de assets
+- 🎞️ **[Artistas de storyboard](https://bestofai.io/es/professionals/storyboard-artists/)** — Herramientas de IA para artistas que planifican planos y secuencias para cine, animación y public...
 - 🖼️ **[Artistas digitales](https://bestofai.io/es/professionals/digital-artists/)** — Herramientas de IA para generación de imágenes, exploración creativa y producción artística
 - 🎭 **[Artistas escénicos](https://bestofai.io/es/professionals/performers/)** — Herramientas de IA para ensayo, promoción y desarrollo creativo
+- 🩺 **[Asistentes médicos](https://bestofai.io/es/professionals/physician-assistants/)** — Herramientas de IA para asistentes médicos que examinan, diagnostican y tratan a pacientes dentro...
 - 🔭 **[Astrónomos](https://bestofai.io/es/professionals/astronomers/)** — Herramientas de IA para análisis de datos, procesamiento de imágenes y síntesis de investigación
 - 📖 **[Autores](https://bestofai.io/es/professionals/authors/)** — Herramientas de IA para planificar, redactar, editar y publicar libros
 - 📒 **[Auxiliares contables](https://bestofai.io/es/professionals/bookkeepers/)** — Herramientas de IA para categorizar movimientos, conciliar e informar
+- 🏥 **[Auxiliares médicos](https://bestofai.io/es/professionals/medical-assistants/)** — Herramientas de IA para auxiliares médicos que apoyan a las clínicas con las citas, la admisión y...
 - 🏦 **[Banqueros](https://bestofai.io/es/professionals/bankers/)** — Herramientas de IA para evaluación de riesgos, atención al cliente y análisis financiero
 - ☕ **[Baristas](https://bestofai.io/es/professionals/baristas/)** — Herramientas de IA para ajustar recetas, inventario y fidelización
 - 🍸 **[Bartenders](https://bestofai.io/es/professionals/bartenders/)** — Herramientas de IA para recetas de cócteles, inventario y atención al cliente
@@ -2411,6 +2425,7 @@ Visita **[bestofai.io](https://bestofai.io/es/)** para ver el directorio interac
 - 🚛 **[Camioneros](https://bestofai.io/es/professionals/truck-drivers/)** — Herramientas de IA para planificación de rutas, registro de jornada y rutas según el tiempo
 - ❤️ **[Cardiólogos](https://bestofai.io/es/professionals/cardiologists/)** — Herramientas de IA para análisis de ECG, imagen y documentación clínica
 - 🔑 **[Cerrajeros](https://bestofai.io/es/professionals/locksmiths/)** — Herramientas de IA para despacho, presupuestos y agenda de clientes
+- ⚗️ **[Científicos de materiales](https://bestofai.io/es/professionals/materials-scientists/)** — Herramientas de IA para científicos que estudian y desarrollan metales, polímeros, cerámicas y ma...
 - 🧠 **[Científicos del comportamiento](https://bestofai.io/es/professionals/behavioral-scientists/)** — Herramientas de IA para diseño de experimentos, análisis de datos y síntesis de investigación
 - 🔪 **[Cirujanos](https://bestofai.io/es/professionals/surgeons/)** — Herramientas de IA para planificación quirúrgica, asistencia robótica y documentación clínica
 - 💉 **[Cirujanos estéticos](https://bestofai.io/es/professionals/cosmetic-surgeons/)** — Herramientas de IA para visualizar al paciente, la consulta y la planificación quirúrgica
@@ -2425,18 +2440,28 @@ Visita **[bestofai.io](https://bestofai.io/es/)** para ver el directorio interac
 - 🛡️ **[Consultores de seguridad](https://bestofai.io/es/professionals/security-consultants/)** — Herramientas de IA para evaluación de amenazas, pruebas de penetración e informes de seguridad
 - 🗳️ **[Consultores políticos](https://bestofai.io/es/professionals/political-consultants/)** — Herramientas de IA para análisis de votantes, prueba de mensajes y estrategia de campaña
 - 🏠 **[Corredores hipotecarios](https://bestofai.io/es/professionals/mortgage-brokers/)** — Herramientas de IA para emparejar préstamos, procesar documentos y comunicar con clientes
+- 📱 **[Creadores de UGC](https://bestofai.io/es/professionals/ugc-creators/)** — Herramientas de IA para creadores que hacen vídeos y contenido breves de estilo auténtico para ma...
 - 🫶 **[Cuidadores](https://bestofai.io/es/professionals/caregivers/)** — Herramientas de IA para coordinar cuidados, notas de citas y compañía
 - ⚖️ **[Defensores públicos](https://bestofai.io/es/professionals/public-defenders/)** — Herramientas de IA para investigación del caso, revisión de documentos y comunicación con el cliente
+- 📐 **[Delineantes CAD](https://bestofai.io/es/professionals/cad-drafters/)** — Herramientas de IA para delineantes que convierten diseños en planos técnicos y modelos precisos
 - 🔬 **[Dermatólogos](https://bestofai.io/es/professionals/dermatologists/)** — Herramientas de IA para análisis de lesiones cutáneas, documentación clínica y educación del paci...
+- 🛠️ **[Desarrolladores backend](https://bestofai.io/es/professionals/backend-developers/)** — Herramientas de IA para desarrolladores que crean API, servicios y capas de datos
 - 🥽 **[Desarrolladores de VR/AR](https://bestofai.io/es/professionals/vr-ar-developers/)** — Herramientas de IA para crear apps de XR, personajes y assets 3D
+- 🖥️ **[Desarrolladores frontend](https://bestofai.io/es/professionals/frontend-developers/)** — Herramientas de IA para desarrolladores que crean interfaces de usuario y aplicaciones web
+- 🧩 **[Desarrolladores full-stack](https://bestofai.io/es/professionals/full-stack-developers/)** — Herramientas de IA para desarrolladores que trabajan en el frontend, el backend y el despliegue
 - 🏗️ **[Desarrolladores inmobiliarios](https://bestofai.io/es/professionals/real-estate-developers/)** — Herramientas de IA para análisis de mercado, elección de terrenos y viabilidad del proyecto
+- 🏫 **[Directores de centros escolares](https://bestofai.io/es/professionals/school-principals/)** — Herramientas de IA para directores que dirigen centros escolares, al personal y el aprendizaje de...
+- 🎥 **[Directores de fotografía](https://bestofai.io/es/professionals/cinematographers/)** — Herramientas de IA para directores de fotografía que planifican el aspecto, la iluminación y el t...
 - 🎭 **[Directores de teatro](https://bestofai.io/es/professionals/theater-directors/)** — Herramientas de IA para análisis del texto, planificación de la producción y relación con el público
 - 📚 **[Diseñadores curriculares](https://bestofai.io/es/professionals/curriculum-designers/)** — Herramientas de IA para diseño del aprendizaje, desarrollo de contenidos y creación de evaluaciones
+- 💬 **[Diseñadores de conversaciones](https://bestofai.io/es/professionals/conversation-designers/)** — Herramientas de IA para diseñar chatbots, asistentes de voz y flujos conversacionales
 - 📦 **[Diseñadores de envases](https://bestofai.io/es/professionals/packaging-designers/)** — Herramientas de IA para diseño estructural, maquetas visuales y análisis de sostenibilidad
 - 💎 **[Diseñadores de joyería](https://bestofai.io/es/professionals/jewelry-designers/)** — Herramientas de IA para visualizar diseños, propuestas a clientes y análisis de tendencias
 - 🌿 **[Diseñadores de paisaje](https://bestofai.io/es/professionals/landscape-designers/)** — Herramientas de IA para visualizar el terreno, elegir plantas y preparar propuestas
 - 🎨 **[Diseñadores de producto](https://bestofai.io/es/professionals/product-designers/)** — Herramientas de IA para investigación de usuarios, prototipos y gestión del sistema de diseño
+- 🔊 **[Diseñadores de sonido](https://bestofai.io/es/professionals/sound-designers/)** — Herramientas de IA para diseñadores que crean efectos de sonido, ambientes y audio para cine, vid...
 - 🌸 **[Diseñadores florales](https://bestofai.io/es/professionals/floral-designers/)** — Herramientas de IA para visualizar arreglos, propuestas a clientes y gestión del negocio
+- 📖 **[Diseñadores narrativos](https://bestofai.io/es/professionals/narrative-designers/)** — Herramientas de IA para diseñadores que crean historias, diálogos y personajes para videojuegos y...
 - 🧵 **[Diseñadores textiles](https://bestofai.io/es/professionals/textile-designers/)** — Herramientas de IA para generación de patrones, exploración de materiales y previsión de tendencias
 - 🌆 **[Diseñadores urbanos](https://bestofai.io/es/professionals/urban-designers/)** — Herramientas de IA para visualización de la ciudad, participación ciudadana y análisis del sitio
 - 🌐 **[Diseñadores web](https://bestofai.io/es/professionals/web-designers/)** — Herramientas de IA para generación de layouts, creación de assets y paso de diseño a código
@@ -2445,6 +2470,7 @@ Visita **[bestofai.io](https://bestofai.io/es/)** para ver el directorio interac
 - 🌐 **[Dueños de sitios web](https://bestofai.io/es/professionals/website-owners/)** — Herramientas de IA para crear sitios, SEO, visibilidad en la búsqueda con IA y chat
 - 📕 **[Editores de libros](https://bestofai.io/es/professionals/book-editors/)** — Herramientas de IA para revisión de manuscritos, corrección de línea y flujo editorial
 - 📚 **[Editores de publicaciones](https://bestofai.io/es/professionals/publishers/)** — Herramientas de IA para edición, producción, audio y distribución de contenidos
+- 🧸 **[Educadores de primera infancia](https://bestofai.io/es/professionals/early-childhood-educators/)** — Herramientas de IA para educadores que enseñan y cuidan a niños pequeños
 - 💡 **[Electricistas](https://bestofai.io/es/professionals/electricians/)** — Herramientas de IA para presupuestos, cumplimiento del código y agenda de trabajos
 - 🩺 **[Enfermeros de práctica avanzada](https://bestofai.io/es/professionals/nurse-practitioners/)** — Herramientas de IA para documentación clínica, apoyo al diagnóstico y educación del paciente
 - 🎮 **[Entrenadores de esports](https://bestofai.io/es/professionals/esports-coaches/)** — Herramientas de IA para análisis de partidas, scouting y planes de entrenamiento
@@ -2456,6 +2482,8 @@ Visita **[bestofai.io](https://bestofai.io/es/)** para ver el directorio interac
 - 🌍 **[Especialistas en localización](https://bestofai.io/es/professionals/localization-specialists/)** — Herramientas de IA para revisión de traducciones, adaptación cultural y control de calidad
 - 🔗 **[Especialistas en marketing de afiliados](https://bestofai.io/es/professionals/affiliate-marketers/)** — Herramientas de IA para contenido, SEO, creatividades y seguimiento de ofertas
 - 📝 **[Especialistas en marketing de contenidos](https://bestofai.io/es/professionals/content-marketers/)** — Herramientas de IA para estrategia de contenido, creación y analítica de resultados
+- 🌟 **[Especialistas en marketing de influencers](https://bestofai.io/es/professionals/influencer-marketers/)** — Herramientas de IA para profesionales del marketing que trabajan con creadores y gestionan campañ...
+- 🎯 **[Especialistas en marketing de rendimiento](https://bestofai.io/es/professionals/performance-marketers/)** — Herramientas de IA para profesionales que gestionan campañas de pago y optimizan para obtener res...
 - 📲 **[Especialistas en marketing digital](https://bestofai.io/es/professionals/digital-marketers/)** — Herramientas de IA para gestión de campañas, segmentación de audiencia y analítica de resultados
 - 📧 **[Especialistas en marketing por correo](https://bestofai.io/es/professionals/email-marketers/)** — Herramientas de IA para campañas, automatización, textos y entregabilidad
 - 💵 **[Especialistas en nóminas](https://bestofai.io/es/professionals/payroll-specialists/)** — Herramientas de IA para procesamiento de nóminas, comprobaciones de cumplimiento e informes
@@ -2465,21 +2493,30 @@ Visita **[bestofai.io](https://bestofai.io/es/)** para ver el directorio interac
 - 💇 **[Estilistas de cabello](https://bestofai.io/es/professionals/hair-stylists/)** — Herramientas de IA para vistas previas de estilo, gestión de clientes y marketing del salón
 - 🎯 **[Estrategas de marca](https://bestofai.io/es/professionals/brand-strategists/)** — Herramientas de IA para posicionamiento de marca, análisis competitivo y mensajes
 - 🗣️ **[Estudiantes de idiomas](https://bestofai.io/es/professionals/language-learners/)** — Herramientas de IA para practicar el habla, la pronunciación y el vocabulario
+- 🎓 **[Estudiantes de posgrado](https://bestofai.io/es/professionals/graduate-students/)** — Herramientas de IA para estudiantes de máster y doctorado que investigan, escriben y defienden un...
 - 🔧 **[Fontaneros](https://bestofai.io/es/professionals/plumbers/)** — Herramientas de IA para presupuestos, despacho y comunicación con el cliente
 - 💍 **[Fotógrafos de bodas](https://bestofai.io/es/professionals/wedding-photographers/)** — Herramientas de IA para edición de fotos, galerías de clientes y gestión del negocio
 - 🦁 **[Fotógrafos de fauna](https://bestofai.io/es/professionals/wildlife-photographers/)** — Herramientas de IA para identificación de especies, edición de fotos y planificación de expediciones
+- ☎️ **[Gerentes de centros de llamadas](https://bestofai.io/es/professionals/call-center-managers/)** — Herramientas de IA para responsables que dirigen centros de contacto y equipos de atención al cli...
 - 🛍️ **[Gerentes de comercio minorista](https://bestofai.io/es/professionals/retail-managers/)** — Herramientas de IA para inventario, conocimiento del cliente y gestión del personal
 - 🏢 **[Gerentes de instalaciones](https://bestofai.io/es/professionals/facility-managers/)** — Herramientas de IA para mantenimiento, órdenes de trabajo y operación de edificios
+- 🧭 **[Gerentes de producto de IA](https://bestofai.io/es/professionals/ai-product-managers/)** — Herramientas de IA para responsables de producto que lanzan funciones basadas en modelos de lenguaje
 - 🏛️ **[Gerentes de relaciones gubernamentales](https://bestofai.io/es/professionals/government-relations-managers/)** — Herramientas de IA para seguimiento de políticas, mapa de partes interesadas y análisis normativo
 - 📊 **[Gerentes de ventas](https://bestofai.io/es/professionals/sales-managers/)** — Herramientas de IA para visibilidad del embudo, coaching de llamadas y previsión
 - 📝 **[Gestores de contratos](https://bestofai.io/es/professionals/contract-managers/)** — Herramientas de IA para redacción de contratos, revisión y gestión del ciclo de vida
 - 🤝 **[Gestores de cuentas](https://bestofai.io/es/professionals/account-managers/)** — Herramientas de IA para la salud del cliente, el seguimiento de reuniones y las renovaciones
+- 🚨 **[Gestores de emergencias](https://bestofai.io/es/professionals/emergency-managers/)** — Herramientas de IA para responsables que planifican, responden y se recuperan ante desastres
 - 🧬 **[Gestores de ensayos clínicos](https://bestofai.io/es/professionals/clinical-trial-managers/)** — Herramientas de IA para diseño del ensayo, reclutamiento de pacientes y documentación regulatoria
+- 💼 **[Gestores de patrimonio](https://bestofai.io/es/professionals/wealth-managers/)** — Herramientas de IA para asesores que gestionan inversiones y planes de clientes particulares y fa...
 - 🎮 **[Guionistas de videojuegos](https://bestofai.io/es/professionals/game-writers/)** — Herramientas de IA para diseño narrativo, generación de diálogos y construcción de mundos
 - 📱 **[Influencers](https://bestofai.io/es/professionals/influencers/)** — Herramientas de IA para crear contenido, hacer crecer la audiencia y acuerdos con marcas
+- 🤖 **[Ingenieros de IA](https://bestofai.io/es/professionals/ai-engineers/)** — Herramientas de IA para ingenieros que crean aplicaciones y agentes sobre modelos de lenguaje
+- ⚙️ **[Ingenieros de MLOps](https://bestofai.io/es/professionals/mlops-engineers/)** — Herramientas de IA para ingenieros que despliegan, supervisan y mantienen sistemas de aprendizaje...
+- 📐 **[Ingenieros de analítica](https://bestofai.io/es/professionals/analytics-engineers/)** — Herramientas de IA para ingenieros que modelan y transforman datos para su análisis
 - 🏥 **[Ingenieros de dispositivos médicos](https://bestofai.io/es/professionals/medical-device-engineers/)** — Herramientas de IA para diseño, cumplimiento normativo y ensayos
 - ⛏️ **[Ingenieros de minas](https://bestofai.io/es/professionals/mining-engineers/)** — Herramientas de IA para modelado de cuerpos minerales, vigilancia de la seguridad y optimización...
 - 🛢️ **[Ingenieros de petróleo](https://bestofai.io/es/professionals/petroleum-engineers/)** — Herramientas de IA para modelado de yacimientos, optimización de la perforación y previsión de pr...
+- 🏗️ **[Ingenieros de plataforma](https://bestofai.io/es/professionals/platform-engineers/)** — Herramientas de IA para ingenieros que crean plataformas internas e infraestructura para desarrol...
 - 🧠 **[Ingenieros de prompts](https://bestofai.io/es/professionals/prompt-engineers/)** — Herramientas de IA para pruebas de prompts, evaluación y control de versiones
 - 🦺 **[Ingenieros de seguridad](https://bestofai.io/es/professionals/safety-engineers/)** — Herramientas de IA para análisis de peligros, investigación de incidentes e informes de cumplimiento
 - 🚦 **[Ingenieros de transporte](https://bestofai.io/es/professionals/transportation-engineers/)** — Herramientas de IA para modelado de tráfico, optimización de rutas y planificación de infraestruc...
@@ -2492,20 +2529,27 @@ Visita **[bestofai.io](https://bestofai.io/es/)** para ver el directorio interac
 - 🧘 **[Instructores de yoga](https://bestofai.io/es/professionals/yoga-instructors/)** — Herramientas de IA para planificar clases, vínculo con el alumnado y creación de contenido
 - 💹 **[Inversores](https://bestofai.io/es/professionals/investors/)** — Herramientas de IA para investigación de valores, gráficos y análisis de cartera
 - 💸 **[Inversores de capital riesgo](https://bestofai.io/es/professionals/venture-capitalists/)** — Herramientas de IA para búsqueda de operaciones, due diligence y seguimiento de la cartera
+- 📚 **[Investigadores jurídicos](https://bestofai.io/es/professionals/legal-researchers/)** — Herramientas de IA para investigadores que buscan y analizan jurisprudencia, leyes y doctrina
 - 🕵️ **[Investigadores privados](https://bestofai.io/es/professionals/private-investigators/)** — Herramientas de IA para comprobaciones de antecedentes, análisis de vigilancia e informes de caso
+- 🗂️ **[Jefes de gabinete](https://bestofai.io/es/professionals/chiefs-of-staff/)** — Herramientas de IA para jefes de gabinete que gestionan las prioridades, las reuniones y el segui...
 - 🏛️ **[Lobistas](https://bestofai.io/es/professionals/lobbyists/)** — Herramientas de IA para seguimiento legislativo, análisis de partes interesadas y redacción de in...
 - 🧑‍💻 **[Líderes técnicos](https://bestofai.io/es/professionals/tech-leads/)** — Herramientas de IA para revisión de código, métricas de ingeniería y entrega
 - 🧰 **[Mantenedores de código abierto](https://bestofai.io/es/professionals/open-source-maintainers/)** — Herramientas de IA para revisión de pull requests, triaje y apoyo a colaboradores
 - 💄 **[Maquilladores](https://bestofai.io/es/professionals/makeup-artists/)** — Herramientas de IA para visualizar looks, armar el portafolio y reservar clientes
 - 🚗 **[Mecánicos de automóviles](https://bestofai.io/es/professionals/auto-mechanics/)** — Herramientas de IA para diagnóstico, presupuestos y gestión del taller
 - 🏅 **[Médicos del deporte](https://bestofai.io/es/professionals/sports-medicine-physicians/)** — Herramientas de IA para valoración de lesiones, planificación de la rehabilitación y análisis del...
+- 🧪 **[Neurocientíficos](https://bestofai.io/es/professionals/neuroscientists/)** — Herramientas de IA para científicos que estudian el cerebro y el sistema nervioso
+- 🧠 **[Neurólogos](https://bestofai.io/es/professionals/neurologists/)** — Herramientas de IA para neurólogos que diagnostican y tratan trastornos del cerebro y del sistema...
 - 🖋️ **[Notarios](https://bestofai.io/es/professionals/notaries/)** — Herramientas de IA para revisión de documentos, citas y notarización a distancia
 - 📚 **[Novelistas gráficos](https://bestofai.io/es/professionals/graphic-novelists/)** — Herramientas de IA para viñetas, diseño de personajes y desarrollo del guion
 - 🏦 **[Oficiales de préstamos](https://bestofai.io/es/professionals/loan-officers/)** — Herramientas de IA para revisión de solicitudes, evaluación de riesgo y comunicación con clientes
+- 👁️ **[Oftalmólogos](https://bestofai.io/es/professionals/ophthalmologists/)** — Herramientas de IA para oftalmólogos que diagnostican y tratan enfermedades oculares
+- 🎗️ **[Oncólogos](https://bestofai.io/es/professionals/oncologists/)** — Herramientas de IA para oncólogos que diagnostican y tratan el cáncer
 - 🚁 **[Operadores de drones](https://bestofai.io/es/professionals/drone-operators/)** — Herramientas de IA para planificación de vuelo, cartografía y procesado de metraje
 - 😁 **[Ortodoncistas](https://bestofai.io/es/professionals/orthodontists/)** — Herramientas de IA para planificación del tratamiento, análisis de imagen y comunicación con el p...
 - 👨‍👩‍👧 **[Padres y madres](https://bestofai.io/es/professionals/parents/)** — Herramientas de IA para ayuda con los deberes, organización familiar y aprendizaje temprano
 - 🚒 **[Paramédicos](https://bestofai.io/es/professionals/paramedics/)** — Herramientas de IA para apoyo a la decisión clínica, despacho e informes de incidentes
+- 🔬 **[Patólogos](https://bestofai.io/es/professionals/pathologists/)** — Herramientas de IA para patólogos que diagnostican enfermedades a partir de tejidos, células y da...
 - 👶 **[Pediatras](https://bestofai.io/es/professionals/pediatricians/)** — Herramientas de IA para notas clínicas, cribado del desarrollo y comunicación con los padres
 - 🔎 **[Periodistas de investigación](https://bestofai.io/es/professionals/investigative-journalists/)** — Herramientas de IA para análisis de documentos, periodismo de datos e investigación de fuentes
 - 🏆 **[Periodistas deportivos](https://bestofai.io/es/professionals/sports-journalists/)** — Herramientas de IA para análisis de partidos, crónicas automáticas y contenido para redes
@@ -2515,6 +2559,7 @@ Visita **[bestofai.io](https://bestofai.io/es/)** para ver el directorio interac
 - 💰 **[Planificadores financieros](https://bestofai.io/es/professionals/financial-planners/)** — Herramientas de IA para planificación de la jubilación, análisis de cartera e informes a clientes
 - 🎤 **[Ponentes principales](https://bestofai.io/es/professionals/keynote-speakers/)** — Herramientas de IA para diseño de presentaciones, redacción de discursos y relación con el público
 - 🧭 **[Product owners](https://bestofai.io/es/professionals/product-owners/)** — Herramientas de IA para backlogs, historias de usuario, hojas de ruta y priorización
+- 🏦 **[Profesionales de capital privado](https://bestofai.io/es/professionals/private-equity-professionals/)** — Herramientas de IA para inversores que buscan, analizan y gestionan inversiones en empresas no co...
 - 🎓 **[Profesores](https://bestofai.io/es/professionals/professors/)** — Herramientas de IA para diseño de cursos, investigación y participación de los estudiantes
 - 🧩 **[Profesores de educación especial](https://bestofai.io/es/professionals/special-education-teachers/)** — Herramientas de IA para redacción de IEP, materiales adaptados y seguimiento del progreso
 - 🎹 **[Profesores de música](https://bestofai.io/es/professionals/music-teachers/)** — Herramientas de IA para evaluación de la práctica, transcripción y planificación de clases
@@ -2522,7 +2567,9 @@ Visita **[bestofai.io](https://bestofai.io/es/)** para ver el directorio interac
 - 🧠 **[Psiquiatras](https://bestofai.io/es/professionals/psychiatrists/)** — Herramientas de IA para documentación clínica, apoyo diagnóstico y seguimiento del paciente
 - 👩‍💻 **[Reclutadores técnicos](https://bestofai.io/es/professionals/technical-recruiters/)** — Herramientas de IA para búsqueda de candidatos, cribado y gestión del embudo
 - 📝 **[Redactores de currículums](https://bestofai.io/es/professionals/resume-writers/)** — Herramientas de IA para currículums, optimización para ATS y documentos de carrera
+- 📣 **[Responsables de comunicación corporativa](https://bestofai.io/es/professionals/corporate-communications-managers/)** — Herramientas de IA para responsables que dan forma a los mensajes internos y externos de una empresa
 - 🚀 **[Responsables de desarrollo de negocio](https://bestofai.io/es/professionals/business-development-managers/)** — Herramientas de IA para investigación de mercado, prospección y contacto para alianzas
+- 💹 **[Responsables de operaciones de ingresos](https://bestofai.io/es/professionals/revenue-operations-managers/)** — Herramientas de IA para responsables que alinean ventas, marketing y éxito del cliente en torno a...
 - 🔒 **[Responsables de privacidad de datos](https://bestofai.io/es/professionals/data-privacy-officers/)** — Herramientas de IA para seguimiento del cumplimiento, evaluación de riesgos y auditorías de priva...
 - 🦺 **[Responsables de seguridad laboral](https://bestofai.io/es/professionals/workplace-safety-officers/)** — Herramientas de IA para identificación de peligros, formación e informes de cumplimiento
 - ⚖️ **[Responsables de ética](https://bestofai.io/es/professionals/ethics-officers/)** — Herramientas de IA para seguimiento de políticas, cumplimiento e informes a las partes interesadas
@@ -2540,7 +2587,9 @@ Visita **[bestofai.io](https://bestofai.io/es/)** para ver el directorio interac
 - 🩺 **[Transcriptores médicos](https://bestofai.io/es/professionals/medical-transcriptionists/)** — Herramientas de IA para transcripción clínica, revisión de precisión y automatización del flujo d...
 - ✈️ **[Tripulantes de cabina](https://bestofai.io/es/professionals/flight-attendants/)** — Herramientas de IA para formación en seguridad, ayuda con idiomas y turnos
 - ❄️ **[Técnicos de climatización](https://bestofai.io/es/professionals/hvac-technicians/)** — Herramientas de IA para diagnóstico, despacho y planificación del mantenimiento
+- ☢️ **[Técnicos de radiología](https://bestofai.io/es/professionals/radiology-technologists/)** — Herramientas de IA para técnicos que realizan exploraciones de rayos X, TC, resonancia magnética...
 - 🚑 **[Técnicos en emergencias médicas](https://bestofai.io/es/professionals/emergency-medical-technicians/)** — Herramientas de IA para apoyo al triaje, optimización del despacho y documentación de incidentes
+- 📦 **[Vendedores de Amazon](https://bestofai.io/es/professionals/amazon-sellers/)** — Herramientas de IA para vendedores que publican y hacen crecer productos en Amazon
 - 🛒 **[Vendedores de ecommerce](https://bestofai.io/es/professionals/ecommerce-sellers/)** — Herramientas de IA para investigación de marketplaces, fichas, fotos de producto y soporte
 - 🎥 **[Videógrafos](https://bestofai.io/es/professionals/videographers/)** — Herramientas de IA para edición de vídeo, etalonaje y entrega al cliente
 - 🦠 **[Virólogos](https://bestofai.io/es/professionals/virologists/)** — Herramientas de IA para análisis de secuencias, descubrimiento de dianas y síntesis de investigación

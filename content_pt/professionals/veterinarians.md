@@ -18,11 +18,13 @@ specific_tools:
   - digitail
   - wisdom-panel
   - embark
+  - scribblevet
+  - scribenote
 general_tools:
   - chatgpt
   - claude
   - gemini-notebook
   - grammarly
   - adobe-acrobat-ai
-i18n_source: 'a87a4c19fac7'
+i18n_source: '80a00f92f9b7'
 ---

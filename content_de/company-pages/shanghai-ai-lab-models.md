@@ -4,5 +4,4 @@ name: 'Shanghai AI Lab'
 company: 'shanghai-ai-lab'
 list_kind: 'models'
 url: '/de/companies/shanghai-ai-lab/models/'
-i18n_source: '4098a62e1213'
 ---

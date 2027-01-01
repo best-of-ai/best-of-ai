@@ -4,5 +4,4 @@ name: 'PagerDuty'
 company: 'pagerduty'
 list_kind: 'tools'
 url: '/es/companies/pagerduty/tools/'
-i18n_source: '717828411802'
 ---

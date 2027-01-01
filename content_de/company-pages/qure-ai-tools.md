@@ -4,5 +4,4 @@ name: 'Qure.ai'
 company: 'qure-ai'
 list_kind: 'tools'
 url: '/de/companies/qure-ai/tools/'
-i18n_source: '9e91ee9b6879'
 ---

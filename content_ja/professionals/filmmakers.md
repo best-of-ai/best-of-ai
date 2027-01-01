@@ -33,11 +33,12 @@ specific_tools:
   - unreal-engine
   - final-draft
   - studiobinder
+  - meta-muse-video
 general_tools:
   - chatgpt
   - claude
   - midjourney
   - sudowrite
   - perplexity
-i18n_source: 'f675191dbfdc'
+i18n_source: 'ae114c307350'
 ---

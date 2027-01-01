@@ -17,9 +17,10 @@ alternatives:
   - openvino
   - qualcomm-ai-hub
   - nvidia-nim
+  - tensorrt-llm
 date: '2026-11-05'
 tags: [developer_tools, code_generation, infrastructure, deployment, development, devops, ci_cd, cloud, api, machine_learning, training]
-i18n_source: '06f483092a94'
+i18n_source: '9d2d6fec82e2'
 ---
 
 CUDA é a camada de software que permite aos programadores usar uma GPU NVIDIA para tarefas além de gráficos. Você escreve funções chamadas kernels, geralmente em C++ ou Python, que são executadas simultaneamente em milhares de threads da GPU, algo adequado a cargas de trabalho com grandes volumes de cálculos paralelos. Simulação científica, processamento de vídeo e, sobretudo, redes neurais se encaixam nesse perfil; por isso, CUDA se tornou a base do treinamento e da inferência de IA modernos.

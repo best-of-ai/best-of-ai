@@ -25,11 +25,12 @@ specific_tools:
   - exa-ai
   - kagi
   - gemini-notebook
+  - plaud
 general_tools:
   - chatgpt
   - claude
   - grammarly
   - hemingway-editor
   - adobe-acrobat-ai
-i18n_source: '07f57107b563'
+i18n_source: 'be1cd9daa760'
 ---

@@ -30,6 +30,7 @@ specific_tools:
   - obsidian
   - coursera
   - quillbot
+  - plaud
 general_tools:
   - chatgpt
   - claude

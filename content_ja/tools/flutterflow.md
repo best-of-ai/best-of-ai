@@ -20,9 +20,10 @@ alternatives:
   - appsheet
   - power-apps
   - dhiwise
+  - rork
 date: '2025-09-21'
 tags: [no_code, app_builder, developer_tools, app_development, lowcode, rapid_prototyping, mobile_apps, web_apps, deployment, mobile_app, collaboration, image_based]
-i18n_source: '3ce7f8066d33'
+i18n_source: '8c00c926bee1'
 ---
 
 FlutterFlowは、ビジュアルな作成ツールの速さと本物のコードを兼ねています。ウィジェットをドラッグして画面を設計し、ビジュアルなアクションエディタでロジックを決め、Firebase、Supabase、任意のAPIといったバックエンドにつなぎます。Flutterのコードを生成するので、アプリはiOSとAndroidでネイティブに動き、Webでも動きます。コードを書き出して一般的なIDEで開発を続けられるため、多くのノーコードツールにあるロックインを避けられます。

@@ -28,6 +28,7 @@ specific_tools:
   - fireflies-ai
   - otter-ai
   - fathom
+  - fyxer-ai
 general_tools:
   - chatgpt
   - claude

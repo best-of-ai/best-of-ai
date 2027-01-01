@@ -30,6 +30,11 @@ specific_tools:
   - product-hunt
   - hubspot-crm
   - bubble
+  - emergent
+  - rork
+  - granola
+  - fyxer-ai
+  - day-ai
 general_tools:
   - chatgpt
   - claude

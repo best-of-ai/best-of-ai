@@ -20,9 +20,11 @@ alternatives:
   - heidi-health
   - nabla
   - freed
+  - scribblevet
+  - scribenote
 date: '2025-09-21'
 tags: [healthcare, medical, health, wellness, clinical, diagnosis, patient, ehr, telemedicine]
-i18n_source: '83449c228c1d'
+i18n_source: '1e9a14342c7d'
 ---
 
 Abridgeが対象にするのは、医療で負担の大きい仕事のひとつ、医師が記録を書く時間です。患者の同意を得たうえで、アプリは診察中の会話を録音し、AIが臨床医の必要な形式の構造化された診療記録に変え、確認して電子カルテへ入れられる状態にします。診察のあとには、患者にもわかりやすい要約も作れます。狙いは、画面ではなく患者に医師が集中できるようにすることです。

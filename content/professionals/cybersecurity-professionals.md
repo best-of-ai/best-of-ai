@@ -28,6 +28,8 @@ specific_tools:
   - semgrep-ai
   - lakera
   - nightfall
+  - socket-security
+  - aikido-security
 general_tools:
   - chatgpt
   - claude

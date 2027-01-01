@@ -17,9 +17,10 @@ alternatives:
   - vertex-ai
   - databricks-agent-bricks
   - salesforce-agentforce
+  - strands-agents
 date: '2026-11-05'
 tags: [ai, assistant, automation, productivity, enterprise, agent]
-i18n_source: '27c7992a821e'
+i18n_source: 'ffe988250e52'
 ---
 
 AgentCoreが担うのは、エージェントを試作から本番へ持っていくときのインフラの作業です。ランタイムはセッションを隔離して各ユーザーの作業を分けたままエージェントをホストし、スケーリングも扱います。アイデンティティの機能では、エージェントがユーザーに代わって他のサービスへ認証できます。ゲートウェイは既存のAPIやサービスを、エージェントが呼び出せるツールに変え、観測の機能はエージェントが何をしたかを追跡します。開発者はLangGraph、CrewAI、Strands Agents SDKなどのフレームワークと、Bedrock上のモデルや他の提供者のモデルと組み合わせて使えます。

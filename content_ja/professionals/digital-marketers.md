@@ -34,6 +34,9 @@ specific_tools:
   - vidmob
   - peec-ai
   - omnisend
+  - profound
+  - otterly-ai
+  - meta-muse-video
 general_tools:
   - chatgpt
   - claude
@@ -41,5 +44,5 @@ general_tools:
   - jasper
   - notion-ai
   - zapier
-i18n_source: 'fea3f5c011d0'
+i18n_source: '05268607399e'
 ---

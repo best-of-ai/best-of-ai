@@ -23,9 +23,10 @@ alternatives:
   - multion
   - browserbase
   - perplexity-computer
+  - browser-use
 date: '2025-09-21'
 tags: [ai_agent, automation, autonomous, ai_assistants, agents, multi_agent, task_automation, orchestration, agentic, api_available]
-i18n_source: '2c64bde6914e'
+i18n_source: 'f25fd9616a19'
 ---
 
 Operatorは、OpenAI初の広く使えるコンピュータ操作エージェントでした。クラウド上でブラウザを動かし、ウェブページのスクリーンショットを見て、人間のようにクリック、入力、スクロールをして、食料品の注文、フォームの記入、レストランの予約などのタスクをこなしました。作業の様子を見られ、操作を引き継ぐこともでき、支払いや機密情報の入力などのステップの前には、一時停止して確認を求めました。

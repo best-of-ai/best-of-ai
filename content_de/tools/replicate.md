@@ -20,9 +20,12 @@ alternatives:
   - baseten
   - modal-ai
   - hugging-face
+  - unsloth
+  - axolotl
+  - llama-factory
 date: '2025-01-01'
 tags: [developer_tools, code_generation, infrastructure, deployment, development, devops, ci_cd, cloud, api, open_source, api_available, image_based]
-i18n_source: '01efb5641ef8'
+i18n_source: '070101faf859'
 ---
 Replicate erleichtert die Nutzung von Machine-Learning-Modellen, ohne Server zu verwalten. Entwickler wählen ein Modell aus einer großen öffentlichen Bibliothek – etwa zur Bildgenerierung, Sprache, Videoverarbeitung oder Textgenerierung – und rufen es mit wenigen Codezeilen auf. Die Plattform verwaltet GPUs, Skalierung und Versionen und berechnet Rechenzeit sekundengenau. Dadurch richten sich Kosten nach tatsächlicher Nutzung. Viele Hobby- und Start-up-Apps verwenden den Dienst.
 

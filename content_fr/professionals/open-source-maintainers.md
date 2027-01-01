@@ -19,11 +19,13 @@ specific_tools:
   - graphite
   - gemini-cli
   - codex
+  - goose
+  - model-context-protocol
 general_tools:
   - chatgpt
   - claude
   - github-copilot
   - claude-code
   - cursor
-i18n_source: '3b17b63cdafa'
+i18n_source: '7e8cb0897b08'
 ---

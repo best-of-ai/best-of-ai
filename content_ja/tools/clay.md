@@ -22,9 +22,10 @@ alternatives:
   - 11x-ai
   - alsona
   - hicreator
+  - unify-gtm
 date: '2025-01-01'
 tags: [sales, business, crm, revenue, conversion, pipeline, prospecting, closing, forecasting, collaboration, customizable]
-i18n_source: '95bf256d529f'
+i18n_source: 'b4d6e1aa2ccb'
 ---
 
 Clayは、営業とマーケティングのデータ用の表計算のように動きます。企業や人物のリストから始め、Clayが列を足して情報を調べます。メール、役職、資金調達、使っている技術、最近のニュースなどで、多くのデータ提供者から取ります。ウォーターフォールの補完は、結果が出るまでソースを順に試し、1社だけに頼るよりカバーが広がります。

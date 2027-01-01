@@ -22,9 +22,11 @@ alternatives:
   - meetgeek
   - sembly-ai
   - bluedot-notetaker
+  - granola
+  - circleback
 date: '2025-01-01'
 tags: [meeting, productivity, transcription, collaboration, notes, summaries, action_items, video_calls, recap]
-i18n_source: '6cf843069d84'
+i18n_source: 'b75596e08e1b'
 ---
 
 Read AI empezó como una herramienta de analítica de reuniones. Se une a llamadas en Zoom, Google Meet, Microsoft Teams y otras plataformas, y genera una transcripción, un resumen, tareas pendientes y capítulos. Lo que lo distinguía era la medición: informes sobre participación, tiempo de intervención y sentimiento, que dan a quien organiza la reunión una idea de cómo fue la conversación y quién participó.

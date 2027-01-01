@@ -23,6 +23,10 @@ alternatives:
 - openrouter
 - cerebras
 - vertex-ai
+- sglang
+- unsloth
+- axolotl
+- llama-factory
 date: '2025-09-21'
 tags:
 - developer_tools
@@ -37,7 +41,7 @@ tags:
 - open_source
 - api_available
 - cloud_based
-i18n_source: 'e87f0d8a262e'
+i18n_source: '41a2cefeb89d'
 ---
 
 Together AI konzentriert sich auf offene Modelle. Entwickler:innen greifen über eine mit OpenAI kompatible API auf beliebte Modelle mit offenen Gewichten für Text, Code, Bilder und mehr zu. Der optimierte Inferenz-Stack der Plattform bietet hohe Geschwindigkeit und wettbewerbsfähige Preise. Dazu kommen serverlose Endpunkte für den schnellen Einstieg, dedizierte Endpunkte für gleichmäßige Auslastung und Batchverarbeitung zur Kostensenkung.

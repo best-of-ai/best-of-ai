@@ -4,5 +4,4 @@ name: 'Hugging Face'
 company: 'hugging-face'
 list_kind: 'models'
 url: '/pt/companies/hugging-face/models/'
-i18n_source: 'e2d23756859c'
 ---

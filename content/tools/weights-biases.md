@@ -20,6 +20,8 @@ alternatives:
   - langfuse
   - evidently-ai
   - zenml
+  - axolotl
+  - llama-factory
 date: '2025-01-01'
 tags: [developer_tools, code_generation, infrastructure, deployment, development, devops, ci_cd, cloud, api, machine_learning, image_based, training]
 ---

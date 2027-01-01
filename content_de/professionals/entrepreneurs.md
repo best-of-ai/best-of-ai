@@ -30,6 +30,8 @@ specific_tools:
   - crunchbase-ai
   - stripe
   - shopify
+  - emergent
+  - rork
 general_tools:
   - chatgpt
   - claude
@@ -37,5 +39,5 @@ general_tools:
   - perplexity
   - notion-ai
   - canva
-i18n_source: 'b5d9b20c512c'
+i18n_source: '6e3dedc48434'
 ---

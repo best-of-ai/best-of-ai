@@ -11,6 +11,9 @@ category_name: 'アプリ作成'
 price: 'Freemium'
 featured: false
 rank: 5
+dead: true
+dead_reason: 'DhiWiseはRocketに名称変更され、Rocketは2026年12月31日にプラットフォームを閉鎖しました。'
+dead_date: '2026-12-31'
 alternatives:
   - flutterflow
   - locofy
@@ -19,7 +22,7 @@ alternatives:
   - bubble
 date: '2026-10-03'
 tags: [no_code, app_builder, developer_tools, app_development, lowcode, rapid_prototyping, mobile_apps, web_apps, deployment, api_available]
-i18n_source: '534e26e10089'
+i18n_source: 'e8f3b376ec5a'
 ---
 
 DhiWiseはデザインと開発のあいだにあります。デザイナーがFigmaで画面を用意すると、DhiWiseはナビゲーション、状態管理、仕様で定義したAPIへの接続を含むアプリのコードを生成します。出力は一般的なプロジェクト構成に沿うので、開発者は自分のツールで続けられます。

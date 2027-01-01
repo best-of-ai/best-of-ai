@@ -4,5 +4,4 @@ name: 'Bloomreach'
 company: 'bloomreach'
 list_kind: 'tools'
 url: '/fr/companies/bloomreach/tools/'
-i18n_source: 'bb9b8ab533ad'
 ---

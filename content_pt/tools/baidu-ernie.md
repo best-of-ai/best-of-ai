@@ -18,9 +18,10 @@ alternatives:
   - qwen-studio
   - chatgpt
   - gemini
+  - doubao
 date: '2026-11-05'
 tags: [chatbot, text_generation, ai_assistant, conversational, nlp, dialogue, llm, general_ai, question_answering, api_available, free_tier, model_based]
-i18n_source: 'c62b1aa801b6'
+i18n_source: 'e5c2b3169245'
 ---
 
 ERNIE, sigla de Enhanced Representation through Knowledge Integration, é a resposta da Baidu ao ChatGPT. O chatbot para consumidores responde perguntas, escreve e edita textos, gera imagens e realiza tarefas em chinês e outros idiomas; está integrado ao mecanismo de busca e aos aplicativos da Baidu. A ferramenta se beneficia do grafo de conhecimento e dos dados de busca da Baidu e é uma opção importante para usuários de língua chinesa.

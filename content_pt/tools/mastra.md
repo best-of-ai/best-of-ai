@@ -22,6 +22,7 @@ alternatives:
 - langchain
 - smolagents
 - agno-ai
+- vercel-ai-sdk
 date: '2025-06-15'
 tags:
 - developer_tools
@@ -36,7 +37,7 @@ tags:
 - open_source
 - integrations
 - model_based
-i18n_source: '92a8ea648588'
+i18n_source: '38d437127cab'
 ---
 
 Mastra atende desenvolvedores de JavaScript e TypeScript que criam recursos de IA. Oferece componentes básicos: agentes que chamam ferramentas, fluxos de trabalho com etapas e ramificações, recuperação de informações em documentos, memória, avaliações e observabilidade. Desenvolvedores podem executá-lo localmente em um ambiente interativo para testar e depurar.

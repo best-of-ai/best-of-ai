@@ -22,9 +22,10 @@ alternatives:
   - supernormal
   - sembly-ai
   - bluedot-notetaker
+  - granola
 date: '2025-09-21'
 tags: [meeting, productivity, transcription, collaboration, notes, summaries, action_items, video_calls, recap, customizable]
-i18n_source: 'cd6e3527d8c7'
+i18n_source: '73de3dd4c326'
 ---
 
 tl;dv, abreviatura de «too long; didn't view» (demasiado largo; no lo vi), evita tener que volver a ver reuniones enteras. Un bot se une a tus llamadas para grabarlas y transcribirlas en muchos idiomas, y puedes marcar momentos destacados durante la llamada. Después, la grabación queda disponible con un resumen generado por IA y una lista de tareas pendientes, además de marcas de tiempo para saltar a la parte que importa. Los clips se pueden compartir con quienes no asistieron a la reunión.

@@ -4,5 +4,4 @@ name: 'Indeed'
 company: 'indeed'
 list_kind: 'tools'
 url: '/pt/companies/indeed/tools/'
-i18n_source: '727c5e9d7094'
 ---

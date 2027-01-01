@@ -36,6 +36,7 @@ specific_tools:
   - vidiq
   - tubebuddy
   - thumbnailcreator
+  - meta-muse-video
 general_tools:
   - chatgpt
   - claude
@@ -43,5 +44,5 @@ general_tools:
   - adobe-premiere-pro-ai
   - davinci-resolve
   - canva
-i18n_source: '51ce1e2ffeef'
+i18n_source: '6307e13bac54'
 ---

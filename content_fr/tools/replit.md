@@ -24,9 +24,10 @@ alternatives:
   - pwr
   - createos-sandbox
   - paradev
+  - emergent
 date: '2025-09-21'
 tags: [developer_tools, code_generation, infrastructure, deployment, development, devops, ci_cd, cloud, api, collaboration, cloud_based, fast]
-i18n_source: 'de766445e87c'
+i18n_source: '926179d56092'
 ---
 
 Replit a commencé comme un éditeur et un runtime de code en ligne, qui prenait en charge des dizaines de langages sans installation. On ouvre un onglet, on démarre un projet, et le code tourne tout de suite sur les serveurs de Replit. Cela l'a rendu populaire dans les écoles, les bootcamps et chez les débutants, et son édition multi-joueurs laisse plusieurs personnes travailler dans le même projet en même temps. Les projets sont hébergés, donc partager ou déployer une app se fait en un clic.

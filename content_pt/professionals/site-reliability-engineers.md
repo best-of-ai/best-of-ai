@@ -27,11 +27,12 @@ specific_tools:
   - snyk-ai
   - temporal
   - cast-ai
+  - aikido-security
 general_tools:
   - chatgpt
   - claude
   - github-copilot
   - cursor
   - claude-code
-i18n_source: 'a1665d6ae8c0'
+i18n_source: 'f8db5826722c'
 ---

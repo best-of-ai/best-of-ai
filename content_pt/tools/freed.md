@@ -18,9 +18,11 @@ alternatives:
   - suki-ai
   - deepscribe
   - nuance-dax
+  - scribblevet
+  - scribenote
 date: '2026-10-03'
 tags: [healthcare, medical, health, wellness, clinical, diagnosis, patient, ehr, telemedicine, free_tier]
-i18n_source: '1c6aa07970db'
+i18n_source: 'cbb01ef7e0bc'
 ---
 
 Freed ajuda profissionais de saúde a concluir notas mais rapidamente. Durante uma consulta, com consentimento do paciente, registra a conversa e produz uma nota estruturada em um formato conhecido, que o profissional revisa, edita e copia para o prontuário. Também prepara instruções para o paciente.

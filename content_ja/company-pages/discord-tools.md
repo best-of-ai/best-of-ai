@@ -4,5 +4,4 @@ name: 'Discord'
 company: 'discord'
 list_kind: 'tools'
 url: '/ja/companies/discord/tools/'
-i18n_source: 'fa931216eacf'
 ---

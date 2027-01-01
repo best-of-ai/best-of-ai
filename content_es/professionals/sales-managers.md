@@ -28,11 +28,12 @@ specific_tools:
   - attio
   - fireflies-ai
   - avoma
+  - day-ai
 general_tools:
   - chatgpt
   - claude
   - notion
   - slack-ai
   - zapier
-i18n_source: 'ed86dc12e898'
+i18n_source: '1f6d3b4e3c2d'
 ---

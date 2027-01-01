@@ -5,6 +5,7 @@ subtitle: 'AIチューター付きの、生徒の宿題助け合いコミュニ�
 slug: 'brainly'
 description: 'Brainlyは、学習者が宿題の質問をし、仲間、専門家、AIチューターから答えを得る、生徒向けのコミュニティ兼学習アプリです。多くの国と言語で、学校の教科を扱います。'
 website: 'https://brainly.com'
+company: brainly
 logo_url: ''
 category: 'learning-tools'
 category_name: '学習'
@@ -20,7 +21,7 @@ alternatives:
   - khanmigo
 date: '2026-11-05'
 tags: [education, learning, teaching, courses, training, tutoring, study, assessment, e_learning]
-i18n_source: 'f37be99ba0ea'
+i18n_source: 'e3b3171efd59'
 ---
 
 Brainlyは、生徒向けの質問と回答のサイトから育ちました。学習者が質問を投稿し、ほかの利用者とモデレーターが答え、良い回答は確認済みになります。時間がたつにつれ、数学、理科、言語、歴史にわたる大きな質問と回答の集まりができ、現地のカリキュラムに合わせた多くの国向けの版があります。

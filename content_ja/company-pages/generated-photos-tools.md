@@ -4,5 +4,4 @@ name: 'Generated Photos'
 company: 'generated-photos'
 list_kind: 'tools'
 url: '/ja/companies/generated-photos/tools/'
-i18n_source: '6d634b43c716'
 ---

@@ -4,5 +4,4 @@ name: 'Baidu'
 company: 'baidu'
 list_kind: 'tools'
 url: '/pt/companies/baidu/tools/'
-i18n_source: 'a4df22514d9d'
 ---

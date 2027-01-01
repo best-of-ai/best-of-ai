@@ -19,9 +19,10 @@ alternatives:
   - pipedrive
   - freshsales
   - attio
+  - day-ai
 date: '2025-09-21'
 tags: [crm, sales, business, customers, relationships, pipeline, contacts, deals, customer_data, collaboration, enterprise, customizable]
-i18n_source: '96b074e5b506'
+i18n_source: 'd67fe8fb0734'
 ---
 
 Salesforceは、大企業が営業と顧客対応の基盤にしていることの多いCRMです。リード、アカウント、商談、サポートケースを追跡します。Sales、Service、Marketing、Commerceの各クラウドとして別々に販売され、共同作業、分析、連携のために、Slack、Tableau、MuleSoftが加わります。土台にあるのは、企業がカスタムオブジェクト、ワークフロー、アプリを作れるプラットフォームです。そのため、Salesforceの構成は会社ごとに大きく違って見えます。

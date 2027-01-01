@@ -4,5 +4,4 @@ name: 'Intercom'
 company: 'intercom'
 list_kind: 'tools'
 url: '/pt/companies/intercom/tools/'
-i18n_source: 'c29d007addba'
 ---

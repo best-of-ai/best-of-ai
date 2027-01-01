@@ -34,10 +34,11 @@ specific_tools:
   - buzzsprout
   - libsyn
   - zencastr
+  - meta-muse-video
 general_tools:
   - chatgpt
   - claude
   - canva
   - ffmpeg
-i18n_source: 'abdb323fd79e'
+i18n_source: '0c5d225a436d'
 ---

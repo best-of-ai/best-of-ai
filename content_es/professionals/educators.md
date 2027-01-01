@@ -26,6 +26,7 @@ specific_tools:
   - google-classroom
   - brisk-teaching
   - diffit
+  - napkin-ai
 general_tools:
   - chatgpt
   - claude
@@ -34,5 +35,5 @@ general_tools:
   - grammarly
   - gemini-notebook
   - notion-ai
-i18n_source: '7a8b5ed89e77'
+i18n_source: 'fbac5a8c87fb'
 ---

@@ -4,5 +4,4 @@ name: 'Benchling'
 company: 'benchling'
 list_kind: 'tools'
 url: '/fr/companies/benchling/tools/'
-i18n_source: '13e2d369d788'
 ---

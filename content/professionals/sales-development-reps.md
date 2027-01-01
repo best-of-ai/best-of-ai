@@ -31,6 +31,8 @@ specific_tools:
   - 11x-ai
   - artisan
   - conversica-ai
+  - unify-gtm
+  - day-ai
 general_tools:
   - chatgpt
   - claude

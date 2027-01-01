@@ -26,6 +26,10 @@ alternatives:
 - mastra
 - switch-ai
 - zots
+- openai-agents-sdk
+- google-adk
+- strands-agents
+- pydantic-ai
 date: '2025-09-21'
 tags:
 - ai_agent
@@ -39,7 +43,7 @@ tags:
 - agentic
 - open_source
 - community_driven
-i18n_source: '8f6765d4c684'
+i18n_source: '7ec75941f8ec'
 ---
 
 O CrewAI usa a metáfora de uma equipe. Você cria agentes com funções específicas, como pesquisador, redator e revisor, define um objetivo e um conjunto de ferramentas para cada um e distribui as tarefas. Os agentes trabalham em sequência ou em paralelo, passam resultados uns aos outros e podem ser coordenados por um gerente. Essa estrutura é adequada a tarefas que se dividem naturalmente em etapas conduzidas por especialistas diferentes, como relatórios de pesquisa de mercado ou fluxos de produção de conteúdo.

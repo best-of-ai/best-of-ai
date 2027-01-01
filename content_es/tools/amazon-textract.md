@@ -19,9 +19,10 @@ alternatives:
   - nanonets
   - docsumo
   - reducto
+  - docling
 date: '2026-11-05'
 tags: [document_ai, pdf, productivity, extraction, documents, ocr, summarization, document_processing, parsing, voice_enabled]
-i18n_source: '41f5cac62ceb'
+i18n_source: '3db057df49d7'
 ---
 
 Textract convierte imágenes de documentos en datos estructurados. Un desarrollador envía un archivo escaneado o un PDF y el servicio devuelve el texto que encuentra junto con su disposición: identifica tablas y conserva sus filas y columnas, detecta pares clave-valor en formularios, como un campo de nombre y su valor, y reconoce la escritura a mano. Es mucho más útil que el simple reconocimiento de texto, que devolvería un bloque desordenado de caracteres.

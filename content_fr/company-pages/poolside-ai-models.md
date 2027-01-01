@@ -4,5 +4,4 @@ name: 'Poolside'
 company: 'poolside-ai'
 list_kind: 'models'
 url: '/fr/companies/poolside-ai/models/'
-i18n_source: '5f0cd379d22c'
 ---

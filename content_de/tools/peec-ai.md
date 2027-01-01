@@ -17,6 +17,8 @@ alternatives:
 - ahrefs
 - rankspot
 - wellows
+- profound
+- otterly-ai
 date: '2026-11-08'
 tags:
 - seo
@@ -28,7 +30,7 @@ tags:
 - content_seo
 - backlinks
 - serp
-i18n_source: 'b31f9f3a593e'
+i18n_source: '87eb92ad50b7'
 ---
 
 Peec AI schließt eine Lücke klassischer SEO-Werkzeuge: Es zeigt, was KI-Assistenten über eine Marke sagen. Das Tool sendet Prompts an Systeme wie ChatGPT, Perplexity und Gemini und berichtet, wie oft eine Marke erwähnt wird, an welcher Position und mit welcher Stimmung.

@@ -24,6 +24,8 @@ specific_tools:
   - domo-ai
   - thoughtspot
   - looker
+  - napkin-ai
+  - granola
 general_tools:
   - chatgpt
   - claude

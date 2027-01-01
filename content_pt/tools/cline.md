@@ -28,6 +28,8 @@ alternatives:
 - paradev
 - mira-ai
 - zots
+- trae
+- goose
 date: '2025-01-01'
 tags:
 - code_generation
@@ -42,7 +44,7 @@ tags:
 - open_source
 - autonomous
 - model_based
-i18n_source: 'ab1122d5d767'
+i18n_source: '6dbf2fff1729'
 ---
 
 O Cline é um assistente autônomo de programação integrado ao seu editor. Você descreve uma tarefa, e ele a executa passo a passo: lê os arquivos relevantes, propõe alterações, executa comandos e verifica o resultado. Há um modo Plan, no qual ele explora o projeto e combina uma abordagem com você, e um modo Act, no qual executa o plano. Cada alteração de arquivo e comando de terminal é mostrado para aprovação, mantendo você no controle, embora seja possível ativar a aprovação automática para ações de menor risco.

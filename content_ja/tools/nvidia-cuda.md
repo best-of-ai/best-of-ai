@@ -17,9 +17,10 @@ alternatives:
   - openvino
   - qualcomm-ai-hub
   - nvidia-nim
+  - tensorrt-llm
 date: '2026-11-05'
 tags: [developer_tools, code_generation, infrastructure, deployment, development, devops, ci_cd, cloud, api, machine_learning, training]
-i18n_source: '06f483092a94'
+i18n_source: '9d2d6fec82e2'
 ---
 
 CUDAは、プログラマーがNVIDIAのグラフィックスプロセッサを、描画以外の用途に使えるようにするソフトウェア層です。カーネルと呼ばれる関数を、たいていC++かPythonで書くと、数千のGPUスレッドで同時に実行されます。大量の並列計算でできている処理に向いており、科学シミュレーション、動画処理、そして何よりニューラルネットワークがこれに当てはまります。このためCUDAは、現代のAIの学習と推論の土台になりました。

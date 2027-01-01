@@ -21,6 +21,8 @@ alternatives:
 - google-antigravity
 - github-copilot
 - myspec-ai
+- trae
+- qoder
 date: '2026-07-29'
 tags:
 - code_generation
@@ -33,7 +35,7 @@ tags:
 - refactoring
 - ide
 - extensible
-i18n_source: '85f0afaed192'
+i18n_source: 'd5dbeaccc06b'
 ---
 
 Kiro basiert auf spezifikationsgesteuerter Entwicklung. Entwickler:innen beschreiben ein Feature, woraufhin Kiro ein Anforderungsdokument, einen technischen Entwurf und eine Aufgabenliste erstellt. Nach Prüfung und Bearbeitung arbeitet der Agent die Aufgaben ab und schreibt Code und Tests. So soll der Agent bei größeren Vorhaben an der ursprünglichen Absicht ausgerichtet bleiben, statt aus dem Chat heraus zu improvisieren.

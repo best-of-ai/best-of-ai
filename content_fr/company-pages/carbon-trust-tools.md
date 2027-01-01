@@ -4,5 +4,4 @@ name: 'Carbon Trust'
 company: 'carbon-trust'
 list_kind: 'tools'
 url: '/fr/companies/carbon-trust/tools/'
-i18n_source: '89ddd4a74877'
 ---

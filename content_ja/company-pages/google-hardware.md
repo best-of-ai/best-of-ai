@@ -4,5 +4,4 @@ name: 'Google'
 company: 'google'
 list_kind: 'hardware'
 url: '/ja/companies/google/hardware/'
-i18n_source: '3f938d3ae4bd'
 ---

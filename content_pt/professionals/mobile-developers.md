@@ -25,6 +25,8 @@ specific_tools:
   - lovable
   - replit
   - sentry
+  - rork
+  - trae
 general_tools:
   - github-copilot
   - cursor
@@ -32,5 +34,5 @@ general_tools:
   - claude
   - windsurf
   - claude-code
-i18n_source: '58faf54445ab'
+i18n_source: 'c265579e1ed8'
 ---

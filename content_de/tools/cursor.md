@@ -26,6 +26,9 @@ alternatives:
 - revolte
 - obvious
 - paradev
+- trae
+- qoder
+- codebuddy
 date: '2025-09-21'
 tags:
 - developer_tools
@@ -37,7 +40,7 @@ tags:
 - ci_cd
 - cloud
 - api
-i18n_source: 'f5d1864dba85'
+i18n_source: 'a51cb1755042'
 ---
 
 Cursor begann als Fork von Visual Studio Code. Oberfläche, Erweiterungen und Tastenkürzel sind daher allen vertraut, die VS Code kennen. Der Unterschied: KI ist Teil des Editors und kein Zusatz. Cursor sagt nicht nur das nächste Token, sondern auch deine nächste Änderung voraus. Umbenennungen und wiederholte Änderungen lassen sich dadurch oft mit einem einzigen Tab-Tastendruck übernehmen. Du kannst Code auswählen und um eine Überarbeitung bitten oder mit einem Modell chatten, das das gesamte Repository indexiert hat und Fragen zu noch nicht geöffneten Dateien beantworten kann.

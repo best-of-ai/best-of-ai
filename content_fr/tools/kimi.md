@@ -20,9 +20,10 @@ alternatives:
   - gemini
   - grok
   - mistral-le-chat
+  - doubao
 date: '2025-09-21'
 tags: [chatbot, text_generation, ai_assistant, conversational, nlp, dialogue, llm, general_ai, question_answering, model_based]
-i18n_source: '5fe189fd2c82'
+i18n_source: 'f609f118565b'
 ---
 Kimi s'est d'abord fait remarquer pour sa capacité à traiter de très longs documents. On peut importer de gros PDF, des livres ou des ensembles de fichiers et poser des questions, et l'assistant garde la trace de tout le texte, ce qui convenait à des tâches comme résumer des rapports et analyser des contrats. Il cherche aussi sur le web, écrit et raisonne sur du code, et a des fonctions d'agent qui mènent des tâches en plusieurs étapes.
 

@@ -16,9 +16,12 @@ alternatives:
   - modal-ai
   - databricks
   - prefect
+  - vllm
+  - sglang
+  - tensorrt-llm
 date: '2025-06-15'
 tags: [developer_tools, code_generation, infrastructure, deployment, development, devops, ci_cd, cloud, api, open_source, training, model_based]
-i18n_source: '63e0fca7c6cf'
+i18n_source: '16d1ad10c4e5'
 ---
 
 Rayを使うと、Pythonのコードを多数のマシンで動かしやすくなります。開発者が簡単なデコレーターを付けて関数を分散タスクに変えると、Rayがクラスター全体にスケジューリングします。この中核の上に、データ処理、学習、チューニング、モデルのサービングのライブラリが載っています。

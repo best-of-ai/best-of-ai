@@ -17,9 +17,10 @@ alternatives:
   - posthog-ai
   - hotjar-ai
   - glassbox
+  - statsig
 date: '2026-11-05'
 tags: [data_analysis, analytics, business, insights, visualization, data_science, reporting, dashboards, sql, collaboration]
-i18n_source: '693e1faab394'
+i18n_source: 'a54b35a49e0c'
 ---
 
 Heapは自動キャプチャで分析に取り組みます。スニペットをサイトやアプリに入れると、開発者がイベントごとに計測コードを足さなくても、ユーザーの操作を記録します。プロダクトマネージャーは、何を登録や購入と数えるかをあとから定義し、過去のデータも見返せます。計測し忘れて抜けが出るのを避けられます。

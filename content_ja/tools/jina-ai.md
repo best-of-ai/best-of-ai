@@ -20,9 +20,10 @@ alternatives:
   - pinecone
   - tabstack
   - ateve
+  - context7
 date: '2025-06-15'
 tags: [developer_tools, code_generation, infrastructure, deployment, development, devops, ci_cd, cloud, api, open_source, api_available, multimodal]
-i18n_source: '53dee8d9e93f'
+i18n_source: 'cdc7487a4be4'
 ---
 
 Jina AIは、AIアプリケーションの検索の側に力を入れています。埋め込みモデルはテキストと画像を多くの言語での検索用のベクトルに変え、リランカーは結果を関連性順に並べ替え、リーダーAPIはウェブページを言語モデルが使えるきれいなテキストに変換します。検索とディープリサーチのエンドポイントは、これらを土台にしています。

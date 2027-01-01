@@ -35,6 +35,17 @@ specific_tools:
   - together-ai
   - fireworks-ai
   - labelbox
+  - llama-cpp
+  - vllm
+  - sglang
+  - unsloth
+  - axolotl
+  - llama-factory
+  - mlx
+  - tensorrt-llm
+  - ollama
+  - bentoml
+  - dspy
 general_tools:
   - chatgpt
   - claude
@@ -42,5 +53,5 @@ general_tools:
   - cursor
   - claude-code
   - deepseek
-i18n_source: 'e5969766ef6e'
+i18n_source: '22087f251368'
 ---

@@ -21,9 +21,12 @@ alternatives:
   - cline
   - opencode
   - windsurf
+  - crush
+  - goose
+  - qwen-code
 date: '2025-09-21'
 tags: [code_generation, developer_tools, productivity, coding, programming, autocomplete, debugging, refactoring, ide, extensible]
-i18n_source: '012aa47ad99b'
+i18n_source: '89b6289c8c04'
 ---
 
 Claude Code travaille comme un agent sur le projet réel, plutôt que comme un moteur de suggestions dans un éditeur. On le lance dans un dépôt depuis le terminal et on décrit la tâche, comme corriger un test qui échoue, ajouter un endpoint ou mettre à jour une dépendance. Il lit les fichiers pertinents, fait un plan, modifie le code à travers le projet, lance les tests et d'autres commandes, et itère sur les erreurs. Il demande la permission pour les actions qui pourraient être risquées, et on peut revoir les changements en diffs ou via git avant de committer.

@@ -22,9 +22,10 @@ alternatives:
   - slidesai
   - claude-slides
   - playyy
+  - napkin-ai
 date: '2025-09-21'
 tags: [presentation, productivity, design, slides, communication, pitch_deck, storytelling, visual, templates, image_based, fast]
-i18n_source: '87f6a6d39aba'
+i18n_source: 'd1701a387d20'
 ---
 
 Gammaはプレゼンの作り方を変えています。白紙のテンプレートからスライドを組むのではなく、新製品のピッチや光合成の授業のように欲しい内容を説明すると、文章、レイアウト、画像を含むデザイン済みのデッキが一式出ます。形式は開閉できる柔軟なカードなので、プレゼンは対話的な文書に近くなります。文書や1ページのウェブサイトも作れます。

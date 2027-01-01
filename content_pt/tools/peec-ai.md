@@ -16,9 +16,11 @@ alternatives:
   - ahrefs
   - rankspot
   - wellows
+  - profound
+  - otterly-ai
 date: '2026-11-08'
 tags: [seo, marketing, analytics, ranking, optimization, keywords, content_seo, backlinks, serp]
-i18n_source: 'b31f9f3a593e'
+i18n_source: '87eb92ad50b7'
 ---
 
 Peec AI aborda uma lacuna deixada pelas ferramentas tradicionais de SEO: o que assistentes de IA dizem sobre sua marca. A ferramenta envia instruções a mecanismos de IA como ChatGPT, Perplexity e Gemini e relata com que frequência sua marca é mencionada, em que posição e com qual sentimento.

@@ -17,9 +17,10 @@ alternatives:
   - jan-ai
   - anything-llm
   - typingmind
+  - librechat
 date: '2025-09-21'
 tags: [developer_tools, code_generation, infrastructure, deployment, development, devops, ci_cd, cloud, api, open_source, collaboration, integrations]
-i18n_source: 'd730c9154bee'
+i18n_source: '17fecdd06c67'
 ---
 
 O Open WebUI oferece uma interface de chat familiar para modelos sob seu controle. Você o executa em seu próprio servidor ou computador, conecta-o a modelos locais pelo Ollama ou a qualquer API compatível com OpenAI e obtém um aplicativo web refinado, com histórico de conversas, troca de modelos, bibliotecas de prompts e entrada de voz. Começou como uma interface para Ollama e se tornou uma plataforma completa.

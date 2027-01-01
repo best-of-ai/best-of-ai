@@ -20,9 +20,10 @@ alternatives:
   - lavender
   - zoominfo
   - alsona
+  - unify-gtm
 date: '2026-06-15'
 tags: [sales, business, crm, revenue, conversion, pipeline, prospecting, closing, forecasting, collaboration, customizable]
-i18n_source: 'e886a09088ad'
+i18n_source: '9b8ec2f0a31d'
 ---
 
 Amplemarket aide les équipes de vente à trouver et contacter des clients potentiels. Il combine une base de contacts et d'entreprises B2B avec des filtres de recherche et des signaux d'intention, pour que les commerciaux construisent des listes de gens qui collent à leur client idéal et montrent des signes d'intérêt, comme des embauches, des levées ou de l'activité sur le site. Les données de contact sont vérifiées et enrichies pour réduire les e-mails en erreur et les mauvais numéros.

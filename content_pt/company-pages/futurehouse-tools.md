@@ -4,5 +4,4 @@ name: 'FutureHouse'
 company: 'futurehouse'
 list_kind: 'tools'
 url: '/pt/companies/futurehouse/tools/'
-i18n_source: '08ec5ed90b0f'
 ---

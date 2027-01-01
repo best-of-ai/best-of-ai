@@ -18,9 +18,10 @@ alternatives:
   - close
   - salesforce
   - altercontacts
+  - day-ai
 date: '2025-01-01'
 tags: [crm, sales, business, customers, relationships, pipeline, contacts, deals, customer_data]
-i18n_source: 'cdcaf48cb134'
+i18n_source: '6178bc40662c'
 ---
 Lightfield repense le CRM comme un système qui se remplit tout seul. Il se connecte à l'e-mail, à l'agenda et aux enregistrements d'appels, et extrait automatiquement contacts, entreprises, deals et notes, pour que les fiches restent à jour sans que les commerciaux tapent. Le but est de retirer la saisie de données qui rend les CRM impopulaires.
 

@@ -23,6 +23,7 @@ alternatives:
 - youart
 - fetra-ai
 - lumier
+- meta-muse-video
 date: '2026-06-15'
 tags:
 - video_generation
@@ -34,7 +35,7 @@ tags:
 - generative
 - short_form
 - clips
-i18n_source: '2a188aa6dbab'
+i18n_source: '467d6afe1353'
 ---
 
 Higgsfield legt den Schwerpunkt auf Regie. Neben der Szenenbeschreibung wählen Nutzer:innen Kamerabewegungen wie Fahrt, Umkreisung oder schnellen Zoom und Voreinstellungen für Look und Bewegung. Die Plattform kombiniert eigene und externe Modelle und bietet Werkzeuge, um Figuren über mehrere Einstellungen hinweg konsistent zu halten.

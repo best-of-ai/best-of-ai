@@ -16,9 +16,10 @@ alternatives:
   - mutiny
   - instapage
   - unbounce-ai
+  - statsig
 date: '2026-11-05'
 tags: [marketing, business, campaigns, growth, promotion, demand_generation, brand, digital_marketing, roi, collaboration, customizable]
-i18n_source: 'bb44bb19aeb0'
+i18n_source: '1cd645171089'
 ---
 
 Optimizely a commencé comme un outil de tests A/B et est devenu une suite pour les expériences numériques. Les équipes utilisent l'expérimentation web pour comparer des versions de pages, l'expérimentation de fonctionnalités pour tester des changements dans les apps derrière des feature flags, et la personnalisation pour montrer un contenu différent selon les audiences. Des moteurs statistiques déterminent quelles variations gagnent, et les déploiements peuvent être contrôlés pour réduire le risque.

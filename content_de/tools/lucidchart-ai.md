@@ -20,6 +20,7 @@ alternatives:
 - creately
 - whimsical-ai
 - excalidraw
+- napkin-ai
 date: '2025-09-21'
 tags:
 - design
@@ -34,7 +35,7 @@ tags:
 - collaboration
 - machine_learning
 - image_based
-i18n_source: 'ae62fef8ff04'
+i18n_source: 'b96a775f2c1e'
 ---
 
 Lucidchart ist ein ausgereiftes Online-Diagrammwerkzeug von Lucid Software. Nutzer:innen erstellen Flussdiagramme, Prozesskarten, Organigramme, Wireframes, Netzwerkdiagramme und technische Zeichnungen mithilfe großer Bibliotheken mit Formen und Vorlagen. Teams arbeiten in Echtzeit mit Kommentaren und Versionsverlauf zusammen. Da Lucidchart im Browser läuft und sich mit bestehenden Teamwerkzeugen verbindet, ist es in Unternehmen und der IT beliebt.

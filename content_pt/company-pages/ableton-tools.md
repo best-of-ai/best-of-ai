@@ -4,5 +4,4 @@ name: 'Ableton'
 company: 'ableton'
 list_kind: 'tools'
 url: '/pt/companies/ableton/tools/'
-i18n_source: '0c0da003abb5'
 ---

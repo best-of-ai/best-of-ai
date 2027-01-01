@@ -22,9 +22,11 @@ alternatives:
   - fabricate-ai
   - pwr
   - 21st
+  - emergent
+  - rork
 date: '2025-01-01'
 tags: [code_generation, developer_tools, productivity, coding, programming, autocomplete, debugging, refactoring, ide, fast]
-i18n_source: '176bb92e232e'
+i18n_source: 'e5f964a4dd34'
 ---
 
 Lovable permite describir una app y obtener algo que funciona. Escribes lo que quieres, como un gestor de tareas, una herramienta de reservas o un portal para clientes, y genera un front end en React, configura páginas y componentes y muestra una vista previa en vivo. Después sigues conversando para cambiar el diseño, añadir funciones o arreglar errores. Es popular entre fundadores, diseñadores y responsables de producto que quieren un prototipo sin un equipo de desarrollo.

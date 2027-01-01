@@ -4,5 +4,4 @@ name: 'Smartly'
 company: 'smartly-io'
 list_kind: 'tools'
 url: '/ja/companies/smartly-io/tools/'
-i18n_source: '3e77333aba17'
 ---

@@ -24,6 +24,7 @@ alternatives:
 - vidu
 - wan-video
 - lumier
+- meta-muse-video
 date: '2025-01-01'
 tags:
 - video_generation
@@ -38,7 +39,7 @@ tags:
 - image_based
 - model_based
 - easy_to_use
-i18n_source: 'fa910c20de6e'
+i18n_source: 'acf03eb8658c'
 ---
 
 Dream Machine war für viele der erste Zugang zu den Videomodellen von Luma AI. Du beschreibst eine Szene oder lädst ein Standbild hoch. Daraus entsteht ein kurzer Clip mit Bewegung, Licht und Kameraführung, der oft filmisch wirkt. Luma begann als Unternehmen für 3D-Erfassung. Das zeigt sich noch heute darin, wie gut die Videomodelle Tiefe und Kamerabewegungen darstellen. Menschen nutzen das Tool für Konzeptvideos, Storyboards, Social-Media-Inhalte, Produktaufnahmen und B-Roll, wenn ein Dreh nicht infrage kommt.

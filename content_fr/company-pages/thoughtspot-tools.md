@@ -4,5 +4,4 @@ name: 'ThoughtSpot'
 company: 'thoughtspot'
 list_kind: 'tools'
 url: '/fr/companies/thoughtspot/tools/'
-i18n_source: '8adaea120c32'
 ---

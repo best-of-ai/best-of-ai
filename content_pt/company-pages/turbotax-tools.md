@@ -4,5 +4,4 @@ name: 'TurboTax'
 company: 'turbotax'
 list_kind: 'tools'
 url: '/pt/companies/turbotax/tools/'
-i18n_source: '59566a07486b'
 ---

@@ -19,9 +19,10 @@ alternatives:
   - opencode
   - aider
   - cursor
+  - qwen-code
 date: '2026-10-23'
 tags: [code_generation, developer_tools, coding, programming, debugging, refactoring, terminal, cli, agentic, open_source]
-i18n_source: '0182f68425f5'
+i18n_source: '5ed51db820f1'
 ---
 Kimi Code est un agent en ligne de commande, de la même famille que Claude Code et Codex CLI. Tu le lances dans un dossier de projet, tu décris une tâche, et il lit les fichiers, modifie le code, lance des commandes et vérifie les résultats, en décidant de la suite selon ce qui se passe. Des permissions te laissent approuver les actions risquées.
 

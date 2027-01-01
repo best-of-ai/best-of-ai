@@ -24,9 +24,11 @@ alternatives:
   - gitlab-duo
   - revolte
   - obvious
+  - trae
+  - codebuddy
 date: '2025-09-21'
 tags: [developer_tools, code_generation, infrastructure, deployment, development, devops, ci_cd, cloud, api, community_driven]
-i18n_source: '4a2d33b6ec00'
+i18n_source: 'fb73e2df3cc5'
 ---
 
 GitHub Copilotは、利用者数が最も多いAIコーディングツールで、コードの多くがすでに置いてある場所に組み込まれています。最初はインラインの自動補完で、開いているファイルをもとに行や関数を完成させ、今もVS Code、Visual Studio、JetBrainsのIDE、Neovim、Xcodeでそれをします。チャットパネルは、エディタを離れずに、コードの説明、テストの作成、エラーの修正、プロジェクトについての質問への回答をします。

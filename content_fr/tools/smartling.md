@@ -4,6 +4,7 @@ name: 'Smartling'
 slug: 'smartling'
 description: "Smartling est une plateforme de gestion de la traduction qui combine la traduction automatique neuronale et des flux de revue humaine pour localiser le contenu numérique. Les équipes marketing et produit s'en servent pour publier dans de nombreuses langues."
 website: 'https://smartling.com'
+company: smartling
 logo_url: ''
 category: 'translator'
 category_name: "Traducteurs"
@@ -21,7 +22,7 @@ alternatives:
   - systran
 date: '2026-06-15'
 tags: [translation, language, multilingual, communication, localization, globalization, language_ai, interpretation, text, collaboration, integrations, machine_learning]
-i18n_source: 'a9c053e892fe'
+i18n_source: '14aa1623eef0'
 ---
 Smartling relie les systèmes de contenu aux traducteurs. Sites, apps et documents arrivent via des intégrations, et Smartling applique la mémoire de traduction et la traduction automatique, puis route le texte vers des linguistes humains là où la qualité compte le plus. Les traductions reviennent dans le système source.
 

@@ -20,6 +20,8 @@ alternatives:
   - google-antigravity
   - github-copilot
   - myspec-ai
+  - trae
+  - qoder
 date: '2026-07-29'
 tags: [code_generation, developer_tools, productivity, coding, programming, autocomplete, debugging, refactoring, ide, extensible]
 ---

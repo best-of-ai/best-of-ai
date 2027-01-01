@@ -26,6 +26,7 @@ alternatives:
 - pwr
 - createos-sandbox
 - paradev
+- emergent
 date: '2025-09-21'
 tags:
 - developer_tools
@@ -40,7 +41,7 @@ tags:
 - collaboration
 - cloud_based
 - fast
-i18n_source: 'de766445e87c'
+i18n_source: '926179d56092'
 ---
 
 Replit begann als Online-Codeeditor und Laufzeitumgebung, die Dutzende Programmiersprachen ohne Installation unterstützte. Du öffnest einen Browser-Tab, startest ein Projekt und dein Code läuft sofort auf den Servern von Replit. Das machte die Plattform in Schulen, Programmier-Bootcamps und bei Einsteigern beliebt. Dank gemeinsamem Bearbeiten können mehrere Personen gleichzeitig am selben Projekt arbeiten. Projekte werden gehostet, sodass du eine App mit einem Klick teilen oder bereitstellen kannst.

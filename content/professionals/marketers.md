@@ -33,6 +33,8 @@ specific_tools:
   - buzzsumo
   - optimizely
   - apollo
+  - napkin-ai
+  - profound
 general_tools:
   - chatgpt
   - claude

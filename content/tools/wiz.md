@@ -17,6 +17,8 @@ alternatives:
   - sentinelone
   - vectra-ai
   - darktrace
+  - socket-security
+  - aikido-security
 date: '2025-10-01'
 tags: [collaboration, cloud_based, secure, ai_powered, intelligent, platform, tool, service]
 ---

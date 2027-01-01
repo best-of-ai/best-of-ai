@@ -25,6 +25,9 @@ specific_tools:
   - exa-ai
   - perplexity
   - miro-ai
+  - granola
+  - plaud
+  - napkin-ai
 general_tools:
   - chatgpt
   - claude
@@ -33,5 +36,5 @@ general_tools:
   - grammarly
   - tableau
   - microsoft-365-copilot
-i18n_source: '3f0a07109dee'
+i18n_source: '1737fd0bb55d'
 ---

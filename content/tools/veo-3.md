@@ -24,6 +24,7 @@ alternatives:
   - seedance-io
   - magi2-ai
   - wandvideo
+  - meta-muse-video
 date: '2026-07-17'
 tags: [video_generation, creative, text_to_video, animation, production, ai_video, generative, short_form, clips, voice_enabled, model_based]
 ---

@@ -4,5 +4,4 @@ name: 'GitKraken'
 company: 'gitkraken'
 list_kind: 'tools'
 url: '/pt/companies/gitkraken/tools/'
-i18n_source: '63374106c955'
 ---

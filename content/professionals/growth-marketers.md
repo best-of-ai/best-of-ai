@@ -35,6 +35,9 @@ specific_tools:
   - voluum
   - optmyzr
   - peec-ai
+  - profound
+  - unify-gtm
+  - statsig
 general_tools:
   - chatgpt
   - claude

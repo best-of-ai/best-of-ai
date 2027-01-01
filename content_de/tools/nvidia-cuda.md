@@ -18,6 +18,7 @@ alternatives:
 - openvino
 - qualcomm-ai-hub
 - nvidia-nim
+- tensorrt-llm
 date: '2026-11-05'
 tags:
 - developer_tools
@@ -31,7 +32,7 @@ tags:
 - api
 - machine_learning
 - training
-i18n_source: '06f483092a94'
+i18n_source: '9d2d6fec82e2'
 ---
 
 CUDA ist die Softwareschicht, mit der Programmierer:innen NVIDIA-Grafikprozessoren auch für andere Aufgaben als Grafikberechnungen verwenden können. Du schreibst Funktionen, sogenannte Kernels, meist in C++ oder Python. Sie laufen gleichzeitig auf Tausenden GPU-Threads und eignen sich daher für Aufgaben mit vielen parallelen Berechnungen. Wissenschaftliche Simulationen, Videoverarbeitung und vor allem neuronale Netze folgen diesem Muster. Deshalb wurde CUDA zur Grundlage für modernes KI-Training und die Inferenz.

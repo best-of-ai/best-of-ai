@@ -21,9 +21,11 @@ alternatives:
   - glasshand
   - tabstack
   - ateve
+  - context7
+  - browser-use
 date: '2026-06-15'
 tags: [developer_tools, code_generation, infrastructure, deployment, development, devops, ci_cd, cloud, api, api_available, model_based]
-i18n_source: 'e7f2bf0a7275'
+i18n_source: 'f62a239b7832'
 ---
 
 Firecrawl resolve uma etapa comum em projetos de IA: converter conteúdo da web em um formato utilizável por modelos de linguagem. Um desenvolvedor fornece uma URL, e a ferramenta busca a página, processa a renderização de JavaScript, remove elementos repetitivos e retorna Markdown limpo. Também pode rastrear um site inteiro, mapear seus links ou extrair campos estruturados das páginas usando um esquema.

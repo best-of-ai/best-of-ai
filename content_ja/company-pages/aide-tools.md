@@ -4,5 +4,4 @@ name: 'Aide'
 company: 'aide'
 list_kind: 'tools'
 url: '/ja/companies/aide/tools/'
-i18n_source: '8b2aff5e320e'
 ---

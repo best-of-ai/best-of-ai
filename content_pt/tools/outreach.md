@@ -21,9 +21,10 @@ alternatives:
   - smartlead
   - lemlist
   - alsona
+  - unify-gtm
 date: '2025-09-21'
 tags: [sales, business, crm, revenue, conversion, pipeline, prospecting, closing, forecasting, enterprise]
-i18n_source: '784b2095422e'
+i18n_source: 'a7731d4c7737'
 ---
 
 Outreach é usada por equipes de vendas para executar prospecção estruturada e acompanhamentos em grande escala. Representantes inserem leads em sequências que combinam e-mails, chamadas, etapas no LinkedIn e tarefas; a plataforma agenda cada etapa, acompanha respostas e registra atividades no CRM. Gerentes veem quais mensagens e cadências têm melhor desempenho, enquanto regras automatizadas encaminham leads e organizam o trabalho.

@@ -17,9 +17,10 @@ alternatives:
   - firecrawl
   - llamaindex
   - nanonets
+  - docling
 date: '2025-06-15'
 tags: [developer_tools, code_generation, infrastructure, deployment, development, devops, ci_cd, cloud, api, open_source, cloud_based, machine_learning]
-i18n_source: 'e5c50a194d3a'
+i18n_source: '0f845cca260a'
 ---
 
 Unstructured résout l'étape de prétraitement dans les pipelines d'IA. Un développeur fournit des documents, et la bibliothèque les découpe en éléments comme des titres, des paragraphes, des tableaux et des images, avec des métadonnées, pour produire des morceaux propres destinés aux embeddings et à la recherche.

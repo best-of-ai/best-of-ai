@@ -4,5 +4,4 @@ name: 'Lensa AI'
 company: 'lensa-ai'
 list_kind: 'tools'
 url: '/ja/companies/lensa-ai/tools/'
-i18n_source: 'a0a59ff1e40c'
 ---

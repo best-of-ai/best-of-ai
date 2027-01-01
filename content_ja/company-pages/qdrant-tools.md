@@ -4,5 +4,4 @@ name: 'Qdrant'
 company: 'qdrant'
 list_kind: 'tools'
 url: '/ja/companies/qdrant/tools/'
-i18n_source: '91cb801f6dc1'
 ---

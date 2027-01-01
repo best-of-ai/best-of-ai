@@ -18,6 +18,7 @@ alternatives:
   - qwen-studio
   - chatgpt
   - gemini
+  - doubao
 date: '2026-11-05'
 tags: [chatbot, text_generation, ai_assistant, conversational, nlp, dialogue, llm, general_ai, question_answering, api_available, free_tier, model_based]
 ---

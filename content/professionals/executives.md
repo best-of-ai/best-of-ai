@@ -24,6 +24,11 @@ specific_tools:
   - perplexity
   - cb-insights-ai
   - alphasense
+  - granola
+  - plaud
+  - circleback
+  - napkin-ai
+  - fyxer-ai
 general_tools:
   - chatgpt
   - claude

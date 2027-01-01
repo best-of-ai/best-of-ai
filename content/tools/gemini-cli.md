@@ -19,6 +19,8 @@ alternatives:
   - opencode
   - cline
   - cursor
+  - crush
+  - qwen-code
 date: '2026-11-05'
 tags: [code_generation, developer_tools, productivity, coding, programming, autocomplete, debugging, refactoring, ide, open_source, free_tier, model_based]
 ---

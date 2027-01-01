@@ -17,9 +17,10 @@ alternatives:
   - semgrep-ai
   - coderabbit
   - openqodex
+  - aikido-security
 date: '2026-11-05'
 tags: [developer_tools, code_generation, infrastructure, deployment, development, devops, ci_cd, cloud, api, collaboration]
-i18n_source: 'dc0dfec8d412'
+i18n_source: '01fd4ea38184'
 ---
 
 Codacy se connecte aux dépôts sur GitHub, GitLab et Bitbucket et analyse le code à mesure qu'il change. Il lance de l'analyse statique sur de nombreux langages, cherche les problèmes de style, les bugs, les questions de sécurité et la complexité, et publie les résultats en commentaires sur les pull requests. Les équipes peuvent fixer des quality gates qui bloquent les fusions quand le code ne respecte pas les standards convenus.

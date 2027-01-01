@@ -4,5 +4,4 @@ name: 'Persona'
 company: 'persona'
 list_kind: 'tools'
 url: '/ja/companies/persona/tools/'
-i18n_source: 'bcfbb8a72bfe'
 ---

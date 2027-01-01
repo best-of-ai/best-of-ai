@@ -18,9 +18,12 @@ alternatives:
   - amazon-bedrock
   - databricks
   - together-ai
+  - unsloth
+  - axolotl
+  - llama-factory
 date: '2025-09-21'
 tags: [developer_tools, code_generation, infrastructure, deployment, development, devops, ci_cd, cloud, api, enterprise, integrations, cloud_based]
-i18n_source: '889c70a4ac99'
+i18n_source: '955474deceab'
 ---
 
 Vertex AIは、Google Cloudの顧客がAIで開発する場所です。中心にあるのはModel Gardenというカタログで、GoogleのGemini、Imagen、Veoモデル、LlamaやGemmaなどのオープンモデル、Anthropicなどのパートナーのモデルが含まれます。APIでモデルを呼び出し、スタジオで試し、Google Cloudのセキュリティ、ネットワーク、コンプライアンスの制御のもとにデプロイできます。データは顧客のガバナンスの下に置かれ、規制のある業界では重要です。

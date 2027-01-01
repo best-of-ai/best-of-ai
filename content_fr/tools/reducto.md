@@ -21,9 +21,10 @@ alternatives:
   - instabase
   - amazon-textract
   - google-document-ai
+  - docling
 date: '2025-06-15'
 tags: [document_ai, pdf, productivity, extraction, documents, ocr, summarization, document_processing, parsing, api_available, collaboration]
-i18n_source: '5208a6215b11'
+i18n_source: 'eca552029615'
 ---
 
 Reducto transforme des documents en désordre en données propres. Un développeur envoie un PDF ou une image, et l'API renvoie une sortie structurée qui conserve la mise en page, les tableaux et les figures, de quoi alimenter des modèles de langage ou des bases. Il combine des modèles de vision et des techniques classiques pour gérer les pages difficiles.

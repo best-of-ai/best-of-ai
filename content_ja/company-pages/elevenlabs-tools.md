@@ -4,5 +4,4 @@ name: 'ElevenLabs'
 company: 'elevenlabs'
 list_kind: 'tools'
 url: '/ja/companies/elevenlabs/tools/'
-i18n_source: '40ed47850679'
 ---

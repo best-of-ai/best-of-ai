@@ -17,9 +17,11 @@ alternatives:
   - semgrep-ai
   - codiga
   - coderabbit
+  - socket-security
+  - aikido-security
 date: '2026-11-05'
 tags: [developer_tools, code_generation, infrastructure, deployment, development, devops, ci_cd, cloud, api, secure]
-i18n_source: '6c3b93545a09'
+i18n_source: '144dd8655752'
 ---
 
 SonarQubeは、コードを実行せずに解析します。バグ、セキュリティ上の脆弱性、コードにハードコードされた秘密情報、コードスメル、重複、テストのカバレッジを調べ、問題をダッシュボードとプルリクエストに報告します。チームは「新しい重大なバグを残さない」といった品質ゲートを定義できます。コードがその基準を満たさない場合はマージを止められるので、開発の早い段階で問題を見つけられます。

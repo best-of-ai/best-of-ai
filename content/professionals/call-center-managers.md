@@ -1,0 +1,38 @@
+---
+title: 'AI for Call Center Managers'
+slug: 'call-center-managers'
+name: 'Call Center Managers'
+subtitle: 'AI tools for managers who run contact centers and customer service teams'
+description: 'AI tools for call center managers covering agent assist, quality monitoring, call summaries, virtual agents and workforce analytics. They help you raise resolution rates, coach agents and handle peaks without adding headcount.'
+icon: '☎️'
+sort_order: 0
+categories:
+  - 'customer-support'
+  - 'ai-agents'
+  - 'data'
+  - 'meeting-assistants'
+specific_tools:
+  - 'talkdesk-ai'
+  - 'cresta'
+  - 'balto-ai'
+  - 'observe-ai'
+  - 'liveperson'
+  - 'zendesk'
+  - 'intercom'
+  - 'kore-ai'
+  - 'aisera'
+  - 'ada'
+  - 'sierra-ai'
+  - 'decagon'
+  - 'retell-ai'
+  - 'bland-ai'
+  - 'synthflow'
+  - 'netomi-ai'
+  - 'capacity-ai'
+general_tools:
+  - 'chatgpt'
+  - 'claude'
+  - 'zapier'
+  - 'gemini-notebook'
+  - 'notion-ai'
+---

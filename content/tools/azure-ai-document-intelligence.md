@@ -19,6 +19,7 @@ alternatives:
   - nanonets
   - instabase
   - reducto
+  - docling
 date: '2026-11-05'
 tags: [document_ai, pdf, productivity, extraction, documents, ocr, summarization, document_processing, parsing, customizable, templates, voice_enabled]
 ---

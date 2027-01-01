@@ -4,5 +4,4 @@ name: 'Podcastle'
 company: 'podcastle'
 list_kind: 'tools'
 url: '/pt/companies/podcastle/tools/'
-i18n_source: 'f4d9fae21004'
 ---

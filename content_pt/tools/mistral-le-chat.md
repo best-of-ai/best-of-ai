@@ -20,9 +20,10 @@ alternatives:
   - perplexity
   - microsoft-copilot
   - grok
+  - librechat
 date: '2025-09-21'
 tags: [chatbot, text_generation, ai_assistant, conversational, nlp, dialogue, llm, general_ai, question_answering, free_tier, customizable, model_based]
-i18n_source: '1f69f4c63b0d'
+i18n_source: '8b8123918649'
 ---
 
 O Le Chat é a resposta da Mistral ao ChatGPT e ao Claude. A empresa francesa projetou o aplicativo para uso geral: responder a perguntas, escrever e editar, resumir documentos, analisar e gerar imagens e executar código. Os modos de resposta rápida agilizam consultas cotidianas, e um canvas permite trabalhar em documentos e código ao lado do chat.

@@ -18,9 +18,11 @@ alternatives:
   - suki-ai
   - deepscribe
   - nuance-dax
+  - scribblevet
+  - scribenote
 date: '2026-10-03'
 tags: [healthcare, medical, health, wellness, clinical, diagnosis, patient, ehr, telemedicine, free_tier]
-i18n_source: '1c6aa07970db'
+i18n_source: 'cbb01ef7e0bc'
 ---
 
 Freedは、臨床医が記録を早く仕上げるのを助けます。受診中、患者の同意のもとで会話を録音し、見慣れた形式の構造化された記録を作ります。臨床医はそれを確認し、直し、カルテへコピーします。患者向けの指示の下書きも作ります。

@@ -19,6 +19,7 @@ alternatives:
   - hotjar-ai
   - glassbox
   - altertable
+  - statsig
 date: '2025-09-21'
 tags: [data_analysis, analytics, business, insights, visualization, data_science, reporting, dashboards, sql, collaboration, fast]
 ---

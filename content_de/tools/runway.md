@@ -29,6 +29,7 @@ alternatives:
 - magi2-ai
 - lumier
 - aisma
+- meta-muse-video
 date: '2025-09-21'
 tags:
 - video
@@ -43,7 +44,7 @@ tags:
 - image_based
 - model_based
 - powerful
-i18n_source: '3b304d655712'
+i18n_source: '5a3dd6a678ac'
 ---
 
 Runway gehört zu den ersten KI-Videounternehmen. Die Werkzeuge wurden für Filmschaffende und Künstler:innen entwickelt. Im Mittelpunkt stehen die Gen-Videomodelle, die kurze Clips aus einem Textprompt, einem Standbild oder beidem erstellen. Referenzbilder helfen, Figuren und Schauplätze über mehrere Einstellungen hinweg einheitlich zu halten. Genau das ist die schwierige Aufgabe, wenn ein Video länger als ein einzelner Clip werden soll. Das Unternehmen begann mit browserbasierten Bearbeitungswerkzeugen. Einige davon sind geblieben, etwa Hintergrundentfernung, Motion Tracking und Inpainting.

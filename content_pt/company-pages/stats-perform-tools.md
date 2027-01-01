@@ -4,5 +4,4 @@ name: 'Stats Perform'
 company: 'stats-perform'
 list_kind: 'tools'
 url: '/pt/companies/stats-perform/tools/'
-i18n_source: 'c29079212f2a'
 ---

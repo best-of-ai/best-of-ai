@@ -18,9 +18,12 @@ alternatives:
   - open-webui
   - anything-llm
   - gpt4all
+  - llama-cpp
+  - vllm
+  - mlx
 date: '2025-09-21'
 tags: [developer_tools, code_generation, infrastructure, deployment, development, devops, ci_cd, cloud, api, open_source, api_available, cloud_based]
-i18n_source: 'a124e8ca8606'
+i18n_source: '07746b1d3661'
 ---
 
 Ollamaは、ローカルAIを簡単にしました。インストールして、モデル名を付けてollama runのようなコマンドを実行すると、モデルをダウンロードし、ターミナルでチャットを始めます。量子化やGPU高速化の細かい部分は任せられるので、Llama、Mistral、Gemma、Qwenなど多くのモデルが、普通のノートPCやデスクトップで動きます。すべてがマシン上にとどまるため、プライベートで、オフラインでも使えます。

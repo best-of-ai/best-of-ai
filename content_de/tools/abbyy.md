@@ -22,6 +22,7 @@ alternatives:
 - reducto
 - amazon-textract
 - google-document-ai
+- docling
 date: '2025-06-15'
 tags:
 - document_ai
@@ -35,7 +36,7 @@ tags:
 - parsing
 - enterprise
 - voice_enabled
-i18n_source: 'b2962f0c6d8c'
+i18n_source: 'a5226a64ea0c'
 ---
 
 ABBYY arbeitet seit Jahrzehnten mit optischer Zeichenerkennung. Die FineReader-Software wandelt gescannte Seiten und PDFs in bearbeitbaren Text um. Unternehmensprodukte verarbeiten Rechnungen, Verträge, Ausweise und Formulare in großem Umfang. Maschinelles Lernen klassifiziert Dokumenttypen, findet wichtige Felder wie Rechnungsbeträge und Daten und extrahiert Informationen strukturiert für andere Systeme.

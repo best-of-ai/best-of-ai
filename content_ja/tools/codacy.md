@@ -17,9 +17,10 @@ alternatives:
   - semgrep-ai
   - coderabbit
   - openqodex
+  - aikido-security
 date: '2026-11-05'
 tags: [developer_tools, code_generation, infrastructure, deployment, development, devops, ci_cd, cloud, api, collaboration]
-i18n_source: 'dc0dfec8d412'
+i18n_source: '01fd4ea38184'
 ---
 
 CodacyはGitHub、GitLab、Bitbucketのリポジトリにつながり、コードが変わるたびに解析します。多くの言語で静的解析を走らせ、スタイルの問題、バグ、セキュリティ上の問題、複雑さを調べ、結果をpull requestへのコメントとして出します。チームは、合意した基準を満たさないコードのマージを止める品質ゲートを設定できます。

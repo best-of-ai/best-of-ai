@@ -19,9 +19,11 @@ alternatives:
   - nabla
   - heidi-health
   - deepscribe
+  - scribblevet
+  - scribenote
 date: '2025-09-21'
 tags: [healthcare, medical, health, wellness, clinical, diagnosis, patient, ehr, telemedicine, integrations]
-i18n_source: 'ed5969283635'
+i18n_source: '12978d9b42b1'
 ---
 
 DAXはDragon Ambient eXperienceの略で、Nuanceが開発し、のちにMicrosoftが買収しました。患者の同意を得たうえで、医師と患者の会話を録音し、音声認識とAIで、医師が必要とする形式の構造化された診療記録に変換します。記録は電子カルテに送られ、確認と署名を受けます。医師が文書作成に費やす時間を減らし、患者に向き合う時間を増やすことが目的です。

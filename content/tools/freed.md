@@ -18,6 +18,8 @@ alternatives:
   - suki-ai
   - deepscribe
   - nuance-dax
+  - scribblevet
+  - scribenote
 date: '2026-10-03'
 tags: [healthcare, medical, health, wellness, clinical, diagnosis, patient, ehr, telemedicine, free_tier]
 ---

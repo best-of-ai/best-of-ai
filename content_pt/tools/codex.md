@@ -22,9 +22,11 @@ alternatives:
   - devin
   - opencode
   - google-jules
+  - crush
+  - qwen-code
 date: '2026-08-31'
 tags: [code_generation, developer_tools, productivity, coding, programming, autocomplete, debugging, refactoring, ide, model_based, extensible]
-i18n_source: 'bb5f5002d484'
+i18n_source: '2692d2d09148'
 ---
 
 Codex funciona como agente de engenharia de software. Um desenvolvedor descreve uma tarefa, como corrigir um bug ou adicionar um recurso, e Codex explora o código, elabora um plano, edita arquivos e executa testes ou linters para verificar o resultado. Depois, apresenta um resumo do que mudou e por quê.

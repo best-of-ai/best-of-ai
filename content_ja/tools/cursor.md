@@ -24,9 +24,12 @@ alternatives:
   - revolte
   - obvious
   - paradev
+  - trae
+  - qoder
+  - codebuddy
 date: '2025-09-21'
 tags: [developer_tools, code_generation, infrastructure, deployment, development, devops, ci_cd, cloud, api]
-i18n_source: 'f5d1864dba85'
+i18n_source: 'a51cb1755042'
 ---
 
 CursorはVisual Studio Codeのフォークとして始まったので、画面、拡張機能、キーバインドは、VS Codeを使ったことがある人には見慣れたものです。違いは、AIがアドオンではなくエディタの一部になっている点です。次のトークンだけでなく次の編集を予測するので、名前の変更や繰り返す変更は、Tabを一度押すだけで適用できることが多いです。コードを選んで書き換えを頼むことも、リポジトリ全体を索引したモデルとチャットして、まだ開いていないファイルについて質問することもできます。

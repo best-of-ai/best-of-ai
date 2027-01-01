@@ -19,9 +19,14 @@ alternatives:
   - mastra
   - dify
   - smolagents
+  - ragflow
+  - vercel-ai-sdk
+  - semantic-kernel
+  - dspy
+  - model-context-protocol
 date: '2025-01-01'
 tags: [developer_tools, code_generation, infrastructure, deployment, development, devops, ci_cd, cloud, api, open_source, enterprise, nlp]
-i18n_source: 'be562a571fc3'
+i18n_source: 'aec5492455d1'
 ---
 
 LlamaIndex empezó como una librería de código abierto para conectar modelos de lenguaje con datos privados, y esa sigue siendo su función principal. Ayuda a cargar información de archivos, bases de datos, API y apps como Notion y Slack, dividirla en fragmentos, indexarla y recuperar las partes relevantes cuando un usuario hace una pregunta. Este patrón de generación aumentada por recuperación es el que usan muchos chatbots de empresa para responder a partir de documentos internos y no del conocimiento general del modelo.

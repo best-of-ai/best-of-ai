@@ -19,6 +19,7 @@ alternatives:
 - firecrawl
 - llamaindex
 - nanonets
+- docling
 date: '2025-06-15'
 tags:
 - developer_tools
@@ -33,7 +34,7 @@ tags:
 - open_source
 - cloud_based
 - machine_learning
-i18n_source: 'e5c50a194d3a'
+i18n_source: '0f845cca260a'
 ---
 Unstructured resolve a etapa de pré-processamento em pipelines de IA. O desenvolvedor fornece documentos, e a biblioteca os divide em elementos como títulos, parágrafos, tabelas e imagens, com metadados, gerando blocos limpos para embeddings e recuperação.
 

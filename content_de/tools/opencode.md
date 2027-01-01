@@ -21,6 +21,9 @@ alternatives:
 - cursor
 - github-copilot
 - kilo-code
+- crush
+- goose
+- qwen-code
 date: '2026-08-31'
 tags:
 - code_generation
@@ -35,7 +38,7 @@ tags:
 - open_source
 - api_available
 - collaboration
-i18n_source: 'ccccee757337'
+i18n_source: 'e08d6428c730'
 ---
 
 OpenCode ist ein Coding-Agent für das Entwicklerterminal. Er liest ein Repository, plant Änderungen, bearbeitet Dateien und führt Befehle aus; die Unterhaltung erfolgt über eine Textoberfläche. Dieselbe Engine steckt auch hinter der Desktop-App, Editor-Erweiterung und Weboberfläche.

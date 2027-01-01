@@ -20,9 +20,11 @@ alternatives:
   - langfuse
   - evidently-ai
   - zenml
+  - axolotl
+  - llama-factory
 date: '2025-01-01'
 tags: [developer_tools, code_generation, infrastructure, deployment, development, devops, ci_cd, cloud, api, machine_learning, image_based, training]
-i18n_source: 'b53eb9004c4b'
+i18n_source: '1c2693d9434b'
 ---
 
 Weights & Biases, souvent abrégé W&B, est né d'un besoin simple. Les ingénieurs en machine learning lancent beaucoup d'expériences avec des réglages différents et veulent les comparer. En ajoutant quelques lignes de code à un script d'entraînement, tu journalises métriques, hyperparamètres, usage système et sorties d'exemple vers un dashboard, et tu vois les runs côte à côte avec des graphiques et des tableaux. Ça remplace des notebooks et des tableurs éparpillés.

@@ -31,11 +31,13 @@ specific_tools:
   - 11x-ai
   - artisan
   - conversica-ai
+  - unify-gtm
+  - day-ai
 general_tools:
   - chatgpt
   - claude
   - linkedin
   - grammarly
   - calendly
-i18n_source: '5cf4db2f4830'
+i18n_source: 'dc4b4ce9faed'
 ---

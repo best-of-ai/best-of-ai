@@ -20,6 +20,8 @@ alternatives:
   - deepscribe
   - nuance-dax
   - ambience-healthcare
+  - scribblevet
+  - scribenote
 date: '2026-02-10'
 tags: [healthcare, medical, health, wellness, clinical, diagnosis, patient, ehr, telemedicine, templates]
 ---

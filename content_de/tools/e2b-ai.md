@@ -21,6 +21,7 @@ alternatives:
 - glasshand
 - volcano-kong
 - createos-sandbox
+- model-context-protocol
 date: '2025-09-21'
 tags:
 - ai_agent
@@ -34,7 +35,7 @@ tags:
 - agentic
 - cloud_based
 - secure
-i18n_source: '5692d9edc287'
+i18n_source: '261b87173779'
 ---
 
 E2B gibt KI-Agenten einen sicheren Computer. Wenn ein Sprachmodell Code schreibt, ist die direkte Ausführung auf einem Server riskant. E2B startet eine isolierte Cloud-Sandbox, führt den Code aus, gibt Ergebnisse und Dateien zurück und beendet die Umgebung. Der schnelle Start macht sie für Agenten-Schleifen geeignet.

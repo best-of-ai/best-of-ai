@@ -18,9 +18,12 @@ alternatives:
   - open-webui
   - anything-llm
   - gpt4all
+  - llama-cpp
+  - vllm
+  - mlx
 date: '2025-09-21'
 tags: [developer_tools, code_generation, infrastructure, deployment, development, devops, ci_cd, cloud, api, open_source, api_available, cloud_based]
-i18n_source: 'a124e8ca8606'
+i18n_source: '07746b1d3661'
 ---
 Ollama hat lokale KI einfach nutzbar gemacht. Nach der Installation genügt ein Befehl wie „ollama run“ mit einem Modellnamen; Ollama lädt das Modell herunter und startet einen Chat im Terminal. Quantisierung und GPU-Beschleunigung werden automatisch behandelt. So laufen Modelle wie Llama, Mistral, Gemma und Qwen auf gewöhnlichen Laptops und Desktoprechnern. Alles bleibt lokal und funktioniert offline.
 

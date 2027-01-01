@@ -4,5 +4,4 @@ name: 'Miro'
 company: 'miro'
 list_kind: 'tools'
 url: '/de/companies/miro/tools/'
-i18n_source: '372739ed291e'
 ---

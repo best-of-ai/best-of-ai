@@ -21,6 +21,8 @@ alternatives:
 - nabla
 - heidi-health
 - deepscribe
+- scribblevet
+- scribenote
 date: '2025-09-21'
 tags:
 - healthcare
@@ -33,7 +35,7 @@ tags:
 - ehr
 - telemedicine
 - voice_enabled
-i18n_source: '2a5ec8495e40'
+i18n_source: '6e1b76c0101d'
 ---
 
 Suki verringert den Dokumentationsaufwand von Ärzt:innen. Mit Einwilligung der Patient:innen hört das System dem Termin zu, wandelt das Gespräch in eine strukturierte klinische Notiz im Fachformat um und trägt sie zur Prüfung in die elektronische Patientenakte ein. Medizinisches Fachpersonal kann Informationen auch diktieren, per Sprachbefehl suchen, Anordnungen vormerken und Aufgaben freihändig erledigen.

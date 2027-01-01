@@ -19,9 +19,10 @@ alternatives:
   - hotjar-ai
   - glassbox
   - altertable
+  - statsig
 date: '2025-09-21'
 tags: [data_analysis, analytics, business, insights, visualization, data_science, reporting, dashboards, sql, collaboration, fast]
-i18n_source: '117f265c1aa9'
+i18n_source: '8764090da6ea'
 ---
 
 Amplitude ayuda a los equipos de producto a ver qué hacen realmente los usuarios. Instrumentas tu app o sitio web para enviar eventos, como registrarse, hacer clic en un botón o completar una compra, y Amplitude los convierte en embudos, curvas de retención, recorridos de usuario y cohortes. Estas vistas responden preguntas como dónde abandonan los usuarios nuevos y qué funciones hacen que vuelvan. Lo usan jefes de producto, diseñadores y analistas de datos en empresas desde startups hasta grandes corporaciones.

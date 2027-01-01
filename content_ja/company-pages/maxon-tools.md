@@ -4,5 +4,4 @@ name: 'Maxon'
 company: 'maxon'
 list_kind: 'tools'
 url: '/ja/companies/maxon/tools/'
-i18n_source: '1f5512664c42'
 ---

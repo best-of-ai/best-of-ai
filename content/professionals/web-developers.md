@@ -31,6 +31,11 @@ specific_tools:
   - codex
   - cline
   - aider
+  - vercel-ai-sdk
+  - kiro
+  - gemini-cli
+  - trae
+  - emergent
 general_tools:
   - chatgpt
   - claude

@@ -18,6 +18,7 @@ alternatives:
 - glide
 - flutterflow
 - appsheet
+- rork
 date: '2026-11-05'
 tags:
 - no_code
@@ -30,7 +31,7 @@ tags:
 - web_apps
 - deployment
 - mobile_app
-i18n_source: '614320399c19'
+i18n_source: '402aa44cfaaf'
 ---
 
 Mit Thunkable lassen sich Mobil-Apps ohne Programmierung erstellen. Im Designer platzierst du Schaltflächen, Listen, Karten und andere Komponenten auf einer Oberfläche. Ein visueller Editor mit Blöcken, ähnlich wie bei Scratch, legt das Verhalten fest. Eine Test-App auf deinem Telefon zeigt Änderungen sofort an und macht den Einstieg leichter.

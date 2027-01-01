@@ -26,6 +26,8 @@ specific_tools:
   - notion-ai
   - coda-ai
   - gitbook
+  - docling
+  - ragflow
 general_tools:
   - chatgpt
   - claude

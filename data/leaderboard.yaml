@@ -3,12 +3,12 @@
   badge: "Most Used"
 
 - rank: 2
-  slug: claude
-  badge: "Best Overall Model"
+  slug: gemini
+  badge: "Top Text Arena Score"
 
 - rank: 3
-  slug: gemini
-  badge: "Best by Google"
+  slug: claude
+  badge: "Fastest Growing"
 
 - rank: 4
   slug: claude-code
@@ -32,7 +32,7 @@
 
 - rank: 9
   slug: gpt-image
-  badge: "Best Image Gen"
+  badge: "Top Text-to-Image Score"
 
 - rank: 10
   slug: midjourney
@@ -47,276 +47,276 @@
   badge: "Best Free Agentic IDE"
 
 - rank: 13
-  slug: perplexity-search
-  badge: "Best AI Search"
-
-- rank: 14
-  slug: perplexity-comet
-  badge: "First AI-Native Browser"
-
-- rank: 15
   slug: deepseek
   badge: "Best Open Reasoning"
 
-- rank: 16
+- rank: 14
   slug: meta-muse
   badge: "Best Personal Agent"
 
+- rank: 15
+  slug: perplexity-search
+  badge: "Best AI Search"
+
+- rank: 16
+  slug: perplexity-comet
+  badge: "First AI-Native Browser"
+
 - rank: 17
+  slug: microsoft-copilot
+  badge: "Best for Microsoft Users"
+
+- rank: 18
   slug: openai-dots
   badge: "Best Always-On Agent"
 
-- rank: 18
+- rank: 19
   slug: claude-duet
   badge: "Best Proactive Agent"
 
-- rank: 19
+- rank: 20
   slug: gemini-spark
   badge: "Best Agent for Google Users"
 
-- rank: 20
+- rank: 21
   slug: chatgpt-atlas
   badge: "Best ChatGPT-Native Browser"
 
-- rank: 21
+- rank: 22
   slug: openclaw
   badge: "Viral Open Agent"
 
-- rank: 22
+- rank: 23
   slug: kling-ai
   badge: "Best Value Video AI"
 
-- rank: 23
-  slug: veo-3
-  badge: "First Video AI With Native Audio"
-
 - rank: 24
-  slug: wan-video
+  slug: meta-muse-video
   badge: "Top Text-to-Video Score"
 
 - rank: 25
+  slug: gemini-omni
+  badge: "Best Google Video"
+
+- rank: 26
+  slug: veo-3
+  badge: "First Video AI With Native Audio"
+
+- rank: 27
+  slug: wan-video
+  badge: "Best Alibaba Video AI"
+
+- rank: 28
   slug: google-genie
   badge: "Best World Model"
 
-- rank: 26
+- rank: 29
   slug: elevenlabs
   badge: "Best Voice AI"
 
-- rank: 27
+- rank: 30
   slug: suno
   badge: "Best Music AI"
 
-- rank: 28
+- rank: 31
   slug: gemini-notebook
   badge: "Best Research AI"
 
-- rank: 29
+- rank: 32
+  slug: devin
+  badge: "Windsurf Is Now Devin Desktop"
+
+- rank: 33
   slug: lovable
   badge: "Best App Builder"
 
-- rank: 30
+- rank: 34
   slug: replit
   badge: "Best Online IDE"
 
-- rank: 31
-  slug: bolt-new
-  badge: "Best for Prototyping"
-
-- rank: 32
-  slug: v0
-  badge: "Best UI Gen"
-
-- rank: 33
-  slug: kiro
-  badge: "Best Spec-Driven IDE"
-
-- rank: 34
-  slug: devin
-  badge: "Absorbed Windsurf IDE"
-
 - rank: 35
-  slug: flux
-  badge: "Best Open Image"
+  slug: base44
+  badge: "Wix's AI App Builder"
 
 - rank: 36
-  slug: stable-diffusion
-  badge: "Best Open Source"
-
-- rank: 37
-  slug: runway
-  badge: "Best Video Platform"
-
-- rank: 38
-  slug: grok
-  badge: "Best Real-time AI"
-
-- rank: 39
-  slug: claude-docs
-  badge: "Best AI Document Editor"
-
-- rank: 40
-  slug: notion-ai
-  badge: "Best Productivity"
-
-- rank: 41
-  slug: grammarly
-  badge: "Best Writing AI"
-
-- rank: 42
-  slug: canva
-  badge: "Best Design AI"
-
-- rank: 43
   slug: gamma
   badge: "Best Slides AI"
 
+- rank: 37
+  slug: bolt-new
+  badge: "Best for Prototyping"
+
+- rank: 38
+  slug: v0
+  badge: "Best UI Gen"
+
+- rank: 39
+  slug: kiro
+  badge: "Best Spec-Driven IDE"
+
+- rank: 40
+  slug: flux
+  badge: "Best Open Image"
+
+- rank: 41
+  slug: stable-diffusion
+  badge: "Best Open Source"
+
+- rank: 42
+  slug: runway
+  badge: "Best Video Platform"
+
+- rank: 43
+  slug: grok
+  badge: "Best Real-time AI"
+
 - rank: 44
+  slug: claude-docs
+  badge: "Best AI Document Editor"
+
+- rank: 45
+  slug: notion-ai
+  badge: "Best Productivity"
+
+- rank: 46
+  slug: grammarly
+  badge: "Best Writing AI"
+
+- rank: 47
+  slug: canva
+  badge: "Best Design AI"
+
+- rank: 48
   slug: claude-slides
   badge: "Best Claude-Native Slides"
 
-- rank: 45
+- rank: 49
   slug: adobe-firefly
   badge: "Best Creative AI"
 
-- rank: 46
+- rank: 50
   slug: ideogram
   badge: "Best Text-in-Image"
 
-- rank: 47
+- rank: 51
   slug: heygen
   badge: "Best Avatar AI"
 
-- rank: 48
+- rank: 52
   slug: descript
   badge: "Best Podcast AI"
 
-- rank: 49
+- rank: 53
   slug: otter-ai
   badge: "Best Meetings AI"
 
-- rank: 50
+- rank: 54
   slug: zapier
   badge: "Best Automation"
 
-- rank: 51
+- rank: 55
   slug: coderabbit
   badge: "Best Code Review"
 
-- rank: 52
+- rank: 56
   slug: leonardo-ai
   badge: "Best Game Art AI"
 
-- rank: 53
+- rank: 57
   slug: luma-dream-machine
   badge: "Best Video Quality"
 
-- rank: 54
+- rank: 58
   slug: cursor-composer
   badge: "Best Agentic Coding"
 
-- rank: 55
+- rank: 59
   slug: genspark
   badge: "Best No-Code Super Agent"
 
-- rank: 56
-  slug: codeium
-  badge: "Best Free Copilot"
-
-- rank: 57
+- rank: 60
   slug: aider
   badge: "Best CLI Coding"
 
-- rank: 58
+- rank: 61
   slug: opencode
   badge: "Best Open-Source Coding Agent"
 
-- rank: 59
+- rank: 62
   slug: kimi-code
   badge: "Best Open-Weight Coding"
 
-- rank: 60
+- rank: 63
   slug: warp
   badge: "Best AI Terminal"
 
-- rank: 61
+- rank: 64
   slug: tabnine
   badge: "Best Private Copilot"
 
-- rank: 62
+- rank: 65
   slug: deepl
   badge: "Best Translator"
 
-- rank: 63
+- rank: 66
   slug: notion
   badge: "Best Knowledge Base"
 
-- rank: 64
+- rank: 67
   slug: linear
   badge: "Best for Engineers"
 
-- rank: 65
+- rank: 68
   slug: clickup
   badge: "Best Project Mgmt"
 
-- rank: 66
+- rank: 69
   slug: asana-pm
   badge: "Best Team Mgmt"
 
-- rank: 67
+- rank: 70
   slug: make
   badge: "Best No-Code Auto"
 
-- rank: 68
+- rank: 71
   slug: n8n
   badge: "Best Self-Hosted Auto"
 
-- rank: 69
+- rank: 72
   slug: fireflies-ai
   badge: "Best Meeting Notes"
 
-- rank: 70
+- rank: 73
   slug: fathom
   badge: "Best Free Meetings"
 
-- rank: 71
+- rank: 74
   slug: figma
   badge: "Best UI Design"
 
-- rank: 72
+- rank: 75
   slug: adobe-express
   badge: "Best Quick Design"
 
-- rank: 73
+- rank: 76
   slug: photoroom
   badge: "Best Background AI"
 
-- rank: 74
+- rank: 77
   slug: krea-ai
   badge: "Best Real-time Image"
 
-- rank: 75
+- rank: 78
   slug: jasper
   badge: "Best Marketing Copy"
 
-- rank: 76
-  slug: copy-ai
-  badge: "Best Copywriting"
-
-- rank: 77
+- rank: 79
   slug: quillbot
   badge: "Best Paraphrasing"
 
-- rank: 78
-  slug: wordtune
-  badge: "Best Rewriting"
-
-- rank: 79
+- rank: 80
   slug: beautiful-ai
   badge: "Best Presentations"
-
-- rank: 80
-  slug: gemini-pro
-  badge: "Best Vision AI"
 
 - rank: 81
   slug: mistral

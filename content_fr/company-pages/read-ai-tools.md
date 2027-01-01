@@ -4,5 +4,4 @@ name: 'Read AI'
 company: 'read-ai'
 list_kind: 'tools'
 url: '/fr/companies/read-ai/tools/'
-i18n_source: 'b240632f9226'
 ---

@@ -20,9 +20,12 @@ alternatives:
   - baseten
   - modal-ai
   - hugging-face
+  - unsloth
+  - axolotl
+  - llama-factory
 date: '2025-01-01'
 tags: [developer_tools, code_generation, infrastructure, deployment, development, devops, ci_cd, cloud, api, open_source, api_available, image_based]
-i18n_source: '01efb5641ef8'
+i18n_source: '070101faf859'
 ---
 
 Replicateを使うと、サーバーを管理せずに機械学習モデルを使えます。開発者は、画像生成、音声、動画のモデルや言語モデルなど、大きな公開ライブラリからモデルを選び、数行のコードで呼び出します。プラットフォームがGPU、スケーリング、バージョン管理を担い、計算を秒単位で課金するので、費用は実際の使用量に連動します。多くの個人開発やスタートアップのアプリが利用しています。

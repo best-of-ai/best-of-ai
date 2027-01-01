@@ -20,9 +20,10 @@ alternatives:
   - copper
   - lightfield-ai
   - altercontacts
+  - day-ai
 date: '2025-06-15'
 tags: [crm, sales, business, customers, relationships, pipeline, contacts, deals, customer_data, collaboration, customizable]
-i18n_source: '1db4d61d077f'
+i18n_source: '41e4ba1c5361'
 ---
 Folk est un gestionnaire de relations pour ceux qui trouvent les CRM traditionnels lourds. On importe des contacts depuis l'e-mail, LinkedIn et des tableurs, on les organise en groupes, et on suit conversations et deals dans une interface claire. Il convient aux agences, aux recruteurs, aux investisseurs et aux fondateurs qui gèrent beaucoup de relations.
 

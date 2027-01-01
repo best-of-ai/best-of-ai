@@ -20,6 +20,8 @@ alternatives:
 - semgrep-ai
 - codiga
 - coderabbit
+- socket-security
+- aikido-security
 date: '2026-11-05'
 tags:
 - developer_tools
@@ -32,7 +34,7 @@ tags:
 - cloud
 - api
 - secure
-i18n_source: '6c3b93545a09'
+i18n_source: '144dd8655752'
 ---
 
 SonarQube analisa código-fonte sem executá-lo. Verifica erros, vulnerabilidades de segurança, segredos embutidos no código, problemas de qualidade, duplicação e cobertura de testes e apresenta os resultados em um painel e em pull requests. Equipes definem critérios de qualidade, como não permitir novos erros críticos, que podem bloquear uma mesclagem quando o código não atende ao padrão, detectando problemas cedo no desenvolvimento.

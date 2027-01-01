@@ -25,6 +25,7 @@ specific_tools:
   - exa-ai
   - kagi
   - gemini-notebook
+  - plaud
 general_tools:
   - chatgpt
   - claude

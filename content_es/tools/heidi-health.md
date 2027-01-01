@@ -20,9 +20,11 @@ alternatives:
   - deepscribe
   - nuance-dax
   - ambience-healthcare
+  - scribblevet
+  - scribenote
 date: '2026-02-10'
 tags: [healthcare, medical, health, wellness, clinical, diagnosis, patient, ehr, telemedicine, templates]
-i18n_source: '3ebf1e1df412'
+i18n_source: '308f483a4b07'
 ---
 
 Heidi es un escriba con IA para profesionales clínicos. Durante la visita, con el consentimiento del paciente, graba y transcribe la conversación y luego genera una nota con la estructura que prefiera el profesional, como SOAP o una plantilla de especialidad. El profesional la revisa y la edita antes de guardarla en la historia clínica.

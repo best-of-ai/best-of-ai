@@ -4,5 +4,4 @@ name: 'Alchemy'
 company: 'alchemy'
 list_kind: 'tools'
 url: '/pt/companies/alchemy/tools/'
-i18n_source: '711c5fe63869'
 ---

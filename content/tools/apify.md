@@ -19,6 +19,7 @@ alternatives:
   - jina-ai
   - glasshand
   - tabstack
+  - browser-use
 date: '2026-11-05'
 tags: [developer_tools, code_generation, infrastructure, deployment, development, devops, ci_cd, cloud, api, cloud_based, templates]
 ---

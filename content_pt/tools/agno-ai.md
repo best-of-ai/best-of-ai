@@ -19,9 +19,11 @@ alternatives:
   - mastra
   - llamaindex
   - langchain
+  - openai-agents-sdk
+  - pydantic-ai
 date: '2025-09-21'
 tags: [ai_agent, automation, autonomous, ai_assistants, agents, multi_agent, task_automation, orchestration, agentic, open_source, api_available, collaboration]
-i18n_source: 'ef3b4470bdbc'
+i18n_source: '0c7436b60ce4'
 ---
 
 Agno, anteriormente chamado Phidata, busca tornar simples e rápido criar agentes. Um desenvolvedor define um agente em poucas linhas: escolhe um modelo, fornece instruções e ferramentas e, opcionalmente, associa memória e uma base de conhecimento. Agentes podem pesquisar na web, consultar bancos de dados, chamar APIs e trabalhar com texto, imagens e áudio. Vários agentes podem ser combinados em equipes para colaborar em tarefas complexas.

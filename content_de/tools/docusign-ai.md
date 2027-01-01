@@ -5,6 +5,7 @@ subtitle: 'KI-gestützte Vertragsanalyse und elektronische Signaturen'
 slug: 'docusign-ai'
 description: 'DocuSign bietet elektronische Signaturen und Vertragsverwaltung. KI extrahiert Vertragsbedingungen, fasst Vereinbarungen zusammen und automatisiert Arbeitsabläufe.'
 website: 'https://docusign.com'
+company: docusign
 logo_url: ''
 category: 'business-tools'
 category_name: 'Geschäftswerkzeuge'
@@ -19,7 +20,7 @@ alternatives:
   - icertis
 date: '2025-09-21'
 tags: [business, productivity, enterprise, operations, management, documents, contracts, proposals, workflow, customizable]
-i18n_source: 'a68f5082a275'
+i18n_source: 'cd5ffe82a7ce'
 ---
 DocuSign hat elektronische Signaturen zum Alltag gemacht. Absender laden ein Dokument hoch, legen Unterzeichner und Felder fest, und Empfänger signieren auf beliebigen Geräten. Ein Prüfpfad dokumentiert den Vorgang; in vielen Ländern sind die Signaturen rechtsgültig. Das Werkzeug wird für Verkaufsverträge, Personalunterlagen, Immobilien und andere Vereinbarungen genutzt und lässt sich mit Salesforce, Microsoft 365, Google Workspace und zahlreichen Geschäftssystemen verbinden.
 

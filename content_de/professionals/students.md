@@ -30,11 +30,12 @@ specific_tools:
   - obsidian
   - coursera
   - quillbot
+  - plaud
 general_tools:
   - chatgpt
   - claude
   - grammarly
   - elicit
   - consensus
-i18n_source: 'f705d19960cb'
+i18n_source: '8317ba5a57eb'
 ---

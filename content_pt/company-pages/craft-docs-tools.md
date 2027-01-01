@@ -4,5 +4,4 @@ name: 'Craft Docs'
 company: 'craft-docs'
 list_kind: 'tools'
 url: '/pt/companies/craft-docs/tools/'
-i18n_source: 'ea6da8a6d2fa'
 ---

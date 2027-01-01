@@ -4,5 +4,4 @@ name: 'Yelp'
 company: 'yelp'
 list_kind: 'tools'
 url: '/de/companies/yelp/tools/'
-i18n_source: 'ab7b1124a555'
 ---

@@ -24,9 +24,11 @@ alternatives:
   - gitlab-duo
   - revolte
   - obvious
+  - trae
+  - codebuddy
 date: '2025-09-21'
 tags: [developer_tools, code_generation, infrastructure, deployment, development, devops, ci_cd, cloud, api, community_driven]
-i18n_source: '4a2d33b6ec00'
+i18n_source: 'fb73e2df3cc5'
 ---
 
 GitHub Copilot es la herramienta de programación con IA con más usuarios, y está integrada en el lugar donde ya vive la mayor parte del código. Empezó como autocompletado en línea, terminando líneas y funciones a partir del archivo en el que estabas, y lo sigue haciendo en VS Code, Visual Studio, los IDE de JetBrains, Neovim y Xcode. Un panel de chat explica código, escribe pruebas, corrige errores y responde preguntas sobre tu proyecto sin salir del editor.

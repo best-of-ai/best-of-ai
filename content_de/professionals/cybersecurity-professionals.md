@@ -28,11 +28,13 @@ specific_tools:
   - semgrep-ai
   - lakera
   - nightfall
+  - socket-security
+  - aikido-security
 general_tools:
   - chatgpt
   - claude
   - github-copilot
   - cursor
   - zapier
-i18n_source: '0d834c171cd4'
+i18n_source: '7c31f1196637'
 ---

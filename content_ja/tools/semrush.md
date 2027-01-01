@@ -21,9 +21,11 @@ alternatives:
   - similarweb
   - rankspot
   - wellows
+  - profound
+  - otterly-ai
 date: '2025-09-21'
 tags: [seo, marketing, analytics, ranking, optimization, keywords, content_seo, backlinks, serp, powerful]
-i18n_source: '5e3777ef543d'
+i18n_source: '333560094978'
 ---
 
 Semrushは、検索マーケターに最も広く使われているツールキットのひとつです。中核は、キーワードとドメインの大規模なデータベースです。競合がどの語で上位表示されているか、ページがどれだけのトラフィックを得ているか、誰がリンクしているか、自社サイトがどこにいるかが分かります。キーワードリサーチ、順位追跡、サイト監査、被リンク分析で、検索最適化の日常業務をカバーします。リスティング広告、コンテンツ計画、ローカルリスティング、SNSには、それぞれ別のツールがあります。

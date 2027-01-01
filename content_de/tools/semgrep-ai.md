@@ -18,9 +18,11 @@ alternatives:
   - codacy
   - codiga
   - coderabbit
+  - socket-security
+  - aikido-security
 date: '2025-09-21'
 tags: [developer_tools, code_generation, infrastructure, deployment, development, devops, ci_cd, cloud, api, open_source, customizable, secure]
-i18n_source: '1ad08c36251f'
+i18n_source: '5fb13651e359'
 ---
 
 Semgrep durchsucht Code nach Mustern. Regeln ähneln dem Code, den sie erkennen, und sind dadurch einfacher zu schreiben als Abfragen klassischer Analysewerkzeuge. Teams nutzen Community-Regeln für häufige Schwachstellen und schreiben eigene Regeln für interne Standards. Scans laufen in CI und auf Entwicklerrechnern.

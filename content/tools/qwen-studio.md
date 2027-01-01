@@ -20,6 +20,7 @@ alternatives:
   - kimi
   - baidu-ernie
   - mistral-le-chat
+  - doubao
 date: '2026-07-17'
 tags: [chatbot, text_generation, ai_assistant, conversational, nlp, dialogue, llm, general_ai, question_answering, multimodal, image_based, model_based]
 ---

@@ -22,9 +22,10 @@ alternatives:
   - vidu
   - wan-video
   - lumier
+  - meta-muse-video
 date: '2025-01-01'
 tags: [video_generation, creative, text_to_video, animation, production, ai_video, generative, short_form, clips, image_based, model_based, easy_to_use]
-i18n_source: 'fa910c20de6e'
+i18n_source: 'acf03eb8658c'
 ---
 
 Dream Machineは、多くの人が初めて触れたLuma AIの動画モデルです。場面を文章で説明するか静止画をアップロードすると、動き、光、カメラワークのある短いクリップを作ります。映画のような見た目になりやすいのが特徴です。Lumaはもともと3Dキャプチャの会社で、動画モデルが奥行きやカメラの動きをうまく扱えるのはその名残です。コンセプト動画、ストーリーボード、SNS向けコンテンツ、商品カット、撮影が難しいときのBロールなどに使われています。

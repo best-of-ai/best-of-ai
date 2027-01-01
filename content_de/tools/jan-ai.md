@@ -17,9 +17,11 @@ alternatives:
   - open-webui
   - anything-llm
   - gpt4all
+  - llama-cpp
+  - mlx
 date: '2025-09-21'
 tags: [developer_tools, code_generation, infrastructure, deployment, development, devops, ci_cd, cloud, api, open_source, api_available, cloud_based]
-i18n_source: '563bc2c02c14'
+i18n_source: 'd1873647b153'
 ---
 Jan ermöglicht die Nutzung von Sprachmodellen, ohne Daten an einen externen Dienst zu senden. Nach der Installation wählen Nutzer im Modell-Hub etwa Llama, Mistral oder Qwen in einer Größe, die ihre Hardware bewältigt, und chatten offline damit. Alles läuft auf dem eigenen Rechner – praktisch für Datenschutzbedürfnisse oder Arbeiten ohne Internet und ohne nutzungsabhängige Gebühren.
 

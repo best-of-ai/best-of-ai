@@ -20,9 +20,10 @@ alternatives:
   - eden-ai
   - vercel-ai-platform
   - otari
+  - vercel-ai-sdk
 date: '2025-06-15'
 tags: [developer_tools, code_generation, infrastructure, deployment, development, devops, ci_cd, cloud, api, open_source, model_based, community_driven]
-i18n_source: '885330b95c29'
+i18n_source: 'ec5d294a8ca5'
 ---
 
 LiteLLM resuelve el problema de integrar muchos proveedores de modelos. Los desarrolladores escriben el código una sola vez con el formato de OpenAI, y LiteLLM traduce la llamada al proveedor que elijan. Cambiar de modelo pasa a ser cambiar un nombre, no reescribir código.

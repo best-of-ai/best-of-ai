@@ -4,5 +4,4 @@ name: 'Geneious'
 company: 'geneious'
 list_kind: 'tools'
 url: '/fr/companies/geneious/tools/'
-i18n_source: 'a00ded5dca8d'
 ---

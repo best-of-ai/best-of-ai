@@ -19,9 +19,10 @@ alternatives:
   - fullstory
   - hotjar-ai
   - altertable
+  - statsig
 date: '2025-09-21'
 tags: [data_analysis, analytics, business, insights, visualization, data_science, reporting, dashboards, sql, open_source, community_driven]
-i18n_source: '7eb6bd2842b9'
+i18n_source: '1240e2b5c098'
 ---
 
 PostHogは、プロダクトチームが自社のソフトウェアを理解して改善するために使うツールをまとめています。SDKを組み込めば、イベントの追跡、ファネルやリテンションのグラフ作成、セッション録画の視聴、実験の実施、フラグによる機能の段階的な公開、アンケートでのフィードバック収集、SQLによるデータ分析ができます。これらが同じデータセットを共有する1つの製品に入っているため、複数のツールをつなぎ合わせる手間とコストを避けられます。

@@ -22,6 +22,11 @@ alternatives:
 - flowise
 - smolagents
 - mastra
+- pydantic-ai
+- vercel-ai-sdk
+- semantic-kernel
+- dspy
+- model-context-protocol
 date: '2025-09-21'
 tags:
 - ai_agent
@@ -36,7 +41,7 @@ tags:
 - open_source
 - nlp
 - model_based
-i18n_source: '34578ff30a12'
+i18n_source: '4a2758e8326e'
 ---
 
 Als Sprachmodelle erstmals über APIs verfügbar wurden, bot LangChain Entwickler:innen ein gemeinsames Werkzeugset. Es liefert Bausteine für typische Teile einer KI-Anwendung: ein Modell aufrufen, Prompts formatieren, Ausgaben parsen, Tools und Datenquellen verbinden und den Gesprächskontext verwalten. Da viele Modellanbieter und Vektorspeicher über einheitliche Schnittstellen verfügbar sind, lässt sich ein Anbieter mit wenig Code durch einen anderen ersetzen. Es gibt Versionen für Python und JavaScript.

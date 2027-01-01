@@ -24,6 +24,7 @@ alternatives:
 - vellum
 - helicone
 - wandb-weave
+- dspy
 date: '2025-06-15'
 tags:
 - developer_tools
@@ -37,7 +38,7 @@ tags:
 - api
 - collaboration
 - model_based
-i18n_source: 'c66fc9473e2d'
+i18n_source: 'f43db52bf385'
 ---
 
 Humanloop half Teams, zuverlässige Sprachmodellanwendungen zu entwickeln. Entwickler:innen verwalteten und versionierten Prompts, führten automatisierte und menschliche Bewertungen durch und überwachten den Produktivbetrieb. Unternehmen nutzten es, um Änderungen vor der Veröffentlichung zu testen und die Entwicklung der Prompts nachzuverfolgen.

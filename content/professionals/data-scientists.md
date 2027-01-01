@@ -29,6 +29,10 @@ specific_tools:
   - posit
   - clearml
   - comet-ml
+  - docling
+  - unsloth
+  - mlx
+  - dspy
 general_tools:
   - chatgpt
   - claude

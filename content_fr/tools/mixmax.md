@@ -19,9 +19,10 @@ alternatives:
   - spark-mail
   - lemlist
   - outreach
+  - fyxer-ai
 date: '2025-09-21'
 tags: [email, productivity, writing, communication, inbox, email_management, drafting, scheduling, follow_up, collaboration, customizable, templates]
-i18n_source: 'fb31b27388cf'
+i18n_source: '51e2e0afc52d'
 ---
 
 Mixmax transforme Gmail en espace de travail commercial. Il suit les ouvertures, les clics et les réponses, permet de programmer l'envoi des messages, et ajoute un outil d'agenda pour que les destinataires prennent rendez-vous depuis ton e-mail. Les modèles et les extraits accélèrent l'écriture répétitive, et on peut y intégrer sondages, enquêtes et documents. Il sert aux équipes de vente, de recrutement et de succès client qui vivent dans leur boîte de réception.

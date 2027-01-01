@@ -32,6 +32,8 @@ specific_tools:
   - semgrep-ai
   - temporal
   - prefect
+  - socket-security
+  - aikido-security
 general_tools:
   - chatgpt
   - claude
@@ -39,5 +41,5 @@ general_tools:
   - cursor
   - claude-code
   - n8n
-i18n_source: '50d583d669b9'
+i18n_source: '4e6d9e39c050'
 ---

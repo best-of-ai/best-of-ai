@@ -4,5 +4,4 @@ name: 'Typeform'
 company: 'typeform'
 list_kind: 'tools'
 url: '/de/companies/typeform/tools/'
-i18n_source: '38e772de9a04'
 ---

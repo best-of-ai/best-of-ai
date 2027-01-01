@@ -19,9 +19,11 @@ alternatives:
   - nabla
   - heidi-health
   - deepscribe
+  - scribblevet
+  - scribenote
 date: '2025-09-21'
 tags: [healthcare, medical, health, wellness, clinical, diagnosis, patient, ehr, telemedicine, voice_enabled]
-i18n_source: '2a5ec8495e40'
+i18n_source: '6e1b76c0101d'
 ---
 
 Sukiは、医師の書類作業の負担を減らします。患者の同意を得たうえで、アンビエントシステムが診察を聞き取り、会話を診療科の書式に沿った構造化された診療記録に変換して、確認用に電子カルテへ入れます。臨床医は口述や音声コマンドで情報を調べ、オーダーを登録し、作業をハンズフリーで済ませることもできます。

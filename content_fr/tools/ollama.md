@@ -18,9 +18,12 @@ alternatives:
   - open-webui
   - anything-llm
   - gpt4all
+  - llama-cpp
+  - vllm
+  - mlx
 date: '2025-09-21'
 tags: [developer_tools, code_generation, infrastructure, deployment, development, devops, ci_cd, cloud, api, open_source, api_available, cloud_based]
-i18n_source: 'a124e8ca8606'
+i18n_source: '07746b1d3661'
 ---
 
 Ollama a rendu l'IA locale simple. Tu l'installes, tu lances une commande comme ollama run avec un nom de modèle, et il télécharge le modèle puis démarre un chat dans le terminal. Il gère les détails de la quantification et de l'accélération GPU, donc des modèles comme Llama, Mistral, Gemma, Qwen et beaucoup d'autres tournent sur des portables et des ordinateurs de bureau ordinaires. Tout reste sur ta machine, donc c'est privé et ça marche hors ligne.

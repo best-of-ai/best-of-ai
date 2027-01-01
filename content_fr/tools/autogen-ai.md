@@ -20,9 +20,13 @@ alternatives:
   - langchain
   - llamaindex
   - zots
+  - openai-agents-sdk
+  - google-adk
+  - strands-agents
+  - semantic-kernel
 date: '2025-09-21'
 tags: [ai_agent, automation, autonomous, ai_assistants, agents, multi_agent, task_automation, orchestration, agentic, open_source, enterprise, community_driven]
-i18n_source: '69457de02093'
+i18n_source: '50b39ff716de'
 ---
 
 AutoGen a rendu les applications multi-agents abordables. Les développeurs définissent des agents avec des rôles, comme un codeur, un relecteur et un proxy utilisateur, et les laissent converser pour résoudre un problème. Les agents peuvent écrire et exécuter du code, appeler des outils et demander une saisie humaine, et le framework gère le passage des messages entre eux.

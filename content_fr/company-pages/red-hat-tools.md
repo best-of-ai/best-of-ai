@@ -4,5 +4,4 @@ name: 'Red Hat'
 company: 'red-hat'
 list_kind: 'tools'
 url: '/fr/companies/red-hat/tools/'
-i18n_source: '1857bbdf9aa2'
 ---

@@ -19,6 +19,7 @@ alternatives:
 - posthog-ai
 - hotjar-ai
 - glassbox
+- statsig
 date: '2026-11-05'
 tags:
 - data_analysis
@@ -31,7 +32,7 @@ tags:
 - dashboards
 - sql
 - collaboration
-i18n_source: '693e1faab394'
+i18n_source: 'a54b35a49e0c'
 ---
 
 O Heap adota uma abordagem de captura automática para análises. Depois que seu trecho de código é instalado em um site ou aplicativo, ele registra interações dos usuários sem exigir que desenvolvedores adicionem código de rastreamento para cada evento. Gerentes de produto podem então definir posteriormente o que conta como cadastro ou compra e consultar dados históricos, evitando lacunas causadas por eventos que ninguém se lembrou de instrumentar.

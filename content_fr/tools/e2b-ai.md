@@ -20,9 +20,10 @@ alternatives:
   - glasshand
   - volcano-kong
   - createos-sandbox
+  - model-context-protocol
 date: '2025-09-21'
 tags: [ai_agent, automation, autonomous, ai_assistants, agents, multi_agent, task_automation, orchestration, agentic, cloud_based, secure]
-i18n_source: '5692d9edc287'
+i18n_source: '261b87173779'
 ---
 
 E2B donne aux agents d'IA un ordinateur sûr. Quand un modèle de langage écrit du code, l'exécuter directement sur un serveur est risqué. E2B crée un sandbox isolé dans le cloud, exécute le code, renvoie la sortie et les fichiers, et l'arrête. Le démarrage est assez rapide pour servir dans une boucle d'agent.

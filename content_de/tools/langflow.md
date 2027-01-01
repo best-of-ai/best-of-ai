@@ -21,6 +21,7 @@ alternatives:
 - coze
 - stack-ai
 - langchain
+- ragflow
 date: '2025-09-21'
 tags:
 - ai_agent
@@ -35,7 +36,7 @@ tags:
 - open_source
 - cloud_based
 - image_based
-i18n_source: '2b814beff3f0'
+i18n_source: '94252b00d2b9'
 ---
 
 Langflow ermöglicht es, KI-Anwendungen zu entwerfen, indem du Blöcke auf einer Arbeitsfläche miteinander verbindest. Komponenten stehen für Sprachmodelle, Prompts, Gedächtnis, Dokumentenlader, Vektorspeicher und Werkzeuge. Durch das Verbinden legst du fest, wie Daten fließen. In einem integrierten Playground kannst du mit dem Ablauf chatten, jeden Schritt prüfen und ihn anpassen. So lassen sich Abruf und Verhalten von Agenten ausprobieren, ohne eine vollständige Anwendung zu schreiben.

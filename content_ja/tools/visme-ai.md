@@ -20,9 +20,10 @@ alternatives:
   - prezi
   - gamma
   - pitch
+  - napkin-ai
 date: '2025-09-21'
 tags: [presentation, productivity, design, slides, communication, pitch_deck, storytelling, visual, templates, collaboration, image_based]
-i18n_source: 'b9fdb3541559'
+i18n_source: 'fbb4f1713756'
 ---
 
 Vismeは、デザインのスキルがなくても情報を視覚的に伝えたい人向けです。ドラッグ&ドロップのエディターに、プレゼン、インフォグラフィック、レポート、グラフ、SNS投稿、ドキュメント用の数千のテンプレートがあります。データウィジェットは表計算からグラフを作り、リンクやアニメーションなどのインタラクティブな要素も加えられます。ブランドキットで、チーム全体の色、フォント、ロゴをそろえられます。

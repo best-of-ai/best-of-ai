@@ -19,9 +19,10 @@ alternatives:
   - gitlens-ai
   - swimm-ai
   - skillbox
+  - context7
 date: '2025-09-21'
 tags: [developer_tools, code_generation, infrastructure, deployment, development, devops, ci_cd, cloud, api, fast]
-i18n_source: '7897b0478e7d'
+i18n_source: 'b0d346e23dac'
 ---
 
 Pieces aide les développeurs à ne pas perdre ce qu'ils ont déjà trouvé. Il fait tourner un service local qui capture et organise des extraits de code, des liens, des captures d'écran et des notes, les enrichit d'un contexte comme leur origine, et les rend cherchables. Des plugins pour VS Code, JetBrains, les navigateurs et d'autres outils enregistrent un extrait en un clic et le ramènent au moment voulu, pour ne pas rechercher comment tu as résolu quelque chose le mois dernier.

@@ -4,5 +4,4 @@ name: 'TaxJar'
 company: 'taxjar'
 list_kind: 'tools'
 url: '/ja/companies/taxjar/tools/'
-i18n_source: '75d0aa11e212'
 ---

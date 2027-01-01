@@ -24,6 +24,7 @@ specific_tools:
   - sourcegraph-cody
   - augment-code
   - creately
+  - model-context-protocol
 general_tools:
   - chatgpt
   - claude
@@ -31,5 +32,5 @@ general_tools:
   - cursor
   - claude-code
   - notion-ai
-i18n_source: '96076ebdee5f'
+i18n_source: 'd5ee30238bec'
 ---

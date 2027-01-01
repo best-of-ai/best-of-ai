@@ -19,9 +19,10 @@ alternatives:
   - nanonets
   - instabase
   - reducto
+  - docling
 date: '2026-11-05'
 tags: [document_ai, pdf, productivity, extraction, documents, ocr, summarization, document_processing, parsing, customizable, templates, voice_enabled]
-i18n_source: 'c4948982b9d4'
+i18n_source: 'd34652e4a833'
 ---
 
 Azure AI Document Intelligenceは、アプリケーションがデータを使えるように文書を読みます。レイアウトモデルはテキスト、表、見出し、選択マークを見つけ、事前構築モデルは請求書、レシート、名刺、身分証明書類、多くの税務フォームと住宅ローンのフォームなど、よくある種類の文書を認識します。合計、日付、氏名のような項目を、信頼度のスコア付きで返します。少数の見本でカスタムモデルを学習し、自社のフォームにある項目を取り出せます。

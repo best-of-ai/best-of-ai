@@ -20,9 +20,11 @@ alternatives:
   - google-antigravity
   - github-copilot
   - myspec-ai
+  - trae
+  - qoder
 date: '2026-07-29'
 tags: [code_generation, developer_tools, productivity, coding, programming, autocomplete, debugging, refactoring, ide, extensible]
-i18n_source: '85f0afaed192'
+i18n_source: 'd5dbeaccc06b'
 ---
 
 Kiroは仕様駆動の開発を中心に作られています。開発者が機能を説明すると、Kiroは要件文書、技術設計、タスク一覧を作ります。開発者がそれらを確認して直し、そのあとエージェントがタスクを進め、コードとテストを書きます。狙いは、大きな作業ではエージェントを意図に沿わせ、チャットからその場で進めるのではないようにすることです。

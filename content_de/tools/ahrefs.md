@@ -21,6 +21,8 @@ alternatives:
 - similarweb
 - rankspot
 - wellows
+- profound
+- otterly-ai
 date: '2025-09-21'
 tags:
 - seo
@@ -33,7 +35,7 @@ tags:
 - backlinks
 - serp
 - real_time
-i18n_source: 'f64272155800'
+i18n_source: '6944e90bd151'
 ---
 
 Ahrefs ist vor allem für seine Backlink-Daten bekannt. Der Crawler erfasst Links im Web. So kannst du bei jeder Website sehen, wer auf sie verweist, welche Seiten den meisten Traffic erhalten und welche Suchbegriffe Besucher:innen bringen. Viele öffnen zuerst Site Explorer, häufig um die Strategie eines Mitbewerbers zu untersuchen. Keywords Explorer schlägt Suchbegriffe vor und schätzt ein, wie schwierig es ist, dafür ein gutes Ranking zu erreichen.

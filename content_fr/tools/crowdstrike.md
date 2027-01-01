@@ -17,9 +17,10 @@ alternatives:
   - darktrace
   - vectra-ai
   - wiz
+  - socket-security
 date: '2025-10-01'
 tags: [collaboration, cloud_based, secure, ai_powered, intelligent, platform, tool, service]
-i18n_source: '2d8fd760413a'
+i18n_source: 'da7e68726105'
 ---
 
 Le produit central de CrowdStrike est Falcon, une plateforme de sécurité des postes dans le cloud. Un petit agent sur les portables, les serveurs et les charges cloud envoie des données de comportement au cloud de CrowdStrike, où le machine learning et le renseignement sur les menaces cherchent une activité malveillante comme un ransomware ou une attaque au clavier. Comme l'analyse se fait dans le cloud, l'agent est léger et se met à jour vite. Le modèle de détection et de réponse de l'entreprise, connu comme EDR et XDR, est largement utilisé par les grandes entreprises et les administrations.

@@ -4,5 +4,4 @@ name: 'Zillow Group'
 company: 'zillow-group'
 list_kind: 'tools'
 url: '/de/companies/zillow-group/tools/'
-i18n_source: '01e9af26503c'
 ---

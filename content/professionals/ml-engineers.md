@@ -35,6 +35,17 @@ specific_tools:
   - together-ai
   - fireworks-ai
   - labelbox
+  - llama-cpp
+  - vllm
+  - sglang
+  - unsloth
+  - axolotl
+  - llama-factory
+  - mlx
+  - tensorrt-llm
+  - ollama
+  - bentoml
+  - dspy
 general_tools:
   - chatgpt
   - claude

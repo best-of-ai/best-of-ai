@@ -17,9 +17,10 @@ alternatives:
   - firecrawl
   - llamaindex
   - nanonets
+  - docling
 date: '2025-06-15'
 tags: [developer_tools, code_generation, infrastructure, deployment, development, devops, ci_cd, cloud, api, open_source, cloud_based, machine_learning]
-i18n_source: 'e5c50a194d3a'
+i18n_source: '0f845cca260a'
 ---
 
 Unstructuredは、AIパイプラインの前処理の段階を受け持ちます。開発者がドキュメントを渡すと、ライブラリがタイトル、段落、表、画像といった要素に分け、メタデータを付けて、埋め込みと検索に使いやすいチャンクにします。

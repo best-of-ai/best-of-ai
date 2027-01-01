@@ -16,9 +16,11 @@ alternatives:
   - ahrefs
   - rankspot
   - wellows
+  - profound
+  - otterly-ai
 date: '2026-11-08'
 tags: [seo, marketing, analytics, ranking, optimization, keywords, content_seo, backlinks, serp]
-i18n_source: 'b31f9f3a593e'
+i18n_source: '87eb92ad50b7'
 ---
 
 Peec AIは、従来のSEOツールが扱わない領域、つまりAIアシスタントが自社のブランドについて何と言っているかを埋めるツールです。ChatGPT、Perplexity、GeminiなどのAIエンジンにプロンプトを実行し、ブランドが何回言及され、どの順位で、どんな評価で出たかを報告します。

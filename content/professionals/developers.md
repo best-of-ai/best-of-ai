@@ -43,6 +43,16 @@ specific_tools:
   - warp
   - sentry
   - postman
+  - kiro
+  - gemini-cli
+  - opencode
+  - kilo-code
+  - trae
+  - goose
+  - model-context-protocol
+  - context7
+  - socket-security
+  - aikido-security
 general_tools:
   - chatgpt
   - claude

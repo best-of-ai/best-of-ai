@@ -19,9 +19,14 @@ alternatives:
   - mastra
   - dify
   - smolagents
+  - ragflow
+  - vercel-ai-sdk
+  - semantic-kernel
+  - dspy
+  - model-context-protocol
 date: '2025-01-01'
 tags: [developer_tools, code_generation, infrastructure, deployment, development, devops, ci_cd, cloud, api, open_source, enterprise, nlp]
-i18n_source: 'be562a571fc3'
+i18n_source: 'aec5492455d1'
 ---
 LlamaIndex a commencé comme une bibliothèque open source pour relier des modèles de langage à des données privées, et c'est toujours son métier de base. Il aide à charger des informations depuis des fichiers, des bases de données, des API et des apps comme Notion et Slack, à les découper, à les indexer, et à retrouver les parties pertinentes quand on pose une question. Ce schéma de génération augmentée par la recherche (RAG) est la façon dont beaucoup de chatbots d'entreprise répondent à partir de documents internes plutôt qu'à partir des connaissances générales du modèle.
 

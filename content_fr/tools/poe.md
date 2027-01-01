@@ -21,9 +21,10 @@ alternatives:
   - chatplayground-ai
   - microsoft-copilot
   - obscurify-ai
+  - librechat
 date: '2025-09-21'
 tags: [chatbot, text_generation, ai_assistant, conversational, nlp, dialogue, llm, general_ai, question_answering, model_based]
-i18n_source: 'b53373966e05'
+i18n_source: '8db5be0703a5'
 ---
 
 Poe donne accès à de nombreux modèles d'IA sans comptes séparés. Une seule app et un seul site permettent de passer d'un chatbot de référence à un autre, à des générateurs d'images et à des outils vidéo, de comparer les réponses et de garder les conversations au même endroit. C'est utile pour les gens qui veulent essayer différents modèles et utiliser celui qui marche le mieux pour chaque tâche.

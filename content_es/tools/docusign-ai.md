@@ -5,6 +5,7 @@ subtitle: 'Inteligencia de acuerdos y firma electrónica con IA'
 slug: 'docusign-ai'
 description: 'Docusign es una plataforma de firma electrónica y de acuerdos, ahora presentada bajo el nombre Intelligent Agreement Management. Sus funciones de IA extraen cláusulas de los acuerdos, los resumen, buscan en un repositorio de contratos y automatizan flujos de trabajo.'
 website: 'https://docusign.com'
+company: docusign
 logo_url: ''
 category: 'business-tools'
 category_name: 'Herramientas empresariales'
@@ -19,7 +20,7 @@ alternatives:
   - icertis
 date: '2025-09-21'
 tags: [business, productivity, enterprise, operations, management, documents, contracts, proposals, workflow, customizable]
-i18n_source: 'a68f5082a275'
+i18n_source: 'cd5ffe82a7ce'
 ---
 
 Docusign convirtió la firma electrónica en algo rutinario. Quien envía sube un documento, indica los firmantes y los campos, y los destinatarios firman desde cualquier dispositivo, con un registro de auditoría y validez legal en muchos países. Se usa para contratos de ventas, papeleo de recursos humanos, inmobiliaria y cualquier acuerdo que antes requería un bolígrafo, y se integra con Salesforce, Microsoft 365, Google Workspace y muchos sistemas empresariales.

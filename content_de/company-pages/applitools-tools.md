@@ -4,5 +4,4 @@ name: 'Applitools'
 company: 'applitools'
 list_kind: 'tools'
 url: '/de/companies/applitools/tools/'
-i18n_source: 'fd54c1ef4072'
 ---

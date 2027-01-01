@@ -18,9 +18,11 @@ alternatives:
   - open-webui
   - anything-llm
   - gpt4all
+  - llama-cpp
+  - mlx
 date: '2025-09-21'
 tags: [developer_tools, code_generation, infrastructure, deployment, development, devops, ci_cd, cloud, api, open_source, api_available, customizable]
-i18n_source: '6d3f8bebb2ea'
+i18n_source: '3700c1876e6d'
 ---
 LM Studio rend accessible le fait de faire tourner des modèles sur ton propre ordinateur. Tu ouvres l'app, tu cherches un catalogue de modèles sur Hugging Face, tu en télécharges un qui tient sur ton matériel, et tu commences à discuter, sans ligne de commande. Tout tourne en local, donc les conversations restent sur ta machine, tu peux travailler hors ligne, et il n'y a pas de frais au token. Il prend en charge des modèles ouverts courants comme Llama, Qwen, Gemma et gpt-oss.
 

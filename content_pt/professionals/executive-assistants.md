@@ -33,6 +33,7 @@ specific_tools:
 - fireflies-ai
 - otter-ai
 - fathom
+- fyxer-ai
 general_tools:
 - chatgpt
 - claude
@@ -41,5 +42,5 @@ general_tools:
 - grammarly
 - zoom-ai
 - microsoft-365-copilot
-i18n_source: '4aa163450cfe'
+i18n_source: '5817267876f8'
 ---

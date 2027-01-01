@@ -22,6 +22,7 @@ alternatives:
 - windsurf
 - tabnine
 - claude-code
+- qoder
 date: '2025-06-15'
 tags:
 - code_generation
@@ -33,7 +34,7 @@ tags:
 - debugging
 - refactoring
 - ide
-i18n_source: '97a266f91c4c'
+i18n_source: '89dd7553c48f'
 ---
 
 Augment Code richtet sich an Teams mit großen, langjährig gewachsenen Codebasen. Im Mittelpunkt steht der tiefe Kontext: Das Werkzeug indexiert Repository und zugehörige Dokumentation, damit Vorschläge die APIs, Konventionen und Architektur des Projekts berücksichtigen statt allgemeine Muster zu verwenden. Das verringert erfundene Funktionsaufrufe, die bei weniger gut informierten Assistenten häufig vorkommen.

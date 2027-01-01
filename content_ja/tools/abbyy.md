@@ -21,9 +21,10 @@ alternatives:
   - reducto
   - amazon-textract
   - google-document-ai
+  - docling
 date: '2025-06-15'
 tags: [document_ai, pdf, productivity, extraction, documents, ocr, summarization, document_processing, parsing, enterprise, voice_enabled]
-i18n_source: 'b2962f0c6d8c'
+i18n_source: 'a5226a64ea0c'
 ---
 
 ABBYYは何十年も光学文字認識に取り組んできました。FineReaderはスキャンしたページとPDFを編集できるテキストに変換し、企業向け製品は請求書、契約書、身分証、帳票を大量に読み取ります。機械学習が文書の種類を分類し、請求金額や日付などの重要な項目の位置を特定し、ほかのシステムが使える構造化された形でデータを抽出します。

@@ -18,9 +18,12 @@ alternatives:
   - databricks
   - dataiku
   - datarobot
+  - unsloth
+  - axolotl
+  - llama-factory
 date: '2026-11-05'
 tags: [developer_tools, code_generation, infrastructure, deployment, development, devops, ci_cd, cloud, api, collaboration, machine_learning, training]
-i18n_source: 'a69e213128f4'
+i18n_source: 'e8c456fac93d'
 ---
 
 SageMaker nació como una forma de ejecutar aprendizaje automático en AWS sin gestionar servidores. Los científicos de datos usan notebooks para preparar datos y escribir código, y luego entrenan modelos en una capacidad de cómputo gestionada que crece según haga falta. Una vez entrenado un modelo, SageMaker puede desplegarlo tras un endpoint, supervisar su rendimiento y gestionar las versiones, lo que convierte un experimento de notebook en un servicio de producción. Admite frameworks populares como PyTorch y TensorFlow.

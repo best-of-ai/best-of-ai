@@ -21,6 +21,11 @@ alternatives:
 - mastra
 - dify
 - smolagents
+- ragflow
+- vercel-ai-sdk
+- semantic-kernel
+- dspy
+- model-context-protocol
 date: '2025-01-01'
 tags:
 - developer_tools
@@ -35,7 +40,7 @@ tags:
 - open_source
 - enterprise
 - nlp
-i18n_source: 'be562a571fc3'
+i18n_source: 'aec5492455d1'
 ---
 
 LlamaIndex begann als Open-Source-Bibliothek, mit der Sprachmodelle auf private Daten zugreifen können. Das ist weiterhin ihre Hauptaufgabe. Sie lädt Informationen aus Dateien, Datenbanken, APIs und Apps wie Notion und Slack, teilt sie in Abschnitte, indexiert sie und ruft passende Stellen ab, wenn jemand eine Frage stellt. Dieses Muster der Retrieval-Augmented Generation ermöglicht vielen Unternehmens-Chatbots, Antworten aus internen Dokumenten statt nur aus dem allgemeinen Modellwissen zu geben.

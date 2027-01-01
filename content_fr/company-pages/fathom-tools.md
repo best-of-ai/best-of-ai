@@ -4,5 +4,4 @@ name: 'Fathom'
 company: 'fathom'
 list_kind: 'tools'
 url: '/fr/companies/fathom/tools/'
-i18n_source: '276b0cf215a3'
 ---

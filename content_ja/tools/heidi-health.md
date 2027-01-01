@@ -20,9 +20,11 @@ alternatives:
   - deepscribe
   - nuance-dax
   - ambience-healthcare
+  - scribblevet
+  - scribenote
 date: '2026-02-10'
 tags: [healthcare, medical, health, wellness, clinical, diagnosis, patient, ehr, telemedicine, templates]
-i18n_source: '3ebf1e1df412'
+i18n_source: '308f483a4b07'
 ---
 
 Heidiは臨床医向けのAI書記です。診察のあいだ、患者の同意を得たうえで会話を録音して文字起こしし、SOAPや診療科のテンプレートなど、臨床医が選んだ形の記録を作ります。臨床医が確認して直し、そのあと記録に保存します。

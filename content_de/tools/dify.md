@@ -21,9 +21,10 @@ alternatives:
   - stack-ai
   - relevance-ai
   - langchain
+  - ragflow
 date: '2025-09-21'
 tags: [ai_agent, automation, autonomous, ai_assistants, agents, multi_agent, task_automation, orchestration, agentic, open_source, api_available, collaboration]
-i18n_source: '83af699c41c7'
+i18n_source: '8115892d174b'
 ---
 Dify bietet Teams eine visuelle Möglichkeit, KI-Anwendungen zu erstellen, ohne alles von Grund auf neu zu programmieren. Im Workflow-Editor verbindest du Blöcke für Modelle, Prompts, Wissensabruf, Code, Bedingungen und Tool-Aufrufe, um Chatbots, Agenten und Automatisierungen zu erstellen. Wissens-Pipelines nehmen Dokumente auf, teilen und indexieren sie. Anschließend kann die Anwendung Fragen anhand deiner eigenen Daten beantworten. Du kannst jeden Durchlauf testen und debuggen und die App danach als Weboberfläche oder API veröffentlichen.
 

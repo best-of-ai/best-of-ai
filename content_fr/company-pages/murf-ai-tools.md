@@ -4,5 +4,4 @@ name: 'Murf AI'
 company: 'murf-ai'
 list_kind: 'tools'
 url: '/fr/companies/murf-ai/tools/'
-i18n_source: 'd36608284220'
 ---

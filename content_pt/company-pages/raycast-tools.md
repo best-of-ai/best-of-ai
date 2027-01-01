@@ -4,5 +4,4 @@ name: 'Raycast'
 company: 'raycast'
 list_kind: 'tools'
 url: '/pt/companies/raycast/tools/'
-i18n_source: '28c1bb632e26'
 ---

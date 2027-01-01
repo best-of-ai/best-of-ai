@@ -20,9 +20,11 @@ alternatives:
   - heidi-health
   - nabla
   - freed
+  - scribblevet
+  - scribenote
 date: '2025-09-21'
 tags: [healthcare, medical, health, wellness, clinical, diagnosis, patient, ehr, telemedicine]
-i18n_source: '83449c228c1d'
+i18n_source: '1e9a14342c7d'
 ---
 
 Abridge aborda um dos maiores encargos da área da saúde: o tempo que médicos passam escrevendo anotações. Com o consentimento do paciente, o app grava a conversa durante a consulta, e a IA a transforma em uma nota clínica estruturada no formato necessário ao profissional, pronta para revisão e inserção no prontuário eletrônico. Após a consulta, também pode produzir um resumo voltado ao paciente. O objetivo é permitir que médicos se concentrem no paciente em vez de olhar para a tela.

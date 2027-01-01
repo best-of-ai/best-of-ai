@@ -4,5 +4,4 @@ name: 'Kaleido AI'
 company: 'remove-bg'
 list_kind: 'tools'
 url: '/ja/companies/remove-bg/tools/'
-i18n_source: 'e8f8f2002894'
 ---

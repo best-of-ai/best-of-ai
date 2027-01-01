@@ -4,5 +4,4 @@ name: 'Obsidian AI'
 company: 'obsidian-ai'
 list_kind: 'tools'
 url: '/pt/companies/obsidian-ai/tools/'
-i18n_source: 'ee7ac9e683b1'
 ---

@@ -19,9 +19,11 @@ alternatives:
   - nabla
   - heidi-health
   - deepscribe
+  - scribblevet
+  - scribenote
 date: '2025-09-21'
 tags: [healthcare, medical, health, wellness, clinical, diagnosis, patient, ehr, telemedicine, voice_enabled]
-i18n_source: '2a5ec8495e40'
+i18n_source: '6e1b76c0101d'
 ---
 
 Suki reduce la carga de papeleo de los médicos. Con el consentimiento del paciente, su sistema ambiental escucha la visita, convierte la conversación en una nota clínica estructurada con el formato de la especialidad y la coloca en la historia clínica electrónica para su revisión. Los clínicos también pueden dictar o usar comandos de voz para consultar información, poner órdenes en cola y completar tareas con las manos libres.

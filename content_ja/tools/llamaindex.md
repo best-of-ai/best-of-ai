@@ -19,9 +19,14 @@ alternatives:
   - mastra
   - dify
   - smolagents
+  - ragflow
+  - vercel-ai-sdk
+  - semantic-kernel
+  - dspy
+  - model-context-protocol
 date: '2025-01-01'
 tags: [developer_tools, code_generation, infrastructure, deployment, development, devops, ci_cd, cloud, api, open_source, enterprise, nlp]
-i18n_source: 'be562a571fc3'
+i18n_source: 'aec5492455d1'
 ---
 
 LlamaIndexは、言語モデルを非公開のデータにつなぐオープンソースのライブラリとして始まり、それは今も中心の役割です。ファイル、データベース、API、NotionやSlackなどのアプリから情報を読み込み、断片に分割してインデックスを作り、ユーザーが質問したときに関連する部分を取り出すのを助けます。この検索拡張生成のパターンによって、多くの社内向けチャットボットが、モデルの一般的な知識ではなく、社内文書をもとに答えています。

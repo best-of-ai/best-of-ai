@@ -19,9 +19,10 @@ alternatives:
   - cloudflare-kitesurf
   - perplexity-comet
   - bardeen
+  - browser-use
 date: '2025-06-15'
 tags: [ai_agent, automation, autonomous, ai_assistants, agents, multi_agent, task_automation, orchestration, agentic, api_available, browser_extension, extensible]
-i18n_source: '0a84dc8e06f4'
+i18n_source: '41eda22cf2a0'
 ---
 
 MultiOn foi uma das primeiras empresas a criar agentes capazes de usar navegadores. O usuário fornece uma instrução em linguagem simples, e o agente navega por sites, clica, digita e conclui etapas, mantendo uma sessão entre páginas. Desenvolvedores podiam acessá-lo por API para criar seus próprios agentes.

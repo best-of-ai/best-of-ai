@@ -11,6 +11,9 @@ category_name: 'App-Builder'
 price: 'Freemium'
 featured: false
 rank: 5
+dead: true
+dead_reason: 'DhiWise wurde in Rocket umbenannt, und Rocket hat seine Plattform am 31. Dezember 2026 geschlossen.'
+dead_date: '2026-12-31'
 alternatives:
   - flutterflow
   - locofy
@@ -19,7 +22,7 @@ alternatives:
   - bubble
 date: '2026-10-03'
 tags: [no_code, app_builder, developer_tools, app_development, lowcode, rapid_prototyping, mobile_apps, web_apps, deployment, api_available]
-i18n_source: '534e26e10089'
+i18n_source: 'e8f3b376ec5a'
 ---
 
 DhiWise verbindet Design und Entwicklung. Designer bereiten Ansichten in Figma vor; DhiWise generiert App-Code einschließlich Navigation, Zustandsverwaltung und Verbindungen zu APIs aus einer Spezifikation. Die Ausgabe folgt einer üblichen Projektstruktur, sodass Entwickler in ihren eigenen Werkzeugen weiterarbeiten können.

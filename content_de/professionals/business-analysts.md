@@ -24,6 +24,8 @@ specific_tools:
   - domo-ai
   - thoughtspot
   - looker
+  - napkin-ai
+  - granola
 general_tools:
   - chatgpt
   - claude
@@ -32,5 +34,5 @@ general_tools:
   - power-bi
   - tableau
   - otter-ai
-i18n_source: 'c306d26ab53d'
+i18n_source: '4019c4a4ef62'
 ---

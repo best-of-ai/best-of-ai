@@ -19,6 +19,7 @@ alternatives:
 - readme-io
 - archbee
 - document360
+- context7
 date: '2025-09-21'
 tags:
 - developer_tools
@@ -33,7 +34,7 @@ tags:
 - api_available
 - fast
 - extensible
-i18n_source: '9e7102043214'
+i18n_source: '0e76155a17d7'
 ---
 
 Mintlify hilft Entwicklerunternehmen, gut gestaltete und funktionierende Dokumentation zu veröffentlichen. Teams schreiben Seiten in MDX oder Markdown und speichern sie in einem Git-Repository. Mintlify erstellt daraus eine schnelle Website mit Marke, Navigation, Suche, Codebeispielen und API-Spielwiesen aus OpenAPI-Spezifikationen. Viele bekannte Entwicklerwerkzeuge nutzen die Plattform.

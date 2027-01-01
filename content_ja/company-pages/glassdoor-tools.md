@@ -4,5 +4,4 @@ name: 'Glassdoor'
 company: 'glassdoor'
 list_kind: 'tools'
 url: '/ja/companies/glassdoor/tools/'
-i18n_source: '06f9df47af61'
 ---

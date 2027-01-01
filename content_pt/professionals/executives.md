@@ -27,11 +27,16 @@ specific_tools:
 - perplexity
 - cb-insights-ai
 - alphasense
+- granola
+- plaud
+- circleback
+- napkin-ai
+- fyxer-ai
 general_tools:
 - chatgpt
 - claude
 - notion-ai
 - zoom-ai
 - asana
-i18n_source: 'a2c80d82c786'
+i18n_source: '580bb97a9167'
 ---

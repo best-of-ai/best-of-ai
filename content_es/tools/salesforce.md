@@ -19,9 +19,10 @@ alternatives:
   - pipedrive
   - freshsales
   - attio
+  - day-ai
 date: '2025-09-21'
 tags: [crm, sales, business, customers, relationships, pipeline, contacts, deals, customer_data, collaboration, enterprise, customizable]
-i18n_source: '96b074e5b506'
+i18n_source: 'd67fe8fb0734'
 ---
 
 Salesforce es el CRM sobre el que suelen funcionar las ventas y las operaciones con clientes de las grandes empresas. Registra clientes potenciales, cuentas, oportunidades y casos de soporte, y se vende en clouds separados para Sales, Service, Marketing y Commerce, con Slack, Tableau y MuleSoft como añadidos para colaboración, analítica e integración. Debajo hay una plataforma que permite a las empresas crear objetos, flujos de trabajo y apps a medida, por lo que las implantaciones de Salesforce pueden ser muy distintas de una empresa a otra.

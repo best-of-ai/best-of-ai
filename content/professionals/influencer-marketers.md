@@ -1,0 +1,37 @@
+---
+title: 'AI for Influencer Marketers'
+slug: 'influencer-marketers'
+name: 'Influencer Marketers'
+subtitle: 'AI tools for marketers who work with creators and run influencer campaigns'
+description: 'AI tools for influencer marketers covering creator discovery, campaign content, scheduling, social listening and performance reporting. They help you find the right creators and show what a campaign delivered.'
+icon: '🌟'
+sort_order: 0
+categories:
+  - 'social-media-tools'
+  - 'marketing'
+  - 'market-research'
+  - 'video-editor'
+specific_tools:
+  - 'influencer-ai'
+  - 'sprout-social'
+  - 'hootsuite-social'
+  - 'later'
+  - 'buffer'
+  - 'metricool'
+  - 'iconosquare'
+  - 'sprinklr'
+  - 'brandwatch'
+  - 'muck-rack'
+  - 'vidiq'
+  - 'tubebuddy'
+  - 'taplio'
+  - 'typefully'
+  - 'capcut'
+  - 'opus-clip'
+general_tools:
+  - 'chatgpt'
+  - 'claude'
+  - 'canva'
+  - 'gemini-notebook'
+  - 'perplexity'
+---

@@ -23,9 +23,12 @@ alternatives:
   - cline
   - revolte
   - obvious
+  - trae
+  - qoder
+  - codebuddy
 date: '2025-01-01'
 tags: [code_generation, developer_tools, productivity, coding, programming, autocomplete, debugging, refactoring, ide, autonomous]
-i18n_source: '0cfb2a2c67f0'
+i18n_source: '03f56a93ed70'
 ---
 
 Windsurfは、既存のIDEにアシスタントを足すのではなく、最初からAIを前提に設計したエディタとして、Codeiumのチームが作りました。Cascadeエージェントはプロジェクトを理解し、複数のファイルを編集し、ターミナルコマンドを実行し、変更内容を考えながら進めます。その様子を見ていることができます。高速なTab補完が次に書く内容を予測し、プレビューではエディタ内で動作中のウェブアプリを見て、視覚的に変更を頼めます。VS Codeをベースに始まったため、拡張機能や設定を引き継げます。

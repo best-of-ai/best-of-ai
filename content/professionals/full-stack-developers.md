@@ -1,0 +1,42 @@
+---
+title: 'AI for Full-Stack Developers'
+slug: 'full-stack-developers'
+name: 'Full-Stack Developers'
+subtitle: 'AI tools for developers who work across the frontend, backend and deployment'
+description: 'AI tools for full-stack developers covering code generation across the stack, app scaffolding, databases, testing and hosting. They help a single developer take an idea from interface to deployed service.'
+icon: '🧩'
+sort_order: 0
+categories:
+  - 'code-assistant'
+  - 'devtools'
+  - 'app-builders'
+  - 'no-code'
+  - 'database-tools'
+specific_tools:
+  - 'cursor'
+  - 'github-copilot'
+  - 'claude-code'
+  - 'codex'
+  - 'windsurf'
+  - 'kiro'
+  - 'v0'
+  - 'bolt-new'
+  - 'lovable'
+  - 'replit'
+  - 'emergent'
+  - 'supabase-ai'
+  - 'firebase'
+  - 'vercel-ai-platform'
+  - 'netlify-ai'
+  - 'vercel-ai-sdk'
+  - 'railway-app'
+  - 'sentry'
+  - 'postman'
+  - 'github-actions'
+  - aikido-security
+general_tools:
+  - 'chatgpt'
+  - 'claude'
+  - 'gemini'
+  - 'perplexity'
+---

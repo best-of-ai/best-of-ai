@@ -23,9 +23,10 @@ alternatives:
   - instantly
   - alsona
   - hicreator
+  - unify-gtm
 date: '2025-09-21'
 tags: [sales, business, crm, revenue, conversion, pipeline, prospecting, closing, forecasting, customizable]
-i18n_source: '5ae23f79ed62'
+i18n_source: 'ba669d4c3517'
 ---
 
 Apollo est l'un des outils les plus utilisés pour la vente sortante. Au centre, une base cherchable de contacts professionnels et d'entreprises, filtrable par intitulé de poste, secteur, taille, lieu, technologies utilisées, et plus. Tu exportes les correspondances ou tu les pousses dans des séquences, et Apollo fournit e-mails et numéros de téléphone. Les startups et les petites équipes commerciales aiment que données et prise de contact soient dans un produit abordable.

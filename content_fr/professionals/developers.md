@@ -43,11 +43,21 @@ specific_tools:
   - warp
   - sentry
   - postman
+  - kiro
+  - gemini-cli
+  - opencode
+  - kilo-code
+  - trae
+  - goose
+  - model-context-protocol
+  - context7
+  - socket-security
+  - aikido-security
 general_tools:
   - chatgpt
   - claude
   - gemini
   - perplexity
   - notion-ai
-i18n_source: '8d10b6aa83bc'
+i18n_source: 'bbf567d1f347'
 ---

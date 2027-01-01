@@ -31,6 +31,7 @@ specific_tools:
   - unstructured
   - cleanlab
   - gretel-ai
+  - docling
 general_tools:
   - chatgpt
   - claude

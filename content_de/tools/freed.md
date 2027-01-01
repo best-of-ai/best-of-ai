@@ -19,6 +19,8 @@ alternatives:
 - suki-ai
 - deepscribe
 - nuance-dax
+- scribblevet
+- scribenote
 date: '2026-10-03'
 tags:
 - healthcare
@@ -31,7 +33,7 @@ tags:
 - ehr
 - telemedicine
 - free_tier
-i18n_source: '1c6aa07970db'
+i18n_source: 'cbb01ef7e0bc'
 ---
 
 Freed hilft medizinischem Fachpersonal, Notizen schneller fertigzustellen. Während eines Termins zeichnet das Tool mit Zustimmung der Patient:innen das Gespräch auf und erstellt daraus eine strukturierte Notiz in einem vertrauten Format. Die behandelnde Person prüft und bearbeitet sie und übernimmt sie in die Akte. Außerdem entwirft Freed Hinweise für Patient:innen.

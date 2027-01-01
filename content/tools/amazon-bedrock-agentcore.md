@@ -17,6 +17,7 @@ alternatives:
   - vertex-ai
   - databricks-agent-bricks
   - salesforce-agentforce
+  - strands-agents
 date: '2026-11-05'
 tags: [ai, assistant, automation, productivity, enterprise, agent]
 ---

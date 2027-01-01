@@ -29,6 +29,10 @@ specific_tools:
   - posit
   - clearml
   - comet-ml
+  - docling
+  - unsloth
+  - mlx
+  - dspy
 general_tools:
   - chatgpt
   - claude
@@ -36,5 +40,5 @@ general_tools:
   - cursor
   - perplexity
   - gemini
-i18n_source: '4792e84f7256'
+i18n_source: 'ff0967ae1721'
 ---

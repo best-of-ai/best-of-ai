@@ -19,9 +19,10 @@ alternatives:
   - n8n
   - make
   - scalekit
+  - model-context-protocol
 date: '2026-11-05'
 tags: [ai, assistant, automation, productivity, enterprise, agent]
-i18n_source: '90d8e24a6539'
+i18n_source: '9bffc6e6abc9'
 ---
 Zapier MCP macht Zapier-App-Integrationen für KI nutzbar. Nutzer erstellen einen MCP-Server, wählen Apps und erlaubte Aktionen aus – etwa eine Slack-Nachricht senden, eine Zeile in Google Sheets hinzufügen oder einen CRM-Kontakt erstellen – und verbinden den Server mit einem kompatiblen Client. Der Assistent kann diese Aktionen anschließend im Gespräch aufrufen.
 

@@ -20,6 +20,7 @@ alternatives:
   - rev
   - happyscribe
   - pauta
+  - plaud
 date: '2025-09-21'
 tags: [transcription, speech_to_text, audio, text, conversion, captions, subtitles, accuracy, real_time, collaboration, integrations, voice_enabled]
 ---

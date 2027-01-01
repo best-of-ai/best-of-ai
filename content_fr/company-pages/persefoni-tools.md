@@ -4,5 +4,4 @@ name: 'Persefoni'
 company: 'persefoni'
 list_kind: 'tools'
 url: '/fr/companies/persefoni/tools/'
-i18n_source: 'abfeab22dd8c'
 ---

@@ -31,6 +31,8 @@ specific_tools:
   - jiminny
   - chorus-ai
   - zoominfo
+  - granola
+  - circleback
 general_tools:
   - chatgpt
   - claude

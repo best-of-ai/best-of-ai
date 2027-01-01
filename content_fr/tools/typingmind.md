@@ -19,9 +19,10 @@ alternatives:
   - open-webui
   - serno-ai
   - cuey
+  - librechat
 date: '2026-09-28'
 tags: [chatbot, text_generation, ai_assistant, conversational, nlp, dialogue, llm, general_ai, question_answering, api_available, collaboration, templates]
-i18n_source: 'c6711358e9c8'
+i18n_source: '6bd2abb3bfcd'
 ---
 
 TypingMind est une interface pour des modèles d'IA. On fournit des clés d'API, et on obtient une app de chat claire, avec des dossiers de conversations, des bibliothèques de prompts et des outils. Le tarif à l'usage des API peut revenir moins cher que plusieurs abonnements, surtout pour un usage léger.

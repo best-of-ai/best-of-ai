@@ -33,6 +33,7 @@ specific_tools:
   - unreal-engine
   - final-draft
   - studiobinder
+  - meta-muse-video
 general_tools:
   - chatgpt
   - claude

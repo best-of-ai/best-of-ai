@@ -20,9 +20,10 @@ alternatives:
   - rev
   - happyscribe
   - pauta
+  - plaud
 date: '2025-09-21'
 tags: [transcription, speech_to_text, audio, text, conversion, captions, subtitles, accuracy, real_time, collaboration, integrations, voice_enabled]
-i18n_source: '2582cc688152'
+i18n_source: 'd35fcc522bd5'
 ---
 Notta wandelt Sprache für Menschen in Text um, die an vielen Gesprächen teilnehmen. Du kannst in der Mobil- oder Web-App aufnehmen, Audio- und Videodateien hochladen oder den Assistenten an Zoom-, Google-Meet- und Teams-Anrufen teilnehmen lassen. Das Transkript erscheint mit Sprecherkennzeichnungen und Zeitstempeln in der App. Du kannst darin suchen, es bearbeiten und teilen. Die große Sprachauswahl eignet sich für internationale Teams, Journalisten und Forschende.
 

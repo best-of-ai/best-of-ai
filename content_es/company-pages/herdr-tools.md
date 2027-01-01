@@ -4,5 +4,4 @@ name: 'Herdr'
 company: 'herdr'
 list_kind: 'tools'
 url: '/es/companies/herdr/tools/'
-i18n_source: '479999c08aa6'
 ---

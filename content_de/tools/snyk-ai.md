@@ -19,6 +19,8 @@ alternatives:
 - semgrep-ai
 - codacy
 - codiga
+- socket-security
+- aikido-security
 date: '2025-09-21'
 tags:
 - developer_tools
@@ -33,7 +35,7 @@ tags:
 - open_source
 - secure
 - community_driven
-i18n_source: '71cc02da7750'
+i18n_source: 'cc911876cbbf'
 ---
 
 Snyk integriert Sicherheitsprüfungen in Entwicklungsabläufe. Entwickler:innen verbinden Repositories und CI-Pipelines. Snyk scannt eigenen Code, Drittanbieterbibliotheken, Container-Images und Cloud-Konfigurationen auf bekannte Schwachstellen und unsichere Muster und meldet Probleme samt Hinweisen. Ergebnisse erscheinen in der IDE, in Pull Requests und Dashboards. Automatische Fix-Pull-Requests können verwundbare Abhängigkeiten aktualisieren.

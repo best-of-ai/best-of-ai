@@ -19,6 +19,9 @@ alternatives:
 - langgraph
 - dify
 - flowise
+- ragflow
+- semantic-kernel
+- dspy
 date: '2026-06-15'
 tags:
 - developer_tools
@@ -33,7 +36,7 @@ tags:
 - open_source
 - nlp
 - model_based
-i18n_source: '28272b0f0194'
+i18n_source: 'aee2d85d2ef6'
 ---
 
 O Haystack ajuda desenvolvedores a montar aplicativos que respondem a perguntas sobre documentos. Um pipeline encadeia componentes: conversão de arquivos, divisão de texto, criação de embeddings, recuperação de trechos relevantes e geração de uma resposta com um modelo de linguagem. Cada componente pode ser substituído, então equipes conseguem trocar um modelo ou banco de dados sem reescrever tudo.

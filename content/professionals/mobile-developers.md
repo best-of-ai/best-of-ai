@@ -25,6 +25,8 @@ specific_tools:
   - lovable
   - replit
   - sentry
+  - rork
+  - trae
 general_tools:
   - github-copilot
   - cursor

@@ -40,6 +40,7 @@ specific_tools:
   - moonvalley
   - higgsfield
   - kaiber
+  - meta-muse-video
 general_tools:
   - midjourney
   - flux
@@ -49,5 +50,5 @@ general_tools:
   - chatgpt
   - claude
   - topaz-video-ai
-i18n_source: 'e69e564592d6'
+i18n_source: 'b6a8bea4c45f'
 ---

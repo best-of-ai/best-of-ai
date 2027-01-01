@@ -4,5 +4,4 @@ name: 'Grammarly'
 company: 'grammarly'
 list_kind: 'tools'
 url: '/ja/companies/grammarly/tools/'
-i18n_source: 'c513ea6a09b2'
 ---

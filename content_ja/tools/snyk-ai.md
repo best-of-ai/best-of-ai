@@ -17,9 +17,11 @@ alternatives:
   - semgrep-ai
   - codacy
   - codiga
+  - socket-security
+  - aikido-security
 date: '2025-09-21'
 tags: [developer_tools, code_generation, infrastructure, deployment, development, devops, ci_cd, cloud, api, open_source, secure, community_driven]
-i18n_source: '71cc02da7750'
+i18n_source: 'cc911876cbbf'
 ---
 
 Snykは、開発ワークフローの中にセキュリティチェックを組み込みます。開発者がリポジトリとCIパイプラインを接続すると、自社のコード、サードパーティのライブラリ、コンテナイメージ、クラウド設定を既知の脆弱性や危険なパターンについてスキャンし、対処のガイダンス付きで報告します。結果はIDE、pull request、ダッシュボードに表示され、脆弱な依存関係を更新する修正pull requestを自動で作ることもできます。

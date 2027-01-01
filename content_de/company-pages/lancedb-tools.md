@@ -4,5 +4,4 @@ name: 'LanceDB'
 company: 'lancedb'
 list_kind: 'tools'
 url: '/de/companies/lancedb/tools/'
-i18n_source: '7aa39fd9a054'
 ---

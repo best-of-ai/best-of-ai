@@ -17,9 +17,11 @@ alternatives:
   - sentinelone
   - vectra-ai
   - darktrace
+  - socket-security
+  - aikido-security
 date: '2025-10-01'
 tags: [collaboration, cloud_based, secure, ai_powered, intelligent, platform, tool, service]
-i18n_source: 'a62c89ccb9f2'
+i18n_source: 'e9a2717aa730'
 ---
 
 Wiz se convirtió en una de las empresas de seguridad de mayor crecimiento al hacer que el riesgo en la nube sea más fácil de ver. Se conecta a las cuentas en la nube mediante APIs e instantáneas, sin instalar agentes en cada máquina, y construye un grafo de recursos, identidades, redes y datos. A partir de ese grafo encuentra problemas como almacenamiento expuesto, roles con permisos excesivos, software sin parchear y secretos en el código, y muestra cómo podrían encadenarse en una ruta de ataque hacia algo valioso.

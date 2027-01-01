@@ -18,9 +18,11 @@ alternatives:
   - jan-ai
   - anything-llm
   - open-webui
+  - llama-cpp
+  - mlx
 date: '2026-11-05'
 tags: [developer_tools, code_generation, infrastructure, deployment, development, devops, ci_cd, cloud, api, model_based]
-i18n_source: '870bf914767c'
+i18n_source: 'ef223610eef6'
 ---
 
 GPT4All leva modelos de linguagem a computadores pessoais. Depois de instalar o aplicativo em Windows, macOS ou Linux, você escolhe um modelo de uma lista integrada, baixa-o e conversa sem conexão com a internet. Tudo é executado na CPU ou GPU local, então prompts e arquivos não vão para um servidor remoto.

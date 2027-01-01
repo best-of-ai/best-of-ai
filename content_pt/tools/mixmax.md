@@ -19,9 +19,10 @@ alternatives:
   - spark-mail
   - lemlist
   - outreach
+  - fyxer-ai
 date: '2025-09-21'
 tags: [email, productivity, writing, communication, inbox, email_management, drafting, scheduling, follow_up, collaboration, customizable, templates]
-i18n_source: 'fb31b27388cf'
+i18n_source: '51e2e0afc52d'
 ---
 
 Mixmax transforma o Gmail em um espaço de trabalho de vendas. A ferramenta acompanha aberturas, cliques e respostas, permite agendar mensagens e adiciona um recurso de calendário para que os destinatários marquem reuniões pelo e-mail. Modelos e trechos aceleram tarefas repetitivas de escrita, e é possível incorporar enquetes, pesquisas e documentos. É usada por equipes de vendas, recrutamento e sucesso do cliente que trabalham principalmente na caixa de entrada.

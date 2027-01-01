@@ -4,5 +4,4 @@ name: 'Recorded Future'
 company: 'recorded-future'
 list_kind: 'tools'
 url: '/es/companies/recorded-future/tools/'
-i18n_source: 'fedbea551c33'
 ---

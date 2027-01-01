@@ -24,9 +24,10 @@ alternatives:
   - magi2-ai
   - wandvideo
   - seedance-film
+  - meta-muse-video
 date: '2025-01-01'
 tags: [video_generation, creative, text_to_video, animation, production, ai_video, generative, short_form, clips, image_based, model_based]
-i18n_source: '3d8b3545a761'
+i18n_source: '7731390b5dc5'
 ---
 
 Wanは説明文から動画を生成します。プロンプトか画像を渡すと、モデルが動きとディテールのあるクリップを出力します。Alibabaは複数のバージョンを公開していて、ローカルのハードウェアで動くオープンウェイトモデルも含まれ、多くのツールやファインチューンを生む大きなコミュニティができました。

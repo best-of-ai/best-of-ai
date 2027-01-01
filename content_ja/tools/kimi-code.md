@@ -19,9 +19,10 @@ alternatives:
   - opencode
   - aider
   - cursor
+  - qwen-code
 date: '2026-10-23'
 tags: [code_generation, developer_tools, coding, programming, debugging, refactoring, terminal, cli, agentic, open_source]
-i18n_source: '0182f68425f5'
+i18n_source: '5ed51db820f1'
 ---
 
 Kimi Codeは、Claude CodeやCodex CLIと同じ系統のコマンドラインエージェントです。プロジェクトのフォルダで起動してタスクを伝えると、ファイルを読み、コードを編集し、コマンドを実行して結果を確認し、その結果をもとに次にすることを判断します。権限設定により、危険な操作は承認制にできます。

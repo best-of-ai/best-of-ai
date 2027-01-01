@@ -17,9 +17,10 @@ alternatives:
   - readme-io
   - archbee
   - document360
+  - context7
 date: '2025-09-21'
 tags: [developer_tools, code_generation, infrastructure, deployment, development, devops, ci_cd, cloud, api, api_available, fast, extensible]
-i18n_source: '9e7102043214'
+i18n_source: '0e76155a17d7'
 ---
 
 Mintlify aide les entreprises qui s'adressent aux développeurs à publier une documentation qui a l'air bien et qui fonctionne bien. Les équipes écrivent les pages en MDX ou en Markdown, les gardent dans un dépôt Git, et Mintlify construit un site rapide, à leur marque, avec navigation, recherche, exemples de code et playgrounds d'API générés à partir de spécifications OpenAPI. Beaucoup d'outils connus pour développeurs s'en servent.

@@ -25,11 +25,12 @@ specific_tools:
 - zotero-ai
 - obsidian
 - rayyan
+- plaud
 general_tools:
 - chatgpt
 - claude
 - gemini-notebook
 - scispace
 - elicit
-i18n_source: '4545d4ede10e'
+i18n_source: '2cf9e7142a39'
 ---

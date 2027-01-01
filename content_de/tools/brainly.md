@@ -7,6 +7,7 @@ description: Brainly ist eine Community und Lern-App, in der Schüler:innen Haus
   Lernenden, Fachleuten und einer KI-Lernbegleitung erhalten. Das Angebot deckt Schulfächer in vielen Ländern und Sprachen
   ab.
 website: https://brainly.com
+company: brainly
 logo_url: ''
 category: learning-tools
 category_name: Lernwerkzeuge
@@ -31,7 +32,7 @@ tags:
 - study
 - assessment
 - e_learning
-i18n_source: 'f37be99ba0ea'
+i18n_source: 'e3b3171efd59'
 ---
 
 Brainly entwickelte sich aus einer Frage-Antwort-Website für Schüler:innen. Lernende veröffentlichen eine Frage, andere Nutzer:innen und Moderator:innen beantworten sie, und die besten Antworten werden geprüft. Im Laufe der Zeit ist eine große Sammlung von Fragen und Antworten aus Mathematik, Naturwissenschaften, Sprachen und Geschichte entstanden. Versionen für zahlreiche Länder berücksichtigen lokale Lehrpläne.

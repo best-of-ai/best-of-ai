@@ -36,6 +36,7 @@ specific_tools:
   - vidiq
   - tubebuddy
   - thumbnailcreator
+  - meta-muse-video
 general_tools:
   - chatgpt
   - claude

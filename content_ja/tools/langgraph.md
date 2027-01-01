@@ -20,9 +20,14 @@ alternatives:
   - smolagents
   - mastra
   - zots
+  - openai-agents-sdk
+  - google-adk
+  - strands-agents
+  - pydantic-ai
+  - semantic-kernel
 date: '2026-11-05'
 tags: [ai_agent, automation, autonomous, ai_assistants, agents, multi_agent, task_automation, orchestration, agentic, collaboration, model_based]
-i18n_source: 'df73d43b1b3d'
+i18n_source: 'e93ca5e7973e'
 ---
 
 LangGraphは、エージェントをグラフとしてモデル化します。各ノードは、モデルの呼び出し、ツールの実行、条件の確認といった1つのステップで、エッジがループや分岐を含むステップ間の流れを定義します。共有の状態オブジェクトが情報を受け渡します。この明示的な構造により、開発者はエージェントが何をいつ行うかを制御でき、自由に回り続けるループよりも複雑なエージェントを把握しやすくなります。

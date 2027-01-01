@@ -19,9 +19,10 @@ alternatives:
   - creately
   - whimsical-ai
   - excalidraw
+  - napkin-ai
 date: '2025-09-21'
 tags: [design, image_editing, creative, visual, branding, typography, layouts, ui_design, illustration, collaboration, machine_learning, image_based]
-i18n_source: 'ae62fef8ff04'
+i18n_source: 'b96a775f2c1e'
 ---
 
 Lucidchartは、Lucid Softwareが提供する、実績のあるオンライン作図ツールです。豊富な図形とテンプレートで、フローチャート、プロセスマップ、組織図、ワイヤーフレーム、ネットワーク図、技術図面を作成でき、コメントやバージョン履歴を使ってリアルタイムに共同作業できます。ブラウザで動き、チームがすでに使っているツールと連携するので、ビジネスやITの現場で人気があります。

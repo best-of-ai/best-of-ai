@@ -19,9 +19,11 @@ alternatives:
   - nabla
   - heidi-health
   - deepscribe
+  - scribblevet
+  - scribenote
 date: '2025-09-21'
 tags: [healthcare, medical, health, wellness, clinical, diagnosis, patient, ehr, telemedicine, integrations]
-i18n_source: 'ed5969283635'
+i18n_source: '12978d9b42b1'
 ---
 DAX, kurz für Dragon Ambient eXperience, wurde von Nuance entwickelt und später von Microsoft übernommen. Mit Einwilligung des Patienten erfasst das System das Gespräch zwischen medizinischem Personal und Patient, wandelt es mithilfe von Spracherkennung und KI in eine strukturierte medizinische Notiz im gewünschten Format um und überträgt sie zur Prüfung und Signatur in die elektronische Patientenakte. Ziel ist, den Dokumentationsaufwand der Ärzte zu senken und mehr Zeit für Patienten zu schaffen.
 

@@ -18,10 +18,13 @@ alternatives:
   - fireworks-ai
   - deepinfra
   - openrouter
+  - vllm
+  - sglang
+  - tensorrt-llm
 category_name: '開発者向け'
 date: '2026-07-17'
 tags: [developer_tools, code_generation, infrastructure, deployment, development, devops, ci_cd, cloud, api, cloud_based, model_based]
-i18n_source: 'fda6b980e5e2'
+i18n_source: '824e804ec2d5'
 ---
 
 NIMはNVIDIA Inference Microservicesの略で、モデルをデプロイしやすい形にまとめます。各マイクロサービスには、モデル、TensorRT-LLMなどの最適化された推論エンジン、標準的なAPIが含まれ、コンテナとして届きます。チームは、クラウド、データセンター、NVIDIA GPU搭載のワークステーションのいずれでも動かし、調整済みの性能を得られます。

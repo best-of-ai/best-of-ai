@@ -4,5 +4,4 @@ name: 'ContractSafe'
 company: 'contractsafe'
 list_kind: 'tools'
 url: '/fr/companies/contractsafe/tools/'
-i18n_source: '228f27f05ffc'
 ---

@@ -19,9 +19,10 @@ alternatives:
   - thunkable
   - softr-ai
   - appsheet
+  - rork
 date: '2025-09-21'
 tags: [no_code, app_builder, developer_tools, app_development, lowcode, rapid_prototyping, mobile_apps, web_apps, deployment, mobile_app, collaboration, image_based]
-i18n_source: '3b28320aa039'
+i18n_source: '3c06c6114e55'
 ---
 
 Adaloでは、プログラミングのスキルがない人でもモバイルアプリを作れます。ドラッグ＆ドロップのエディタで画面を設計し、リスト、フォーム、ボタンなどのコンポーネントを置き、データ用のデータベースを用意し、利用者が操作したときの動きを定義します。ユーザーアカウント、決済、プッシュ通知に対応し、Apple App StoreとGoogle Playに公開できるアプリと、Webアプリを作れます。

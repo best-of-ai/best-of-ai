@@ -29,11 +29,13 @@ specific_tools:
   - magnet-forensics
   - cellebrite
   - elastic-ai-assistant
+  - socket-security
+  - aikido-security
 general_tools:
   - chatgpt
   - claude
   - github-copilot
   - cursor
   - zapier
-i18n_source: '7b56a609b41d'
+i18n_source: 'b6cc45b3d5ad'
 ---

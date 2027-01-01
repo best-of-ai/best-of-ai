@@ -18,6 +18,8 @@ specific_tools:
   - digitail
   - wisdom-panel
   - embark
+  - scribblevet
+  - scribenote
 general_tools:
   - chatgpt
   - claude

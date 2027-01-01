@@ -22,6 +22,7 @@ alternatives:
 - instabase
 - amazon-textract
 - google-document-ai
+- docling
 date: '2025-06-15'
 tags:
 - document_ai
@@ -35,7 +36,7 @@ tags:
 - parsing
 - api_available
 - collaboration
-i18n_source: '5208a6215b11'
+i18n_source: 'eca552029615'
 ---
 
 Reducto wandelt unübersichtliche Dokumente in saubere Daten um. Entwickler:innen senden ein PDF oder Bild an die API und erhalten strukturierte Ausgaben, die Layout, Tabellen und Abbildungen erhalten. Diese Daten können anschließend Sprachmodellen oder Datenbanken zugeführt werden. Zur Verarbeitung schwieriger Seiten kombiniert das Tool Bildmodelle mit klassischen Verfahren.

@@ -21,9 +21,10 @@ alternatives:
   - lemlist
   - smartlead
   - alsona
+  - unify-gtm
 date: '2025-09-21'
 tags: [sales, business, crm, revenue, conversion, pipeline, prospecting, closing, forecasting, collaboration, enterprise, customizable]
-i18n_source: 'c18106b04d92'
+i18n_source: '02150871880e'
 ---
 
 Salesloft ayuda a los equipos de ventas a organizar el trabajo de prospección y seguimiento. Los comerciales siguen cadencias, que son secuencias estructuradas de correos, llamadas y contactos en redes sociales, y la plataforma les indica a quién contactar después y registra cada actividad en el CRM. Los responsables pueden ver qué mensajes y secuencias generan respuestas y reuniones, y dar coaching a los comerciales con grabaciones de llamadas y analítica.

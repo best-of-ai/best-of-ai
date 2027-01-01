@@ -1,0 +1,3 @@
+---
+title: 'Napkin AI Alternatives'
+---

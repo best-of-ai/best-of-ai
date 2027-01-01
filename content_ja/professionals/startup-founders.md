@@ -30,6 +30,11 @@ specific_tools:
   - product-hunt
   - hubspot-crm
   - bubble
+  - emergent
+  - rork
+  - granola
+  - fyxer-ai
+  - day-ai
 general_tools:
   - chatgpt
   - claude
@@ -38,5 +43,5 @@ general_tools:
   - zapier
   - canva
   - asana
-i18n_source: '86990a35d8e4'
+i18n_source: '96c6d8db6376'
 ---

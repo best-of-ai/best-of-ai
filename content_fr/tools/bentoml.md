@@ -18,9 +18,12 @@ alternatives:
   - together-ai
   - mlflow
   - nvidia-nim
+  - vllm
+  - sglang
+  - tensorrt-llm
 date: '2026-06-15'
 tags: [developer_tools, code_generation, infrastructure, deployment, development, devops, ci_cd, cloud, api, open_source, cloud_based, machine_learning]
-i18n_source: '5ede912cc55e'
+i18n_source: '42f6a08b0d29'
 ---
 
 BentoML s'occupe de l'étape entre un modèle qui fonctionne et un service qui tourne. Un développeur écrit un petit service Python qui charge un modèle, définit une API et traite les requêtes. BentoML en fait un paquet standard, appelé un Bento, qui inclut les dépendances et peut devenir un conteneur Docker.

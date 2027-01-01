@@ -21,6 +21,7 @@ alternatives:
 - pinecone
 - tabstack
 - ateve
+- context7
 date: '2025-06-15'
 tags:
 - developer_tools
@@ -35,7 +36,7 @@ tags:
 - open_source
 - api_available
 - multimodal
-i18n_source: '53dee8d9e93f'
+i18n_source: 'cdc7487a4be4'
 ---
 
 Jina AI konzentriert sich auf die Abrufkomponente von KI-Anwendungen. Embedding-Modelle wandeln Text und Bilder für die mehrsprachige Suche in Vektoren um, Reranker sortieren Ergebnisse nach Relevanz und eine Reader-API wandelt Webseiten in sauberen Text um, den Sprachmodelle verarbeiten können. Darauf bauen Such- und Deep-Research-Endpunkte auf.

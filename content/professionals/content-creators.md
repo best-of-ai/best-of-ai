@@ -31,6 +31,7 @@ specific_tools:
   - luma-dream-machine
   - kling-ai
   - midjourney
+  - napkin-ai
 general_tools:
   - chatgpt
   - claude

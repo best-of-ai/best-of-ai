@@ -4,5 +4,4 @@ name: 'Aisera'
 company: 'aisera'
 list_kind: 'tools'
 url: '/de/companies/aisera/tools/'
-i18n_source: 'c359b782d060'
 ---

@@ -4,5 +4,4 @@ name: 'Wispr'
 company: 'wispr-flow'
 list_kind: 'tools'
 url: '/fr/companies/wispr-flow/tools/'
-i18n_source: '580632d950a8'
 ---

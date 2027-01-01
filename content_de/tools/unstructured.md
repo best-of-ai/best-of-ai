@@ -17,6 +17,7 @@ alternatives:
 - firecrawl
 - llamaindex
 - nanonets
+- docling
 date: '2025-06-15'
 tags:
 - developer_tools
@@ -31,7 +32,7 @@ tags:
 - open_source
 - cloud_based
 - machine_learning
-i18n_source: 'e5c50a194d3a'
+i18n_source: '0f845cca260a'
 ---
 
 Unstructured übernimmt die Vorverarbeitung in KI-Pipelines. Entwickler:innen geben Dokumente ein; die Bibliothek zerlegt sie mit Metadaten in Elemente wie Titel, Absätze, Tabellen und Bilder und erstellt saubere Abschnitte für Einbettung und Abruf.

@@ -17,9 +17,11 @@ alternatives:
   - qualcomm-ai-hub
   - amd-rocm
   - nvidia-nim
+  - llama-cpp
+  - mlx
 date: '2026-07-17'
 tags: [developer_tools, code_generation, infrastructure, deployment, development, devops, ci_cd, cloud, api, open_source, cloud_based, model_based]
-i18n_source: '0666ad4ba3e8'
+i18n_source: '0ea1f547601b'
 ---
 
 OpenVINO aide à faire tourner des modèles efficacement sur du hardware Intel. Un développeur prend un modèle de PyTorch, TensorFlow ou ONNX, le convertit, et l'optimise avec des techniques comme la quantification, puis le fait tourner sur des CPU, des GPU intégrés et discrets, et des unités de traitement neuronal. Ça rend l'IA praticable sur des portables et des appareils en périphérie sans carte graphique haut de gamme.
