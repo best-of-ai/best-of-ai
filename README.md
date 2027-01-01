@@ -305,6 +305,7 @@ Visit **[bestofai.io](https://bestofai.io)** for the full interactive directory 
 - **[Clickup](https://clickup.com)** — [review](https://bestofai.io/tools/clickup/) — Comprehensive project management and productivity platform ![Freemium](https://img.shields.io/badge/-Freemium-d29922?style=flat-square)
 - **[Microsoft 365 Copilot](https://www.microsoft.com/en-us/microsoft-365/copilot)** — [review](https://bestofai.io/tools/microsoft-365-copilot/) — AI assistant inside Word, Excel, PowerPoint, Outlook, and Teams ![Paid](https://img.shields.io/badge/-Paid-8b949e?style=flat-square)
 - **[Todoist](https://todoist.com)** — [review](https://bestofai.io/tools/todoist/) — Smart task manager and to-do list app with AI features ![Freemium](https://img.shields.io/badge/-Freemium-d29922?style=flat-square)
+- **[Veselo AI](https://veselo.ai/en/)** — Unified OpenAI & Anthropic API gateway (306+ text, video, image, TTS, and STT models), keyless OAuth 2.1 remote MCP server, and 83 free online developer/creator tools.
 - **[Akiflow](https://akiflow.com)** — [review](https://bestofai.io/tools/akiflow/) — Unified task management and daily planning tool ![Paid](https://img.shields.io/badge/-Paid-8b949e?style=flat-square)
 - *[View all 25 Productivity tools on bestofai.io →](https://bestofai.io/categories/productivity/)*
 
