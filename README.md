@@ -674,6 +674,7 @@ Visit **[bestofai.io](https://bestofai.io)** for the full interactive directory 
 
 - **[Postman](https://www.postman.com)** — [review](https://bestofai.io/tools/postman/) — The world's most popular API platform for building, testing, and documenting APIs with collaborat... ![Freemium](https://img.shields.io/badge/-Freemium-d29922?style=flat-square)
 - **[Insomnia](https://insomnia.rest)** — [review](https://bestofai.io/tools/insomnia/) — Open-source API client for designing, debugging, and testing REST, GraphQL, gRPC, and SOAP APIs ![Freemium](https://img.shields.io/badge/-Freemium-d29922?style=flat-square)
+- - **[Jarbird](https://jarbird.com)** — [review](https://bestofai.io/tools/jarbird/) — OpenRouter-compatible API for Claude and GPT models that routes across independent inference providers at lower token cost (free starter credits, pay-as-you-go capped at OpenRouter list price). ![Freemium](https://img.shields.io/badge/Freemium-d29922?style=flat-square)
 - **[RapidAPI](https://rapidapi.com)** — [review](https://bestofai.io/tools/rapidapi/) — The world's largest API hub where developers discover, test, and connect to thousands of APIs fro... ![Freemium](https://img.shields.io/badge/-Freemium-d29922?style=flat-square)
 - **[Bruno](https://www.usebruno.com)** — [review](https://bestofai.io/tools/bruno/) — Open-source API client that keeps collections as plain files ![Freemium](https://img.shields.io/badge/-Freemium-d29922?style=flat-square)
 - *[View all 4 API Tools tools on bestofai.io →](https://bestofai.io/categories/api-tools/)*
